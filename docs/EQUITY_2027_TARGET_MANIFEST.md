@@ -6,6 +6,7 @@ Only the official 2027 Equity curriculum determines this manifest. Older sources
 |---:|---|---|---:|---:|---:|---|
 | EQ-LM1 | Equity Instrument Features | `equity-01-equity-instrument-features` | 32 official + 8 supplementary | 0 | 1 | Verified v1.10.1 |
 | EQ-LM2 | Equity Jurisdictions, Classes, and the Voting Process | `equity-02-equity-jurisdictions-classes-and-the-voting-process` | 32 official + 8 supplementary | 0 | 1 | Verified v1.10.2 |
+| EQ-LM3 | Equity Issuance and Trading | `equity-03-equity-issuance-and-trading` | 43 official + 12 supplementary | 7 | 1 | Verified v1.10.3 |
 | EQ-LM3 | Equity Issuance and Trading | Pending | 43 + 12 planned | Discovery only | 1 planned | Pending |
 | EQ-LM4 | Sources of Equity Returns | Pending | 40 + 10 planned | Discovery only | 1 planned | Pending |
 | EQ-LM5 | Introduction to Equity Valuation | Pending | 40 + 10 planned | Discovery only | 1 planned | Pending |

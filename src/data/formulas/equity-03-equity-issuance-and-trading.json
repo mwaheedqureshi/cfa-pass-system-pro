@@ -1,0 +1,149 @@
+[
+  {
+    "id": "bid-ask-spread-eq-03",
+    "name": "Bid–ask spread",
+    "expression": "Spread = Lowest ask − Highest bid",
+    "variables": {
+      "Lowest ask": "Best price at which a seller offers shares",
+      "Highest bid": "Best price a buyer offers"
+    },
+    "workedExample": "Ask 100.10 less bid 99.90 gives 0.20.",
+    "commonMistake": "Reversing bid and ask.",
+    "meaning": "Measures an LM3 trading or liquidity relationship using consistent share and price units.",
+    "intuition": "Use comparable units and identify the best bid/ask or freely tradable share base before calculating.",
+    "relatedLessonId": "equity-03-equity-issuance-and-trading",
+    "officialModuleId": "EQ-LM3",
+    "relatedLearningOutcome": "compare exchange, off-exchange, and over-the-counter equities trading",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "trading liquidity"
+    ]
+  },
+  {
+    "id": "bid-ask-spread-percent-eq-03",
+    "name": "Percentage bid–ask spread",
+    "expression": "Spread (%) = (Lowest ask − Highest bid) / Lowest ask",
+    "variables": {
+      "Spread": "Absolute bid–ask spread",
+      "Lowest ask": "Best current offer price"
+    },
+    "workedExample": "A 0.20 spread divided by a 100.10 ask is 0.1998%.",
+    "commonMistake": "Dividing by the bid or forgetting to convert to percent.",
+    "meaning": "Measures an LM3 trading or liquidity relationship using consistent share and price units.",
+    "intuition": "Use comparable units and identify the best bid/ask or freely tradable share base before calculating.",
+    "relatedLessonId": "equity-03-equity-issuance-and-trading",
+    "officialModuleId": "EQ-LM3",
+    "relatedLearningOutcome": "compare exchange, off-exchange, and over-the-counter equities trading",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "trading liquidity"
+    ]
+  },
+  {
+    "id": "mid-market-price-eq-03",
+    "name": "Mid-market price",
+    "expression": "Midpoint = (Lowest ask + Highest bid) / 2",
+    "variables": {
+      "Lowest ask": "Best offer",
+      "Highest bid": "Best bid"
+    },
+    "workedExample": "Ask 100.10 and bid 99.90 give a midpoint of 100.00.",
+    "commonMistake": "Subtracting rather than averaging.",
+    "meaning": "Measures an LM3 trading or liquidity relationship using consistent share and price units.",
+    "intuition": "Use comparable units and identify the best bid/ask or freely tradable share base before calculating.",
+    "relatedLessonId": "equity-03-equity-issuance-and-trading",
+    "officialModuleId": "EQ-LM3",
+    "relatedLearningOutcome": "compare exchange, off-exchange, and over-the-counter equities trading",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "trading liquidity"
+    ]
+  },
+  {
+    "id": "vwap-eq-03",
+    "name": "Volume-weighted average price",
+    "expression": "VWAP = Σ(Price_i × Volume_i) / ΣVolume_i",
+    "variables": {
+      "Price_i": "Price of trade i",
+      "Volume_i": "Shares in trade i"
+    },
+    "workedExample": "Trades of 300 at 98.50, 750 at 100.00, and 200 at 99.75 give 124,500 / 1,250 = 99.60.",
+    "commonMistake": "Taking an unweighted average of trade prices.",
+    "meaning": "Measures an LM3 trading or liquidity relationship using consistent share and price units.",
+    "intuition": "Use comparable units and identify the best bid/ask or freely tradable share base before calculating.",
+    "relatedLessonId": "equity-03-equity-issuance-and-trading",
+    "officialModuleId": "EQ-LM3",
+    "relatedLearningOutcome": "compare exchange, off-exchange, and over-the-counter equities trading",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "trading liquidity"
+    ]
+  },
+  {
+    "id": "market-float-eq-03",
+    "name": "Market float",
+    "expression": "Market float = Total shares outstanding − Restricted or unavailable shares",
+    "variables": {
+      "Total shares outstanding": "All issued shares outstanding",
+      "Restricted shares": "Shares not freely available to trade"
+    },
+    "workedExample": "1,250m shares with 20% restricted produces 1,000m float.",
+    "commonMistake": "Using total shares without removing restricted holdings.",
+    "meaning": "Measures an LM3 trading or liquidity relationship using consistent share and price units.",
+    "intuition": "Use comparable units and identify the best bid/ask or freely tradable share base before calculating.",
+    "relatedLessonId": "equity-03-equity-issuance-and-trading",
+    "officialModuleId": "EQ-LM3",
+    "relatedLearningOutcome": "describe liquidity measures for a publicly listed security and calculate float and average daily volume",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "trading liquidity"
+    ]
+  },
+  {
+    "id": "average-daily-volume-eq-03",
+    "name": "Average daily volume",
+    "expression": "ADV = Σ(Daily shares traded_i) / n",
+    "variables": {
+      "Daily shares traded_i": "Volume on day i",
+      "n": "Number of measurement days"
+    },
+    "workedExample": "1.2m, 1.5m, and 1.8m over three days gives ADV of 1.5m.",
+    "commonMistake": "Using total period volume without dividing by days.",
+    "meaning": "Measures an LM3 trading or liquidity relationship using consistent share and price units.",
+    "intuition": "Use comparable units and identify the best bid/ask or freely tradable share base before calculating.",
+    "relatedLessonId": "equity-03-equity-issuance-and-trading",
+    "officialModuleId": "EQ-LM3",
+    "relatedLearningOutcome": "describe liquidity measures for a publicly listed security and calculate float and average daily volume",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "trading liquidity"
+    ]
+  },
+  {
+    "id": "turnover-ratio-eq-03",
+    "name": "Turnover ratio",
+    "expression": "Turnover ratio = Average daily volume / Market float",
+    "variables": {
+      "Average daily volume": "Average shares traded per business day",
+      "Market float": "Shares freely available to trade"
+    },
+    "workedExample": "ADV 1.5m divided by float 1,000m is 0.15% per day.",
+    "commonMistake": "Dividing by total shares or inverting the ratio.",
+    "meaning": "Measures an LM3 trading or liquidity relationship using consistent share and price units.",
+    "intuition": "Use comparable units and identify the best bid/ask or freely tradable share base before calculating.",
+    "relatedLessonId": "equity-03-equity-issuance-and-trading",
+    "officialModuleId": "EQ-LM3",
+    "relatedLearningOutcome": "describe liquidity measures for a publicly listed security and calculate float and average daily volume",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "trading liquidity"
+    ]
+  }
+]

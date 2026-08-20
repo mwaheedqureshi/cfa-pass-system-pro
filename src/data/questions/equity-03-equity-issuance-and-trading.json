@@ -1,0 +1,1623 @@
+[
+  {
+    "id": "eq-lm3-q-001",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe primary and secondary public equity markets and their functions",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes primary equity market?",
+    "choices": [
+      "Issuers sell new or newly public shares to raise ownership capital.",
+      "Only existing shares trade between investors.",
+      "All trades occur without issuer involvement."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Issuers sell new or newly public shares to raise ownership capital. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "Correct: Issuers sell new or newly public shares to raise ownership capital.",
+      "Only existing shares trade between investors. conflicts with the LM3 definition, market role, or calculation.",
+      "All trades occur without issuer involvement. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-002",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe primary and secondary public equity markets and their functions",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes secondary equity market?",
+    "choices": [
+      "The issuer necessarily receives the trade proceeds.",
+      "Investors trade previously issued public shares, supporting liquidity and price discovery.",
+      "Only rising markets can operate."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Investors trade previously issued public shares, supporting liquidity and price discovery. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "The issuer necessarily receives the trade proceeds. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: Investors trade previously issued public shares, supporting liquidity and price discovery.",
+      "Only rising markets can operate. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-003",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe primary and secondary public equity markets and their functions",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes initial public offering?",
+    "choices": [
+      "An existing listed share changes owners.",
+      "It is identical to an OTC quote.",
+      "A private firm first offers equity to public investors, normally with underwriting."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "A private firm first offers equity to public investors, normally with underwriting. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "An existing listed share changes owners. conflicts with the LM3 definition, market role, or calculation.",
+      "It is identical to an OTC quote. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: A private firm first offers equity to public investors, normally with underwriting."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-004",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe primary and secondary public equity markets and their functions",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes direct listing?",
+    "choices": [
+      "Existing shares begin exchange trading without a traditional underwritten IPO.",
+      "A shell company must acquire the issuer.",
+      "Every share sold is newly issued."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Existing shares begin exchange trading without a traditional underwritten IPO. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "Correct: Existing shares begin exchange trading without a traditional underwritten IPO.",
+      "A shell company must acquire the issuer. conflicts with the LM3 definition, market role, or calculation.",
+      "Every share sold is newly issued. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-005",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe primary and secondary public equity markets and their functions",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes private placement?",
+    "choices": [
+      "All exchange participants receive an allocation.",
+      "Equity is offered to a selected investor or investor group rather than the general public.",
+      "Only existing listed shares may be sold."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Equity is offered to a selected investor or investor group rather than the general public. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "All exchange participants receive an allocation. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: Equity is offered to a selected investor or investor group rather than the general public.",
+      "Only existing listed shares may be sold. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-006",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe primary and secondary public equity markets and their functions",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes SPAC?",
+    "choices": [
+      "A market maker posts two-sided quotes.",
+      "A company repurchases its own shares.",
+      "A listed shell raises cash to acquire an unspecified private company within a deadline."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "A listed shell raises cash to acquire an unspecified private company within a deadline. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "A market maker posts two-sided quotes. conflicts with the LM3 definition, market role, or calculation.",
+      "A company repurchases its own shares. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: A listed shell raises cash to acquire an unspecified private company within a deadline."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-007",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe primary and secondary public equity markets and their functions",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes back door listing?",
+    "choices": [
+      "A private firm acquires a public company to obtain its existing listing.",
+      "An issuer creates a market index.",
+      "A broker breaks up a block order."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A private firm acquires a public company to obtain its existing listing. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "Correct: A private firm acquires a public company to obtain its existing listing.",
+      "An issuer creates a market index. conflicts with the LM3 definition, market role, or calculation.",
+      "A broker breaks up a block order. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-008",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe primary and secondary public equity markets and their functions",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes seasoned offering?",
+    "choices": [
+      "A company enters public markets for the first time only.",
+      "A listed issuer or existing holder offers additional units of a previously issued class.",
+      "A trade occurs solely between two secondary investors."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "A listed issuer or existing holder offers additional units of a previously issued class. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "A company enters public markets for the first time only. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: A listed issuer or existing holder offers additional units of a previously issued class.",
+      "A trade occurs solely between two secondary investors. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-009",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe primary and secondary public equity markets and their functions",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes dilutive follow-on?",
+    "choices": [
+      "Existing privately held shares are merely resold.",
+      "The outstanding share count is unchanged.",
+      "New shares are issued, reducing existing owners’ proportional claims absent participation."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "New shares are issued, reducing existing owners’ proportional claims absent participation. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "Existing privately held shares are merely resold. conflicts with the LM3 definition, market role, or calculation.",
+      "The outstanding share count is unchanged. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: New shares are issued, reducing existing owners’ proportional claims absent participation."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-010",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe primary and secondary public equity markets and their functions",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes non-dilutive follow-on?",
+    "choices": [
+      "Existing holders sell shares without increasing shares outstanding.",
+      "The issuer creates new shares for investment.",
+      "Every existing owner’s proportional claim falls."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Existing holders sell shares without increasing shares outstanding. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "Correct: Existing holders sell shares without increasing shares outstanding.",
+      "The issuer creates new shares for investment. conflicts with the LM3 definition, market role, or calculation.",
+      "Every existing owner’s proportional claim falls. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-011",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe primary and secondary public equity markets and their functions",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes IPO underpricing?",
+    "choices": [
+      "Intrinsic value is known with certainty.",
+      "The first-day close exceeds the offer price, implying foregone issuer proceeds versus that close.",
+      "Long-run outperformance is guaranteed."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "The first-day close exceeds the offer price, implying foregone issuer proceeds versus that close. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "Intrinsic value is known with certainty. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: The first-day close exceeds the offer price, implying foregone issuer proceeds versus that close.",
+      "Long-run outperformance is guaranteed. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-012",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe primary and secondary public equity markets and their functions",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes prospectus?",
+    "choices": [
+      "The final secondary-market order book.",
+      "A proxy advisor’s voting recommendation.",
+      "The offering document describes the issuer, risks, financials, shares, price range, timetable, and use of proceeds."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "The offering document describes the issuer, risks, financials, shares, price range, timetable, and use of proceeds. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "The final secondary-market order book. conflicts with the LM3 definition, market role, or calculation.",
+      "A proxy advisor’s voting recommendation. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: The offering document describes the issuer, risks, financials, shares, price range, timetable, and use of proceeds."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-013",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe primary and secondary public equity markets and their functions",
+    "supplementary": true,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes secondary-market price discovery?",
+    "choices": [
+      "Observed trades provide feedback for valuation, financing, compensation, and stakeholder decisions.",
+      "It guarantees intrinsic value equals price.",
+      "It eliminates market volatility."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Observed trades provide feedback for valuation, financing, compensation, and stakeholder decisions. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "Correct: Observed trades provide feedback for valuation, financing, compensation, and stakeholder decisions.",
+      "It guarantees intrinsic value equals price. conflicts with the LM3 definition, market role, or calculation.",
+      "It eliminates market volatility. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-014",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe primary and secondary public equity markets and their functions",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes restricted stock unit?",
+    "choices": [
+      "A freely tradable bond coupon.",
+      "Share-based compensation that becomes transferable after vesting conditions are satisfied.",
+      "A depositary receipt ratio."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Share-based compensation that becomes transferable after vesting conditions are satisfied. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "A freely tradable bond coupon. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: Share-based compensation that becomes transferable after vesting conditions are satisfied.",
+      "A depositary receipt ratio. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-015",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "compare exchange, off-exchange, and over-the-counter equities trading",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes equity exchange?",
+    "choices": [
+      "A decentralized dealer network only.",
+      "A primary issuance document.",
+      "A centralized rules-based venue matches orders during scheduled hours."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "A centralized rules-based venue matches orders during scheduled hours. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "A decentralized dealer network only. conflicts with the LM3 definition, market role, or calculation.",
+      "A primary issuance document. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: A centralized rules-based venue matches orders during scheduled hours."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-016",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "compare exchange, off-exchange, and over-the-counter equities trading",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes broker-dealer as agent?",
+    "choices": [
+      "The intermediary routes a client order to the exchange rather than taking ownership for itself.",
+      "It always becomes the principal counterparty.",
+      "It calculates an equity index."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "The intermediary routes a client order to the exchange rather than taking ownership for itself. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "Correct: The intermediary routes a client order to the exchange rather than taking ownership for itself.",
+      "It always becomes the principal counterparty. conflicts with the LM3 definition, market role, or calculation.",
+      "It calculates an equity index. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-017",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "compare exchange, off-exchange, and over-the-counter equities trading",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes designated market maker?",
+    "choices": [
+      "It underwrites every IPO.",
+      "A dealer supports orderly continuous trading and price discovery during imbalances.",
+      "It determines shareholder voting eligibility."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "A dealer supports orderly continuous trading and price discovery during imbalances. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "It underwrites every IPO. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: A dealer supports orderly continuous trading and price discovery during imbalances.",
+      "It determines shareholder voting eligibility. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-018",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "compare exchange, off-exchange, and over-the-counter equities trading",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes market order?",
+    "choices": [
+      "An order that cannot execute above a specified buy price.",
+      "A private placement.",
+      "An instruction to trade promptly at the best available current prices."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "An instruction to trade promptly at the best available current prices. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "An order that cannot execute above a specified buy price. conflicts with the LM3 definition, market role, or calculation.",
+      "A private placement. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: An instruction to trade promptly at the best available current prices."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-019",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "compare exchange, off-exchange, and over-the-counter equities trading",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes buy limit order?",
+    "choices": [
+      "An order setting the maximum price the investor will pay.",
+      "An instruction to sell below any price.",
+      "A guaranteed immediate execution."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "An order setting the maximum price the investor will pay. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "Correct: An order setting the maximum price the investor will pay.",
+      "An instruction to sell below any price. conflicts with the LM3 definition, market role, or calculation.",
+      "A guaranteed immediate execution. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-020",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "compare exchange, off-exchange, and over-the-counter equities trading",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes sell limit order?",
+    "choices": [
+      "An instruction to buy at any available price.",
+      "An order setting the minimum price the investor will accept.",
+      "A guaranteed immediate execution."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "An order setting the minimum price the investor will accept. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "An instruction to buy at any available price. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: An order setting the minimum price the investor will accept.",
+      "A guaranteed immediate execution. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-021",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "compare exchange, off-exchange, and over-the-counter equities trading",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes market depth?",
+    "choices": [
+      "Only the distance between bid and ask.",
+      "The number of listed companies.",
+      "The size of orders at or very near the best bid and ask."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "The size of orders at or very near the best bid and ask. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "Only the distance between bid and ask. conflicts with the LM3 definition, market role, or calculation.",
+      "The number of listed companies. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: The size of orders at or very near the best bid and ask."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-022",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "compare exchange, off-exchange, and over-the-counter equities trading",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes market breadth?",
+    "choices": [
+      "The number and dispersion of orders across nearby price levels.",
+      "The issuer’s market float.",
+      "The speed of recovery after a shock."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "The number and dispersion of orders across nearby price levels. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "Correct: The number and dispersion of orders across nearby price levels.",
+      "The issuer’s market float. conflicts with the LM3 definition, market role, or calculation.",
+      "The speed of recovery after a shock. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-023",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "compare exchange, off-exchange, and over-the-counter equities trading",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes block trade?",
+    "choices": [
+      "A standard 100-share exchange lot only.",
+      "A very large order, often 10,000 shares or more, commonly handled off exchange.",
+      "An index rebalancing formula."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "A very large order, often 10,000 shares or more, commonly handled off exchange. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "A standard 100-share exchange lot only. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: A very large order, often 10,000 shares or more, commonly handled off exchange.",
+      "An index rebalancing formula. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-024",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "compare exchange, off-exchange, and over-the-counter equities trading",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes off-exchange execution?",
+    "choices": [
+      "Every order is displayed centrally.",
+      "Only new shares may trade.",
+      "A broker handles illiquid, tiny, or block trades outside the central order book to manage impact."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "A broker handles illiquid, tiny, or block trades outside the central order book to manage impact. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "Every order is displayed centrally. conflicts with the LM3 definition, market role, or calculation.",
+      "Only new shares may trade. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: A broker handles illiquid, tiny, or block trades outside the central order book to manage impact."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-025",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "compare exchange, off-exchange, and over-the-counter equities trading",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes market impact cost?",
+    "choices": [
+      "The adverse price movement caused by executing a trade, especially a large one.",
+      "A visible brokerage commission only.",
+      "The annual index management fee."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "The adverse price movement caused by executing a trade, especially a large one. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "Correct: The adverse price movement caused by executing a trade, especially a large one.",
+      "A visible brokerage commission only. conflicts with the LM3 definition, market role, or calculation.",
+      "The annual index management fee. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-026",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "compare exchange, off-exchange, and over-the-counter equities trading",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes delay cost?",
+    "choices": [
+      "The quoted bid–ask spread itself.",
+      "Loss caused by completing a desired trade only after the price moves.",
+      "A dividend foregone by the issuer."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Loss caused by completing a desired trade only after the price moves. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "The quoted bid–ask spread itself. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: Loss caused by completing a desired trade only after the price moves.",
+      "A dividend foregone by the issuer. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-027",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "compare exchange, off-exchange, and over-the-counter equities trading",
+    "supplementary": true,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes opportunity cost of trading?",
+    "choices": [
+      "A visible exchange fee.",
+      "The mid-market price.",
+      "Loss caused when an intended order is not executed before the expected price move."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Loss caused when an intended order is not executed before the expected price move. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "A visible exchange fee. conflicts with the LM3 definition, market role, or calculation.",
+      "The mid-market price. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: Loss caused when an intended order is not executed before the expected price move."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-028",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "compare exchange, off-exchange, and over-the-counter equities trading",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes OTC market?",
+    "choices": [
+      "A decentralized quote-driven network of dealers trading from inventory or matching orders.",
+      "A centralized order book with one matching engine.",
+      "A market for IPO prospectuses only."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A decentralized quote-driven network of dealers trading from inventory or matching orders. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "Correct: A decentralized quote-driven network of dealers trading from inventory or matching orders.",
+      "A centralized order book with one matching engine. conflicts with the LM3 definition, market role, or calculation.",
+      "A market for IPO prospectuses only. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-029",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe liquidity measures for a publicly listed security and calculate float and average daily volume",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "Which statement best describes absolute bid–ask spread?",
+    "choices": [
+      "Highest bid minus lowest ask.",
+      "Lowest ask minus highest bid.",
+      "Average price times volume."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Lowest ask minus highest bid. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "Highest bid minus lowest ask. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: Lowest ask minus highest bid.",
+      "Average price times volume. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [
+      "bid-ask-spread-eq-03"
+    ],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 3"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-030",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe liquidity measures for a publicly listed security and calculate float and average daily volume",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 90,
+    "stem": "Which statement best describes percentage bid–ask spread?",
+    "choices": [
+      "Absolute spread divided by total shares.",
+      "Highest bid divided by lowest ask.",
+      "Absolute spread divided by the lowest ask price."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Absolute spread divided by the lowest ask price. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "Absolute spread divided by total shares. conflicts with the LM3 definition, market role, or calculation.",
+      "Highest bid divided by lowest ask. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: Absolute spread divided by the lowest ask price."
+    ],
+    "relatedFormulaIds": [
+      "bid-ask-spread-percent-eq-03"
+    ],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 3"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-031",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe liquidity measures for a publicly listed security and calculate float and average daily volume",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 90,
+    "stem": "Which statement best describes mid-market price?",
+    "choices": [
+      "The average of the lowest ask and highest bid.",
+      "The lowest ask minus the highest bid.",
+      "The last trade volume."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "The average of the lowest ask and highest bid. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "Correct: The average of the lowest ask and highest bid.",
+      "The lowest ask minus the highest bid. conflicts with the LM3 definition, market role, or calculation.",
+      "The last trade volume. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [
+      "mid-market-price-eq-03"
+    ],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 3"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-032",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe liquidity measures for a publicly listed security and calculate float and average daily volume",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "Which statement best describes VWAP?",
+    "choices": [
+      "Simple average of prices regardless of volume.",
+      "Sum of price times volume divided by total volume.",
+      "Market float divided by daily volume."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Sum of price times volume divided by total volume. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "Simple average of prices regardless of volume. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: Sum of price times volume divided by total volume.",
+      "Market float divided by daily volume. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [
+      "vwap-eq-03"
+    ],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 3"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-033",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe liquidity measures for a publicly listed security and calculate float and average daily volume",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "Which statement best describes market float?",
+    "choices": [
+      "All shares ever authorized.",
+      "Average shares traded each day.",
+      "Total shares outstanding minus restricted or unavailable shares."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Total shares outstanding minus restricted or unavailable shares. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "All shares ever authorized. conflicts with the LM3 definition, market role, or calculation.",
+      "Average shares traded each day. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: Total shares outstanding minus restricted or unavailable shares."
+    ],
+    "relatedFormulaIds": [
+      "market-float-eq-03"
+    ],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 3"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-034",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe liquidity measures for a publicly listed security and calculate float and average daily volume",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 90,
+    "stem": "Which statement best describes average daily volume?",
+    "choices": [
+      "Total shares traded across the measurement days divided by the number of days.",
+      "Market float divided by price.",
+      "The largest single trade only."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Total shares traded across the measurement days divided by the number of days. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "Correct: Total shares traded across the measurement days divided by the number of days.",
+      "Market float divided by price. conflicts with the LM3 definition, market role, or calculation.",
+      "The largest single trade only. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [
+      "average-daily-volume-eq-03"
+    ],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 3"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-035",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe liquidity measures for a publicly listed security and calculate float and average daily volume",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "Which statement best describes turnover ratio?",
+    "choices": [
+      "Market float divided by average daily volume.",
+      "Average daily volume divided by market float.",
+      "Restricted shares divided by total shares."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Average daily volume divided by market float. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "Market float divided by average daily volume. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: Average daily volume divided by market float.",
+      "Restricted shares divided by total shares. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [
+      "turnover-ratio-eq-03"
+    ],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 3"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-036",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe liquidity measures for a publicly listed security and calculate float and average daily volume",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 90,
+    "stem": "Which statement best describes spread calculation?",
+    "choices": [
+      "The absolute spread is 99.80.",
+      "The absolute spread is 0.004.",
+      "With bid 49.80 and ask 50.00, the absolute spread is 0.20."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "With bid 49.80 and ask 50.00, the absolute spread is 0.20. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "The absolute spread is 99.80. conflicts with the LM3 definition, market role, or calculation.",
+      "The absolute spread is 0.004. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: With bid 49.80 and ask 50.00, the absolute spread is 0.20."
+    ],
+    "relatedFormulaIds": [
+      "bid-ask-spread-eq-03"
+    ],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 3"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-037",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe liquidity measures for a publicly listed security and calculate float and average daily volume",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 90,
+    "stem": "Which statement best describes percentage spread calculation?",
+    "choices": [
+      "A 0.20 spread and 50.00 ask imply a 0.40% spread.",
+      "They imply a 4.00% spread.",
+      "They imply a 0.10% spread."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A 0.20 spread and 50.00 ask imply a 0.40% spread. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "Correct: A 0.20 spread and 50.00 ask imply a 0.40% spread.",
+      "They imply a 4.00% spread. conflicts with the LM3 definition, market role, or calculation.",
+      "They imply a 0.10% spread. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [
+      "bid-ask-spread-percent-eq-03"
+    ],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 3"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-038",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe liquidity measures for a publicly listed security and calculate float and average daily volume",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "Which statement best describes midpoint calculation?",
+    "choices": [
+      "The midpoint is 0.20.",
+      "A 49.80 bid and 50.00 ask imply a midpoint of 49.90.",
+      "The midpoint is 50.10."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "A 49.80 bid and 50.00 ask imply a midpoint of 49.90. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "The midpoint is 0.20. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: A 49.80 bid and 50.00 ask imply a midpoint of 49.90.",
+      "The midpoint is 50.10. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [
+      "mid-market-price-eq-03"
+    ],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 3"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-039",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe liquidity measures for a publicly listed security and calculate float and average daily volume",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 90,
+    "stem": "Which statement best describes float calculation?",
+    "choices": [
+      "The float is 1.2 billion.",
+      "The float is 200 million.",
+      "One billion shares less 200 million restricted shares gives 800 million float."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "One billion shares less 200 million restricted shares gives 800 million float. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "The float is 1.2 billion. conflicts with the LM3 definition, market role, or calculation.",
+      "The float is 200 million. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: One billion shares less 200 million restricted shares gives 800 million float."
+    ],
+    "relatedFormulaIds": [
+      "market-float-eq-03"
+    ],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 3"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-040",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe liquidity measures for a publicly listed security and calculate float and average daily volume",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 90,
+    "stem": "Which statement best describes ADV calculation?",
+    "choices": [
+      "Volumes of 1.2m, 1.5m, and 1.8m shares give ADV of 1.5m.",
+      "ADV is 4.5m.",
+      "ADV is 0.5m."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Volumes of 1.2m, 1.5m, and 1.8m shares give ADV of 1.5m. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "Correct: Volumes of 1.2m, 1.5m, and 1.8m shares give ADV of 1.5m.",
+      "ADV is 4.5m. conflicts with the LM3 definition, market role, or calculation.",
+      "ADV is 0.5m. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [
+      "average-daily-volume-eq-03"
+    ],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 3"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-041",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe liquidity measures for a publicly listed security and calculate float and average daily volume",
+    "supplementary": true,
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "Which statement best describes turnover calculation?",
+    "choices": [
+      "Daily turnover is 400%.",
+      "ADV of 2m and float of 800m imply daily turnover of 0.25%.",
+      "Daily turnover is 2.50%."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "ADV of 2m and float of 800m imply daily turnover of 0.25%. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "Daily turnover is 400%. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: ADV of 2m and float of 800m imply daily turnover of 0.25%.",
+      "Daily turnover is 2.50%. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [
+      "turnover-ratio-eq-03"
+    ],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 3"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-042",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe liquidity measures for a publicly listed security and calculate float and average daily volume",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes market resiliency?",
+    "choices": [
+      "The ability to avoid every shock.",
+      "The number of restricted shares.",
+      "The speed with which price converges to a stable market-clearing level after a shock."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "The speed with which price converges to a stable market-clearing level after a shock. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "The ability to avoid every shock. conflicts with the LM3 definition, market role, or calculation.",
+      "The number of restricted shares. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: The speed with which price converges to a stable market-clearing level after a shock."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 3"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-043",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe types of equity indexes",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes broad-based index?",
+    "choices": [
+      "A market-representative group commonly weighted by float-adjusted market capitalization.",
+      "One stock selected for high volume.",
+      "A list restricted to one broker’s clients."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A market-representative group commonly weighted by float-adjusted market capitalization. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "Correct: A market-representative group commonly weighted by float-adjusted market capitalization.",
+      "One stock selected for high volume. conflicts with the LM3 definition, market role, or calculation.",
+      "A list restricted to one broker’s clients. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 4"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-044",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe types of equity indexes",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes composite index?",
+    "choices": [
+      "A large-cap index only.",
+      "A comprehensive index usually representing more than 90% of a selected market’s value.",
+      "A multi-market index by definition."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "A comprehensive index usually representing more than 90% of a selected market’s value. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "A large-cap index only. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: A comprehensive index usually representing more than 90% of a selected market’s value.",
+      "A multi-market index by definition. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 4"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-045",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe types of equity indexes",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes large-cap index?",
+    "choices": [
+      "An index of the least liquid firms only.",
+      "A portfolio with equal votes.",
+      "An index focused on the largest issuers within a market universe."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "An index focused on the largest issuers within a market universe. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "An index of the least liquid firms only. conflicts with the LM3 definition, market role, or calculation.",
+      "A portfolio with equal votes. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: An index focused on the largest issuers within a market universe."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 4"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-046",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe types of equity indexes",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes sector index?",
+    "choices": [
+      "An index grouping issuers in the same industry for focused exposure and comparison.",
+      "An index spanning every industry and country.",
+      "An index based only on share price."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "An index grouping issuers in the same industry for focused exposure and comparison. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "Correct: An index grouping issuers in the same industry for focused exposure and comparison.",
+      "An index spanning every industry and country. conflicts with the LM3 definition, market role, or calculation.",
+      "An index based only on share price. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 4"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-047",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe types of equity indexes",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes thematic index?",
+    "choices": [
+      "A mandatory capitalization tier.",
+      "An index selected around a cross-industry trend or screen such as infrastructure or ESG.",
+      "An OTC dealer network."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "An index selected around a cross-industry trend or screen such as infrastructure or ESG. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "A mandatory capitalization tier. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: An index selected around a cross-industry trend or screen such as infrastructure or ESG.",
+      "An OTC dealer network. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 4"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-048",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe types of equity indexes",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes market-cap weighting?",
+    "choices": [
+      "Every constituent always has equal weight.",
+      "Weights depend only on nominal share price.",
+      "Constituent weights rise with their relevant equity market values, often float adjusted."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Constituent weights rise with their relevant equity market values, often float adjusted. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "Every constituent always has equal weight. conflicts with the LM3 definition, market role, or calculation.",
+      "Weights depend only on nominal share price. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: Constituent weights rise with their relevant equity market values, often float adjusted."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 4"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-049",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe types of equity indexes",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes price weighting?",
+    "choices": [
+      "Constituent influence depends on nominal share price rather than issuer size.",
+      "Weights use revenue and book value only.",
+      "Every constituent receives 2%."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Constituent influence depends on nominal share price rather than issuer size. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "Correct: Constituent influence depends on nominal share price rather than issuer size.",
+      "Weights use revenue and book value only. conflicts with the LM3 definition, market role, or calculation.",
+      "Every constituent receives 2%. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 4"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-050",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe types of equity indexes",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes equal weighting?",
+    "choices": [
+      "The largest company always dominates.",
+      "Each constituent receives the same starting weight, requiring periodic rebalancing.",
+      "Only one company is included."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Each constituent receives the same starting weight, requiring periodic rebalancing. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "The largest company always dominates. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: Each constituent receives the same starting weight, requiring periodic rebalancing.",
+      "Only one company is included. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 4"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-051",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe types of equity indexes",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes fundamental weighting?",
+    "choices": [
+      "Weights must ignore all statistical processes.",
+      "Weights depend solely on nominal price.",
+      "Weights use or adjust for measures such as earnings, revenue, dividends, book value, or quality scores."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Weights use or adjust for measures such as earnings, revenue, dividends, book value, or quality scores. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "Weights must ignore all statistical processes. conflicts with the LM3 definition, market role, or calculation.",
+      "Weights depend solely on nominal price. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: Weights use or adjust for measures such as earnings, revenue, dividends, book value, or quality scores."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 4"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-052",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe types of equity indexes",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes factor index?",
+    "choices": [
+      "Constituents or weights reflect targeted drivers such as quality, value, or momentum.",
+      "It is always a composite of all securities.",
+      "It cannot reference financial ratios."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Constituents or weights reflect targeted drivers such as quality, value, or momentum. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "Correct: Constituents or weights reflect targeted drivers such as quality, value, or momentum.",
+      "It is always a composite of all securities. conflicts with the LM3 definition, market role, or calculation.",
+      "It cannot reference financial ratios. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 4"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-053",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe types of equity indexes",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes multi-market index?",
+    "choices": [
+      "It is confined to one issuer.",
+      "An index represents multiple national markets, regions, development groups, or the world.",
+      "It measures only OTC trades."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "An index represents multiple national markets, regions, development groups, or the world. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "It is confined to one issuer. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: An index represents multiple national markets, regions, development groups, or the world.",
+      "It measures only OTC trades. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 4"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-054",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe types of equity indexes",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes benchmark matching?",
+    "choices": [
+      "A domestic small-cap index is always adequate.",
+      "The investor’s home country alone determines the benchmark.",
+      "A global large-cap ESG portfolio should use a global large-cap ESG index."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "A global large-cap ESG portfolio should use a global large-cap ESG index. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "A domestic small-cap index is always adequate. conflicts with the LM3 definition, market role, or calculation.",
+      "The investor’s home country alone determines the benchmark. conflicts with the LM3 definition, market role, or calculation.",
+      "Correct: A global large-cap ESG portfolio should use a global large-cap ESG index."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 4"
+    ]
+  },
+  {
+    "id": "eq-lm3-q-055",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe types of equity indexes",
+    "supplementary": true,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes index uses?",
+    "choices": [
+      "Indexes measure market risk and return, benchmark portfolios, evaluate managers, and underlie products.",
+      "Indexes guarantee future returns.",
+      "Indexes eliminate currency exposure."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Indexes measure market risk and return, benchmark portfolios, evaluate managers, and underlie products. This is the interpretation supported by official 2027 Equity LM3.",
+    "incorrectChoiceExplanations": [
+      "Correct: Indexes measure market risk and return, benchmark portfolios, evaluate managers, and underlie products.",
+      "Indexes guarantee future returns. conflicts with the LM3 definition, market role, or calculation.",
+      "Indexes eliminate currency exposure. conflicts with the LM3 definition, market role, or calculation."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 4"
+    ]
+  }
+]

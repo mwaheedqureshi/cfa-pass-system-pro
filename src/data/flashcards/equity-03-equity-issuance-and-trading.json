@@ -1,0 +1,827 @@
+[
+  {
+    "id": "eq-lm3-fc-001",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe primary and secondary public equity markets and their functions",
+    "supplementary": false,
+    "front": "LM3: primary equity market?",
+    "back": "Issuers sell new or newly public shares to raise ownership capital.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-002",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe primary and secondary public equity markets and their functions",
+    "supplementary": false,
+    "front": "LM3: secondary equity market?",
+    "back": "Investors trade previously issued public shares, supporting liquidity and price discovery.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-003",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe primary and secondary public equity markets and their functions",
+    "supplementary": false,
+    "front": "LM3: initial public offering?",
+    "back": "A private firm first offers equity to public investors, normally with underwriting.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-004",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe primary and secondary public equity markets and their functions",
+    "supplementary": false,
+    "front": "LM3: direct listing?",
+    "back": "Existing shares begin exchange trading without a traditional underwritten IPO.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-005",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe primary and secondary public equity markets and their functions",
+    "supplementary": false,
+    "front": "LM3: private placement?",
+    "back": "Equity is offered to a selected investor or investor group rather than the general public.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-006",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe primary and secondary public equity markets and their functions",
+    "supplementary": false,
+    "front": "LM3: SPAC?",
+    "back": "A listed shell raises cash to acquire an unspecified private company within a deadline.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-007",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe primary and secondary public equity markets and their functions",
+    "supplementary": false,
+    "front": "LM3: back door listing?",
+    "back": "A private firm acquires a public company to obtain its existing listing.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-008",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe primary and secondary public equity markets and their functions",
+    "supplementary": false,
+    "front": "LM3: seasoned offering?",
+    "back": "A listed issuer or existing holder offers additional units of a previously issued class.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-009",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe primary and secondary public equity markets and their functions",
+    "supplementary": false,
+    "front": "LM3: dilutive follow-on?",
+    "back": "New shares are issued, reducing existing owners’ proportional claims absent participation.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-010",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe primary and secondary public equity markets and their functions",
+    "supplementary": false,
+    "front": "LM3: non-dilutive follow-on?",
+    "back": "Existing holders sell shares without increasing shares outstanding.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-011",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe primary and secondary public equity markets and their functions",
+    "supplementary": false,
+    "front": "LM3: IPO underpricing?",
+    "back": "The first-day close exceeds the offer price, implying foregone issuer proceeds versus that close.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-012",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe primary and secondary public equity markets and their functions",
+    "supplementary": true,
+    "front": "LM3: prospectus?",
+    "back": "The offering document describes the issuer, risks, financials, shares, price range, timetable, and use of proceeds.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-013",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe primary and secondary public equity markets and their functions",
+    "supplementary": true,
+    "front": "LM3: secondary-market price discovery?",
+    "back": "Observed trades provide feedback for valuation, financing, compensation, and stakeholder decisions.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-014",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe primary and secondary public equity markets and their functions",
+    "supplementary": true,
+    "front": "LM3: restricted stock unit?",
+    "back": "Share-based compensation that becomes transferable after vesting conditions are satisfied.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-015",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "compare exchange, off-exchange, and over-the-counter equities trading",
+    "supplementary": false,
+    "front": "LM3: equity exchange?",
+    "back": "A centralized rules-based venue matches orders during scheduled hours.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-016",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "compare exchange, off-exchange, and over-the-counter equities trading",
+    "supplementary": false,
+    "front": "LM3: broker-dealer as agent?",
+    "back": "The intermediary routes a client order to the exchange rather than taking ownership for itself.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-017",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "compare exchange, off-exchange, and over-the-counter equities trading",
+    "supplementary": false,
+    "front": "LM3: designated market maker?",
+    "back": "A dealer supports orderly continuous trading and price discovery during imbalances.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-018",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "compare exchange, off-exchange, and over-the-counter equities trading",
+    "supplementary": false,
+    "front": "LM3: market order?",
+    "back": "An instruction to trade promptly at the best available current prices.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-019",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "compare exchange, off-exchange, and over-the-counter equities trading",
+    "supplementary": false,
+    "front": "LM3: buy limit order?",
+    "back": "An order setting the maximum price the investor will pay.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-020",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "compare exchange, off-exchange, and over-the-counter equities trading",
+    "supplementary": false,
+    "front": "LM3: sell limit order?",
+    "back": "An order setting the minimum price the investor will accept.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-021",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "compare exchange, off-exchange, and over-the-counter equities trading",
+    "supplementary": false,
+    "front": "LM3: market depth?",
+    "back": "The size of orders at or very near the best bid and ask.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-022",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "compare exchange, off-exchange, and over-the-counter equities trading",
+    "supplementary": false,
+    "front": "LM3: market breadth?",
+    "back": "The number and dispersion of orders across nearby price levels.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-023",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "compare exchange, off-exchange, and over-the-counter equities trading",
+    "supplementary": false,
+    "front": "LM3: block trade?",
+    "back": "A very large order, often 10,000 shares or more, commonly handled off exchange.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-024",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "compare exchange, off-exchange, and over-the-counter equities trading",
+    "supplementary": false,
+    "front": "LM3: off-exchange execution?",
+    "back": "A broker handles illiquid, tiny, or block trades outside the central order book to manage impact.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-025",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "compare exchange, off-exchange, and over-the-counter equities trading",
+    "supplementary": false,
+    "front": "LM3: market impact cost?",
+    "back": "The adverse price movement caused by executing a trade, especially a large one.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-026",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "compare exchange, off-exchange, and over-the-counter equities trading",
+    "supplementary": true,
+    "front": "LM3: delay cost?",
+    "back": "Loss caused by completing a desired trade only after the price moves.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-027",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "compare exchange, off-exchange, and over-the-counter equities trading",
+    "supplementary": true,
+    "front": "LM3: opportunity cost of trading?",
+    "back": "Loss caused when an intended order is not executed before the expected price move.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-028",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "compare exchange, off-exchange, and over-the-counter equities trading",
+    "supplementary": true,
+    "front": "LM3: OTC market?",
+    "back": "A decentralized quote-driven network of dealers trading from inventory or matching orders.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-029",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe liquidity measures for a publicly listed security and calculate float and average daily volume",
+    "supplementary": false,
+    "front": "LM3: absolute bid–ask spread?",
+    "back": "Lowest ask minus highest bid.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 3"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-030",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe liquidity measures for a publicly listed security and calculate float and average daily volume",
+    "supplementary": false,
+    "front": "LM3: percentage bid–ask spread?",
+    "back": "Absolute spread divided by the lowest ask price.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 3"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-031",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe liquidity measures for a publicly listed security and calculate float and average daily volume",
+    "supplementary": false,
+    "front": "LM3: mid-market price?",
+    "back": "The average of the lowest ask and highest bid.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 3"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-032",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe liquidity measures for a publicly listed security and calculate float and average daily volume",
+    "supplementary": false,
+    "front": "LM3: VWAP?",
+    "back": "Sum of price times volume divided by total volume.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 3"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-033",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe liquidity measures for a publicly listed security and calculate float and average daily volume",
+    "supplementary": false,
+    "front": "LM3: market float?",
+    "back": "Total shares outstanding minus restricted or unavailable shares.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 3"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-034",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe liquidity measures for a publicly listed security and calculate float and average daily volume",
+    "supplementary": false,
+    "front": "LM3: average daily volume?",
+    "back": "Total shares traded across the measurement days divided by the number of days.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 3"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-035",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe liquidity measures for a publicly listed security and calculate float and average daily volume",
+    "supplementary": false,
+    "front": "LM3: turnover ratio?",
+    "back": "Average daily volume divided by market float.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 3"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-036",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe liquidity measures for a publicly listed security and calculate float and average daily volume",
+    "supplementary": false,
+    "front": "LM3: spread calculation?",
+    "back": "With bid 49.80 and ask 50.00, the absolute spread is 0.20.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 3"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-037",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe liquidity measures for a publicly listed security and calculate float and average daily volume",
+    "supplementary": false,
+    "front": "LM3: percentage spread calculation?",
+    "back": "A 0.20 spread and 50.00 ask imply a 0.40% spread.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 3"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-038",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe liquidity measures for a publicly listed security and calculate float and average daily volume",
+    "supplementary": false,
+    "front": "LM3: midpoint calculation?",
+    "back": "A 49.80 bid and 50.00 ask imply a midpoint of 49.90.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 3"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-039",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe liquidity measures for a publicly listed security and calculate float and average daily volume",
+    "supplementary": false,
+    "front": "LM3: float calculation?",
+    "back": "One billion shares less 200 million restricted shares gives 800 million float.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 3"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-040",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe liquidity measures for a publicly listed security and calculate float and average daily volume",
+    "supplementary": true,
+    "front": "LM3: ADV calculation?",
+    "back": "Volumes of 1.2m, 1.5m, and 1.8m shares give ADV of 1.5m.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 3"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-041",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe liquidity measures for a publicly listed security and calculate float and average daily volume",
+    "supplementary": true,
+    "front": "LM3: turnover calculation?",
+    "back": "ADV of 2m and float of 800m imply daily turnover of 0.25%.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 3"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-042",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe liquidity measures for a publicly listed security and calculate float and average daily volume",
+    "supplementary": true,
+    "front": "LM3: market resiliency?",
+    "back": "The speed with which price converges to a stable market-clearing level after a shock.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 3"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-043",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe types of equity indexes",
+    "supplementary": false,
+    "front": "LM3: broad-based index?",
+    "back": "A market-representative group commonly weighted by float-adjusted market capitalization.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 4"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-044",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe types of equity indexes",
+    "supplementary": false,
+    "front": "LM3: composite index?",
+    "back": "A comprehensive index usually representing more than 90% of a selected market’s value.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 4"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-045",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe types of equity indexes",
+    "supplementary": false,
+    "front": "LM3: large-cap index?",
+    "back": "An index focused on the largest issuers within a market universe.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 4"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-046",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe types of equity indexes",
+    "supplementary": false,
+    "front": "LM3: sector index?",
+    "back": "An index grouping issuers in the same industry for focused exposure and comparison.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 4"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-047",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe types of equity indexes",
+    "supplementary": false,
+    "front": "LM3: thematic index?",
+    "back": "An index selected around a cross-industry trend or screen such as infrastructure or ESG.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 4"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-048",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe types of equity indexes",
+    "supplementary": false,
+    "front": "LM3: market-cap weighting?",
+    "back": "Constituent weights rise with their relevant equity market values, often float adjusted.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 4"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-049",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe types of equity indexes",
+    "supplementary": false,
+    "front": "LM3: price weighting?",
+    "back": "Constituent influence depends on nominal share price rather than issuer size.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 4"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-050",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe types of equity indexes",
+    "supplementary": false,
+    "front": "LM3: equal weighting?",
+    "back": "Each constituent receives the same starting weight, requiring periodic rebalancing.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 4"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-051",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe types of equity indexes",
+    "supplementary": false,
+    "front": "LM3: fundamental weighting?",
+    "back": "Weights use or adjust for measures such as earnings, revenue, dividends, book value, or quality scores.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 4"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-052",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe types of equity indexes",
+    "supplementary": false,
+    "front": "LM3: factor index?",
+    "back": "Constituents or weights reflect targeted drivers such as quality, value, or momentum.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 4"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-053",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe types of equity indexes",
+    "supplementary": true,
+    "front": "LM3: multi-market index?",
+    "back": "An index represents multiple national markets, regions, development groups, or the world.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 4"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-054",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe types of equity indexes",
+    "supplementary": true,
+    "front": "LM3: benchmark matching?",
+    "back": "A global large-cap ESG portfolio should use a global large-cap ESG index.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 4"
+    ]
+  },
+  {
+    "id": "eq-lm3-fc-055",
+    "lessonId": "equity-03-equity-issuance-and-trading",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM3",
+    "officialLearningOutcome": "describe types of equity indexes",
+    "supplementary": true,
+    "front": "LM3: index uses?",
+    "back": "Indexes measure market risk and return, benchmark portfolios, evaluate managers, and underlie products.",
+    "tags": [
+      "equity investments",
+      "LM3",
+      "LOS 4"
+    ]
+  }
+]

@@ -45,6 +45,7 @@ Roadmap entries define release boundaries, not permission to implement later wor
 | v1.9.8 | Corporate Issuers Full Verification and Content Freeze | Complete: 7/7 modules and 22/22 LOS aggregate-certified; 360 questions, 360 flashcards, 10 formulas, 13 tools; topic frozen |
 | v1.10.1 | Equity Module Production Sprint 1 | Complete: EQ-LM1 Equity Instrument Features — 32 official + 8 supplementary questions and flashcards, 0 formulas, 11 exhibits, 8 examples, and 1 tool; Equity 1/12 (8.33%) |
 | v1.10.2 | Equity Module Production Sprint 2 | Complete: EQ-LM2 Equity Jurisdictions, Classes, and the Voting Process — 32 official + 8 supplementary questions and flashcards, 0 formulas, 8 exhibits, 8 examples, and 1 tool; Equity 2/12 (16.67%) |
+| v1.10.3 | Equity Module Production Sprint 3 | Complete: EQ-LM3 Equity Issuance and Trading — 43 official + 12 supplementary questions and flashcards, 7 formulas, 11 exhibits, 8 examples, and 1 tool; Equity 3/12 (25%); LM4 not started |
 | v2.0 | Economics | Superseded — Economics was completed and certified across v1.7.0-v1.7.9 rather than as a single v2.0 milestone; row retained for historical sequencing only |
 | v3.0 | Financial Statement Analysis | Superseded — FSA is planned to complete across v1.8.0-v1.8.13 rather than as a single v3.0 milestone, mirroring the Economics sequencing; row retained for historical sequencing only |
 | v4.0 | Corporate Issuers | Superseded — Corporate Issuers is being delivered across v1.9.1–v1.9.8; row retained for historical sequencing only |
