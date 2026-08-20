@@ -12,25 +12,26 @@ Build a reliable, premium-quality study system in deliberate, verifiable release
 
 ## Release state
 
-- **Current release:** v1.9.8 — Corporate Issuers Aggregate Certification and Freeze
-- **Current status:** Corporate Issuers is verified and content-frozen across 7 of 7 modules and 22 of 22 LOS (100%). Financial Statement Analysis remains verified and content-frozen.
-- **Next release:** Requires separate authorization; no later topic has been started.
+- **Current release:** v1.10.1 — Equity LM1: Equity Instrument Features
+- **Current status:** Equity is 1 of 12 modules published (8.33%); LM1 is verified and LM2–LM12 remain pending. Corporate Issuers remains verified and content-frozen.
+- **Next release:** Requires separate authorization; do not begin Equity LM2 without approval.
 
 ## Current repository statistics
 
-Measured on 2026-08-18 for the v1.9.8 release candidate.
+Measured on 2026-08-18 for the v1.10.1 release candidate.
 
 | Measure | Current value |
 |---|---:|
-| Published lessons | 36 |
+| Published lessons | 40 |
 | Quantitative study lessons | 12 |
 | Economics lessons | 8 |
 | FSA study lessons | 12 (all verified and content-frozen) |
 | Corporate Issuers study lessons | 7 (verified and content-frozen) |
-| Questions | 1,920 total; 555 Quantitative; 410 Economics; 595 FSA; 360 Corporate Issuers (285 official / 75 supplementary) |
-| Flashcards | 1,920 total; 555 Quantitative; 410 Economics; 595 FSA; 360 Corporate Issuers (285 official / 75 supplementary) |
+| Equity Investments study lessons | 1 of 12 verified |
+| Questions | 1,960 total; Equity LM1 40 (32 official / 8 supplementary) |
+| Flashcards | 1,960 total; Equity LM1 40 (32 official / 8 supplementary) |
 | Formulas | 327 total; 165 Quantitative; 42 Economics; 110 FSA; 10 Corporate Issuers |
-| Registered interactive tools | 75 |
+| Registered interactive tools | 76 |
 | Comprehensive assessments | 2 (Quantitative 90-question; Economics 60-question) |
 | Automated tests | 588 |
 | Test files | 96 |
@@ -46,7 +47,7 @@ Measured on 2026-08-18 for the v1.9.8 release candidate.
 | Economics | 8 (8 of 8 official modules verified: ECO-LM1, ECO-LM2, ECO-LM3, ECO-LM4, ECO-LM5, ECO-LM6, ECO-LM7, ECO-LM8) | VERIFIED AND CONTENT-FROZEN |
 | Financial Statement Analysis | 12 | VERIFIED AND CONTENT-FROZEN |
 | Corporate Issuers | 7 (CI-LM1–CI-LM7; 22/22 LOS certified) | VERIFIED AND CONTENT-FROZEN |
-| Equity Investments | 0 | Planned |
+| Equity Investments | 1 of 12 (EQ-LM1; 2/37 LOS produced) | IN PRODUCTION — 8.33% |
 | Fixed Income | 0 | Planned |
 | Derivatives | 0 | Planned |
 | Alternative Investments | 0 | Planned |
@@ -61,6 +62,7 @@ Measured on 2026-08-18 for the v1.9.8 release candidate.
 - Economics is VERIFIED AND CONTENT-FROZEN as of v1.7.9 across all 8 official 2027 modules, presented through 8 stable study lessons.
 - Financial Statement Analysis is verified and content-frozen across all 12 official 2027 modules as of v1.8.12.
 - Corporate Issuers is mapped across 7 official 2027 modules; CI-LM1–CI-LM7 and all 22 LOS are aggregate-certified and content-frozen as of v1.9.8.
+- Equity Investments is mapped from the official 2027-only source across 12 modules and 37 LOS. EQ-LM1 is verified as of v1.10.1; EQ-LM2–LM12 remain unpublished.
 - Other topics remain intentionally unpublished.
 - Detailed status belongs in `docs/CURRICULUM_STATUS.md`.
 - Source alignment and mathematical verification are distinct gates. “Published” never means “fully verified” unless the verification column explicitly says so.

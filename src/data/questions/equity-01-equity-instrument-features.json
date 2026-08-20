@@ -1,0 +1,1162 @@
+[
+  {
+    "id": "eq-lm1-q-001",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which feature most fundamentally distinguishes an equity instrument from a debt instrument?",
+    "choices": [
+      "It represents an ownership interest with a residual claim",
+      "It promises repayment on a fixed maturity date",
+      "It always requires a fixed cash distribution"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Ownership, not a contractual repayment schedule, defines equity. Equity holders receive the residual after senior claims.",
+    "incorrectChoiceExplanations": [
+      "Correct: Ownership, not a contractual repayment schedule, defines equity. Equity holders receive the residual after senior claims.",
+      "It promises repayment on a fixed maturity date conflicts with the defining characteristics in the scenario.",
+      "It always requires a fixed cash distribution conflicts with the defining characteristics in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-002",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "In liquidation, common shareholders generally receive assets:",
+    "choices": [
+      "before secured creditors",
+      "after all senior creditor and preferred claims are satisfied",
+      "in equal priority with every creditor"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Common equity is the residual claim and therefore ranks behind contractual and preferred claims.",
+    "incorrectChoiceExplanations": [
+      "before secured creditors conflicts with the defining characteristics in the scenario.",
+      "Correct: Common equity is the residual claim and therefore ranks behind contractual and preferred claims.",
+      "in equal priority with every creditor conflicts with the defining characteristics in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-003",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which right is most commonly associated with common shares?",
+    "choices": [
+      "A guaranteed annual dividend",
+      "A contractual maturity value",
+      "A vote on directors and specified major corporate matters"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Common shares commonly carry voting rights, while dividends are discretionary and the shares usually have no maturity.",
+    "incorrectChoiceExplanations": [
+      "A guaranteed annual dividend conflicts with the defining characteristics in the scenario.",
+      "A contractual maturity value conflicts with the defining characteristics in the scenario.",
+      "Correct: Common shares commonly carry voting rights, while dividends are discretionary and the shares usually have no maturity."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-004",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "A company has a profitable year but declares no common dividend. Which statement is most accurate?",
+    "choices": [
+      "Common dividends are generally discretionary",
+      "The company has automatically defaulted",
+      "Common shareholders become secured creditors"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Profit does not create a contractual common-dividend obligation; the board retains discretion subject to applicable rules.",
+    "incorrectChoiceExplanations": [
+      "Correct: Profit does not create a contractual common-dividend obligation; the board retains discretion subject to applicable rules.",
+      "The company has automatically defaulted conflicts with the defining characteristics in the scenario.",
+      "Common shareholders become secured creditors conflicts with the defining characteristics in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-005",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "Compared with common shares, preferred shares most commonly have:",
+    "choices": [
+      "unlimited upside participation by definition",
+      "priority for specified dividends and liquidation proceeds",
+      "greater voting control in ordinary circumstances"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Preferred equity normally sacrifices some common-equity participation or voting features for priority over common equity.",
+    "incorrectChoiceExplanations": [
+      "unlimited upside participation by definition conflicts with the defining characteristics in the scenario.",
+      "Correct: Preferred equity normally sacrifices some common-equity participation or voting features for priority over common equity.",
+      "greater voting control in ordinary circumstances conflicts with the defining characteristics in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-006",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "A preferred dividend omitted this year must be paid before future common dividends because the shares are:",
+    "choices": [
+      "participating preferred",
+      "convertible preferred",
+      "cumulative preferred"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Cumulative preferred shares accumulate unpaid dividends that must be cleared before common dividends.",
+    "incorrectChoiceExplanations": [
+      "participating preferred conflicts with the defining characteristics in the scenario.",
+      "convertible preferred conflicts with the defining characteristics in the scenario.",
+      "Correct: Cumulative preferred shares accumulate unpaid dividends that must be cleared before common dividends."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-007",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which preferred-share feature allows an investor to exchange the security for common shares under stated terms?",
+    "choices": [
+      "Convertibility",
+      "Callability",
+      "Cumulative status"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A conversion provision gives the holder a route into common equity; callability instead benefits the issuer.",
+    "incorrectChoiceExplanations": [
+      "Correct: A conversion provision gives the holder a route into common equity; callability instead benefits the issuer.",
+      "Callability conflicts with the defining characteristics in the scenario.",
+      "Cumulative status conflicts with the defining characteristics in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-008",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Participating preferred shares are best described as shares that may:",
+    "choices": [
+      "force liquidation whenever a dividend is missed",
+      "receive an additional distribution when specified performance conditions are met",
+      "mature automatically at par each year"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Participation can add distributions beyond the stated preferred amount when contractual conditions are satisfied.",
+    "incorrectChoiceExplanations": [
+      "force liquidation whenever a dividend is missed conflicts with the defining characteristics in the scenario.",
+      "Correct: Participation can add distributions beyond the stated preferred amount when contractual conditions are satisfied.",
+      "mature automatically at par each year conflicts with the defining characteristics in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-009",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Callable preferred shares give which party the relevant option?",
+    "choices": [
+      "The shareholder only",
+      "The senior lender",
+      "The issuer"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "A call provision permits the issuer to redeem under stated terms; it is not a holder put.",
+    "incorrectChoiceExplanations": [
+      "The shareholder only conflicts with the defining characteristics in the scenario.",
+      "The senior lender conflicts with the defining characteristics in the scenario.",
+      "Correct: A call provision permits the issuer to redeem under stated terms; it is not a holder put."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-010",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "What is the ordinary maximum loss for a shareholder protected by limited liability?",
+    "choices": [
+      "The amount invested in the shares",
+      "All personal wealth regardless of circumstances",
+      "Only one year of dividends"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Limited liability generally caps ordinary shareholder exposure at invested capital, although the investment itself can become worthless.",
+    "incorrectChoiceExplanations": [
+      "Correct: Limited liability generally caps ordinary shareholder exposure at invested capital, although the investment itself can become worthless.",
+      "All personal wealth regardless of circumstances conflicts with the defining characteristics in the scenario.",
+      "Only one year of dividends conflicts with the defining characteristics in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-011",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "A shareholder owns 5% of a corporation. Which statement is most accurate?",
+    "choices": [
+      "The shareholder personally owns 5% of every machine",
+      "The shareholder owns an equity interest, not direct title to 5% of each company asset",
+      "The shareholder owes 5% of each corporate debt"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "The corporation owns its assets and owes its obligations; shares represent an ownership claim on the entity.",
+    "incorrectChoiceExplanations": [
+      "The shareholder personally owns 5% of every machine conflicts with the defining characteristics in the scenario.",
+      "Correct: The corporation owns its assets and owes its obligations; shares represent an ownership claim on the entity.",
+      "The shareholder owes 5% of each corporate debt conflicts with the defining characteristics in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-012",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Why can common equity have substantial upside despite ranking last in liquidation?",
+    "choices": [
+      "It receives interest before creditors",
+      "It has a fixed redemption price",
+      "Its residual claim can benefit without a contractual cap when enterprise value rises"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "After fixed senior claims, increases in company value accrue to the residual common claim.",
+    "incorrectChoiceExplanations": [
+      "It receives interest before creditors conflicts with the defining characteristics in the scenario.",
+      "It has a fixed redemption price conflicts with the defining characteristics in the scenario.",
+      "Correct: After fixed senior claims, increases in company value accrue to the residual common claim."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-013",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement about equity maturity is most accurate?",
+    "choices": [
+      "Common equity ordinarily has no contractual maturity date",
+      "Every common share matures after one year",
+      "Preferred and common shares must share a maturity date"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Equity normally represents ownership for an indefinite life, unlike debt with a contractual maturity.",
+    "incorrectChoiceExplanations": [
+      "Correct: Equity normally represents ownership for an indefinite life, unlike debt with a contractual maturity.",
+      "Every common share matures after one year conflicts with the defining characteristics in the scenario.",
+      "Preferred and common shares must share a maturity date conflicts with the defining characteristics in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-014",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "An investor wants payment priority over common shareholders but accepts limited ordinary voting rights. The closest instrument is:",
+    "choices": [
+      "common equity",
+      "preferred equity",
+      "senior secured debt only"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Preferred equity commonly combines equity status with distribution and liquidation preference over common shares.",
+    "incorrectChoiceExplanations": [
+      "common equity conflicts with the defining characteristics in the scenario.",
+      "Correct: Preferred equity commonly combines equity status with distribution and liquidation preference over common shares.",
+      "senior secured debt only conflicts with the defining characteristics in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-015",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "Which event most directly dilutes an existing common shareholder’s proportional ownership?",
+    "choices": [
+      "The company pays an equal dividend per share",
+      "One shareholder sells existing shares to another investor",
+      "The company issues additional common shares and the shareholder does not participate"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "New issuance enlarges the share count; a secondary transfer does not itself change total shares outstanding.",
+    "incorrectChoiceExplanations": [
+      "The company pays an equal dividend per share conflicts with the defining characteristics in the scenario.",
+      "One shareholder sells existing shares to another investor conflicts with the defining characteristics in the scenario.",
+      "Correct: New issuance enlarges the share count; a secondary transfer does not itself change total shares outstanding."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-016",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement correctly distinguishes an economic right from a voting right?",
+    "choices": [
+      "A claim on distributions is economic; electing directors is voting",
+      "Both are contractual interest payments",
+      "Voting rights guarantee dividends"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Economic rights concern value and distributions; voting rights concern participation in specified decisions.",
+    "incorrectChoiceExplanations": [
+      "Correct: Economic rights concern value and distributions; voting rights concern participation in specified decisions.",
+      "Both are contractual interest payments conflicts with the defining characteristics in the scenario.",
+      "Voting rights guarantee dividends conflicts with the defining characteristics in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-017",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "A non-cumulative preferred dividend is omitted. What is generally true?",
+    "choices": [
+      "It must compound until paid",
+      "The missed amount does not accumulate as an arrearage",
+      "It converts automatically into debt"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Non-cumulative preferred dividends do not carry forward merely because they were omitted.",
+    "incorrectChoiceExplanations": [
+      "It must compound until paid conflicts with the defining characteristics in the scenario.",
+      "Correct: Non-cumulative preferred dividends do not carry forward merely because they were omitted.",
+      "It converts automatically into debt conflicts with the defining characteristics in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-018",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which security is most likely to benefit directly from unlimited residual gains after senior claims?",
+    "choices": [
+      "Straight non-participating preferred equity",
+      "A fixed creditor claim",
+      "Common equity"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Common equity owns the residual upside, whereas fixed senior claims are bounded by their terms.",
+    "incorrectChoiceExplanations": [
+      "Straight non-participating preferred equity conflicts with the defining characteristics in the scenario.",
+      "A fixed creditor claim conflicts with the defining characteristics in the scenario.",
+      "Correct: Common equity owns the residual upside, whereas fixed senior claims are bounded by their terms."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-019",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": true,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Why is preferred stock still classified as equity despite dividend priority?",
+    "choices": [
+      "It represents an ownership claim rather than a contractual creditor claim",
+      "It always has more votes than common stock",
+      "It must mature at face value"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Priority does not turn preferred ownership into debt; legal claim type and contractual terms control classification.",
+    "incorrectChoiceExplanations": [
+      "Correct: Priority does not turn preferred ownership into debt; legal claim type and contractual terms control classification.",
+      "It always has more votes than common stock conflicts with the defining characteristics in the scenario.",
+      "It must mature at face value conflicts with the defining characteristics in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-020",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": true,
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "A company’s articles specify several share features. What is the safest analytical approach?",
+    "choices": [
+      "Assume every preferred share is identical",
+      "Evaluate the bundle of economic, voting, conversion, and redemption rights",
+      "Classify solely from the security’s label"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Equity instruments vary by contractual terms, so the full rights package matters more than a generic label.",
+    "incorrectChoiceExplanations": [
+      "Assume every preferred share is identical conflicts with the defining characteristics in the scenario.",
+      "Correct: Equity instruments vary by contractual terms, so the full rights package matters more than a generic label.",
+      "Classify solely from the security’s label conflicts with the defining characteristics in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-021",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Compared with a publicly listed equity security, a private equity security is most likely to have:",
+    "choices": [
+      "continuous exchange quotations",
+      "broader retail access",
+      "lower liquidity and less observable pricing"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Private shares usually trade less often through negotiated transactions and therefore offer less price transparency.",
+    "incorrectChoiceExplanations": [
+      "continuous exchange quotations conflicts with the defining characteristics in the scenario.",
+      "broader retail access conflicts with the defining characteristics in the scenario.",
+      "Correct: Private shares usually trade less often through negotiated transactions and therefore offer less price transparency."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-022",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which characteristic most directly supports public-share liquidity?",
+    "choices": [
+      "Access to an organized secondary market with many potential participants",
+      "A prohibition on resale",
+      "Concentrated ownership by a few founders"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A broad secondary market makes finding counterparties and observing transaction prices easier.",
+    "incorrectChoiceExplanations": [
+      "Correct: A broad secondary market makes finding counterparties and observing transaction prices easier.",
+      "A prohibition on resale conflicts with the defining characteristics in the scenario.",
+      "Concentrated ownership by a few founders conflicts with the defining characteristics in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-023",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Why do public companies generally provide more recurring disclosure than private companies?",
+    "choices": [
+      "Public shareholders own corporate assets directly",
+      "Public-market access brings regulatory and listing obligations",
+      "Private companies are prohibited from sharing information"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Public investor access is paired with more extensive registration, reporting, and transparency requirements.",
+    "incorrectChoiceExplanations": [
+      "Public shareholders own corporate assets directly conflicts with the defining characteristics in the scenario.",
+      "Correct: Public investor access is paired with more extensive registration, reporting, and transparency requirements.",
+      "Private companies are prohibited from sharing information conflicts with the defining characteristics in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-024",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Ownership in a private company is most likely to be:",
+    "choices": [
+      "dispersed among millions of exchange participants by definition",
+      "continuously repriced on an exchange",
+      "concentrated among fewer investors"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Private ownership commonly involves founders, management, families, or a limited investor group.",
+    "incorrectChoiceExplanations": [
+      "dispersed among millions of exchange participants by definition conflicts with the defining characteristics in the scenario.",
+      "continuously repriced on an exchange conflicts with the defining characteristics in the scenario.",
+      "Correct: Private ownership commonly involves founders, management, families, or a limited investor group."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-025",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "Which investor-access distinction is most accurate?",
+    "choices": [
+      "Public shares are generally accessible to a broader investor base",
+      "Private shares must be offered to every retail investor",
+      "Public shares may be purchased only by company employees"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Public markets broaden access; private offerings are often limited by eligibility and negotiated placement.",
+    "incorrectChoiceExplanations": [
+      "Correct: Public markets broaden access; private offerings are often limited by eligibility and negotiated placement.",
+      "Private shares must be offered to every retail investor conflicts with the defining characteristics in the scenario.",
+      "Public shares may be purchased only by company employees conflicts with the defining characteristics in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-026",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "A private-company investor expects to exit only through a negotiated sale several years later. This most directly illustrates:",
+    "choices": [
+      "continuous price discovery",
+      "illiquidity and a longer expected holding period",
+      "guaranteed capital appreciation"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "The absence of an active public market can make exit timing uncertain and holding periods longer.",
+    "incorrectChoiceExplanations": [
+      "continuous price discovery conflicts with the defining characteristics in the scenario.",
+      "Correct: The absence of an active public market can make exit timing uncertain and holding periods longer.",
+      "guaranteed capital appreciation conflicts with the defining characteristics in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-027",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes public price transparency?",
+    "choices": [
+      "The issuer fixes one permanent price",
+      "Every investor agrees on intrinsic value",
+      "Frequent market transactions provide observable price information"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Quoted and executed public-market prices are observable, even though investors may disagree about value.",
+    "incorrectChoiceExplanations": [
+      "The issuer fixes one permanent price conflicts with the defining characteristics in the scenario.",
+      "Every investor agrees on intrinsic value conflicts with the defining characteristics in the scenario.",
+      "Correct: Quoted and executed public-market prices are observable, even though investors may disagree about value."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-028",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "A private company may preserve more strategic confidentiality primarily because it:",
+    "choices": [
+      "faces less extensive public disclosure than a listed company",
+      "has no investors requiring information",
+      "cannot prepare financial statements"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Private issuers still communicate with stakeholders, but generally disclose less to the public.",
+    "incorrectChoiceExplanations": [
+      "Correct: Private issuers still communicate with stakeholders, but generally disclose less to the public.",
+      "has no investors requiring information conflicts with the defining characteristics in the scenario.",
+      "cannot prepare financial statements conflicts with the defining characteristics in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-029",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which public-company advantage most directly supports raising large amounts of equity capital?",
+    "choices": [
+      "Guaranteed founder control",
+      "A broad potential investor base",
+      "Elimination of compliance costs"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Public access can reach more investors, while potentially diluting control and increasing compliance costs.",
+    "incorrectChoiceExplanations": [
+      "Guaranteed founder control conflicts with the defining characteristics in the scenario.",
+      "Correct: Public access can reach more investors, while potentially diluting control and increasing compliance costs.",
+      "Elimination of compliance costs conflicts with the defining characteristics in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-030",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "Which trade-off is most typical when a company becomes publicly listed?",
+    "choices": [
+      "Less investor access and less price information",
+      "Guaranteed higher intrinsic value",
+      "Greater liquidity and capital access in exchange for disclosure and scrutiny"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Listing can improve financing access and liquidity but increases reporting, governance, and public-market demands.",
+    "incorrectChoiceExplanations": [
+      "Less investor access and less price information conflicts with the defining characteristics in the scenario.",
+      "Guaranteed higher intrinsic value conflicts with the defining characteristics in the scenario.",
+      "Correct: Listing can improve financing access and liquidity but increases reporting, governance, and public-market demands."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-031",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "A founder values concentrated control and minimal public scrutiny more than share liquidity. Which ownership setting is more consistent?",
+    "choices": [
+      "Private ownership",
+      "Widely dispersed public ownership",
+      "Mandatory exchange listing"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Private ownership can retain concentrated control and confidentiality, at the cost of narrower financing and liquidity.",
+    "incorrectChoiceExplanations": [
+      "Correct: Private ownership can retain concentrated control and confidentiality, at the cost of narrower financing and liquidity.",
+      "Widely dispersed public ownership conflicts with the defining characteristics in the scenario.",
+      "Mandatory exchange listing conflicts with the defining characteristics in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-032",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement about private-company information is appropriately qualified?",
+    "choices": [
+      "No information is ever available",
+      "Publicly available information is usually less extensive, though investors may receive private information",
+      "Private companies have greater continuous public reporting than listed firms"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Lower public disclosure does not mean an absence of information for owners, lenders, or prospective investors.",
+    "incorrectChoiceExplanations": [
+      "No information is ever available conflicts with the defining characteristics in the scenario.",
+      "Correct: Lower public disclosure does not mean an absence of information for owners, lenders, or prospective investors.",
+      "Private companies have greater continuous public reporting than listed firms conflicts with the defining characteristics in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-033",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "A public share and a private share can both represent common equity. Their main difference concerns:",
+    "choices": [
+      "whether either represents ownership",
+      "whether either can lose value",
+      "market access, transferability, disclosure, and ownership setting"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Both can be ownership claims; public/private status changes the market and information environment.",
+    "incorrectChoiceExplanations": [
+      "whether either represents ownership conflicts with the defining characteristics in the scenario.",
+      "whether either can lose value conflicts with the defining characteristics in the scenario.",
+      "Correct: Both can be ownership claims; public/private status changes the market and information environment."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-034",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Why may valuing a private equity security be more difficult?",
+    "choices": [
+      "Comparable transactions and current quoted prices are less readily observable",
+      "Private shares have no economic rights",
+      "Private issuers cannot earn profits"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Infrequent negotiated trades provide fewer direct market observations for valuation.",
+    "incorrectChoiceExplanations": [
+      "Correct: Infrequent negotiated trades provide fewer direct market observations for valuation.",
+      "Private shares have no economic rights conflicts with the defining characteristics in the scenario.",
+      "Private issuers cannot earn profits conflicts with the defining characteristics in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-035",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "Which characteristic is more typical of public than private equity?",
+    "choices": [
+      "Negotiated transfers among a small group",
+      "Dispersed ownership and observable market prices",
+      "Restrictions that reduce investor access"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Public trading tends to broaden ownership and provide visible transaction prices.",
+    "incorrectChoiceExplanations": [
+      "Negotiated transfers among a small group conflicts with the defining characteristics in the scenario.",
+      "Correct: Public trading tends to broaden ownership and provide visible transaction prices.",
+      "Restrictions that reduce investor access conflicts with the defining characteristics in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-036",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "A restriction requires company approval before a shareholder can sell. The most direct effect is:",
+    "choices": [
+      "a guaranteed dividend",
+      "automatic public listing",
+      "reduced transferability and liquidity"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Transfer restrictions narrow the buyer pool and make exit more difficult.",
+    "incorrectChoiceExplanations": [
+      "a guaranteed dividend conflicts with the defining characteristics in the scenario.",
+      "automatic public listing conflicts with the defining characteristics in the scenario.",
+      "Correct: Transfer restrictions narrow the buyer pool and make exit more difficult."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-037",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": true,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement avoids overstating the public/private distinction?",
+    "choices": [
+      "Precise legal definitions vary, but exchange listing is a common practical distinction",
+      "Every unlisted issuer has identical legal treatment worldwide",
+      "Every public company is government-owned"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Jurisdictional rules differ, so the analysis should use the facts while recognizing the typical listing distinction.",
+    "incorrectChoiceExplanations": [
+      "Correct: Jurisdictional rules differ, so the analysis should use the facts while recognizing the typical listing distinction.",
+      "Every unlisted issuer has identical legal treatment worldwide conflicts with the defining characteristics in the scenario.",
+      "Every public company is government-owned conflicts with the defining characteristics in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-038",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "A listed company’s shares trade among investors. What does an ordinary secondary-market sale do?",
+    "choices": [
+      "Creates a new corporate debt obligation",
+      "Transfers an existing ownership claim without itself raising new capital for the issuer",
+      "Automatically changes the shares into preferred stock"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "The sale changes the shareholder; it does not itself issue a new security. This distinction is stated only to explain liquidity, not LM3 mechanics.",
+    "incorrectChoiceExplanations": [
+      "Creates a new corporate debt obligation conflicts with the defining characteristics in the scenario.",
+      "Correct: The sale changes the shareholder; it does not itself issue a new security. This distinction is stated only to explain liquidity, not LM3 mechanics.",
+      "Automatically changes the shares into preferred stock conflicts with the defining characteristics in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-039",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Why might a private investor require compensation for illiquidity, all else equal?",
+    "choices": [
+      "Private shares guarantee control",
+      "Private issuers have no residual claims",
+      "Exiting the position may be costly, delayed, or uncertain"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Illiquidity limits the ability to convert the investment to cash at an observable price.",
+    "incorrectChoiceExplanations": [
+      "Private shares guarantee control conflicts with the defining characteristics in the scenario.",
+      "Private issuers have no residual claims conflicts with the defining characteristics in the scenario.",
+      "Correct: Illiquidity limits the ability to convert the investment to cash at an observable price."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-q-040",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": true,
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "Which comparison is most accurate?",
+    "choices": [
+      "Public equity usually offers broader access and liquidity; private equity often offers concentrated ownership and less public disclosure",
+      "Private equity always has higher returns",
+      "Public equity eliminates investment risk"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "The ownership settings create trade-offs, not guaranteed performance outcomes.",
+    "incorrectChoiceExplanations": [
+      "Correct: The ownership settings create trade-offs, not guaranteed performance outcomes.",
+      "Private equity always has higher returns conflicts with the defining characteristics in the scenario.",
+      "Public equity eliminates investment risk conflicts with the defining characteristics in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  }
+]

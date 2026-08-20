@@ -3,7 +3,7 @@
 
 ## Current Version
 
-**v1.9.8**
+**v1.10.1**
 
 ## Calculated Content Inventory
 
@@ -14,11 +14,14 @@
 | Economics lessons | 8 of 8 verified and frozen |
 | Financial Statement Analysis lessons | 12 of 12 verified and frozen |
 | Corporate Issuers lessons | 7 of 7 verified and frozen; 22 of 22 LOS certified |
-| Original questions | 1,920 |
-| Flashcards | 1,920 |
+| Equity Investments lessons | 1 of 12 verified; 2 of 37 LOS produced |
+| Original questions | 1,960 |
+| Flashcards | 1,960 |
 | Formula and metric cards | 327 |
 
 Quantitative Methods, Economics, and Financial Statement Analysis are verified and content-frozen. Corporate Issuers is aggregate-certified and content-frozen at 7 of 7 modules and 22 of 22 LOS (100%).
+
+Equity Investments is in production at 1 of 12 official modules (8.33%). EQ-LM1 is verified; EQ-LM2 through EQ-LM12 remain pending. Equity is not complete or frozen.
 
 ## v1.6.0 Features
 

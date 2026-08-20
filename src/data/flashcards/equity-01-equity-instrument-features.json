@@ -1,0 +1,602 @@
+[
+  {
+    "id": "eq-lm1-fc-001",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": false,
+    "front": "What does an equity instrument represent?",
+    "back": "A fractional ownership interest in an issuer, with economic and sometimes voting rights.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-002",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": false,
+    "front": "What is a residual claim?",
+    "back": "A claim on value remaining after all senior contractual claims have been satisfied.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-003",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": false,
+    "front": "Where does common equity rank in liquidation?",
+    "back": "After creditors and preferred equity; common shareholders receive only the residual.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-004",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": false,
+    "front": "Are common dividends contractual obligations?",
+    "back": "Generally no. Common dividends are discretionary distributions.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-005",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": false,
+    "front": "What is the defining economic advantage of common equity?",
+    "back": "Residual upside can grow without a contractual cap when company value rises.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-006",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": false,
+    "front": "What is the ordinary voting role of common shareholders?",
+    "back": "Electing directors and voting on specified major corporate matters.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-007",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": false,
+    "front": "What priority does preferred equity usually have?",
+    "back": "Priority over common equity for specified dividends and liquidation proceeds.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-008",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": false,
+    "front": "What does cumulative preferred mean?",
+    "back": "Omitted preferred dividends accumulate and must generally be paid before common dividends.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-009",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": false,
+    "front": "What does non-cumulative preferred mean?",
+    "back": "An omitted dividend does not carry forward merely because it was missed.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-010",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": false,
+    "front": "What does participating preferred mean?",
+    "back": "The holder may receive additional distributions beyond the stated preference under specified conditions.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-011",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": false,
+    "front": "What does convertible preferred mean?",
+    "back": "The holder may exchange preferred shares for common shares under stated terms.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-012",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": false,
+    "front": "What does callable preferred mean?",
+    "back": "The issuer may redeem the shares under stated terms.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-013",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": false,
+    "front": "What is limited liability?",
+    "back": "Ordinary shareholder loss is generally limited to invested capital.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-014",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": false,
+    "front": "Does limited liability imply low investment risk?",
+    "back": "No. The entire equity investment can still become worthless.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-015",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": false,
+    "front": "Do shareholders directly own corporate assets?",
+    "back": "No. The company owns its assets; shareholders own shares in the company.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-016",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": false,
+    "front": "What is the normal maturity of common equity?",
+    "back": "It ordinarily has no contractual maturity date.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-017",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": true,
+    "front": "What is dilution?",
+    "back": "A reduction in an owner’s proportional interest when new shares are issued without proportional participation.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-018",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": true,
+    "front": "Economic right versus voting right?",
+    "back": "Economic rights concern value and distributions; voting rights concern specified corporate decisions.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-019",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": true,
+    "front": "Why can preferred equity still be equity?",
+    "back": "Its priority features do not replace ownership with a contractual creditor claim.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-020",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "describe basic features and types of equity instruments",
+    "supplementary": true,
+    "front": "How should a hybrid-looking equity instrument be classified?",
+    "back": "Evaluate its complete economic, voting, conversion, redemption, and priority terms.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-021",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": false,
+    "front": "Typical practical distinction between public and private equity?",
+    "back": "Public shares are generally listed and publicly tradable; private shares are not.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-022",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": false,
+    "front": "Typical liquidity of public equity?",
+    "back": "Higher, because an organized secondary market connects many potential buyers and sellers.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-023",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": false,
+    "front": "Typical liquidity of private equity?",
+    "back": "Lower, because transfers are infrequent, negotiated, and may be restricted.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-024",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": false,
+    "front": "Why is public price transparency usually greater?",
+    "back": "Quoted and executed market prices are repeatedly observable.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-025",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": false,
+    "front": "Why is private valuation often harder?",
+    "back": "Current quoted prices and comparable transactions are less readily available.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-026",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": false,
+    "front": "Typical public-company ownership pattern?",
+    "back": "A broader and often more dispersed investor base.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-027",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": false,
+    "front": "Typical private-company ownership pattern?",
+    "back": "Fewer, more concentrated owners such as founders, families, management, or private investors.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-028",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": false,
+    "front": "Typical public disclosure level?",
+    "back": "More extensive and recurring because of securities-law and listing obligations.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-029",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": false,
+    "front": "Does lower private disclosure mean no information?",
+    "back": "No. Owners, lenders, and prospective investors may receive non-public information.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-030",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": false,
+    "front": "Which setting usually provides broader investor access?",
+    "back": "Public equity. Private placements are often limited to eligible investors.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-031",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": false,
+    "front": "Which setting usually supports larger equity offerings?",
+    "back": "Public markets, because they can reach a broader pool of capital.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-032",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": false,
+    "front": "Public-listing trade-off?",
+    "back": "Greater liquidity and capital access versus greater disclosure, scrutiny, cost, and possible control dilution.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-033",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": false,
+    "front": "Private-ownership trade-off?",
+    "back": "Concentrated control and confidentiality versus narrower capital access and lower liquidity.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-034",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": false,
+    "front": "Why can private holding periods be longer?",
+    "back": "There may be no active market, so exit depends on a negotiated sale or later transaction.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-035",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": false,
+    "front": "What does a transfer restriction do?",
+    "back": "Reduces the available buyer pool and therefore transferability and liquidity.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-036",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": false,
+    "front": "Can both public and private shares be common equity?",
+    "back": "Yes. Public/private status describes market access and ownership setting, not whether the claim is equity.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-037",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": true,
+    "front": "Are public/private legal definitions identical globally?",
+    "back": "No. Exact definitions vary, though exchange listing is a common practical distinction.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-038",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": true,
+    "front": "Does a secondary public-share sale fund the issuer?",
+    "back": "No. It transfers an existing claim between investors; it does not itself issue new shares.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-039",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": true,
+    "front": "Why might illiquidity affect an investor’s required compensation?",
+    "back": "Exit may be delayed, costly, or uncertain, increasing the burden of holding the investment.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm1-fc-040",
+    "lessonId": "equity-01-equity-instrument-features",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM1",
+    "officialLearningOutcome": "contrast features of publicly listed versus private equity securities",
+    "supplementary": true,
+    "front": "Does public status guarantee higher returns or lower risk?",
+    "back": "No. It changes liquidity, access, disclosure, and ownership characteristics—not performance guarantees.",
+    "tags": [
+      "equity investments",
+      "LM1",
+      "LOS 2"
+    ]
+  }
+]

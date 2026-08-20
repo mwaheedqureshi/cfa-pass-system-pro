@@ -19,6 +19,8 @@ Financial Statement Analysis v1.8.12 is verified and content-frozen across all 1
 
 Corporate Issuers v1.9.8 is verified and content-frozen across all 7 official modules and all 22 LOS (100%). CI-LM1–LM7 together contain 285 official-target and 75 supplementary questions, matching flashcards, 10 new production formulas, 76 original exhibits, 97 worked examples, and 13 interactive tools. Aggregate lesson, assessment, formula, tool, mock, route, search, progress, statistics, encoding, and ownership certification is complete.
 
+Equity Investments v1.10.1 has begun from the authoritative 2027-only discovery map. EQ-LM1, **Equity Instrument Features**, is verified and published with 32 official-target plus 8 supplementary questions and flashcards, zero formulas, one interactive tool, and one chapter exam. Equity is 1 of 12 official modules published (8.33%); EQ-LM2 through EQ-LM12 remain pending.
+
 The original plain-HTML application is preserved under `legacy/html-prototype/`.
 
 The requested official 2027 topic-outline PDF was not present in the source repository or supplied attachment. If it is available lawfully, place the unmodified file at `public/docs/OFFICIAL_2027_LEVEL_I_TOPIC_OUTLINE.pdf`.
@@ -64,6 +66,7 @@ npm run validate-economics-verification
 npm run validate-fsa-mapping
 npm run validate-fsa-content
 npm run validate-corporate-issuers-content
+npm run validate-equity-content
 npm run check
 ```
 

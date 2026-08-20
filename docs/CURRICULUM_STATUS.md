@@ -106,4 +106,13 @@ Next release: **FSA Module Production Sprint 12 — FSA-LM12**.
 
 ## Other topics
 
+## Equity Investments
+
+Equity Investments is mapped from the official CFA Level I 2027 Equity source across 12 modules and 37 LOS. EQ-LM1, **Equity Instrument Features**, is verified in v1.10.1 against PDF pp. 13–34 (printed pp. 5–26). It contains 32 official-target plus 8 supplementary questions and matching flashcards, 8 original worked examples, 11 original exhibits, zero new formulas, one tested comparator, and one chapter exam. Equity completion is **1 of 12 modules (8.33%)**. EQ-LM2 through EQ-LM12 remain pending; the topic is not frozen.
+
+| Official module | Study lesson | Status |
+|---|---|---|
+| EQ-LM1 Equity Instrument Features | `equity-01-equity-instrument-features` | Verified v1.10.1 |
+| EQ-LM2–EQ-LM12 | Not created | Pending |
+
 All other topics remain pending official mapping.
