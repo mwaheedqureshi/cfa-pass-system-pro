@@ -5,7 +5,7 @@ Only the official 2027 Equity curriculum determines this manifest. Older sources
 | Module | Official title | Stable lesson ID | Questions/cards | Formula target | Tool target | Status |
 |---:|---|---|---:|---:|---:|---|
 | EQ-LM1 | Equity Instrument Features | `equity-01-equity-instrument-features` | 32 official + 8 supplementary | 0 | 1 | Verified v1.10.1 |
-| EQ-LM2 | Equity Jurisdictions, Classes, and the Voting Process | Pending | 32 + 8 planned | Discovery only | 1 planned | Pending |
+| EQ-LM2 | Equity Jurisdictions, Classes, and the Voting Process | `equity-02-equity-jurisdictions-classes-and-the-voting-process` | 32 official + 8 supplementary | 0 | 1 | Verified v1.10.2 |
 | EQ-LM3 | Equity Issuance and Trading | Pending | 43 + 12 planned | Discovery only | 1 planned | Pending |
 | EQ-LM4 | Sources of Equity Returns | Pending | 40 + 10 planned | Discovery only | 1 planned | Pending |
 | EQ-LM5 | Introduction to Equity Valuation | Pending | 40 + 10 planned | Discovery only | 1 planned | Pending |
@@ -17,4 +17,4 @@ Only the official 2027 Equity curriculum determines this manifest. Older sources
 | EQ-LM11 | Equity Analyst Research Reports | Pending | 35 + 10 planned | Discovery only | 1 planned | Pending |
 | EQ-LM12 | The Capital Asset Pricing Model, Market Model, and Other Factor-Based Equity Models | Pending | 40 + 10 planned | Discovery only | 1 planned | Pending |
 
-LM1 final reconciliation: 8 original worked examples, 11 original exhibits, zero new formulas, one tested tool, 40 questions, 40 flashcards, one chapter exam, and 20/20 coverage across its two LOS. Planning counts for pending modules remain non-binding.
+LM1 final reconciliation: 8 original worked examples, 11 original exhibits, zero new formulas, one tested tool, 40 questions, 40 flashcards, and one chapter exam. LM2 final reconciliation: 8 original worked examples, 8 original exhibits, zero new formulas, one tested tool, 40 questions, 40 flashcards, and one chapter exam. Each module has 20/20 coverage across its two LOS. Planning counts for pending modules remain non-binding.

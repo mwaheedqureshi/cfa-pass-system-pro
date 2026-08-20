@@ -5,9 +5,11 @@ const BenchmarkDiagram=load('BenchmarkDiagram'),CashFlowTimeline=load('CashFlowT
 
 const PortfolioAllocationExplorer=load('PortfolioAllocationExplorer'),IntegratedRatioRelationshipDashboard=load('IntegratedRatioRelationshipDashboard'),DuPontRoeDecompositionExplorer=load('DuPontRoeDecompositionExplorer'),LinkedFinancialStatementForecastBuilder=load('LinkedFinancialStatementForecastBuilder'),ForecastAssumptionScenarioExplorer=load('ForecastAssumptionScenarioExplorer'),OrganizationalFormComparator=load('OrganizationalFormComparator'),PublicPrivateTransitionMap=load('PublicPrivateTransitionMap'),StakeholderClaimPriorityExplorer=load('StakeholderClaimPriorityExplorer'),ESGRiskOpportunityClassifier=load('ESGRiskOpportunityClassifier'),GovernanceConflictClassifier=load('GovernanceConflictClassifier'),GovernanceRiskBenefitMatrix=load('GovernanceRiskBenefitMatrix'),WorkingCapitalCycleTrainer=load('WorkingCapitalCycleTrainer'),LiquiditySourceDragPullExplorer=load('LiquiditySourceDragPullExplorer'),NPVIRRComparisonTool=load('NPVIRRComparisonTool'),RealOptionDecisionExplorer=load('RealOptionDecisionExplorer'),CostOfCapitalBuilder=load('CostOfCapitalBuilder'),CapitalStructureMMExplorer=load('CapitalStructureMMExplorer'),BusinessModelPricingClassifier=load('BusinessModelPricingClassifier');
 const EquityInstrumentFeatureComparator=load('EquityInstrumentFeatureComparator');
+const JurisdictionClassVotingExplorer=load('JurisdictionClassVotingExplorer');
 function toolsFor(lessonId:string):ReactNode{
  switch(lessonId){
   case'equity-01-equity-instrument-features':return <EquityInstrumentFeatureComparator/>;
+  case'equity-02-equity-jurisdictions-classes-and-the-voting-process':return <JurisdictionClassVotingExplorer/>;
   case'quant-benchmarking-03':return <BenchmarkDiagram/>;
   case'economics-firm-market-01':return <><MarketStructureSupplyExplorer/><BreakevenShutdownExplorer/><ConcentrationMeasureExplorer/></>;
   case'economics-02-understanding-business-cycles':return <><BusinessCycleIndicatorTimeline/><CreditCycleExplorer/></>;

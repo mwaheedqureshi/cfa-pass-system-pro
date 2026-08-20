@@ -9,12 +9,12 @@ This document tracks mapping, content, verification, and freeze state without tr
 | 3 | Economics | 8 | 8 (covers ECO-LM1–ECO-LM8; all official modules produced) | **Mapped v1.7.0** | ECO-LM1 produced v1.7.1; ECO-LM2 produced v1.7.2; ECO-LM3 produced v1.7.3; ECO-LM4 produced v1.7.4; ECO-LM5 produced v1.7.5; ECO-LM6 produced v1.7.6; ECO-LM7 produced v1.7.7; ECO-LM8 produced v1.7.8 | ECO-LM1–ECO-LM8 content-verified (8 of 8); release-wide certified v1.7.9 | **VERIFIED AND CONTENT-FROZEN** | 410 (325 official/85 supp) / 410 (325/85) / 42 / 14 | 79 Economics questions discovered locally; 57 keyword-classified to ECO-LM1–ECO-LM4 at medium confidence; 0 additional questions confidently classified to ECO-LM5; 4 additional questions confidently classified to ECO-LM6; 6 additional questions confidently classified to ECO-LM7; 7 additional questions confidently classified to ECO-LM8; 74 total mapped mock items confirmed at v1.7.9 certification |
 | 4 | Corporate Issuers / official 2027 heading Corporate Finance | 7 | 7 (CI-LM1–LM7 produced) | **Mapped discovery v1.9** | CI-LM1 v1.9.1; CI-LM2 v1.9.2; CI-LM3 v1.9.3; CI-LM4 v1.9.4; CI-LM5 v1.9.5; CI-LM6 v1.9.6; CI-LM7 v1.9.7 | CI-LM1–LM7 aggregate-certified (7 of 7; 22/22 LOS) | **VERIFIED AND CONTENT-FROZEN** | 360 (285 official/75 supp) / 360 (285/75) / 10 / 13 | LM7: 12 reviewed, 9 accepted and 3 rejected; prior audits preserved |
 | 5 | Financial Statement Analysis | 12 | 12 | **Mapped v1.8.0** | Complete | Fully verified v1.8.12 (53/53 LOS) | **VERIFIED AND CONTENT-FROZEN** | 595 (475 official/120 supp) / 595 (475/120) / 110 / 21 | LM12 shared-bank count 0; prior mappings preserved |
-| 6 | Equity Investments | 12 | 1 (EQ-LM1 produced) | **Mapped discovery v1.10** | EQ-LM1 v1.10.1 | EQ-LM1 verified; 2/37 LOS produced | No — topic in production | 40 (32 official/8 supp) / 40 (32/8) / 0 / 1 | 28 LM1 candidates audited; 4 accepted, 24 rejected |
+| 6 | Equity Investments | 12 | 2 (EQ-LM1–LM2 produced) | **Mapped discovery v1.10** | EQ-LM1 v1.10.1; EQ-LM2 v1.10.2 | EQ-LM1–LM2 verified; 4/37 LOS produced | No — topic in production | 80 (64 official/16 supp) / 80 (64/16) / 0 / 2 | LM1 audit preserved; LM2 uses only official 2027 material |
 | 7 | Fixed Income | Pending mapping | 0 | Pending | Pending | Pending | No | 0 / 0 / 0 / 0 | Available locally; unmapped |
 | 8 | Derivatives | Pending mapping | 0 | Pending | Pending | Pending | No | 0 / 0 / 0 / 0 | Available locally; unmapped |
 | 9 | Alternative Investments | Pending mapping | 0 | Pending | Pending | Pending | No | 0 / 0 / 0 / 0 | Available locally; unmapped |
 | 10 | Portfolio Management | Pending mapping | 0 | Pending | Pending | Pending | No | 0 / 0 / 0 / 0 | Available locally; unmapped |
 
-Current release: **v1.10.1 — Equity LM1 verified; Equity is 1/12 modules published (8.33%) and not frozen**.
+Current release: **v1.10.2 — Equity LM2 verified; Equity is 2/12 modules published (16.67%) and not frozen**.
 
-Next release: **Requires separate authorization; do not begin Equity LM2.**
+Next release: **Requires separate authorization; do not begin Equity LM3.**

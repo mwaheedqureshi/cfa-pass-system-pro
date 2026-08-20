@@ -1,0 +1,602 @@
+[
+  {
+    "id": "eq-lm2-fc-001",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": false,
+    "front": "What is direct foreign-equity investing?",
+    "back": "Buying or selling a foreign issuer’s shares in the issuer’s domestic market.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-002",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": false,
+    "front": "What operational burdens accompany direct foreign investing?",
+    "back": "Local accounts, settlement, taxes, rules, trading hours, language, disclosure, liquidity, and currency flows.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-003",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": false,
+    "front": "What is a dual listing?",
+    "back": "The same shares are listed and traded in two or more markets.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-004",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": false,
+    "front": "What is a depositary receipt?",
+    "back": "A locally traded receipt representing a proportional economic interest in deposited foreign shares.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-005",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": false,
+    "front": "Why use a depositary receipt?",
+    "back": "To obtain foreign-equity exposure with fewer direct-market access and operational frictions.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-006",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": false,
+    "front": "What is an ADR?",
+    "back": "A receipt facilitating US-market trading of an interest in non-US shares.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-007",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": false,
+    "front": "What is an EDR?",
+    "back": "A receipt for non-European shares traded in European markets, commonly in euros.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-008",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": false,
+    "front": "What is a GDR?",
+    "back": "A depositary receipt issued outside the company’s home country and outside the United States.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-009",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": false,
+    "front": "What makes a DR sponsored?",
+    "back": "The foreign issuer participates directly in establishing the receipt program.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-010",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": false,
+    "front": "Who votes underlying shares in an unsponsored DR?",
+    "back": "The depositary bank, rather than investors in the receipts.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-011",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": false,
+    "front": "Which DR type normally has greater reporting requirements?",
+    "back": "A sponsored DR.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-012",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": false,
+    "front": "Does a locally quoted DR eliminate currency exposure?",
+    "back": "No. It retains economic exposure to the foreign shares and relevant exchange rates.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-013",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": false,
+    "front": "What links a DR price to its underlying share?",
+    "back": "The receipt-to-share ratio, converted underlying price, and arbitrage subject to market frictions.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-014",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": false,
+    "front": "What can disrupt DR price alignment?",
+    "back": "Different closing times, exchange-rate changes, illiquidity, capital restrictions, sanctions, or suspension.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-015",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": false,
+    "front": "What is a dual-class structure?",
+    "back": "Two share classes with different economic rights, voting rights, or both.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-016",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": false,
+    "front": "How can founders retain control with minority economic ownership?",
+    "back": "By holding a class with disproportionately high votes per share.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-017",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": true,
+    "front": "Can classes have equal economic rights but unequal votes?",
+    "back": "Yes. Dividend and liquidation rights may match even when voting rights differ.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-018",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": true,
+    "front": "Can lower voting power be paired with stronger economic rights?",
+    "back": "Yes. A low-vote class may receive a dividend enhancement or price concession.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-019",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": true,
+    "front": "Main outside-investor risk of superior-vote insider shares?",
+    "back": "Control may remain with insiders despite their smaller economic stake.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-020",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": true,
+    "front": "Best way to compare share classes across jurisdictions?",
+    "back": "Read the actual economic, voting, listing, conversion, and legal terms rather than relying on labels.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-021",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": false,
+    "front": "What are management proposals?",
+    "back": "Issuer-sponsored matters such as director elections, compensation resolutions, dividends, or auditor ratification.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-022",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": false,
+    "front": "What is a shareholder proposal?",
+    "back": "An eligible investor recommendation or request that the company or board take specified action.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-023",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": false,
+    "front": "Are shareholder proposals usually binding?",
+    "back": "No. They are typically advisory, though strong support can still influence the issuer.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-024",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": false,
+    "front": "What belongs in a proxy statement?",
+    "back": "Meeting agenda, proposals, deadlines, background, board recommendations, and supporting rationales.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-025",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": false,
+    "front": "Registered holder versus beneficial owner?",
+    "back": "The registered holder appears in records; the beneficial owner has the underlying economic ownership.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-026",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": false,
+    "front": "What is the record date?",
+    "back": "The cutoff used to determine who is eligible to vote at a shareholder meeting.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-027",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": false,
+    "front": "Can a buyer after the record date vote at that meeting?",
+    "back": "Generally no; eligibility was fixed at the record date.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-028",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": false,
+    "front": "Why are proxy votes due early?",
+    "back": "Intermediaries and voting services need time to transmit and tabulate them before the meeting.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-029",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": false,
+    "front": "What does a custodian do in voting?",
+    "back": "Maintains holdings, receives materials, identifies clients, and transmits voting instructions.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-030",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": false,
+    "front": "What does a securities depository contribute?",
+    "back": "Central ownership records that support identification through the intermediary chain.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-031",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": false,
+    "front": "What does a proxy advisor do?",
+    "back": "Researches proposals, benchmarks governance, recommends votes, and may support recordkeeping.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-032",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": false,
+    "front": "Does a proxy advisor own the voting decision?",
+    "back": "No. The asset owner or authorized asset manager applies its own mandate and policy.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-033",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": false,
+    "front": "Who counts shareholder votes?",
+    "back": "A tabulator or registrar.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-034",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": false,
+    "front": "What is an asset owner’s role?",
+    "back": "Set stewardship objectives and voting policy, then vote or delegate within that mandate.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-035",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": false,
+    "front": "What is an asset manager’s voting role?",
+    "back": "Analyze and cast delegated votes consistently with client mandates and fiduciary duties.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-036",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": false,
+    "front": "Why use proxy advisors?",
+    "back": "Large global portfolios create more proposal research than internal teams can efficiently perform alone.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-037",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": true,
+    "front": "When may a proposal touching daily operations merit support?",
+    "back": "When it can materially enhance firm value or mitigate a material risk that has not been addressed.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-038",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": true,
+    "front": "Why can a failed proposal matter?",
+    "back": "Substantial support may create reputational and responsiveness pressure on the issuer.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-039",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": true,
+    "front": "What is voting stewardship?",
+    "back": "Using governance rights deliberately to protect and enhance investor capital.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-fc-040",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": true,
+    "front": "Core voting-chain sequence?",
+    "back": "Issuer materials move through depositories and custodians to owners; instructions return through voting services to tabulators.",
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  }
+]

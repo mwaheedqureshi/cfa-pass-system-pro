@@ -3,7 +3,7 @@
 
 ## Current Version
 
-**v1.10.1**
+**v1.10.2**
 
 ## Calculated Content Inventory
 
@@ -14,14 +14,14 @@
 | Economics lessons | 8 of 8 verified and frozen |
 | Financial Statement Analysis lessons | 12 of 12 verified and frozen |
 | Corporate Issuers lessons | 7 of 7 verified and frozen; 22 of 22 LOS certified |
-| Equity Investments lessons | 1 of 12 verified; 2 of 37 LOS produced |
-| Original questions | 1,960 |
-| Flashcards | 1,960 |
+| Equity Investments lessons | 2 of 12 verified; 4 of 37 LOS produced |
+| Original questions | 2,000 |
+| Flashcards | 2,000 |
 | Formula and metric cards | 327 |
 
 Quantitative Methods, Economics, and Financial Statement Analysis are verified and content-frozen. Corporate Issuers is aggregate-certified and content-frozen at 7 of 7 modules and 22 of 22 LOS (100%).
 
-Equity Investments is in production at 1 of 12 official modules (8.33%). EQ-LM1 is verified; EQ-LM2 through EQ-LM12 remain pending. Equity is not complete or frozen.
+Equity Investments is in production at 2 of 12 official modules (16.67%). EQ-LM1 and EQ-LM2 are verified; EQ-LM3 through EQ-LM12 remain pending. Equity is not complete or frozen.
 
 ## v1.6.0 Features
 
@@ -37,7 +37,7 @@ The v1.6.0 suite contains **89 passing tests across 18 test files**, covering ca
 
 The production build retains local route, dataset, and tool chunks. Initial JavaScript is **274.91 kB** (86.32 kB gzip), and no bundle-size warning is introduced.
 
-Current development verification contains **91 passing tests across 19 test files**. The current production build's initial JavaScript is **277.17 kB** (86.94 kB gzip).
+Current development verification contains **604 passing tests across 100 test files**. The current production build's initial JavaScript is **954.43 kB** (172.18 kB gzip).
 
 ## Release History
 

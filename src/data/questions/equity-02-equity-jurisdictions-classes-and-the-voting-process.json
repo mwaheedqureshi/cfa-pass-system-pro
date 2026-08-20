@@ -1,0 +1,1162 @@
+[
+  {
+    "id": "eq-lm2-q-001",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "An investor buys a foreign issuer’s shares in the issuer’s home exchange. This is:",
+    "choices": [
+      "direct foreign-equity investing",
+      "a depositary-receipt investment",
+      "a dual-class recapitalization"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Direct investing means transacting in the issuer’s domestic market and accepting its local market infrastructure.",
+    "incorrectChoiceExplanations": [
+      "Correct: Direct investing means transacting in the issuer’s domestic market and accepting its local market infrastructure.",
+      "a depositary-receipt investment does not match the rights, market structure, or voting role described in the scenario.",
+      "a dual-class recapitalization does not match the rights, market structure, or voting role described in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-002",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which burden is most characteristic of direct foreign-share ownership?",
+    "choices": [
+      "Receiving a guaranteed exchange rate",
+      "Managing local accounts, settlement, taxes, trading hours, and currency flows",
+      "Avoiding every foreign-market rule"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Direct ownership requires the investor to navigate the foreign market’s operational and currency environment.",
+    "incorrectChoiceExplanations": [
+      "Receiving a guaranteed exchange rate does not match the rights, market structure, or voting role described in the scenario.",
+      "Correct: Direct ownership requires the investor to navigate the foreign market’s operational and currency environment.",
+      "Avoiding every foreign-market rule does not match the rights, market structure, or voting role described in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-003",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "A company lists the same shares on exchanges in two countries. This is best described as:",
+    "choices": [
+      "a dual-class structure",
+      "an unsponsored depositary receipt",
+      "a dual listing"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "A dual listing concerns trading venues; dual class concerns different rights attached to share classes.",
+    "incorrectChoiceExplanations": [
+      "a dual-class structure does not match the rights, market structure, or voting role described in the scenario.",
+      "an unsponsored depositary receipt does not match the rights, market structure, or voting role described in the scenario.",
+      "Correct: A dual listing concerns trading venues; dual class concerns different rights attached to share classes."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-004",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "A depositary receipt primarily gives an investor:",
+    "choices": [
+      "a locally traded proportional economic interest in deposited foreign shares",
+      "direct title to every asset of the foreign issuer",
+      "protection from all currency risk"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "The receipt represents deposited foreign shares while trading under the local market’s conventions and currency.",
+    "incorrectChoiceExplanations": [
+      "Correct: The receipt represents deposited foreign shares while trading under the local market’s conventions and currency.",
+      "direct title to every asset of the foreign issuer does not match the rights, market structure, or voting role described in the scenario.",
+      "protection from all currency risk does not match the rights, market structure, or voting role described in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-005",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "Why may a domestic investor prefer a depositary receipt to direct foreign-market access?",
+    "choices": [
+      "It eliminates the foreign company’s business risk",
+      "It can reduce operational frictions such as foreign accounts and trading-hour differences",
+      "It guarantees identical closing prices at every moment"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "DRs simplify access but do not remove issuer risk, currency exposure, or every possible price difference.",
+    "incorrectChoiceExplanations": [
+      "It eliminates the foreign company’s business risk does not match the rights, market structure, or voting role described in the scenario.",
+      "Correct: DRs simplify access but do not remove issuer risk, currency exposure, or every possible price difference.",
+      "It guarantees identical closing prices at every moment does not match the rights, market structure, or voting role described in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-006",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "American Depositary Receipts are designed principally to:",
+    "choices": [
+      "facilitate foreign-market trading of US Treasury securities",
+      "create a second voting class for US issuers",
+      "facilitate US-market trading of non-US equity interests"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "ADRs bring interests in non-US shares into US trading and settlement conventions.",
+    "incorrectChoiceExplanations": [
+      "facilitate foreign-market trading of US Treasury securities does not match the rights, market structure, or voting role described in the scenario.",
+      "create a second voting class for US issuers does not match the rights, market structure, or voting role described in the scenario.",
+      "Correct: ADRs bring interests in non-US shares into US trading and settlement conventions."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-007",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "A sponsored DR differs from an unsponsored DR because the sponsored program:",
+    "choices": [
+      "involves the foreign issuer directly",
+      "gives all voting rights to the depositary bank by definition",
+      "has no reporting obligations"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Issuer involvement defines sponsorship and normally supports shareholder-equivalent rights and greater reporting.",
+    "incorrectChoiceExplanations": [
+      "Correct: Issuer involvement defines sponsorship and normally supports shareholder-equivalent rights and greater reporting.",
+      "gives all voting rights to the depositary bank by definition does not match the rights, market structure, or voting role described in the scenario.",
+      "has no reporting obligations does not match the rights, market structure, or voting role described in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-008",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Who normally retains voting rights over the underlying shares in an unsponsored DR program?",
+    "choices": [
+      "The receipt investors",
+      "The depositary bank",
+      "The foreign issuer’s customers"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "The bank acquires and deposits shares without issuer involvement, and receipt holders do not receive those votes.",
+    "incorrectChoiceExplanations": [
+      "The receipt investors does not match the rights, market structure, or voting role described in the scenario.",
+      "Correct: The bank acquires and deposits shares without issuer involvement, and receipt holders do not receive those votes.",
+      "The foreign issuer’s customers does not match the rights, market structure, or voting role described in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-009",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Compared with unsponsored DRs, sponsored DRs generally have:",
+    "choices": [
+      "less issuer involvement",
+      "no right to dividends",
+      "greater reporting requirements and investor rights"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Sponsored programs involve the issuer and generally extend underlying shareholder rights to receipt investors.",
+    "incorrectChoiceExplanations": [
+      "less issuer involvement does not match the rights, market structure, or voting role described in the scenario.",
+      "no right to dividends does not match the rights, market structure, or voting role described in the scenario.",
+      "Correct: Sponsored programs involve the issuer and generally extend underlying shareholder rights to receipt investors."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-010",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "A global depositary receipt is issued:",
+    "choices": [
+      "outside the issuer’s home country and outside the United States",
+      "only in the issuer’s home market",
+      "only on a US exchange"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "GDRs provide cross-border access outside both the home country and US public exchanges.",
+    "incorrectChoiceExplanations": [
+      "Correct: GDRs provide cross-border access outside both the home country and US public exchanges.",
+      "only in the issuer’s home market does not match the rights, market structure, or voting role described in the scenario.",
+      "only on a US exchange does not match the rights, market structure, or voting role described in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-011",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "A foreign share is worth 90 units of domestic currency after conversion, and one DR represents one-third of a share. Ignoring frictions, the DR should be near:",
+    "choices": [
+      "90 domestic-currency units",
+      "30 domestic-currency units",
+      "270 domestic-currency units"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "One receipt represents one-third of the converted share value, so the comparable value is 90 × 1/3 = 30.",
+    "incorrectChoiceExplanations": [
+      "90 domestic-currency units does not match the rights, market structure, or voting role described in the scenario.",
+      "Correct: One receipt represents one-third of the converted share value, so the comparable value is 90 × 1/3 = 30.",
+      "270 domestic-currency units does not match the rights, market structure, or voting role described in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-012",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Why can a DR and its proportional underlying-share value differ temporarily?",
+    "choices": [
+      "The receipt has no link to underlying shares",
+      "The ratio is legally irrelevant",
+      "Closing times, exchange-rate movements, liquidity, and market restrictions can impede alignment"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Arbitrage links the instruments, but timing and market frictions can create temporary or persistent deviations.",
+    "incorrectChoiceExplanations": [
+      "The receipt has no link to underlying shares does not match the rights, market structure, or voting role described in the scenario.",
+      "The ratio is legally irrelevant does not match the rights, market structure, or voting role described in the scenario.",
+      "Correct: Arbitrage links the instruments, but timing and market frictions can create temporary or persistent deviations."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-013",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement about DR currency exposure is most accurate?",
+    "choices": [
+      "Local-currency trading does not eliminate exposure to the foreign issuer and underlying currency",
+      "Every DR permanently fixes its exchange rate",
+      "DR investors bear no cross-border risk"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A local quote simplifies trading; the underlying foreign economic exposure remains.",
+    "incorrectChoiceExplanations": [
+      "Correct: A local quote simplifies trading; the underlying foreign economic exposure remains.",
+      "Every DR permanently fixes its exchange rate does not match the rights, market structure, or voting role described in the scenario.",
+      "DR investors bear no cross-border risk does not match the rights, market structure, or voting role described in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-014",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "In a typical dual-class structure, founders can retain control by holding:",
+    "choices": [
+      "a class with no economic interest and no votes",
+      "a class with more votes per share",
+      "the publicly traded one-vote class only"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Superior-vote shares can preserve control even when founders own a minority of total economic interests.",
+    "incorrectChoiceExplanations": [
+      "a class with no economic interest and no votes does not match the rights, market structure, or voting role described in the scenario.",
+      "Correct: Superior-vote shares can preserve control even when founders own a minority of total economic interests.",
+      "the publicly traded one-vote class only does not match the rights, market structure, or voting role described in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-015",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "Two classes receive equal dividends and liquidation proceeds, but only Class B votes. They differ primarily in:",
+    "choices": [
+      "credit seniority",
+      "maturity dates",
+      "voting rights rather than economic rights"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "The economic rights are equal, while the governance rights are unequal.",
+    "incorrectChoiceExplanations": [
+      "credit seniority does not match the rights, market structure, or voting role described in the scenario.",
+      "maturity dates does not match the rights, market structure, or voting role described in the scenario.",
+      "Correct: The economic rights are equal, while the governance rights are unequal."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-016",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "A low-vote class receives a higher dividend than the ordinary class. This arrangement trades:",
+    "choices": [
+      "voting power for enhanced economic rights",
+      "creditor priority for a maturity date",
+      "foreign exposure for domestic exposure"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Classes may distribute voting and economic rights unevenly to meet issuer and investor preferences.",
+    "incorrectChoiceExplanations": [
+      "Correct: Classes may distribute voting and economic rights unevenly to meet issuer and investor preferences.",
+      "creditor priority for a maturity date does not match the rights, market structure, or voting role described in the scenario.",
+      "foreign exposure for domestic exposure does not match the rights, market structure, or voting role described in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-017",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which investor concern is strongest when public shares carry one vote but insider shares carry ten votes?",
+    "choices": [
+      "Every dividend becomes contractually guaranteed",
+      "A minority economic owner may maintain effective voting control",
+      "The issuer must delist from all exchanges"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Disproportionate votes can separate control from economic ownership and weaken outside-shareholder influence.",
+    "incorrectChoiceExplanations": [
+      "Every dividend becomes contractually guaranteed does not match the rights, market structure, or voting role described in the scenario.",
+      "Correct: Disproportionate votes can separate control from economic ownership and weaken outside-shareholder influence.",
+      "The issuer must delist from all exchanges does not match the rights, market structure, or voting role described in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-018",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "An institution bans companies with unequal voting classes. The policy most directly protects its ability to:",
+    "choices": [
+      "avoid all share-price volatility",
+      "receive a fixed coupon",
+      "exercise meaningful governance influence"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Equal-vote preferences concern stewardship and influence, not guaranteed cash returns.",
+    "incorrectChoiceExplanations": [
+      "avoid all share-price volatility does not match the rights, market structure, or voting role described in the scenario.",
+      "receive a fixed coupon does not match the rights, market structure, or voting role described in the scenario.",
+      "Correct: Equal-vote preferences concern stewardship and influence, not guaranteed cash returns."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-019",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": true,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best separates dual listing from dual class?",
+    "choices": [
+      "Dual listing concerns markets; dual class concerns attached rights",
+      "Both always create superior-vote founder shares",
+      "Both are types of depositary banks"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Listing location and class rights are separate analytical dimensions.",
+    "incorrectChoiceExplanations": [
+      "Correct: Listing location and class rights are separate analytical dimensions.",
+      "Both always create superior-vote founder shares does not match the rights, market structure, or voting role described in the scenario.",
+      "Both are types of depositary banks does not match the rights, market structure, or voting role described in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-020",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe differences in economic and voting rights and other characteristics among different jurisdictions and equity classes",
+    "supplementary": true,
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "When comparing classes across jurisdictions, the safest approach is to:",
+    "choices": [
+      "assume every Class A share has superior votes",
+      "inspect the actual economic, voting, listing, conversion, and legal terms",
+      "infer all rights from the class label alone"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Class names and jurisdictional conventions vary, so the complete rights package controls.",
+    "incorrectChoiceExplanations": [
+      "assume every Class A share has superior votes does not match the rights, market structure, or voting role described in the scenario.",
+      "Correct: Class names and jurisdictional conventions vary, so the complete rights package controls.",
+      "infer all rights from the class label alone does not match the rights, market structure, or voting role described in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 1"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-021",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which matter is most commonly put forward by issuer management for a shareholder vote?",
+    "choices": [
+      "Daily product pricing",
+      "Routine employee scheduling",
+      "Election of directors or ratification of an auditor"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Management proposals cover governance matters requiring approval, not ordinary daily operations.",
+    "incorrectChoiceExplanations": [
+      "Daily product pricing does not match the rights, market structure, or voting role described in the scenario.",
+      "Routine employee scheduling does not match the rights, market structure, or voting role described in the scenario.",
+      "Correct: Management proposals cover governance matters requiring approval, not ordinary daily operations."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-022",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "A shareholder proposal is best described as:",
+    "choices": [
+      "an investor recommendation or request that the company or board take specified action",
+      "a guaranteed binding operational command",
+      "a vote count certified by a proxy advisor"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Shareholders can place eligible matters before investors; such proposals are typically non-binding.",
+    "incorrectChoiceExplanations": [
+      "Correct: Shareholders can place eligible matters before investors; such proposals are typically non-binding.",
+      "a guaranteed binding operational command does not match the rights, market structure, or voting role described in the scenario.",
+      "a vote count certified by a proxy advisor does not match the rights, market structure, or voting role described in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-023",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "What is the board’s central role in voting materials?",
+    "choices": [
+      "Casting every beneficial owner’s vote",
+      "Overseeing proposals and giving recommendations with rationales",
+      "Serving as the securities depository"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "The board helps frame the agenda and explains its position; investors retain their voting decisions.",
+    "incorrectChoiceExplanations": [
+      "Casting every beneficial owner’s vote does not match the rights, market structure, or voting role described in the scenario.",
+      "Correct: The board helps frame the agenda and explains its position; investors retain their voting decisions.",
+      "Serving as the securities depository does not match the rights, market structure, or voting role described in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-024",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "A proxy statement normally includes:",
+    "choices": [
+      "only the final vote total",
+      "only the names of beneficial owners who sold",
+      "management and shareholder proposals, meeting details, recommendations, and rationales"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "It equips eligible shareholders to analyze the agenda and vote by the stated deadlines.",
+    "incorrectChoiceExplanations": [
+      "only the final vote total does not match the rights, market structure, or voting role described in the scenario.",
+      "only the names of beneficial owners who sold does not match the rights, market structure, or voting role described in the scenario.",
+      "Correct: It equips eligible shareholders to analyze the agenda and vote by the stated deadlines."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-025",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "A broker holds certificates in its name for a client. The client is the:",
+    "choices": [
+      "beneficial owner",
+      "tabulator",
+      "proxy advisor"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "The custodian or broker may be registered, while the client holds the underlying economic ownership.",
+    "incorrectChoiceExplanations": [
+      "Correct: The custodian or broker may be registered, while the client holds the underlying economic ownership.",
+      "tabulator does not match the rights, market structure, or voting role described in the scenario.",
+      "proxy advisor does not match the rights, market structure, or voting role described in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-026",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Who is generally eligible to vote when ownership changes after the record date?",
+    "choices": [
+      "Only whoever owns the shares on meeting day",
+      "The owner identified through records as of the record date",
+      "The exchange that executed the later trade"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Eligibility is fixed at the cutoff, so a later sale does not transfer that meeting’s vote.",
+    "incorrectChoiceExplanations": [
+      "Only whoever owns the shares on meeting day does not match the rights, market structure, or voting role described in the scenario.",
+      "Correct: Eligibility is fixed at the cutoff, so a later sale does not transfer that meeting’s vote.",
+      "The exchange that executed the later trade does not match the rights, market structure, or voting role described in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-027",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Why is the record date set well before the shareholder meeting?",
+    "choices": [
+      "To guarantee proposals will pass",
+      "To suspend all share trading",
+      "To identify eligible holders and allow time to distribute and analyze materials"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "The voting chain needs time for ownership confirmation, communication, decisions, and tabulation.",
+    "incorrectChoiceExplanations": [
+      "To guarantee proposals will pass does not match the rights, market structure, or voting role described in the scenario.",
+      "To suspend all share trading does not match the rights, market structure, or voting role described in the scenario.",
+      "Correct: The voting chain needs time for ownership confirmation, communication, decisions, and tabulation."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-028",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Compared with an in-person vote, a proxy vote is usually due:",
+    "choices": [
+      "earlier, so it can be processed and tabulated",
+      "after the meeting closes",
+      "without any eligibility check"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Advance voting must enter the chain before meeting-day tabulation.",
+    "incorrectChoiceExplanations": [
+      "Correct: Advance voting must enter the chain before meeting-day tabulation.",
+      "after the meeting closes does not match the rights, market structure, or voting role described in the scenario.",
+      "without any eligibility check does not match the rights, market structure, or voting role described in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-029",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "What does a custodian contribute to the voting chain?",
+    "choices": [
+      "Independent recommendations on every proposal by definition",
+      "Ownership records, safekeeping, communications, and transmission of instructions",
+      "The issuer’s final board recommendation"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Custodians connect registered holdings with beneficial owners and relay materials and instructions.",
+    "incorrectChoiceExplanations": [
+      "Independent recommendations on every proposal by definition does not match the rights, market structure, or voting role described in the scenario.",
+      "Correct: Custodians connect registered holdings with beneficial owners and relay materials and instructions.",
+      "The issuer’s final board recommendation does not match the rights, market structure, or voting role described in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-030",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "What is the securities depository’s relevant voting role?",
+    "choices": [
+      "Writing shareholder proposals",
+      "Selecting the issuer’s chief executive",
+      "Supporting ownership identification and the chain of registered positions"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Depository records help connect registered ownership through intermediaries to eligible beneficial owners.",
+    "incorrectChoiceExplanations": [
+      "Writing shareholder proposals does not match the rights, market structure, or voting role described in the scenario.",
+      "Selecting the issuer’s chief executive does not match the rights, market structure, or voting role described in the scenario.",
+      "Correct: Depository records help connect registered ownership through intermediaries to eligible beneficial owners."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-031",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "A proxy advisor primarily helps institutional investors by:",
+    "choices": [
+      "researching proposals, benchmarking governance, and making recommendations",
+      "legally casting all votes without client policy",
+      "certifying the issuer’s financial statements"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Proxy advisors analyze and recommend; the investor or authorized manager remains responsible for the vote.",
+    "incorrectChoiceExplanations": [
+      "Correct: Proxy advisors analyze and recommend; the investor or authorized manager remains responsible for the vote.",
+      "legally casting all votes without client policy does not match the rights, market structure, or voting role described in the scenario.",
+      "certifying the issuer’s financial statements does not match the rights, market structure, or voting role described in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-032",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Who typically counts and certifies votes for the meeting?",
+    "choices": [
+      "A proxy advisor",
+      "A tabulator or registrar",
+      "Every asset owner independently"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Tabulation is distinct from research, recommendation, custody, and investment management.",
+    "incorrectChoiceExplanations": [
+      "A proxy advisor does not match the rights, market structure, or voting role described in the scenario.",
+      "Correct: Tabulation is distinct from research, recommendation, custody, and investment management.",
+      "Every asset owner independently does not match the rights, market structure, or voting role described in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-033",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "An asset owner delegates voting to an asset manager. The manager should vote:",
+    "choices": [
+      "solely according to issuer management",
+      "without considering value or risk",
+      "under the mandate and stewardship policy agreed with the owner"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Delegation transfers execution, not the need to follow the owner’s mandate and fiduciary framework.",
+    "incorrectChoiceExplanations": [
+      "solely according to issuer management does not match the rights, market structure, or voting role described in the scenario.",
+      "without considering value or risk does not match the rights, market structure, or voting role described in the scenario.",
+      "Correct: Delegation transfers execution, not the need to follow the owner’s mandate and fiduciary framework."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-034",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Why do diversified institutional portfolios often use proxy advisors?",
+    "choices": [
+      "The scale of issuers, proposals, and jurisdictions creates a large research burden",
+      "They eliminate the need for investor judgment",
+      "They guarantee every proposal increases value"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Advisors add research capacity and consistency; institutions still own the decision framework.",
+    "incorrectChoiceExplanations": [
+      "Correct: Advisors add research capacity and consistency; institutions still own the decision framework.",
+      "They eliminate the need for investor judgment does not match the rights, market structure, or voting role described in the scenario.",
+      "They guarantee every proposal increases value does not match the rights, market structure, or voting role described in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-035",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "Which proposal is least appropriate for shareholder intervention absent a material value or risk effect?",
+    "choices": [
+      "Election of directors",
+      "One directing routine day-to-day operations",
+      "Ratification of an independent auditor"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Voting should support oversight and value protection without casually replacing management’s operating role.",
+    "incorrectChoiceExplanations": [
+      "Election of directors does not match the rights, market structure, or voting role described in the scenario.",
+      "Correct: Voting should support oversight and value protection without casually replacing management’s operating role.",
+      "Ratification of an independent auditor does not match the rights, market structure, or voting role described in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-036",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "A shareholder proposal fails but receives substantial support. What may reasonably follow?",
+    "choices": [
+      "The proposal automatically becomes binding law",
+      "All directors are immediately removed",
+      "The issuer may address the concern to show responsiveness and protect reputation"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Significant support can influence issuer action even though shareholder proposals are usually non-binding.",
+    "incorrectChoiceExplanations": [
+      "The proposal automatically becomes binding law does not match the rights, market structure, or voting role described in the scenario.",
+      "All directors are immediately removed does not match the rights, market structure, or voting role described in the scenario.",
+      "Correct: Significant support can influence issuer action even though shareholder proposals are usually non-binding."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-037",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": true,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "The primary economic purpose of an effective voting process is to:",
+    "choices": [
+      "help the board protect and enhance investor capital through accountable oversight",
+      "protect management from every challenge",
+      "ensure every social proposal passes"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Voting is a governance mechanism aimed at value creation and risk oversight, not a guaranteed policy outcome.",
+    "incorrectChoiceExplanations": [
+      "Correct: Voting is a governance mechanism aimed at value creation and risk oversight, not a guaranteed policy outcome.",
+      "protect management from every challenge does not match the rights, market structure, or voting role described in the scenario.",
+      "ensure every social proposal passes does not match the rights, market structure, or voting role described in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-038",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Electronic confirmation that a vote was received and counted chiefly improves:",
+    "choices": [
+      "the shareholder’s dividend priority",
+      "transparency and confidence across the voting chain",
+      "the issuer’s share-class ratio"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Confirmation reduces uncertainty about whether intermediated votes reached and entered the final count.",
+    "incorrectChoiceExplanations": [
+      "the shareholder’s dividend priority does not match the rights, market structure, or voting role described in the scenario.",
+      "Correct: Confirmation reduces uncertainty about whether intermediated votes reached and entered the final count.",
+      "the issuer’s share-class ratio does not match the rights, market structure, or voting role described in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-039",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "An asset owner publicly explains a vote against the board. This most directly demonstrates:",
+    "choices": [
+      "direct management of daily operations",
+      "depositary-receipt sponsorship",
+      "stewardship through an accountable voting policy"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Voting and rationale disclosure show how the owner exercises governance responsibilities.",
+    "incorrectChoiceExplanations": [
+      "direct management of daily operations does not match the rights, market structure, or voting role described in the scenario.",
+      "depositary-receipt sponsorship does not match the rights, market structure, or voting role described in the scenario.",
+      "Correct: Voting and rationale disclosure show how the owner exercises governance responsibilities."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  },
+  {
+    "id": "eq-lm2-q-040",
+    "lessonId": "equity-02-equity-jurisdictions-classes-and-the-voting-process",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM2",
+    "officialLearningOutcome": "describe the voting process and roles of the issuer’s management, board, proxy advisors, asset managers, and asset owners in the process",
+    "supplementary": true,
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "Which sequence best represents an intermediated proxy vote?",
+    "choices": [
+      "Issuer materials → depository/custodian → beneficial owner or manager → voting service → tabulator",
+      "Proxy advisor → issuer → foreign exchange → auditor",
+      "Board → customer → depositary receipt → regulator"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "The chain distributes materials to eligible owners, returns instructions through services, and delivers votes for counting.",
+    "incorrectChoiceExplanations": [
+      "Correct: The chain distributes materials to eligible owners, returns instructions through services, and delivers votes for counting.",
+      "Proxy advisor → issuer → foreign exchange → auditor does not match the rights, market structure, or voting role described in the scenario.",
+      "Board → customer → depositary receipt → regulator does not match the rights, market structure, or voting role described in the scenario."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM2",
+      "LOS 2"
+    ]
+  }
+]
