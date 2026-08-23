@@ -108,13 +108,14 @@ Next release: **FSA Module Production Sprint 12 — FSA-LM12**.
 
 ## Equity Investments
 
-Equity Investments is mapped exclusively from the official CFA Level I 2027 Equity source across 12 modules and 37 LOS. EQ-LM1 and EQ-LM2 remain preserved and verified. EQ-LM3, **Equity Issuance and Trading**, is verified in v1.10.3 against PDF pp. 55–84 (printed pp. 47–76). LM3 contains 43 official-target plus 12 supplementary questions and matching flashcards, 8 original worked examples, 11 original exhibits, 7 source-supported formulas, one tested lab, and one chapter exam. Equity completion is **3 of 12 modules (25%)** and 8 of 37 LOS. EQ-LM4 through EQ-LM12 remain pending; the topic is not frozen.
+Equity Investments is mapped exclusively from the official CFA Level I 2027 Equity source across 12 modules and 37 LOS. EQ-LM1 and EQ-LM2 remain preserved and verified. EQ-LM3, **Equity Issuance and Trading**, is verified in v1.10.3 against PDF pp. 55–84 (printed pp. 47–76). LM3 contains 43 official-target plus 12 supplementary questions and matching flashcards, 8 original worked examples, 11 original exhibits, 7 source-supported formulas, one tested lab, and one chapter exam. EQ-LM4, **Sources of Equity Returns**, is verified in v1.10.4 against PDF pp. 85–113 (printed pp. 75–103). LM4 contains 40 official-target plus 10 supplementary questions and matching flashcards, 8 original worked examples, 8 original exhibits, 7 source-supported formulas (ex-dividend price-change decomposition, no-dividend and dividend-inclusive holding-period return, reinvested-dividend future value and return, one-period and multi-period equity price), one tested lab, and one chapter exam. Every worked-example figure (e.g., the -4.62%/-2.55%/-1.17%/-0.90% ex-dividend decomposition and the EUR52.27 multi-period price) was independently recalculated against the official source's own numbers. Equity completion is **4 of 12 modules (33.33%)** and 11 of 37 LOS. EQ-LM5 through EQ-LM12 remain pending; the topic is not frozen.
 
 | Official module | Study lesson | Status |
 |---|---|---|
 | EQ-LM1 Equity Instrument Features | `equity-01-equity-instrument-features` | Verified v1.10.1 |
 | EQ-LM2 Equity Jurisdictions, Classes, and the Voting Process | `equity-02-equity-jurisdictions-classes-and-the-voting-process` | Verified v1.10.2 |
 | EQ-LM3 Equity Issuance and Trading | `equity-03-equity-issuance-and-trading` | Verified v1.10.3 |
-| EQ-LM4–EQ-LM12 | Not created | Pending |
+| EQ-LM4 Sources of Equity Returns | `equity-04-sources-of-equity-returns` | Verified v1.10.4 |
+| EQ-LM5–EQ-LM12 | Not created | Pending |
 
 All other topics remain pending official mapping.

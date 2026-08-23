@@ -1,0 +1,157 @@
+[
+  {
+    "id": "ex-dividend-price-change-eq-04",
+    "name": "Ex-Dividend Price Change Decomposition",
+    "expression": "Observed price change = Dividend effect + market effect + company-specific effect",
+    "variables": {
+      "Dividend": "expected cash dividend per share as a price effect",
+      "Market": "broad market price movement over the same interval",
+      "CompanySpecific": "residual issuer-specific price effect"
+    },
+    "workedExample": "If a stock falls 4.62%, the dividend effect is -2.55%, and the market effect is -1.17%, the company-specific effect is -0.90%.",
+    "commonMistake": "Treating the whole ex-dividend price drop as the dividend effect.",
+    "meaning": "A source-supported Equity LM4 relationship for decomposing equity returns or pricing expected equity cash flows.",
+    "intuition": "Separate price appreciation, cash distributions, reinvestment timing, and discounting before calculating.",
+    "relatedLessonId": "equity-04-sources-of-equity-returns",
+    "officialModuleId": "EQ-LM4",
+    "relatedLearningOutcome": "calculate price and total return for equity securities",
+    "tags": [
+      "equity investments",
+      "LM4",
+      "returns"
+    ]
+  },
+  {
+    "id": "price-return-no-dividend-eq-04",
+    "name": "Holding-Period Return without Dividends",
+    "expression": "r_E = (P_{t+1} - P_t) / P_t",
+    "variables": {
+      "P_t": "share price at the beginning of the holding period",
+      "P_t1": "share price at the end of the holding period"
+    },
+    "workedExample": "A purchase at 20.00 and sale at 22.50 gives (22.50 - 20.00) / 20.00 = 12.50%.",
+    "commonMistake": "Adding a dividend when no dividend was received.",
+    "meaning": "A source-supported Equity LM4 relationship for decomposing equity returns or pricing expected equity cash flows.",
+    "intuition": "Separate price appreciation, cash distributions, reinvestment timing, and discounting before calculating.",
+    "relatedLessonId": "equity-04-sources-of-equity-returns",
+    "officialModuleId": "EQ-LM4",
+    "relatedLearningOutcome": "calculate price and total return for equity securities",
+    "tags": [
+      "equity investments",
+      "LM4",
+      "returns"
+    ]
+  },
+  {
+    "id": "total-return-with-dividend-eq-04",
+    "name": "Holding-Period Return with Dividends",
+    "expression": "r_E = (P_{t+1} - P_t + D_{t+1}) / P_t",
+    "variables": {
+      "D_t1": "cash dividend received during or at the end of the period",
+      "P_t": "beginning price",
+      "P_t1": "ending price"
+    },
+    "workedExample": "A stock bought at 20.00, sold at 22.50, with a 1.00 dividend returns 17.50%.",
+    "commonMistake": "Dividing by ending price or omitting the dividend.",
+    "meaning": "A source-supported Equity LM4 relationship for decomposing equity returns or pricing expected equity cash flows.",
+    "intuition": "Separate price appreciation, cash distributions, reinvestment timing, and discounting before calculating.",
+    "relatedLessonId": "equity-04-sources-of-equity-returns",
+    "officialModuleId": "EQ-LM4",
+    "relatedLearningOutcome": "calculate price and total return for equity securities",
+    "tags": [
+      "equity investments",
+      "LM4",
+      "returns"
+    ]
+  },
+  {
+    "id": "reinvested-dividend-future-value-eq-04",
+    "name": "Future Value of Reinvested Dividend",
+    "expression": "FV(D) = D x (1 + r_f)^fraction",
+    "variables": {
+      "D": "cash dividend reinvested or carried forward",
+      "r_f": "risk-free rate or reinvestment rate for the remaining period",
+      "fraction": "portion of the holding period remaining"
+    },
+    "workedExample": "A 1.00 dividend reinvested for half a year at 1% becomes 1.005.",
+    "commonMistake": "Assuming a mid-period dividend has the same value as an end-period dividend.",
+    "meaning": "A source-supported Equity LM4 relationship for decomposing equity returns or pricing expected equity cash flows.",
+    "intuition": "Separate price appreciation, cash distributions, reinvestment timing, and discounting before calculating.",
+    "relatedLessonId": "equity-04-sources-of-equity-returns",
+    "officialModuleId": "EQ-LM4",
+    "relatedLearningOutcome": "calculate price and total return for equity securities",
+    "tags": [
+      "equity investments",
+      "LM4",
+      "returns"
+    ]
+  },
+  {
+    "id": "reinvested-dividend-return-eq-04",
+    "name": "Return with Share Reinvestment",
+    "expression": "r_E = [P_{t+1} x (1 + D / P_D) - P_t] / P_t",
+    "variables": {
+      "P_D": "share price when the dividend is reinvested",
+      "D": "cash dividend per original share",
+      "P_t": "beginning price",
+      "P_t1": "ending price"
+    },
+    "workedExample": "With P_t=20, D=1, P_D=21, and P_t1=22.50, return is [22.50 x (1+1/21)-20]/20 = 17.857%.",
+    "commonMistake": "Adding the dividend as cash after it has already bought fractional shares.",
+    "meaning": "A source-supported Equity LM4 relationship for decomposing equity returns or pricing expected equity cash flows.",
+    "intuition": "Separate price appreciation, cash distributions, reinvestment timing, and discounting before calculating.",
+    "relatedLessonId": "equity-04-sources-of-equity-returns",
+    "officialModuleId": "EQ-LM4",
+    "relatedLearningOutcome": "calculate price and total return for equity securities",
+    "tags": [
+      "equity investments",
+      "LM4",
+      "returns"
+    ]
+  },
+  {
+    "id": "equity-price-one-period-eq-04",
+    "name": "One-Period Equity Price",
+    "expression": "P_t = [E(P_{t+1}) + E(D_{t+1})] / (1 + r_e)",
+    "variables": {
+      "E(P_t1)": "expected future share price",
+      "E(D_t1)": "expected dividend at the end of the period",
+      "r_e": "required equity return or discount rate"
+    },
+    "workedExample": "A 55 target plus 2.50 dividend discounted at 12% gives 51.34.",
+    "commonMistake": "Discounting only the price target when a dividend is expected.",
+    "meaning": "A source-supported Equity LM4 relationship for decomposing equity returns or pricing expected equity cash flows.",
+    "intuition": "Separate price appreciation, cash distributions, reinvestment timing, and discounting before calculating.",
+    "relatedLessonId": "equity-04-sources-of-equity-returns",
+    "officialModuleId": "EQ-LM4",
+    "relatedLearningOutcome": "calculate price and total return for equity securities",
+    "tags": [
+      "equity investments",
+      "LM4",
+      "returns"
+    ]
+  },
+  {
+    "id": "equity-price-multiperiod-eq-04",
+    "name": "Multi-Period Equity Price",
+    "expression": "P_t = sum[D / (1 + r_e)^i] + E(P_{t+n}) / (1 + r_e)^n",
+    "variables": {
+      "D": "constant expected dividend each period",
+      "n": "number of periods",
+      "r_e": "required equity return",
+      "E(P_tn)": "expected terminal share price"
+    },
+    "workedExample": "Three 2.50 dividends plus a 65 terminal price at 12% give 52.27.",
+    "commonMistake": "Forgetting to discount each dividend by its own timing.",
+    "meaning": "A source-supported Equity LM4 relationship for decomposing equity returns or pricing expected equity cash flows.",
+    "intuition": "Separate price appreciation, cash distributions, reinvestment timing, and discounting before calculating.",
+    "relatedLessonId": "equity-04-sources-of-equity-returns",
+    "officialModuleId": "EQ-LM4",
+    "relatedLearningOutcome": "calculate price and total return for equity securities",
+    "tags": [
+      "equity investments",
+      "LM4",
+      "returns"
+    ]
+  }
+]

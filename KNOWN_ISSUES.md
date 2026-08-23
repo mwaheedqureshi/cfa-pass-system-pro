@@ -70,3 +70,7 @@ Financial Statement Analysis is **VERIFIED AND CONTENT-FROZEN** as of v1.8.12 ac
 
 - **KI-L19 — FSA-LM4 2026/2027 editorial date correction:** the official 2027 module changes one illustrative transaction date from 30 September to 30 November. LOS, accounting treatment, terminology, and all numerical calculations are unchanged; normalized full-module similarity is 99.91%.
 - **KI-L20 — FSA-LM4 mock coverage is intentionally narrow:** only one item in the shared 100-question topic-wise FRA bank maps unambiguously to LM4. Broad cash-flow mentions, FCFF (LM5), impairment (LM7), and lease items were not forced into LM4.
+
+# v1.10.4 transparency notes
+
+- **KI-L25 — Equity LM4 production scaffold initially cited an off-by-one page range for the official source.** The lesson header read "PDF pp. 85-112; printed pp. 75-102." Direct extraction of `Equity 2027.pdf` (522 pages) confirmed Learning Module 4, Sources of Equity Returns, actually spans printed pp. 75-103 (PDF pp. 85-113), with Learning Module 5, Introduction to Equity Valuation, beginning at printed p. 105. Corrected before commit in the lesson file and its generator script; no LOS, formula, question, or flashcard content was affected. Every worked-example figure in the shipped lesson (the -4.62%/-2.55%/-1.17%/-0.90% ex-dividend decomposition, the 12.50%/17.50%/17.857% single-period returns, and the EUR51.34/EUR52.27 one- and multi-period prices) was independently cross-checked against the corresponding official source numbers during this correction and matches exactly.

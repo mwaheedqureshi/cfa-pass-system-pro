@@ -1,0 +1,1434 @@
+[
+  {
+    "id": "eq-lm4-q-001",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "describe features and uses of dividends, share repurchases, stock splits, and reverse stock splits",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes regular cash dividend?",
+    "choices": [
+      "A discretionary cash distribution usually paid on a consistent schedule by mature issuers.",
+      "A legally required payment whenever earnings are positive.",
+      "A mandatory liquidation of the firm."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A discretionary cash distribution usually paid on a consistent schedule by mature issuers. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "Correct: A discretionary cash distribution usually paid on a consistent schedule by mature issuers.",
+      "A legally required payment whenever earnings are positive. conflicts with the LM4 relationship or chronology.",
+      "A mandatory liquidation of the firm. conflicts with the LM4 relationship or chronology."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-002",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "describe features and uses of dividends, share repurchases, stock splits, and reverse stock splits",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes special dividend?",
+    "choices": [
+      "A permanent commitment to raise future dividends.",
+      "A one-time or supplemental cash distribution, often tied to unusually high cash or a specific transaction.",
+      "A distribution paid only in new shares."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "A one-time or supplemental cash distribution, often tied to unusually high cash or a specific transaction. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "A permanent commitment to raise future dividends. conflicts with the LM4 relationship or chronology.",
+      "Correct: A one-time or supplemental cash distribution, often tied to unusually high cash or a specific transaction.",
+      "A distribution paid only in new shares. conflicts with the LM4 relationship or chronology."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-003",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "describe features and uses of dividends, share repurchases, stock splits, and reverse stock splits",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes liquidating dividend?",
+    "choices": [
+      "A normal quarterly earnings distribution.",
+      "A stock split that increases share count.",
+      "A return of capital when a firm sells assets, exits operations, or distributes more than retained earnings."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "A return of capital when a firm sells assets, exits operations, or distributes more than retained earnings. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "A normal quarterly earnings distribution. conflicts with the LM4 relationship or chronology.",
+      "A stock split that increases share count. conflicts with the LM4 relationship or chronology.",
+      "Correct: A return of capital when a firm sells assets, exits operations, or distributes more than retained earnings."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-004",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "describe features and uses of dividends, share repurchases, stock splits, and reverse stock splits",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes share repurchase?",
+    "choices": [
+      "A company buys back its own shares, giving selling shareholders cash and reducing shares outstanding.",
+      "Every shareholder receives the same cash amount.",
+      "It always increases shares outstanding."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A company buys back its own shares, giving selling shareholders cash and reducing shares outstanding. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "Correct: A company buys back its own shares, giving selling shareholders cash and reducing shares outstanding.",
+      "Every shareholder receives the same cash amount. conflicts with the LM4 relationship or chronology.",
+      "It always increases shares outstanding. conflicts with the LM4 relationship or chronology."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-005",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "describe features and uses of dividends, share repurchases, stock splits, and reverse stock splits",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes repurchase flexibility?",
+    "choices": [
+      "They are less flexible than regular dividends.",
+      "Repurchases allow variable cash distributions and can be tax efficient when capital gains are taxed below dividends.",
+      "They force every shareholder to sell."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Repurchases allow variable cash distributions and can be tax efficient when capital gains are taxed below dividends. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "They are less flexible than regular dividends. conflicts with the LM4 relationship or chronology.",
+      "Correct: Repurchases allow variable cash distributions and can be tax efficient when capital gains are taxed below dividends.",
+      "They force every shareholder to sell. conflicts with the LM4 relationship or chronology."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-006",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "describe features and uses of dividends, share repurchases, stock splits, and reverse stock splits",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes stock dividend?",
+    "choices": [
+      "A cash payout from retained earnings.",
+      "A buyback of outstanding shares.",
+      "A proportional distribution of additional shares that leaves each holder with the same ownership percentage."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "A proportional distribution of additional shares that leaves each holder with the same ownership percentage. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "A cash payout from retained earnings. conflicts with the LM4 relationship or chronology.",
+      "A buyback of outstanding shares. conflicts with the LM4 relationship or chronology.",
+      "Correct: A proportional distribution of additional shares that leaves each holder with the same ownership percentage."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-007",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "describe features and uses of dividends, share repurchases, stock splits, and reverse stock splits",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes stock split?",
+    "choices": [
+      "An increase in share count and proportional decrease in price per share with no direct change in equity market value.",
+      "A taxable cash distribution.",
+      "A decrease in share count and higher price."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "An increase in share count and proportional decrease in price per share with no direct change in equity market value. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "Correct: An increase in share count and proportional decrease in price per share with no direct change in equity market value.",
+      "A taxable cash distribution. conflicts with the LM4 relationship or chronology.",
+      "A decrease in share count and higher price. conflicts with the LM4 relationship or chronology."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-008",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "describe features and uses of dividends, share repurchases, stock splits, and reverse stock splits",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes reverse split?",
+    "choices": [
+      "An increase in shares outstanding.",
+      "A reduction in share count and proportional increase in price per share, often used after major price declines.",
+      "A recurring cash dividend."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "A reduction in share count and proportional increase in price per share, often used after major price declines. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "An increase in shares outstanding. conflicts with the LM4 relationship or chronology.",
+      "Correct: A reduction in share count and proportional increase in price per share, often used after major price declines.",
+      "A recurring cash dividend. conflicts with the LM4 relationship or chronology."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-009",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "describe features and uses of dividends, share repurchases, stock splits, and reverse stock splits",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes life-cycle payout pattern?",
+    "choices": [
+      "All profitable firms must pay high dividends.",
+      "Firms with high growth opportunities always liquidate.",
+      "Young growth firms usually reinvest; mature cash-generating firms are more likely to distribute cash."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Young growth firms usually reinvest; mature cash-generating firms are more likely to distribute cash. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "All profitable firms must pay high dividends. conflicts with the LM4 relationship or chronology.",
+      "Firms with high growth opportunities always liquidate. conflicts with the LM4 relationship or chronology.",
+      "Correct: Young growth firms usually reinvest; mature cash-generating firms are more likely to distribute cash."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-010",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "describe features and uses of dividends, share repurchases, stock splits, and reverse stock splits",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes dividend signaling?",
+    "choices": [
+      "Stable dividends can signal confidence, while cuts may signal weaker future cash generation.",
+      "Dividend changes contain no information.",
+      "Only share splits signal management views."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Stable dividends can signal confidence, while cuts may signal weaker future cash generation. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "Correct: Stable dividends can signal confidence, while cuts may signal weaker future cash generation.",
+      "Dividend changes contain no information. conflicts with the LM4 relationship or chronology.",
+      "Only share splits signal management views. conflicts with the LM4 relationship or chronology."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-011",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "describe dividend payment chronology",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes declaration date?",
+    "choices": [
+      "The first date the stock trades without the dividend.",
+      "The board announces the dividend amount, record date, and payment date.",
+      "The date cash is actually paid only."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "The board announces the dividend amount, record date, and payment date. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "The first date the stock trades without the dividend. conflicts with the LM4 relationship or chronology.",
+      "Correct: The board announces the dividend amount, record date, and payment date.",
+      "The date cash is actually paid only. conflicts with the LM4 relationship or chronology."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-012",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "describe dividend payment chronology",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes ex-dividend date?",
+    "choices": [
+      "The day the board approves the dividend.",
+      "The day dividends are reinvested by default.",
+      "The first trading day the buyer is not entitled to the upcoming dividend, usually just before record date."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "The first trading day the buyer is not entitled to the upcoming dividend, usually just before record date. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "The day the board approves the dividend. conflicts with the LM4 relationship or chronology.",
+      "The day dividends are reinvested by default. conflicts with the LM4 relationship or chronology.",
+      "Correct: The first trading day the buyer is not entitled to the upcoming dividend, usually just before record date."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-013",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "describe dividend payment chronology",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes holder-of-record date?",
+    "choices": [
+      "The issuer identifies shareholders entitled to the dividend.",
+      "The day before the stock trades without the dividend.",
+      "A date used only for stock splits."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "The issuer identifies shareholders entitled to the dividend. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "Correct: The issuer identifies shareholders entitled to the dividend.",
+      "The day before the stock trades without the dividend. conflicts with the LM4 relationship or chronology.",
+      "A date used only for stock splits. conflicts with the LM4 relationship or chronology."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-014",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "describe dividend payment chronology",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes payment date?",
+    "choices": [
+      "The date the dividend is announced.",
+      "The issuer distributes the cash dividend to entitled shareholders.",
+      "The date the stock price mechanically rises by the dividend."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "The issuer distributes the cash dividend to entitled shareholders. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "The date the dividend is announced. conflicts with the LM4 relationship or chronology.",
+      "Correct: The issuer distributes the cash dividend to entitled shareholders.",
+      "The date the stock price mechanically rises by the dividend. conflicts with the LM4 relationship or chronology."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-015",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "describe dividend payment chronology",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes ex-dividend price effect?",
+    "choices": [
+      "Price must rise by the dividend amount.",
+      "Price is unaffected by dividend entitlement.",
+      "Holding other influences constant, price declines by approximately the cash dividend on the ex-dividend date."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Holding other influences constant, price declines by approximately the cash dividend on the ex-dividend date. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "Price must rise by the dividend amount. conflicts with the LM4 relationship or chronology.",
+      "Price is unaffected by dividend entitlement. conflicts with the LM4 relationship or chronology.",
+      "Correct: Holding other influences constant, price declines by approximately the cash dividend on the ex-dividend date."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-016",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "describe dividend payment chronology",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes ex-date residual?",
+    "choices": [
+      "Observed ex-date return also reflects market-wide and company-specific price movements.",
+      "Observed price change is exactly the dividend effect.",
+      "Company-specific changes cannot occur on ex-dates."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Observed ex-date return also reflects market-wide and company-specific price movements. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "Correct: Observed ex-date return also reflects market-wide and company-specific price movements.",
+      "Observed price change is exactly the dividend effect. conflicts with the LM4 relationship or chronology.",
+      "Company-specific changes cannot occur on ex-dates. conflicts with the LM4 relationship or chronology."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-017",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes no-dividend return?",
+    "choices": [
+      "Return equals ending price divided by dividend.",
+      "Return equals price change divided by beginning price.",
+      "Return must always be positive."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Return equals price change divided by beginning price. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "Return equals ending price divided by dividend. conflicts with the LM4 relationship or chronology.",
+      "Correct: Return equals price change divided by beginning price.",
+      "Return must always be positive. conflicts with the LM4 relationship or chronology."
+    ],
+    "relatedFormulaIds": [
+      "price-return-no-dividend-eq-04"
+    ],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-018",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes dividend-paying return?",
+    "choices": [
+      "Return excludes distributions.",
+      "Return divides by ending price.",
+      "Return includes ending price minus beginning price plus the dividend, all divided by beginning price."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Return includes ending price minus beginning price plus the dividend, all divided by beginning price. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "Return excludes distributions. conflicts with the LM4 relationship or chronology.",
+      "Return divides by ending price. conflicts with the LM4 relationship or chronology.",
+      "Correct: Return includes ending price minus beginning price plus the dividend, all divided by beginning price."
+    ],
+    "relatedFormulaIds": [
+      "total-return-with-dividend-eq-04"
+    ],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-019",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes split-adjusted return?",
+    "choices": [
+      "Prices and dividends must be adjusted consistently for stock splits or reverse splits.",
+      "Splits change return by themselves.",
+      "Only ending price needs adjustment."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Prices and dividends must be adjusted consistently for stock splits or reverse splits. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "Correct: Prices and dividends must be adjusted consistently for stock splits or reverse splits.",
+      "Splits change return by themselves. conflicts with the LM4 relationship or chronology.",
+      "Only ending price needs adjustment. conflicts with the LM4 relationship or chronology."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-020",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes cash dividend reinvestment?",
+    "choices": [
+      "A mid-period dividend has zero time value.",
+      "A dividend received before period end may earn a reinvestment return before final measurement.",
+      "It must be ignored in total return."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "A dividend received before period end may earn a reinvestment return before final measurement. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "A mid-period dividend has zero time value. conflicts with the LM4 relationship or chronology.",
+      "Correct: A dividend received before period end may earn a reinvestment return before final measurement.",
+      "It must be ignored in total return. conflicts with the LM4 relationship or chronology."
+    ],
+    "relatedFormulaIds": [
+      "reinvested-dividend-future-value-eq-04"
+    ],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-021",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes share dividend reinvestment?",
+    "choices": [
+      "The investor keeps exactly one share.",
+      "The dividend is added twice.",
+      "Reinvesting the dividend in the same share creates fractional shares whose ending value affects return."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Reinvesting the dividend in the same share creates fractional shares whose ending value affects return. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "The investor keeps exactly one share. conflicts with the LM4 relationship or chronology.",
+      "The dividend is added twice. conflicts with the LM4 relationship or chronology.",
+      "Correct: Reinvesting the dividend in the same share creates fractional shares whose ending value affects return."
+    ],
+    "relatedFormulaIds": [
+      "reinvested-dividend-return-eq-04"
+    ],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-022",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes price-only index return?",
+    "choices": [
+      "Measures capital appreciation without reinvested dividends.",
+      "Always equals total return.",
+      "Includes dividend reinvestment by definition."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Measures capital appreciation without reinvested dividends. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "Correct: Measures capital appreciation without reinvested dividends.",
+      "Always equals total return. conflicts with the LM4 relationship or chronology.",
+      "Includes dividend reinvestment by definition. conflicts with the LM4 relationship or chronology."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-023",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes total return index?",
+    "choices": [
+      "Ignores dividends.",
+      "Measures price change plus reinvested distributions.",
+      "Can only be calculated for one stock."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Measures price change plus reinvested distributions. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "Ignores dividends. conflicts with the LM4 relationship or chronology.",
+      "Correct: Measures price change plus reinvested distributions.",
+      "Can only be calculated for one stock. conflicts with the LM4 relationship or chronology."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-024",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes capital appreciation component?",
+    "choices": [
+      "It is always 100%.",
+      "It equals the cash dividend yield.",
+      "The price-index portion divided by the total-return index indicates the capital-gain share of total performance."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "The price-index portion divided by the total-return index indicates the capital-gain share of total performance. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "It is always 100%. conflicts with the LM4 relationship or chronology.",
+      "It equals the cash dividend yield. conflicts with the LM4 relationship or chronology.",
+      "Correct: The price-index portion divided by the total-return index indicates the capital-gain share of total performance."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-025",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes one-period no-dividend price?",
+    "choices": [
+      "Current price is expected future price discounted at the required return.",
+      "Current price equals future price without discounting.",
+      "Current price equals dividend divided by price."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Current price is expected future price discounted at the required return. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "Correct: Current price is expected future price discounted at the required return.",
+      "Current price equals future price without discounting. conflicts with the LM4 relationship or chronology.",
+      "Current price equals dividend divided by price. conflicts with the LM4 relationship or chronology."
+    ],
+    "relatedFormulaIds": [
+      "equity-price-one-period-eq-04"
+    ],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-026",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes one-period dividend price?",
+    "choices": [
+      "Only the dividend is discounted.",
+      "Current price discounts both expected future price and expected dividend.",
+      "Only historical price matters."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Current price discounts both expected future price and expected dividend. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "Only the dividend is discounted. conflicts with the LM4 relationship or chronology.",
+      "Correct: Current price discounts both expected future price and expected dividend.",
+      "Only historical price matters. conflicts with the LM4 relationship or chronology."
+    ],
+    "relatedFormulaIds": [
+      "equity-price-one-period-eq-04"
+    ],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-027",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes multi-period price?",
+    "choices": [
+      "Terminal price is ignored.",
+      "All dividends are discounted for one period only.",
+      "Current price is the present value of interim dividends plus expected terminal price."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Current price is the present value of interim dividends plus expected terminal price. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "Terminal price is ignored. conflicts with the LM4 relationship or chronology.",
+      "All dividends are discounted for one period only. conflicts with the LM4 relationship or chronology.",
+      "Correct: Current price is the present value of interim dividends plus expected terminal price."
+    ],
+    "relatedFormulaIds": [
+      "equity-price-multiperiod-eq-04"
+    ],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-028",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes required equity return?",
+    "choices": [
+      "The discount rate shareholders apply to expected equity cash flows.",
+      "A risk-free rate that never changes.",
+      "The issuer coupon rate."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "The discount rate shareholders apply to expected equity cash flows. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "Correct: The discount rate shareholders apply to expected equity cash flows.",
+      "A risk-free rate that never changes. conflicts with the LM4 relationship or chronology.",
+      "The issuer coupon rate. conflicts with the LM4 relationship or chronology."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-029",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes terminal-price weight?",
+    "choices": [
+      "Interim dividends always dominate.",
+      "For short horizons, present value of terminal price often dominates interim dividends.",
+      "Terminal value has no valuation role."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "For short horizons, present value of terminal price often dominates interim dividends. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "Interim dividends always dominate. conflicts with the LM4 relationship or chronology.",
+      "Correct: For short horizons, present value of terminal price often dominates interim dividends.",
+      "Terminal value has no valuation role. conflicts with the LM4 relationship or chronology."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-030",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes practice price return?",
+    "choices": [
+      "It returns 8.0%.",
+      "It returns 58.0%.",
+      "A stock bought at 50 and sold at 58 with no dividend returns 16.0%."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "A stock bought at 50 and sold at 58 with no dividend returns 16.0%. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "It returns 8.0%. conflicts with the LM4 relationship or chronology.",
+      "It returns 58.0%. conflicts with the LM4 relationship or chronology.",
+      "Correct: A stock bought at 50 and sold at 58 with no dividend returns 16.0%."
+    ],
+    "relatedFormulaIds": [
+      "price-return-no-dividend-eq-04"
+    ],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-031",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes practice total return?",
+    "choices": [
+      "A stock bought at 50, sold at 58, and paying 3 returns 22.0%.",
+      "It returns 16.0%.",
+      "It returns 6.0%."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A stock bought at 50, sold at 58, and paying 3 returns 22.0%. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "Correct: A stock bought at 50, sold at 58, and paying 3 returns 22.0%.",
+      "It returns 16.0%. conflicts with the LM4 relationship or chronology.",
+      "It returns 6.0%. conflicts with the LM4 relationship or chronology."
+    ],
+    "relatedFormulaIds": [
+      "total-return-with-dividend-eq-04"
+    ],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-032",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes practice ex-date decomposition?",
+    "choices": [
+      "The company-specific effect is +2.0%.",
+      "A -4.0% observed change with -1.5% dividend and -0.5% market effects leaves -2.0% company-specific effect.",
+      "The dividend effect alone explains everything."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "A -4.0% observed change with -1.5% dividend and -0.5% market effects leaves -2.0% company-specific effect. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "The company-specific effect is +2.0%. conflicts with the LM4 relationship or chronology.",
+      "Correct: A -4.0% observed change with -1.5% dividend and -0.5% market effects leaves -2.0% company-specific effect.",
+      "The dividend effect alone explains everything. conflicts with the LM4 relationship or chronology."
+    ],
+    "relatedFormulaIds": [
+      "ex-dividend-price-change-eq-04"
+    ],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-033",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes practice dividend FV?",
+    "choices": [
+      "It is exactly 1.100.",
+      "It is zero until year end.",
+      "A 1.00 dividend reinvested at 1% for half a year is about 1.005."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "A 1.00 dividend reinvested at 1% for half a year is about 1.005. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "It is exactly 1.100. conflicts with the LM4 relationship or chronology.",
+      "It is zero until year end. conflicts with the LM4 relationship or chronology.",
+      "Correct: A 1.00 dividend reinvested at 1% for half a year is about 1.005."
+    ],
+    "relatedFormulaIds": [
+      "reinvested-dividend-future-value-eq-04"
+    ],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-034",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes practice one-period price?",
+    "choices": [
+      "A 60 target and 2 dividend discounted at 10% gives 56.36.",
+      "It gives 62.00.",
+      "It gives 54.55."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A 60 target and 2 dividend discounted at 10% gives 56.36. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "Correct: A 60 target and 2 dividend discounted at 10% gives 56.36.",
+      "It gives 62.00. conflicts with the LM4 relationship or chronology.",
+      "It gives 54.55. conflicts with the LM4 relationship or chronology."
+    ],
+    "relatedFormulaIds": [
+      "equity-price-one-period-eq-04"
+    ],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-035",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes practice multi-period price?",
+    "choices": [
+      "It gives 76.00.",
+      "Three 2 dividends and a 70 terminal price discounted at 10% give about 57.90.",
+      "It ignores the terminal price."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Three 2 dividends and a 70 terminal price discounted at 10% give about 57.90. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "It gives 76.00. conflicts with the LM4 relationship or chronology.",
+      "Correct: Three 2 dividends and a 70 terminal price discounted at 10% give about 57.90.",
+      "It ignores the terminal price. conflicts with the LM4 relationship or chronology."
+    ],
+    "relatedFormulaIds": [
+      "equity-price-multiperiod-eq-04"
+    ],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-036",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes dividend predictability?",
+    "choices": [
+      "Capital gains are more predictable than dividends.",
+      "Both are legally fixed.",
+      "Dividend policies are often more stable than capital gains, though never guaranteed."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Dividend policies are often more stable than capital gains, though never guaranteed. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "Capital gains are more predictable than dividends. conflicts with the LM4 relationship or chronology.",
+      "Both are legally fixed. conflicts with the LM4 relationship or chronology.",
+      "Correct: Dividend policies are often more stable than capital gains, though never guaranteed."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-037",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes buyback and ownership?",
+    "choices": [
+      "Non-selling holders own a larger proportional interest after shares are repurchased.",
+      "Their proportional interest always falls.",
+      "Ownership percentages are unrelated to shares outstanding."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Non-selling holders own a larger proportional interest after shares are repurchased. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "Correct: Non-selling holders own a larger proportional interest after shares are repurchased.",
+      "Their proportional interest always falls. conflicts with the LM4 relationship or chronology.",
+      "Ownership percentages are unrelated to shares outstanding. conflicts with the LM4 relationship or chronology."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-038",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes cash dividend tax timing?",
+    "choices": [
+      "Taxes are always deferred until shares are sold.",
+      "Cash dividends are generally taxed when received, subject to jurisdictional rules.",
+      "Dividends are never taxable."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Cash dividends are generally taxed when received, subject to jurisdictional rules. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "Taxes are always deferred until shares are sold. conflicts with the LM4 relationship or chronology.",
+      "Correct: Cash dividends are generally taxed when received, subject to jurisdictional rules.",
+      "Dividends are never taxable. conflicts with the LM4 relationship or chronology."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-039",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes repurchase tax timing?",
+    "choices": [
+      "All holders receive taxable cash immediately.",
+      "Only the issuer is taxed.",
+      "Shareholders who do not sell usually avoid immediate taxable cash income from the buyback."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Shareholders who do not sell usually avoid immediate taxable cash income from the buyback. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "All holders receive taxable cash immediately. conflicts with the LM4 relationship or chronology.",
+      "Only the issuer is taxed. conflicts with the LM4 relationship or chronology.",
+      "Correct: Shareholders who do not sell usually avoid immediate taxable cash income from the buyback."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-040",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes reverse split motivation?",
+    "choices": [
+      "A very low share price may motivate a reverse split to preserve listing appeal or meet listing thresholds.",
+      "Reverse splits are usually a reward after large price gains.",
+      "Reverse splits distribute cash."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A very low share price may motivate a reverse split to preserve listing appeal or meet listing thresholds. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "Correct: A very low share price may motivate a reverse split to preserve listing appeal or meet listing thresholds.",
+      "Reverse splits are usually a reward after large price gains. conflicts with the LM4 relationship or chronology.",
+      "Reverse splits distribute cash. conflicts with the LM4 relationship or chronology."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-041",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": true,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes stock split motivation?",
+    "choices": [
+      "A split raises intrinsic value mechanically.",
+      "A high share price may motivate a split to improve accessibility and trading appeal.",
+      "A split reduces ownership proportion for every holder."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "A high share price may motivate a split to improve accessibility and trading appeal. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "A split raises intrinsic value mechanically. conflicts with the LM4 relationship or chronology.",
+      "Correct: A high share price may motivate a split to improve accessibility and trading appeal.",
+      "A split reduces ownership proportion for every holder. conflicts with the LM4 relationship or chronology."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-042",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes record date trap?",
+    "choices": [
+      "Record date always determines buyer entitlement.",
+      "Payment date controls entitlement.",
+      "Buying on record date may be too late if the ex-dividend date has passed."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Buying on record date may be too late if the ex-dividend date has passed. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "Record date always determines buyer entitlement. conflicts with the LM4 relationship or chronology.",
+      "Payment date controls entitlement. conflicts with the LM4 relationship or chronology.",
+      "Correct: Buying on record date may be too late if the ex-dividend date has passed."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-043",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": true,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes reinvestment benefit?",
+    "choices": [
+      "Reinvested dividends can materially increase long-run total returns relative to price-only returns.",
+      "Reinvestment never changes return.",
+      "Reinvestment always reduces shares owned."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Reinvested dividends can materially increase long-run total returns relative to price-only returns. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "Correct: Reinvested dividends can materially increase long-run total returns relative to price-only returns.",
+      "Reinvestment never changes return. conflicts with the LM4 relationship or chronology.",
+      "Reinvestment always reduces shares owned. conflicts with the LM4 relationship or chronology."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-044",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes supplementary payout choice?",
+    "choices": [
+      "An early-stage high-growth issuer must distribute all profits.",
+      "A cash-rich mature issuer with limited reinvestment opportunities is more likely to distribute cash.",
+      "Payout policy is independent of investment opportunities."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "A cash-rich mature issuer with limited reinvestment opportunities is more likely to distribute cash. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "An early-stage high-growth issuer must distribute all profits. conflicts with the LM4 relationship or chronology.",
+      "Correct: A cash-rich mature issuer with limited reinvestment opportunities is more likely to distribute cash.",
+      "Payout policy is independent of investment opportunities. conflicts with the LM4 relationship or chronology."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-045",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes supplementary split arithmetic?",
+    "choices": [
+      "It turns 100 shares into 33.33 shares.",
+      "It triples market value mechanically.",
+      "A 3-for-1 split turns 100 shares at 90 into 300 shares near 30 before market movement."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "A 3-for-1 split turns 100 shares at 90 into 300 shares near 30 before market movement. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "It turns 100 shares into 33.33 shares. conflicts with the LM4 relationship or chronology.",
+      "It triples market value mechanically. conflicts with the LM4 relationship or chronology.",
+      "Correct: A 3-for-1 split turns 100 shares at 90 into 300 shares near 30 before market movement."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-046",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": true,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes supplementary reverse split arithmetic?",
+    "choices": [
+      "A 1-for-4 reverse split turns 400 shares at 5 into 100 shares near 20 before market movement.",
+      "It turns 400 into 1,600 shares.",
+      "It cuts market value by 75%."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A 1-for-4 reverse split turns 400 shares at 5 into 100 shares near 20 before market movement. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "Correct: A 1-for-4 reverse split turns 400 shares at 5 into 100 shares near 20 before market movement.",
+      "It turns 400 into 1,600 shares. conflicts with the LM4 relationship or chronology.",
+      "It cuts market value by 75%. conflicts with the LM4 relationship or chronology."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-047",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes supplementary ex-date return?",
+    "choices": [
+      "The dividend effect is +2.0%.",
+      "A 30 stock with a 0.60 dividend has a -2.0% dividend effect before market and issuer-specific moves.",
+      "The dividend effect is -0.2%."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "A 30 stock with a 0.60 dividend has a -2.0% dividend effect before market and issuer-specific moves. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "The dividend effect is +2.0%. conflicts with the LM4 relationship or chronology.",
+      "Correct: A 30 stock with a 0.60 dividend has a -2.0% dividend effect before market and issuer-specific moves.",
+      "The dividend effect is -0.2%. conflicts with the LM4 relationship or chronology."
+    ],
+    "relatedFormulaIds": [
+      "ex-dividend-price-change-eq-04"
+    ],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-048",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes supplementary reinvested return?",
+    "choices": [
+      "The investor must still own exactly one share.",
+      "The dividend is lost.",
+      "If a 1 dividend buys shares at 25 and ending price is 30, each original share gains 0.04 extra ending shares."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "If a 1 dividend buys shares at 25 and ending price is 30, each original share gains 0.04 extra ending shares. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "The investor must still own exactly one share. conflicts with the LM4 relationship or chronology.",
+      "The dividend is lost. conflicts with the LM4 relationship or chronology.",
+      "Correct: If a 1 dividend buys shares at 25 and ending price is 30, each original share gains 0.04 extra ending shares."
+    ],
+    "relatedFormulaIds": [
+      "reinvested-dividend-return-eq-04"
+    ],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-049",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": true,
+    "difficulty": "medium",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes supplementary present value?",
+    "choices": [
+      "A farther terminal price contributes less today when the required return is higher.",
+      "Higher discount rates increase present value.",
+      "Timing is irrelevant."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A farther terminal price contributes less today when the required return is higher. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "Correct: A farther terminal price contributes less today when the required return is higher.",
+      "Higher discount rates increase present value. conflicts with the LM4 relationship or chronology.",
+      "Timing is irrelevant. conflicts with the LM4 relationship or chronology."
+    ],
+    "relatedFormulaIds": [
+      "equity-price-multiperiod-eq-04"
+    ],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-q-050",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes supplementary total return mix?",
+    "choices": [
+      "Total return has no components.",
+      "Total return can be split into price appreciation and distribution/reinvestment components.",
+      "Only dividends count as equity return."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Total return can be split into price appreciation and distribution/reinvestment components. This follows official 2027 Equity LM4's treatment of equity distributions, dividend chronology, or equity return and price calculations.",
+    "incorrectChoiceExplanations": [
+      "Total return has no components. conflicts with the LM4 relationship or chronology.",
+      "Correct: Total return can be split into price appreciation and distribution/reinvestment components.",
+      "Only dividends count as equity return. conflicts with the LM4 relationship or chronology."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  }
+]

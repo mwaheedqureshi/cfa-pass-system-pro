@@ -19,7 +19,7 @@ Financial Statement Analysis v1.8.12 is verified and content-frozen across all 1
 
 Corporate Issuers v1.9.8 is verified and content-frozen across all 7 official modules and all 22 LOS (100%). CI-LM1–LM7 together contain 285 official-target and 75 supplementary questions, matching flashcards, 10 new production formulas, 76 original exhibits, 97 worked examples, and 13 interactive tools. Aggregate lesson, assessment, formula, tool, mock, route, search, progress, statistics, encoding, and ownership certification is complete.
 
-Equity Investments v1.10.3 follows the authoritative 2027-only discovery map. EQ-LM1 through EQ-LM3 are verified and published with 135 total questions and flashcards (107 official-target/28 supplementary), seven formulas, three interactive tools, and three chapter exams. Equity is 3 of 12 official modules published (25%); EQ-LM4 through EQ-LM12 remain pending.
+Equity Investments v1.10.4 follows the authoritative 2027-only discovery map. EQ-LM1 through EQ-LM4 are verified and published with 185 total questions and flashcards (147 official-target/38 supplementary), 14 formulas, four interactive tools, and four chapter exams. Equity is 4 of 12 official modules published (33.33%); EQ-LM5 through EQ-LM12 remain pending.
 
 The original plain-HTML application is preserved under `legacy/html-prototype/`.
 

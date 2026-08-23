@@ -7,11 +7,13 @@ const PortfolioAllocationExplorer=load('PortfolioAllocationExplorer'),Integrated
 const EquityInstrumentFeatureComparator=load('EquityInstrumentFeatureComparator');
 const JurisdictionClassVotingExplorer=load('JurisdictionClassVotingExplorer');
 const EquityIssuanceVenueLiquidityLab=load('EquityIssuanceVenueLiquidityLab');
+const EquityReturnSourceLab=load('EquityReturnSourceLab');
 function toolsFor(lessonId:string):ReactNode{
  switch(lessonId){
   case'equity-01-equity-instrument-features':return <EquityInstrumentFeatureComparator/>;
   case'equity-02-equity-jurisdictions-classes-and-the-voting-process':return <JurisdictionClassVotingExplorer/>;
   case'equity-03-equity-issuance-and-trading':return <EquityIssuanceVenueLiquidityLab/>;
+  case'equity-04-sources-of-equity-returns':return <EquityReturnSourceLab/>;
   case'quant-benchmarking-03':return <BenchmarkDiagram/>;
   case'economics-firm-market-01':return <><MarketStructureSupplyExplorer/><BreakevenShutdownExplorer/><ConcentrationMeasureExplorer/></>;
   case'economics-02-understanding-business-cycles':return <><BusinessCycleIndicatorTimeline/><CreditCycleExplorer/></>;

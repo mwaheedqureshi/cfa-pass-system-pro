@@ -1,0 +1,702 @@
+[
+  {
+    "id": "eq-lm4-fc-001",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "describe features and uses of dividends, share repurchases, stock splits, and reverse stock splits",
+    "supplementary": false,
+    "front": "LM4: regular cash dividend?",
+    "back": "A discretionary cash distribution usually paid on a consistent schedule by mature issuers.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-002",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "describe features and uses of dividends, share repurchases, stock splits, and reverse stock splits",
+    "supplementary": false,
+    "front": "LM4: special dividend?",
+    "back": "A one-time or supplemental cash distribution, often tied to unusually high cash or a specific transaction.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-003",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "describe features and uses of dividends, share repurchases, stock splits, and reverse stock splits",
+    "supplementary": false,
+    "front": "LM4: liquidating dividend?",
+    "back": "A return of capital when a firm sells assets, exits operations, or distributes more than retained earnings.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-004",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "describe features and uses of dividends, share repurchases, stock splits, and reverse stock splits",
+    "supplementary": false,
+    "front": "LM4: share repurchase?",
+    "back": "A company buys back its own shares, giving selling shareholders cash and reducing shares outstanding.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-005",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "describe features and uses of dividends, share repurchases, stock splits, and reverse stock splits",
+    "supplementary": false,
+    "front": "LM4: repurchase flexibility?",
+    "back": "Repurchases allow variable cash distributions and can be tax efficient when capital gains are taxed below dividends.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-006",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "describe features and uses of dividends, share repurchases, stock splits, and reverse stock splits",
+    "supplementary": false,
+    "front": "LM4: stock dividend?",
+    "back": "A proportional distribution of additional shares that leaves each holder with the same ownership percentage.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-007",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "describe features and uses of dividends, share repurchases, stock splits, and reverse stock splits",
+    "supplementary": false,
+    "front": "LM4: stock split?",
+    "back": "An increase in share count and proportional decrease in price per share with no direct change in equity market value.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-008",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "describe features and uses of dividends, share repurchases, stock splits, and reverse stock splits",
+    "supplementary": false,
+    "front": "LM4: reverse split?",
+    "back": "A reduction in share count and proportional increase in price per share, often used after major price declines.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-009",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "describe features and uses of dividends, share repurchases, stock splits, and reverse stock splits",
+    "supplementary": false,
+    "front": "LM4: life-cycle payout pattern?",
+    "back": "Young growth firms usually reinvest; mature cash-generating firms are more likely to distribute cash.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-010",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "describe features and uses of dividends, share repurchases, stock splits, and reverse stock splits",
+    "supplementary": false,
+    "front": "LM4: dividend signaling?",
+    "back": "Stable dividends can signal confidence, while cuts may signal weaker future cash generation.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-011",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "describe dividend payment chronology",
+    "supplementary": false,
+    "front": "LM4: declaration date?",
+    "back": "The board announces the dividend amount, record date, and payment date.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-012",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "describe dividend payment chronology",
+    "supplementary": false,
+    "front": "LM4: ex-dividend date?",
+    "back": "The first trading day the buyer is not entitled to the upcoming dividend, usually just before record date.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-013",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "describe dividend payment chronology",
+    "supplementary": false,
+    "front": "LM4: holder-of-record date?",
+    "back": "The issuer identifies shareholders entitled to the dividend.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-014",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "describe dividend payment chronology",
+    "supplementary": false,
+    "front": "LM4: payment date?",
+    "back": "The issuer distributes the cash dividend to entitled shareholders.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-015",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "describe dividend payment chronology",
+    "supplementary": false,
+    "front": "LM4: ex-dividend price effect?",
+    "back": "Holding other influences constant, price declines by approximately the cash dividend on the ex-dividend date.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-016",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "describe dividend payment chronology",
+    "supplementary": false,
+    "front": "LM4: ex-date residual?",
+    "back": "Observed ex-date return also reflects market-wide and company-specific price movements.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-017",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "front": "LM4: no-dividend return?",
+    "back": "Return equals price change divided by beginning price.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-018",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "front": "LM4: dividend-paying return?",
+    "back": "Return includes ending price minus beginning price plus the dividend, all divided by beginning price.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-019",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "front": "LM4: split-adjusted return?",
+    "back": "Prices and dividends must be adjusted consistently for stock splits or reverse splits.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-020",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "front": "LM4: cash dividend reinvestment?",
+    "back": "A dividend received before period end may earn a reinvestment return before final measurement.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-021",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "front": "LM4: share dividend reinvestment?",
+    "back": "Reinvesting the dividend in the same share creates fractional shares whose ending value affects return.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-022",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "front": "LM4: price-only index return?",
+    "back": "Measures capital appreciation without reinvested dividends.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-023",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "front": "LM4: total return index?",
+    "back": "Measures price change plus reinvested distributions.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-024",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "front": "LM4: capital appreciation component?",
+    "back": "The price-index portion divided by the total-return index indicates the capital-gain share of total performance.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-025",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "front": "LM4: one-period no-dividend price?",
+    "back": "Current price is expected future price discounted at the required return.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-026",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "front": "LM4: one-period dividend price?",
+    "back": "Current price discounts both expected future price and expected dividend.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-027",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "front": "LM4: multi-period price?",
+    "back": "Current price is the present value of interim dividends plus expected terminal price.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-028",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "front": "LM4: required equity return?",
+    "back": "The discount rate shareholders apply to expected equity cash flows.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-029",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "front": "LM4: terminal-price weight?",
+    "back": "For short horizons, present value of terminal price often dominates interim dividends.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-030",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "front": "LM4: practice price return?",
+    "back": "A stock bought at 50 and sold at 58 with no dividend returns 16.0%.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-031",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "front": "LM4: practice total return?",
+    "back": "A stock bought at 50, sold at 58, and paying 3 returns 22.0%.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-032",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "front": "LM4: practice ex-date decomposition?",
+    "back": "A -4.0% observed change with -1.5% dividend and -0.5% market effects leaves -2.0% company-specific effect.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-033",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "front": "LM4: practice dividend FV?",
+    "back": "A 1.00 dividend reinvested at 1% for half a year is about 1.005.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-034",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "front": "LM4: practice one-period price?",
+    "back": "A 60 target and 2 dividend discounted at 10% gives 56.36.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-035",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "front": "LM4: practice multi-period price?",
+    "back": "Three 2 dividends and a 70 terminal price discounted at 10% give about 57.90.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-036",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "front": "LM4: dividend predictability?",
+    "back": "Dividend policies are often more stable than capital gains, though never guaranteed.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-037",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "front": "LM4: buyback and ownership?",
+    "back": "Non-selling holders own a larger proportional interest after shares are repurchased.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-038",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "front": "LM4: cash dividend tax timing?",
+    "back": "Cash dividends are generally taxed when received, subject to jurisdictional rules.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-039",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "front": "LM4: repurchase tax timing?",
+    "back": "Shareholders who do not sell usually avoid immediate taxable cash income from the buyback.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-040",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": false,
+    "front": "LM4: reverse split motivation?",
+    "back": "A very low share price may motivate a reverse split to preserve listing appeal or meet listing thresholds.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-041",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": true,
+    "front": "LM4: stock split motivation?",
+    "back": "A high share price may motivate a split to improve accessibility and trading appeal.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-042",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": true,
+    "front": "LM4: record date trap?",
+    "back": "Buying on record date may be too late if the ex-dividend date has passed.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-043",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": true,
+    "front": "LM4: reinvestment benefit?",
+    "back": "Reinvested dividends can materially increase long-run total returns relative to price-only returns.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-044",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": true,
+    "front": "LM4: supplementary payout choice?",
+    "back": "A cash-rich mature issuer with limited reinvestment opportunities is more likely to distribute cash.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-045",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": true,
+    "front": "LM4: supplementary split arithmetic?",
+    "back": "A 3-for-1 split turns 100 shares at 90 into 300 shares near 30 before market movement.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-046",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": true,
+    "front": "LM4: supplementary reverse split arithmetic?",
+    "back": "A 1-for-4 reverse split turns 400 shares at 5 into 100 shares near 20 before market movement.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-047",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": true,
+    "front": "LM4: supplementary ex-date return?",
+    "back": "A 30 stock with a 0.60 dividend has a -2.0% dividend effect before market and issuer-specific moves.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-048",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": true,
+    "front": "LM4: supplementary reinvested return?",
+    "back": "If a 1 dividend buys shares at 25 and ending price is 30, each original share gains 0.04 extra ending shares.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-049",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": true,
+    "front": "LM4: supplementary present value?",
+    "back": "A farther terminal price contributes less today when the required return is higher.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  },
+  {
+    "id": "eq-lm4-fc-050",
+    "lessonId": "equity-04-sources-of-equity-returns",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM4",
+    "officialLearningOutcome": "calculate price and total return for equity securities",
+    "supplementary": true,
+    "front": "LM4: supplementary total return mix?",
+    "back": "Total return can be split into price appreciation and distribution/reinvestment components.",
+    "tags": [
+      "equity investments",
+      "LM4"
+    ]
+  }
+]
