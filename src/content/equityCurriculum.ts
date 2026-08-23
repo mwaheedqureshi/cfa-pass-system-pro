@@ -5,7 +5,7 @@ export const officialEquityModules:OfficialEquityModule[]=[
  {id:'EQ-LM3',order:3,title:'Equity Issuance and Trading',studyLessonId:'equity-03-equity-issuance-and-trading',status:'verified'},
  {id:'EQ-LM4',order:4,title:'Sources of Equity Returns',studyLessonId:'equity-04-sources-of-equity-returns',status:'verified'},
  {id:'EQ-LM5',order:5,title:'Introduction to Equity Valuation',studyLessonId:'equity-05-introduction-to-equity-valuation',status:'verified'},
- {id:'EQ-LM6',order:6,title:'Discounted Cash Flow (DCF) and Growth Models',studyLessonId:null,status:'pending'},
+ {id:'EQ-LM6',order:6,title:'Discounted Cash Flow (DCF) and Growth Models',studyLessonId:'equity-06-discounted-cash-flow-dcf-and-growth-models',status:'verified'},
  {id:'EQ-LM7',order:7,title:'Relative Value Equity Valuation Approaches',studyLessonId:null,status:'pending'},
  {id:'EQ-LM8',order:8,title:'Financial Statement Forecasting in Equity Valuation',studyLessonId:null,status:'pending'},
  {id:'EQ-LM9',order:9,title:'Industry and Competitive Analysis',studyLessonId:null,status:'pending'},
@@ -17,4 +17,4 @@ export const officialEquityModuleCount=officialEquityModules.length;
 export const verifiedOfficialEquityModules=officialEquityModules.filter(module=>module.status==='verified');
 export const equityLessonIds=officialEquityModules.map(module=>module.studyLessonId).filter((id):id is string=>id!==null);
 export const officialEquityModuleForLesson=(lessonId:string)=>officialEquityModules.find(module=>module.studyLessonId===lessonId);
-export const equityProgress={version:'1.10.5',status:'in-production' as const,officialModuleCount:12,verifiedModuleCount:5,officialLosCount:37,verifiedLosCount:14,completionPercent:41.67};
+export const equityProgress={version:'1.10.6',status:'in-production' as const,officialModuleCount:12,verifiedModuleCount:6,officialLosCount:37,verifiedLosCount:18,completionPercent:50};

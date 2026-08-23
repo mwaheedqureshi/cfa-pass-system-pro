@@ -1,0 +1,912 @@
+[
+  {
+    "id": "eq-lm6-fc-001",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "contrast the inputs used in dividend discount, free cash flow to equity (FCFE), free cash flow to the firm (FCFF), and residual income models, and explain the process for using present value models to value equity",
+    "supplementary": false,
+    "front": "LM6: dividends as a present value cash flow metric?",
+    "back": "Most appropriate for mature firms with a large, stable proportion of earnings paid as dividends and little change in shares outstanding.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-002",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "contrast the inputs used in dividend discount, free cash flow to equity (FCFE), free cash flow to the firm (FCFF), and residual income models, and explain the process for using present value models to value equity",
+    "supplementary": false,
+    "front": "LM6: FCFE as a present value metric?",
+    "back": "Includes dividends plus other cash flows available to shareholders, such as buybacks, issuances, and changes in cash, and can be negative unlike dividends.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-003",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "contrast the inputs used in dividend discount, free cash flow to equity (FCFE), free cash flow to the firm (FCFF), and residual income models, and explain the process for using present value models to value equity",
+    "supplementary": false,
+    "front": "LM6: FCFF as a present value metric?",
+    "back": "Extends FCFE to include cash flows to debtholders, is discounted at the weighted average cost of capital, and is useful when leverage is high or changing.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-004",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "contrast the inputs used in dividend discount, free cash flow to equity (FCFE), free cash flow to the firm (FCFF), and residual income models, and explain the process for using present value models to value equity",
+    "supplementary": false,
+    "front": "LM6: EBITDA as a cash flow proxy?",
+    "back": "Cash flow from operations before capital expenditures, working-capital investment, and taxes, useful for firms with net losses but positive operating income.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-005",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "contrast the inputs used in dividend discount, free cash flow to equity (FCFE), free cash flow to the firm (FCFF), and residual income models, and explain the process for using present value models to value equity",
+    "supplementary": false,
+    "front": "LM6: residual income as a present value metric?",
+    "back": "Net income less a charge for the opportunity cost of equity capital; not a cash flow metric, but useful when free cash flow is negative.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-006",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "contrast the inputs used in dividend discount, free cash flow to equity (FCFE), free cash flow to the firm (FCFF), and residual income models, and explain the process for using present value models to value equity",
+    "supplementary": false,
+    "front": "LM6: comparing present value metrics?",
+    "back": "Dividends are the narrowest, most easily observed metric; FCFF is the most comprehensive since it includes cash flows to both debt and equity holders.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-007",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "contrast the inputs used in dividend discount, free cash flow to equity (FCFE), free cash flow to the firm (FCFF), and residual income models, and explain the process for using present value models to value equity",
+    "supplementary": false,
+    "front": "LM6: valuation process step 1?",
+    "back": "Selecting an appropriate cash flow measure is the first of five steps in the present value valuation process.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-008",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "contrast the inputs used in dividend discount, free cash flow to equity (FCFE), free cash flow to the firm (FCFF), and residual income models, and explain the process for using present value models to value equity",
+    "supplementary": false,
+    "front": "LM6: valuation process step 2?",
+    "back": "Forecasting the chosen cash flow measure using a constant, multistage, or detailed-forecast approach is the second step.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-009",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "contrast the inputs used in dividend discount, free cash flow to equity (FCFE), free cash flow to the firm (FCFF), and residual income models, and explain the process for using present value models to value equity",
+    "supplementary": false,
+    "front": "LM6: valuation process step 3?",
+    "back": "Cash flows available only to shareholders are discounted at the required return on equity; cash flows available to all capital providers are discounted at WACC.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-010",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "contrast the inputs used in dividend discount, free cash flow to equity (FCFE), free cash flow to the firm (FCFF), and residual income models, and explain the process for using present value models to value equity",
+    "supplementary": false,
+    "front": "LM6: valuation process step 4?",
+    "back": "Establishing a terminal value to capture cash flows beyond the explicit forecast horizon is the fourth step.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-011",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "contrast the inputs used in dividend discount, free cash flow to equity (FCFE), free cash flow to the firm (FCFF), and residual income models, and explain the process for using present value models to value equity",
+    "supplementary": false,
+    "front": "LM6: valuation process step 5?",
+    "back": "Comparing the resulting intrinsic value estimate, or range of estimates, to the security’s recent trading range is the final step.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-012",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "contrast the inputs used in dividend discount, free cash flow to equity (FCFE), free cash flow to the firm (FCFF), and residual income models, and explain the process for using present value models to value equity",
+    "supplementary": false,
+    "front": "LM6: EBITDA as a before-tax measure?",
+    "back": "EBITDA is a before-tax measure, so any discount rate applied to it must also be stated before taxes, unlike the after-tax WACC.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-013",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "front": "LM6: constant growth valuation model?",
+    "back": "Discounts next period’s expected cash flow by the spread between the required rate of return and the constant growth rate.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-014",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "front": "LM6: constant growth model input consistency?",
+    "back": "The numerator may use the most recent cash flow grown one period ahead, or a direct forecast of next period’s cash flow.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-015",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "front": "LM6: constant growth model sensitivity to g?",
+    "back": "Intrinsic value is highly sensitive to the assumed growth rate, which must remain below the required rate of return for a positive value.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-016",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "front": "LM6: constant growth rate ceiling?",
+    "back": "A sustainable long-run constant growth rate should not exceed the growth rate of the overall economy.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-017",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "front": "LM6: implied growth rate?",
+    "back": "Substituting the current market price for intrinsic value and solving for the growth rate consistent with that price.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-018",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "front": "LM6: multistage growth structure?",
+    "back": "An initial finite period of higher or lower short-term growth followed by an indefinite period of stable long-term growth.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-019",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "front": "LM6: two-stage growth valuation model?",
+    "back": "Sums the present value of cash flows during the short-term growth stage and the discounted terminal value based on stable long-term growth.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-020",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "front": "LM6: terminal value under stable growth?",
+    "back": "Terminal value equals the first stable-growth-period cash flow divided by the spread between the required return and the long-term growth rate.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-021",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "front": "LM6: growth rate determinants?",
+    "back": "Historical growth rates and fundamental determinants, such as investment level and productivity of capital, are both used to forecast future growth.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-022",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "front": "LM6: base-year effect?",
+    "back": "An unusually high or low starting year can bias a compound annual growth rate calculated from that year forward.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-023",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "front": "LM6: sustainable growth rate, dividends?",
+    "back": "The product of the earnings retention rate and the return on equity.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-024",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "front": "LM6: sustainable growth rate, FCFE?",
+    "back": "Substitutes the FCFE payout ratio for the dividend payout ratio in the retention-rate term, still multiplied by return on equity.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-025",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "front": "LM6: sustainable growth rate, FCFF?",
+    "back": "Uses the FCFF-to-NOPAT ratio and return on capital rather than net income and return on equity.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-026",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "front": "LM6: cross-metric SGR differences?",
+    "back": "Different cash flow metrics can imply different sustainable growth rates for the same firm, since each retention ratio differs.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-027",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "front": "LM6: weighted average cost of capital?",
+    "back": "A market-value weighted average of the after-tax cost of debt and the cost of equity.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-028",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "front": "LM6: WACC versus cost of equity?",
+    "back": "WACC is less than or equal to the required return on equity, with equality only when a firm uses no debt.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-029",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "front": "LM6: FCFF valuation and the enterprise value bridge?",
+    "back": "Discounting FCFF at WACC produces enterprise value; the market value of debt must be subtracted to reach the intrinsic value of equity.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-030",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "front": "LM6: FCFE and FCFF valuation consistency?",
+    "back": "Valuing the same firm with FCFE at the cost of equity and with FCFF at WACC should produce similar equity values if assumptions are applied consistently.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-031",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "front": "LM6: terminal value growth rate selection?",
+    "back": "Analysts commonly bound the terminal growth rate between the expected inflation rate and the nominal growth rate of the economy.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-032",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "front": "LM6: negative terminal growth?",
+    "back": "A negative stable growth rate is consistent with a firm expected to face a slow decline, not evidence that future share price must be negative.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-033",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "front": "LM6: discount rate term matching?",
+    "back": "Analysts typically match the maturity of the benchmark rate to the length of the forecast horizon and favor long-term averages over current short-term rates.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-034",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "front": "LM6: cost of capital sensitivity to rates?",
+    "back": "Rising benchmark interest rates raise both the cost of debt and the cost of equity, increasing WACC and reducing intrinsic value, all else equal.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-035",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "front": "LM6: growth models and the company life cycle?",
+    "back": "Constant growth models are most appropriate for mature-stage firms; multistage models better capture firms transitioning between life-cycle stages.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-036",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "front": "LM6: scenario-weighted growth valuation?",
+    "back": "Combining valuation estimates under alternative growth or survival scenarios, weighted by probability, produces a probability-weighted intrinsic value.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-037",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "explain the shortcomings of constant and multistage cash flow growth assumptions in present value models",
+    "supplementary": false,
+    "front": "LM6: single cash flow metric bias?",
+    "back": "A single cash flow metric, such as dividends alone, may understate value if a firm returns cash primarily through buybacks rather than dividends.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-038",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "explain the shortcomings of constant and multistage cash flow growth assumptions in present value models",
+    "supplementary": false,
+    "front": "LM6: dividend versus FCFE valuation discrepancy?",
+    "back": "Differences between dividend-based and FCFE-based valuations can stem from changes in the dividend payout ratio or in shares outstanding.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-039",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "explain the shortcomings of constant and multistage cash flow growth assumptions in present value models",
+    "supplementary": false,
+    "front": "LM6: FCFE and FCFF estimation challenges?",
+    "back": "Both metrics face base-year effects and difficulty defining consistent margins, capital expenditures, and working-capital investment over the forecast horizon.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-040",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "explain the shortcomings of constant and multistage cash flow growth assumptions in present value models",
+    "supplementary": false,
+    "front": "LM6: going-concern assumption limitation?",
+    "back": "Present value models implicitly assume a firm remains a going concern, which understates risk for firms facing a sudden risk of financial distress.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-041",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "explain the shortcomings of constant and multistage cash flow growth assumptions in present value models",
+    "supplementary": false,
+    "front": "LM6: transformational growth limitation?",
+    "back": "Firms undergoing transformational change in leverage, profitability, or business mix are poorly captured by static growth-rate assumptions.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-042",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "explain the shortcomings of constant and multistage cash flow growth assumptions in present value models",
+    "supplementary": false,
+    "front": "LM6: macroeconomic and discount-rate limitation?",
+    "back": "Changing benchmark interest rates create estimation challenges for the cost of capital that are independent of company-specific factors.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-043",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "explain the shortcomings of constant and multistage cash flow growth assumptions in present value models",
+    "supplementary": false,
+    "front": "LM6: applicability limitation of growth models?",
+    "back": "These models are most useful for stable, dividend-paying, mature firms and least applicable to non-dividend-paying, negative-cash-flow, or early- or late-life-cycle firms.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-044",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "explain the shortcomings of constant and multistage cash flow growth assumptions in present value models",
+    "supplementary": false,
+    "front": "LM6: multiple-model triangulation?",
+    "back": "Because every present value model involves simplification and uncertainty, analysts typically apply more than one model or approach.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-045",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate the intrinsic value of a non-callable, non-convertible preferred stock and describe how contingency features affect intrinsic value",
+    "supplementary": false,
+    "front": "LM6: preferred stock valuation, finite maturity?",
+    "back": "Discounts the fixed preferred dividend for each period plus the par value returned at maturity, both at the required return on preferred equity.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-046",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate the intrinsic value of a non-callable, non-convertible preferred stock and describe how contingency features affect intrinsic value",
+    "supplementary": false,
+    "front": "LM6: preferred stock valuation, perpetual?",
+    "back": "Discounts the fixed preferred dividend into perpetuity at the required return on preferred equity.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-047",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate the intrinsic value of a non-callable, non-convertible preferred stock and describe how contingency features affect intrinsic value",
+    "supplementary": false,
+    "front": "LM6: preferred stock implied required return?",
+    "back": "Rearranging the perpetual preferred formula to solve for the market-implied required return given price and the stated dividend.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-048",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate the intrinsic value of a non-callable, non-convertible preferred stock and describe how contingency features affect intrinsic value",
+    "supplementary": false,
+    "front": "LM6: callable preferred contingency feature?",
+    "back": "The issuer’s right to redeem preferred shares typically requires a higher dividend to compensate investors, reducing preferred share value relative to non-callable shares.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-049",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate the intrinsic value of a non-callable, non-convertible preferred stock and describe how contingency features affect intrinsic value",
+    "supplementary": false,
+    "front": "LM6: putable preferred contingency feature?",
+    "back": "The investor’s right to sell shares back to the issuer typically permits a lower dividend, since the feature has economic value to the investor.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-050",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate the intrinsic value of a non-callable, non-convertible preferred stock and describe how contingency features affect intrinsic value",
+    "supplementary": false,
+    "front": "LM6: convertible preferred contingency feature?",
+    "back": "The right to convert to common shares typically permits a lower dividend, combining debt-like seniority with equity-like upside.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-051",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate the intrinsic value of a non-callable, non-convertible preferred stock and describe how contingency features affect intrinsic value",
+    "supplementary": false,
+    "front": "LM6: preferred versus common discount rate?",
+    "back": "Preferred shares carry a lower required rate of return than common equity because of their priority claim on dividends and liquidation proceeds.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-052",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate the intrinsic value of a non-callable, non-convertible preferred stock and describe how contingency features affect intrinsic value",
+    "supplementary": false,
+    "front": "LM6: preferred share valuation versus the dividend discount model?",
+    "back": "Preferred valuation resembles the dividend discount model but uses a fixed dividend, a lower discount rate, and par value in place of an estimated terminal value.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-053",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "contrast the inputs used in dividend discount, free cash flow to equity (FCFE), free cash flow to the firm (FCFF), and residual income models, and explain the process for using present value models to value equity",
+    "supplementary": true,
+    "front": "LM6: “community adjusted” EBITDA red flag?",
+    "back": "Aggressive add-backs beyond standard adjustments, as seen in some pre-IPO disclosures, can overstate operating performance and mislead investors.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-054",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": true,
+    "front": "LM6: practice constant growth value?",
+    "back": "A next-period cash flow of 4.2 million, an 8.5% required return, and a 4.3% growth rate give an intrinsic value of 100.0 million.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-055",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": true,
+    "front": "LM6: practice implied growth rate?",
+    "back": "A next-period cash flow per share of 8.40, a price of 200, and an 8.5% required return imply a growth rate of 4.3%.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-056",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": true,
+    "front": "LM6: practice two-stage growth value?",
+    "back": "A base cash flow of 3,500,000 growing 12% for three years then 4% thereafter, discounted at 8.5% with 1,500,000 shares, gives an intrinsic value per share of about 66.78.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-057",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": true,
+    "front": "LM6: practice sustainable growth rate, dividends?",
+    "back": "A 70% dividend payout ratio and a 15% return on equity give a sustainable growth rate of 4.5%.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-058",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": true,
+    "front": "LM6: practice sustainable-growth-rate price?",
+    "back": "A 5.00 current dividend growing at a 4.5% sustainable growth rate, discounted at 10%, gives an intrinsic value of about 95.00.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-059",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": true,
+    "front": "LM6: practice WACC calculation?",
+    "back": "A firm with 20% debt at a 6% pretax cost, a 20% tax rate, and 80% equity at a 12% cost has a WACC of about 10.56%.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-060",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": true,
+    "front": "LM6: practice FCFF-to-equity value?",
+    "back": "A firm with base-year FCFF of 40.8, a 2.4% growth rate, a 10.56% WACC, and 104.0 of debt has an intrinsic equity value of about 408.0.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-061",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "explain the shortcomings of constant and multistage cash flow growth assumptions in present value models",
+    "supplementary": true,
+    "front": "LM6: practice probability-weighted going-concern value?",
+    "back": "A 2.81 billion going-concern value weighted by a 2/3 survival probability, versus zero under a 1/3 liquidation probability, gives a probability-weighted value of about 1.87 billion.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-062",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate the intrinsic value of a non-callable, non-convertible preferred stock and describe how contingency features affect intrinsic value",
+    "supplementary": true,
+    "front": "LM6: practice finite-maturity preferred value?",
+    "back": "A 7.75% dividend on 1,000 par value, an 8% required return, and three years to maturity give a value of about 993.56.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-063",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate the intrinsic value of a non-callable, non-convertible preferred stock and describe how contingency features affect intrinsic value",
+    "supplementary": true,
+    "front": "LM6: practice perpetual preferred value?",
+    "back": "A 7.75% dividend on 1,000 par value and an 8% required return give a perpetual preferred value of about 968.75.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-064",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate the intrinsic value of a non-callable, non-convertible preferred stock and describe how contingency features affect intrinsic value",
+    "supplementary": true,
+    "front": "LM6: practice preferred maturity price difference?",
+    "back": "At the same 8% required return, a three-year 7.75% preferred is worth about 24.81 more than an otherwise identical perpetual issue.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-fc-065",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate the intrinsic value of a non-callable, non-convertible preferred stock and describe how contingency features affect intrinsic value",
+    "supplementary": true,
+    "front": "LM6: practice implied preferred required return?",
+    "back": "An 8% dividend on 1,000 par value trading at 1,020 implies a required return of about 7.84%.",
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  }
+]

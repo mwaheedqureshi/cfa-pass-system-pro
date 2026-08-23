@@ -9,6 +9,7 @@ const JurisdictionClassVotingExplorer=load('JurisdictionClassVotingExplorer');
 const EquityIssuanceVenueLiquidityLab=load('EquityIssuanceVenueLiquidityLab');
 const EquityReturnSourceLab=load('EquityReturnSourceLab');
 const EquityValuationBuildingBlocksLab=load('EquityValuationBuildingBlocksLab');
+const DcfGrowthPreferredValuationLab=load('DcfGrowthPreferredValuationLab');
 function toolsFor(lessonId:string):ReactNode{
  switch(lessonId){
   case'equity-01-equity-instrument-features':return <EquityInstrumentFeatureComparator/>;
@@ -16,6 +17,7 @@ function toolsFor(lessonId:string):ReactNode{
   case'equity-03-equity-issuance-and-trading':return <EquityIssuanceVenueLiquidityLab/>;
   case'equity-04-sources-of-equity-returns':return <EquityReturnSourceLab/>;
   case'equity-05-introduction-to-equity-valuation':return <EquityValuationBuildingBlocksLab/>;
+  case'equity-06-discounted-cash-flow-dcf-and-growth-models':return <DcfGrowthPreferredValuationLab/>;
   case'quant-benchmarking-03':return <BenchmarkDiagram/>;
   case'economics-firm-market-01':return <><MarketStructureSupplyExplorer/><BreakevenShutdownExplorer/><ConcentrationMeasureExplorer/></>;
   case'economics-02-understanding-business-cycles':return <><BusinessCycleIndicatorTimeline/><CreditCycleExplorer/></>;

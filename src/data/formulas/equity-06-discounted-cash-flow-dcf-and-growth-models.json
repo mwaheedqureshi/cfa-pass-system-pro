@@ -1,0 +1,269 @@
+[
+  {
+    "id": "ebitda-eq-06",
+    "name": "EBITDA (Reconciled from Net Income)",
+    "expression": "EBITDA = Pretax income + Interest expense + Depreciation and amortization",
+    "variables": {
+      "Pretax income": "net income grossed up for taxes, i.e. net income / (1 - tax rate)",
+      "Interest expense": "interest paid on debt",
+      "Depreciation and amortization": "non-cash charges added back"
+    },
+    "workedExample": "Net income of 4,800,000, interest expense of 840,000, depreciation of 700,000, and a 20% tax rate give EBITDA of 4,800,000/(1-0.20) + 840,000 + 700,000 = 7,540,000.",
+    "commonMistake": "Forgetting to gross up net income for taxes before adding interest and depreciation.",
+    "meaning": "A source-supported Equity LM6 relationship for selecting present value inputs, forecasting growth, or valuing preferred stock.",
+    "intuition": "Match the cash flow metric to its discount rate, keep growth below the required return, and treat preferred dividends as fixed rather than growing.",
+    "relatedLessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "officialModuleId": "EQ-LM6",
+    "relatedLearningOutcome": "contrast the inputs used in dividend discount, free cash flow to equity (FCFE), free cash flow to the firm (FCFF), and residual income models, and explain the process for using present value models to value equity",
+    "tags": [
+      "equity investments",
+      "LM6",
+      "valuation"
+    ]
+  },
+  {
+    "id": "residual-income-per-share-eq-06",
+    "name": "Residual Income per Share",
+    "expression": "RI per share_t = EPS_t - r_e x (BVE/Share)_{t-1}",
+    "variables": {
+      "EPS_t": "earnings per share in period t",
+      "r_e": "required rate of return on equity",
+      "BVE/Share_t-1": "book value of equity per share at the start of the period"
+    },
+    "workedExample": "EPS of 4.80, beginning book value per share of 14.00, and a required return of 8.5% give residual income per share of 4.80 - 0.085(14.00) = 3.61.",
+    "commonMistake": "Using ending-of-period book value instead of beginning-of-period book value when computing the equity charge.",
+    "meaning": "A source-supported Equity LM6 relationship for selecting present value inputs, forecasting growth, or valuing preferred stock.",
+    "intuition": "Match the cash flow metric to its discount rate, keep growth below the required return, and treat preferred dividends as fixed rather than growing.",
+    "relatedLessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "officialModuleId": "EQ-LM6",
+    "relatedLearningOutcome": "contrast the inputs used in dividend discount, free cash flow to equity (FCFE), free cash flow to the firm (FCFF), and residual income models, and explain the process for using present value models to value equity",
+    "tags": [
+      "equity investments",
+      "LM6",
+      "valuation"
+    ]
+  },
+  {
+    "id": "constant-growth-valuation-eq-06",
+    "name": "Constant Growth Valuation Model",
+    "expression": "IV_t = E(CF)_{t+1} / (Required rate of return - g)",
+    "variables": {
+      "E(CF)_t+1": "expected next-period cash flow (dividends, FCFE, FCFF, or residual income)",
+      "g": "constant expected growth rate",
+      "Required rate of return": "required return on equity or WACC, matched to the cash flow metric"
+    },
+    "workedExample": "A next-period cash flow of 4.2 million, an 8.5% required return, and a 4.3% growth rate give an intrinsic value of 4.2/(0.085-0.043) = 100.0 million.",
+    "commonMistake": "Using a growth rate at or above the required rate of return, which produces a negative or undefined value.",
+    "meaning": "A source-supported Equity LM6 relationship for selecting present value inputs, forecasting growth, or valuing preferred stock.",
+    "intuition": "Match the cash flow metric to its discount rate, keep growth below the required return, and treat preferred dividends as fixed rather than growing.",
+    "relatedLessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "officialModuleId": "EQ-LM6",
+    "relatedLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "tags": [
+      "equity investments",
+      "LM6",
+      "valuation"
+    ]
+  },
+  {
+    "id": "implied-growth-rate-eq-06",
+    "name": "Implied Growth Rate",
+    "expression": "g_implied = Required rate of return - E(CF)_{t+1} / P_t",
+    "variables": {
+      "P_t": "current market price",
+      "E(CF)_t+1": "expected next-period cash flow",
+      "Required rate of return": "required return on equity or WACC"
+    },
+    "workedExample": "A next-period cash flow per share of 8.40, a price of 200, and an 8.5% required return imply a growth rate of 0.085 - 8.40/200 = 4.3%.",
+    "commonMistake": "Solving for the implied growth rate without first confirming the cash flow metric matches the discount rate used.",
+    "meaning": "A source-supported Equity LM6 relationship for selecting present value inputs, forecasting growth, or valuing preferred stock.",
+    "intuition": "Match the cash flow metric to its discount rate, keep growth below the required return, and treat preferred dividends as fixed rather than growing.",
+    "relatedLessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "officialModuleId": "EQ-LM6",
+    "relatedLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "tags": [
+      "equity investments",
+      "LM6",
+      "valuation"
+    ]
+  },
+  {
+    "id": "two-stage-growth-valuation-eq-06",
+    "name": "Two-Stage Growth Valuation Model",
+    "expression": "IV_t = sum[CF_t(1+g_s)^i / (1+r)^i] + [CF_{t+n+1} / (r - g_l)] / (1+r)^n",
+    "variables": {
+      "g_s": "short-term growth rate for n periods",
+      "g_l": "long-term stable growth rate",
+      "n": "length of the short-term growth stage",
+      "r": "required rate of return or WACC"
+    },
+    "workedExample": "A base cash flow of 3,500,000 growing 12% for three years then 4% thereafter, discounted at 8.5% with 1,500,000 shares, gives an intrinsic value per share of about 66.78.",
+    "commonMistake": "Discounting the terminal value using the wrong exponent, or basing the terminal value on the last short-term-growth cash flow instead of the first long-term-growth cash flow.",
+    "meaning": "A source-supported Equity LM6 relationship for selecting present value inputs, forecasting growth, or valuing preferred stock.",
+    "intuition": "Match the cash flow metric to its discount rate, keep growth below the required return, and treat preferred dividends as fixed rather than growing.",
+    "relatedLessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "officialModuleId": "EQ-LM6",
+    "relatedLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "tags": [
+      "equity investments",
+      "LM6",
+      "valuation"
+    ]
+  },
+  {
+    "id": "sustainable-growth-rate-dividends-eq-06",
+    "name": "Sustainable Growth Rate (Dividends)",
+    "expression": "SGR_t = (1 - Dividends_t / Net income_t) x (Net income_t / Book value of equity_{t-1})",
+    "variables": {
+      "Dividends_t": "dividends paid in period t",
+      "Net income_t": "net income in period t",
+      "Book value of equity_t-1": "beginning book value of equity"
+    },
+    "workedExample": "A 70% dividend payout ratio and a 15% return on equity give a sustainable growth rate of (1-0.70) x 0.15 = 4.5%.",
+    "commonMistake": "Multiplying the payout ratio, rather than the retention rate, by return on equity.",
+    "meaning": "A source-supported Equity LM6 relationship for selecting present value inputs, forecasting growth, or valuing preferred stock.",
+    "intuition": "Match the cash flow metric to its discount rate, keep growth below the required return, and treat preferred dividends as fixed rather than growing.",
+    "relatedLessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "officialModuleId": "EQ-LM6",
+    "relatedLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "tags": [
+      "equity investments",
+      "LM6",
+      "valuation"
+    ]
+  },
+  {
+    "id": "sustainable-growth-rate-fcfe-eq-06",
+    "name": "Sustainable Growth Rate (FCFE)",
+    "expression": "FCFE SGR_t = (1 - FCFE_t / Net income_t) x (Net income_t / Book value of equity_{t-1})",
+    "variables": {
+      "FCFE_t": "free cash flow to equity in period t",
+      "Net income_t": "net income in period t",
+      "Book value of equity_t-1": "beginning book value of equity"
+    },
+    "workedExample": "FCFE of 3,120,000 against net income of 4,800,000 and return on equity of 34.3% give an FCFE-based SGR of (1-0.65)(0.343) = 12.0%.",
+    "commonMistake": "Assuming the FCFE-based SGR always equals the dividend-based SGR for the same firm.",
+    "meaning": "A source-supported Equity LM6 relationship for selecting present value inputs, forecasting growth, or valuing preferred stock.",
+    "intuition": "Match the cash flow metric to its discount rate, keep growth below the required return, and treat preferred dividends as fixed rather than growing.",
+    "relatedLessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "officialModuleId": "EQ-LM6",
+    "relatedLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "tags": [
+      "equity investments",
+      "LM6",
+      "valuation"
+    ]
+  },
+  {
+    "id": "sustainable-growth-rate-fcff-eq-06",
+    "name": "Sustainable Growth Rate (FCFF)",
+    "expression": "FCFF SGR_t = (1 - FCFF_t / NOPAT_t) x (NOPAT_t / Book value of total capital_{t-1})",
+    "variables": {
+      "FCFF_t": "free cash flow to the firm in period t",
+      "NOPAT_t": "net operating profit after tax",
+      "Book value of total capital_t-1": "beginning book value of debt plus equity"
+    },
+    "workedExample": "FCFF of 2,672,000 against NOPAT of 5,472,000 and a return on capital of 23.5% give an FCFF-based SGR of (1-0.488)(0.235) = 12.0%.",
+    "commonMistake": "Using net income and book value of equity, the dividend-based inputs, instead of NOPAT and total capital.",
+    "meaning": "A source-supported Equity LM6 relationship for selecting present value inputs, forecasting growth, or valuing preferred stock.",
+    "intuition": "Match the cash flow metric to its discount rate, keep growth below the required return, and treat preferred dividends as fixed rather than growing.",
+    "relatedLessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "officialModuleId": "EQ-LM6",
+    "relatedLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "tags": [
+      "equity investments",
+      "LM6",
+      "valuation"
+    ]
+  },
+  {
+    "id": "wacc-eq-06",
+    "name": "Weighted Average Cost of Capital",
+    "expression": "WACC = [MV_Debt / (MV_Debt + MV_Equity)] x r_d(1 - Tax rate) + [MV_Equity / (MV_Debt + MV_Equity)] x r_e",
+    "variables": {
+      "MV_Debt": "market value of debt",
+      "MV_Equity": "market value of equity",
+      "r_d": "pretax cost of debt",
+      "r_e": "required return on equity",
+      "Tax rate": "marginal or effective tax rate"
+    },
+    "workedExample": "20% debt at a 6% pretax cost, a 20% tax rate, and 80% equity at a 12% cost give a WACC of 0.20(0.06)(1-0.20) + 0.80(0.12) = 10.56%.",
+    "commonMistake": "Using the pretax, rather than after-tax, cost of debt in the WACC calculation.",
+    "meaning": "A source-supported Equity LM6 relationship for selecting present value inputs, forecasting growth, or valuing preferred stock.",
+    "intuition": "Match the cash flow metric to its discount rate, keep growth below the required return, and treat preferred dividends as fixed rather than growing.",
+    "relatedLessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "officialModuleId": "EQ-LM6",
+    "relatedLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "tags": [
+      "equity investments",
+      "LM6",
+      "valuation"
+    ]
+  },
+  {
+    "id": "fcff-equity-value-eq-06",
+    "name": "FCFF-to-Equity Value (Enterprise Value Bridge)",
+    "expression": "IV_t = {sum[FCFF_{t+i} / (1+WACC)^i] + E(P_{t+n}) / (1+WACC)^n} - MV_Debt",
+    "variables": {
+      "FCFF_t+i": "expected free cash flow to the firm",
+      "WACC": "weighted average cost of capital",
+      "MV_Debt": "market value of debt"
+    },
+    "workedExample": "Base-year FCFF of 40.8, a 2.4% growth rate, a 10.56% WACC, and 104.0 of debt give an enterprise value of 40.8(1.024)/(0.1056-0.024) = 512.0 and an equity value of 512.0 - 104.0 = 408.0.",
+    "commonMistake": "Treating the FCFF-discounted result as the intrinsic value of equity without subtracting the market value of debt.",
+    "meaning": "A source-supported Equity LM6 relationship for selecting present value inputs, forecasting growth, or valuing preferred stock.",
+    "intuition": "Match the cash flow metric to its discount rate, keep growth below the required return, and treat preferred dividends as fixed rather than growing.",
+    "relatedLessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "officialModuleId": "EQ-LM6",
+    "relatedLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "tags": [
+      "equity investments",
+      "LM6",
+      "valuation"
+    ]
+  },
+  {
+    "id": "preferred-stock-finite-maturity-eq-06",
+    "name": "Preferred Stock Value, Finite Maturity",
+    "expression": "IV_t = sum[D / (1+r_p)^i] + FV / (1+r_p)^n",
+    "variables": {
+      "D": "fixed preferred dividend per period",
+      "FV": "par (face) value repaid at maturity",
+      "r_p": "required return on preferred equity",
+      "n": "periods to maturity"
+    },
+    "workedExample": "A 7.75% dividend on 1,000 par value, an 8% required return, and three years to maturity give a value of 77.5/1.08 + 77.5/1.08^2 + (77.5+1,000)/1.08^3 = 993.56.",
+    "commonMistake": "Omitting the par value repayment at maturity, or discounting it without the correct exponent.",
+    "meaning": "A source-supported Equity LM6 relationship for selecting present value inputs, forecasting growth, or valuing preferred stock.",
+    "intuition": "Match the cash flow metric to its discount rate, keep growth below the required return, and treat preferred dividends as fixed rather than growing.",
+    "relatedLessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "officialModuleId": "EQ-LM6",
+    "relatedLearningOutcome": "calculate the intrinsic value of a non-callable, non-convertible preferred stock and describe how contingency features affect intrinsic value",
+    "tags": [
+      "equity investments",
+      "LM6",
+      "valuation"
+    ]
+  },
+  {
+    "id": "preferred-perpetuity-eq-06",
+    "name": "Perpetual Preferred Stock Value",
+    "expression": "IV_t = D / r_p",
+    "variables": {
+      "D": "fixed preferred dividend per period",
+      "r_p": "required return on preferred equity"
+    },
+    "workedExample": "A 7.75% dividend on 1,000 par value and an 8% required return give a perpetual preferred value of 77.5/0.08 = 968.75.",
+    "commonMistake": "Applying a growth rate to a preferred dividend that is fixed and non-growing.",
+    "meaning": "A source-supported Equity LM6 relationship for selecting present value inputs, forecasting growth, or valuing preferred stock.",
+    "intuition": "Match the cash flow metric to its discount rate, keep growth below the required return, and treat preferred dividends as fixed rather than growing.",
+    "relatedLessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "officialModuleId": "EQ-LM6",
+    "relatedLearningOutcome": "calculate the intrinsic value of a non-callable, non-convertible preferred stock and describe how contingency features affect intrinsic value",
+    "tags": [
+      "equity investments",
+      "LM6",
+      "valuation"
+    ]
+  }
+]

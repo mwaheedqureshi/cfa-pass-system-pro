@@ -1,0 +1,1868 @@
+[
+  {
+    "id": "eq-lm6-q-001",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "contrast the inputs used in dividend discount, free cash flow to equity (FCFE), free cash flow to the firm (FCFF), and residual income models, and explain the process for using present value models to value equity",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes dividends as a present value cash flow metric?",
+    "choices": [
+      "Most appropriate for mature firms with a large, stable proportion of earnings paid as dividends and little change in shares outstanding.",
+      "Most appropriate for firms with volatile or no dividends.",
+      "Always uses the weighted average cost of capital as the discount rate."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Most appropriate for mature firms with a large, stable proportion of earnings paid as dividends and little change in shares outstanding. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Correct: Most appropriate for mature firms with a large, stable proportion of earnings paid as dividends and little change in shares outstanding.",
+      "Most appropriate for firms with volatile or no dividends. conflicts with the LM6 relationship or classification.",
+      "Always uses the weighted average cost of capital as the discount rate. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-002",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "contrast the inputs used in dividend discount, free cash flow to equity (FCFE), free cash flow to the firm (FCFF), and residual income models, and explain the process for using present value models to value equity",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes FCFE as a present value metric?",
+    "choices": [
+      "Excludes share repurchases and cash balance changes.",
+      "Includes dividends plus other cash flows available to shareholders, such as buybacks, issuances, and changes in cash, and can be negative unlike dividends.",
+      "Can never be negative."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Includes dividends plus other cash flows available to shareholders, such as buybacks, issuances, and changes in cash, and can be negative unlike dividends. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Excludes share repurchases and cash balance changes. conflicts with the LM6 relationship or classification.",
+      "Correct: Includes dividends plus other cash flows available to shareholders, such as buybacks, issuances, and changes in cash, and can be negative unlike dividends.",
+      "Can never be negative. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-003",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "contrast the inputs used in dividend discount, free cash flow to equity (FCFE), free cash flow to the firm (FCFF), and residual income models, and explain the process for using present value models to value equity",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes FCFF as a present value metric?",
+    "choices": [
+      "Reflects cash flows to shareholders only.",
+      "Is always discounted at the required return on equity.",
+      "Extends FCFE to include cash flows to debtholders, is discounted at the weighted average cost of capital, and is useful when leverage is high or changing."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Extends FCFE to include cash flows to debtholders, is discounted at the weighted average cost of capital, and is useful when leverage is high or changing. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Reflects cash flows to shareholders only. conflicts with the LM6 relationship or classification.",
+      "Is always discounted at the required return on equity. conflicts with the LM6 relationship or classification.",
+      "Correct: Extends FCFE to include cash flows to debtholders, is discounted at the weighted average cost of capital, and is useful when leverage is high or changing."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-004",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "contrast the inputs used in dividend discount, free cash flow to equity (FCFE), free cash flow to the firm (FCFF), and residual income models, and explain the process for using present value models to value equity",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes EBITDA as a cash flow proxy?",
+    "choices": [
+      "Cash flow from operations before capital expenditures, working-capital investment, and taxes, useful for firms with net losses but positive operating income.",
+      "A GAAP- and IFRS-recognized earnings measure.",
+      "A complete measure of a firm’s investing activity."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Cash flow from operations before capital expenditures, working-capital investment, and taxes, useful for firms with net losses but positive operating income. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Correct: Cash flow from operations before capital expenditures, working-capital investment, and taxes, useful for firms with net losses but positive operating income.",
+      "A GAAP- and IFRS-recognized earnings measure. conflicts with the LM6 relationship or classification.",
+      "A complete measure of a firm’s investing activity. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "ebitda-eq-06"
+    ],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-005",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "contrast the inputs used in dividend discount, free cash flow to equity (FCFE), free cash flow to the firm (FCFF), and residual income models, and explain the process for using present value models to value equity",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes residual income as a present value metric?",
+    "choices": [
+      "A cash flow metric identical to FCFE.",
+      "Net income less a charge for the opportunity cost of equity capital; not a cash flow metric, but useful when free cash flow is negative.",
+      "Always equal to net income."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Net income less a charge for the opportunity cost of equity capital; not a cash flow metric, but useful when free cash flow is negative. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "A cash flow metric identical to FCFE. conflicts with the LM6 relationship or classification.",
+      "Correct: Net income less a charge for the opportunity cost of equity capital; not a cash flow metric, but useful when free cash flow is negative.",
+      "Always equal to net income. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "residual-income-per-share-eq-06"
+    ],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-006",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "contrast the inputs used in dividend discount, free cash flow to equity (FCFE), free cash flow to the firm (FCFF), and residual income models, and explain the process for using present value models to value equity",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes comparing present value metrics?",
+    "choices": [
+      "Dividends are the most comprehensive metric available.",
+      "FCFF reflects only cash flows to shareholders.",
+      "Dividends are the narrowest, most easily observed metric; FCFF is the most comprehensive since it includes cash flows to both debt and equity holders."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Dividends are the narrowest, most easily observed metric; FCFF is the most comprehensive since it includes cash flows to both debt and equity holders. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Dividends are the most comprehensive metric available. conflicts with the LM6 relationship or classification.",
+      "FCFF reflects only cash flows to shareholders. conflicts with the LM6 relationship or classification.",
+      "Correct: Dividends are the narrowest, most easily observed metric; FCFF is the most comprehensive since it includes cash flows to both debt and equity holders."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-007",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "contrast the inputs used in dividend discount, free cash flow to equity (FCFE), free cash flow to the firm (FCFF), and residual income models, and explain the process for using present value models to value equity",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes valuation process step 1?",
+    "choices": [
+      "Selecting an appropriate cash flow measure is the first of five steps in the present value valuation process.",
+      "Selecting a terminal value is always the first step.",
+      "Comparing to the trading range is the first step."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Selecting an appropriate cash flow measure is the first of five steps in the present value valuation process. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Correct: Selecting an appropriate cash flow measure is the first of five steps in the present value valuation process.",
+      "Selecting a terminal value is always the first step. conflicts with the LM6 relationship or classification.",
+      "Comparing to the trading range is the first step. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-008",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "contrast the inputs used in dividend discount, free cash flow to equity (FCFE), free cash flow to the firm (FCFF), and residual income models, and explain the process for using present value models to value equity",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes valuation process step 2?",
+    "choices": [
+      "Forecasting always assumes constant growth only.",
+      "Forecasting the chosen cash flow measure using a constant, multistage, or detailed-forecast approach is the second step.",
+      "The forecast step follows the discount-rate selection step."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Forecasting the chosen cash flow measure using a constant, multistage, or detailed-forecast approach is the second step. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Forecasting always assumes constant growth only. conflicts with the LM6 relationship or classification.",
+      "Correct: Forecasting the chosen cash flow measure using a constant, multistage, or detailed-forecast approach is the second step.",
+      "The forecast step follows the discount-rate selection step. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-009",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "contrast the inputs used in dividend discount, free cash flow to equity (FCFE), free cash flow to the firm (FCFF), and residual income models, and explain the process for using present value models to value equity",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes valuation process step 3?",
+    "choices": [
+      "All cash flow metrics use the same discount rate.",
+      "FCFE is always discounted at WACC.",
+      "Cash flows available only to shareholders are discounted at the required return on equity; cash flows available to all capital providers are discounted at WACC."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Cash flows available only to shareholders are discounted at the required return on equity; cash flows available to all capital providers are discounted at WACC. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "All cash flow metrics use the same discount rate. conflicts with the LM6 relationship or classification.",
+      "FCFE is always discounted at WACC. conflicts with the LM6 relationship or classification.",
+      "Correct: Cash flows available only to shareholders are discounted at the required return on equity; cash flows available to all capital providers are discounted at WACC."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-010",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "contrast the inputs used in dividend discount, free cash flow to equity (FCFE), free cash flow to the firm (FCFF), and residual income models, and explain the process for using present value models to value equity",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes valuation process step 4?",
+    "choices": [
+      "Establishing a terminal value to capture cash flows beyond the explicit forecast horizon is the fourth step.",
+      "Terminal value is estimated before the cash flow metric is chosen.",
+      "A terminal value is unnecessary once cash flows are forecast."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Establishing a terminal value to capture cash flows beyond the explicit forecast horizon is the fourth step. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Correct: Establishing a terminal value to capture cash flows beyond the explicit forecast horizon is the fourth step.",
+      "Terminal value is estimated before the cash flow metric is chosen. conflicts with the LM6 relationship or classification.",
+      "A terminal value is unnecessary once cash flows are forecast. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-011",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "contrast the inputs used in dividend discount, free cash flow to equity (FCFE), free cash flow to the firm (FCFF), and residual income models, and explain the process for using present value models to value equity",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes valuation process step 5?",
+    "choices": [
+      "The final step is selecting the discount rate.",
+      "Comparing the resulting intrinsic value estimate, or range of estimates, to the security’s recent trading range is the final step.",
+      "No comparison to price is needed once intrinsic value is estimated."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Comparing the resulting intrinsic value estimate, or range of estimates, to the security’s recent trading range is the final step. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "The final step is selecting the discount rate. conflicts with the LM6 relationship or classification.",
+      "Correct: Comparing the resulting intrinsic value estimate, or range of estimates, to the security’s recent trading range is the final step.",
+      "No comparison to price is needed once intrinsic value is estimated. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-012",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "contrast the inputs used in dividend discount, free cash flow to equity (FCFE), free cash flow to the firm (FCFF), and residual income models, and explain the process for using present value models to value equity",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes EBITDA as a before-tax measure?",
+    "choices": [
+      "EBITDA is always compared using an after-tax discount rate.",
+      "EBITDA and WACC use the same tax treatment by convention.",
+      "EBITDA is a before-tax measure, so any discount rate applied to it must also be stated before taxes, unlike the after-tax WACC."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "EBITDA is a before-tax measure, so any discount rate applied to it must also be stated before taxes, unlike the after-tax WACC. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "EBITDA is always compared using an after-tax discount rate. conflicts with the LM6 relationship or classification.",
+      "EBITDA and WACC use the same tax treatment by convention. conflicts with the LM6 relationship or classification.",
+      "Correct: EBITDA is a before-tax measure, so any discount rate applied to it must also be stated before taxes, unlike the after-tax WACC."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-013",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes constant growth valuation model?",
+    "choices": [
+      "Discounts next period’s expected cash flow by the spread between the required rate of return and the constant growth rate.",
+      "Discounts the current cash flow by the growth rate alone.",
+      "Multiplies the cash flow by the required rate of return."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Discounts next period’s expected cash flow by the spread between the required rate of return and the constant growth rate. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Correct: Discounts next period’s expected cash flow by the spread between the required rate of return and the constant growth rate.",
+      "Discounts the current cash flow by the growth rate alone. conflicts with the LM6 relationship or classification.",
+      "Multiplies the cash flow by the required rate of return. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "constant-growth-valuation-eq-06"
+    ],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-014",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes constant growth model input consistency?",
+    "choices": [
+      "The numerator must always use a five-year historical average.",
+      "The numerator may use the most recent cash flow grown one period ahead, or a direct forecast of next period’s cash flow.",
+      "The numerator ignores the growth rate entirely."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "The numerator may use the most recent cash flow grown one period ahead, or a direct forecast of next period’s cash flow. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "The numerator must always use a five-year historical average. conflicts with the LM6 relationship or classification.",
+      "Correct: The numerator may use the most recent cash flow grown one period ahead, or a direct forecast of next period’s cash flow.",
+      "The numerator ignores the growth rate entirely. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-015",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes constant growth model sensitivity to g?",
+    "choices": [
+      "Intrinsic value is insensitive to the assumed growth rate.",
+      "The growth rate may safely exceed the required rate of return.",
+      "Intrinsic value is highly sensitive to the assumed growth rate, which must remain below the required rate of return for a positive value."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Intrinsic value is highly sensitive to the assumed growth rate, which must remain below the required rate of return for a positive value. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Intrinsic value is insensitive to the assumed growth rate. conflicts with the LM6 relationship or classification.",
+      "The growth rate may safely exceed the required rate of return. conflicts with the LM6 relationship or classification.",
+      "Correct: Intrinsic value is highly sensitive to the assumed growth rate, which must remain below the required rate of return for a positive value."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-016",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes constant growth rate ceiling?",
+    "choices": [
+      "A sustainable long-run constant growth rate should not exceed the growth rate of the overall economy.",
+      "A sustainable long-run growth rate has no practical upper bound.",
+      "A sustainable long-run growth rate must always exceed GDP growth."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A sustainable long-run constant growth rate should not exceed the growth rate of the overall economy. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Correct: A sustainable long-run constant growth rate should not exceed the growth rate of the overall economy.",
+      "A sustainable long-run growth rate has no practical upper bound. conflicts with the LM6 relationship or classification.",
+      "A sustainable long-run growth rate must always exceed GDP growth. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-017",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes implied growth rate?",
+    "choices": [
+      "A growth rate that ignores the current market price entirely.",
+      "Substituting the current market price for intrinsic value and solving for the growth rate consistent with that price.",
+      "Always equal to the required rate of return."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Substituting the current market price for intrinsic value and solving for the growth rate consistent with that price. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "A growth rate that ignores the current market price entirely. conflicts with the LM6 relationship or classification.",
+      "Correct: Substituting the current market price for intrinsic value and solving for the growth rate consistent with that price.",
+      "Always equal to the required rate of return. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "implied-growth-rate-eq-06"
+    ],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-018",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes multistage growth structure?",
+    "choices": [
+      "A single constant growth rate applied forever.",
+      "A model with no terminal value.",
+      "An initial finite period of higher or lower short-term growth followed by an indefinite period of stable long-term growth."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "An initial finite period of higher or lower short-term growth followed by an indefinite period of stable long-term growth. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "A single constant growth rate applied forever. conflicts with the LM6 relationship or classification.",
+      "A model with no terminal value. conflicts with the LM6 relationship or classification.",
+      "Correct: An initial finite period of higher or lower short-term growth followed by an indefinite period of stable long-term growth."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-019",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes two-stage growth valuation model?",
+    "choices": [
+      "Sums the present value of cash flows during the short-term growth stage and the discounted terminal value based on stable long-term growth.",
+      "Ignores cash flows during the short-term growth stage.",
+      "Uses only the terminal value and omits interim cash flows."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Sums the present value of cash flows during the short-term growth stage and the discounted terminal value based on stable long-term growth. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Correct: Sums the present value of cash flows during the short-term growth stage and the discounted terminal value based on stable long-term growth.",
+      "Ignores cash flows during the short-term growth stage. conflicts with the LM6 relationship or classification.",
+      "Uses only the terminal value and omits interim cash flows. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "two-stage-growth-valuation-eq-06"
+    ],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-020",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes terminal value under stable growth?",
+    "choices": [
+      "Terminal value equals the short-term growth cash flow divided by the required return alone.",
+      "Terminal value equals the first stable-growth-period cash flow divided by the spread between the required return and the long-term growth rate.",
+      "Terminal value is unrelated to the long-term growth rate."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Terminal value equals the first stable-growth-period cash flow divided by the spread between the required return and the long-term growth rate. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Terminal value equals the short-term growth cash flow divided by the required return alone. conflicts with the LM6 relationship or classification.",
+      "Correct: Terminal value equals the first stable-growth-period cash flow divided by the spread between the required return and the long-term growth rate.",
+      "Terminal value is unrelated to the long-term growth rate. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-021",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes growth rate determinants?",
+    "choices": [
+      "Only historical growth rates may be used to forecast future growth.",
+      "Growth forecasts never rely on fundamental determinants.",
+      "Historical growth rates and fundamental determinants, such as investment level and productivity of capital, are both used to forecast future growth."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Historical growth rates and fundamental determinants, such as investment level and productivity of capital, are both used to forecast future growth. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Only historical growth rates may be used to forecast future growth. conflicts with the LM6 relationship or classification.",
+      "Growth forecasts never rely on fundamental determinants. conflicts with the LM6 relationship or classification.",
+      "Correct: Historical growth rates and fundamental determinants, such as investment level and productivity of capital, are both used to forecast future growth."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-022",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes base-year effect?",
+    "choices": [
+      "An unusually high or low starting year can bias a compound annual growth rate calculated from that year forward.",
+      "The choice of starting year never affects a compound growth calculation.",
+      "Base-year effects apply only to dividend-based growth rates."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "An unusually high or low starting year can bias a compound annual growth rate calculated from that year forward. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Correct: An unusually high or low starting year can bias a compound annual growth rate calculated from that year forward.",
+      "The choice of starting year never affects a compound growth calculation. conflicts with the LM6 relationship or classification.",
+      "Base-year effects apply only to dividend-based growth rates. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-023",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes sustainable growth rate, dividends?",
+    "choices": [
+      "The product of the dividend payout ratio and the required return on equity.",
+      "The product of the earnings retention rate and the return on equity.",
+      "The ratio of dividends to book value of equity."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "The product of the earnings retention rate and the return on equity. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "The product of the dividend payout ratio and the required return on equity. conflicts with the LM6 relationship or classification.",
+      "Correct: The product of the earnings retention rate and the return on equity.",
+      "The ratio of dividends to book value of equity. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "sustainable-growth-rate-dividends-eq-06"
+    ],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-024",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes sustainable growth rate, FCFE?",
+    "choices": [
+      "Uses free cash flow to the firm rather than FCFE.",
+      "Ignores return on equity entirely.",
+      "Substitutes the FCFE payout ratio for the dividend payout ratio in the retention-rate term, still multiplied by return on equity."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Substitutes the FCFE payout ratio for the dividend payout ratio in the retention-rate term, still multiplied by return on equity. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Uses free cash flow to the firm rather than FCFE. conflicts with the LM6 relationship or classification.",
+      "Ignores return on equity entirely. conflicts with the LM6 relationship or classification.",
+      "Correct: Substitutes the FCFE payout ratio for the dividend payout ratio in the retention-rate term, still multiplied by return on equity."
+    ],
+    "relatedFormulaIds": [
+      "sustainable-growth-rate-fcfe-eq-06"
+    ],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-025",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes sustainable growth rate, FCFF?",
+    "choices": [
+      "Uses the FCFF-to-NOPAT ratio and return on capital rather than net income and return on equity.",
+      "Uses net income and return on equity, identical to the dividend-based measure.",
+      "Ignores the book value of total capital."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Uses the FCFF-to-NOPAT ratio and return on capital rather than net income and return on equity. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Correct: Uses the FCFF-to-NOPAT ratio and return on capital rather than net income and return on equity.",
+      "Uses net income and return on equity, identical to the dividend-based measure. conflicts with the LM6 relationship or classification.",
+      "Ignores the book value of total capital. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "sustainable-growth-rate-fcff-eq-06"
+    ],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-026",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes cross-metric SGR differences?",
+    "choices": [
+      "Dividend-based, FCFE-based, and FCFF-based sustainable growth rates are always identical.",
+      "Different cash flow metrics can imply different sustainable growth rates for the same firm, since each retention ratio differs.",
+      "Sustainable growth rate is independent of the chosen cash flow metric."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Different cash flow metrics can imply different sustainable growth rates for the same firm, since each retention ratio differs. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Dividend-based, FCFE-based, and FCFF-based sustainable growth rates are always identical. conflicts with the LM6 relationship or classification.",
+      "Correct: Different cash flow metrics can imply different sustainable growth rates for the same firm, since each retention ratio differs.",
+      "Sustainable growth rate is independent of the chosen cash flow metric. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-027",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes weighted average cost of capital?",
+    "choices": [
+      "A simple average of the cost of debt and the cost of equity, ignoring market values.",
+      "The pretax cost of debt alone.",
+      "A market-value weighted average of the after-tax cost of debt and the cost of equity."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "A market-value weighted average of the after-tax cost of debt and the cost of equity. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "A simple average of the cost of debt and the cost of equity, ignoring market values. conflicts with the LM6 relationship or classification.",
+      "The pretax cost of debt alone. conflicts with the LM6 relationship or classification.",
+      "Correct: A market-value weighted average of the after-tax cost of debt and the cost of equity."
+    ],
+    "relatedFormulaIds": [
+      "wacc-eq-06"
+    ],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-028",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes WACC versus cost of equity?",
+    "choices": [
+      "WACC is less than or equal to the required return on equity, with equality only when a firm uses no debt.",
+      "WACC always exceeds the required return on equity.",
+      "WACC and the required return on equity are unrelated."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "WACC is less than or equal to the required return on equity, with equality only when a firm uses no debt. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Correct: WACC is less than or equal to the required return on equity, with equality only when a firm uses no debt.",
+      "WACC always exceeds the required return on equity. conflicts with the LM6 relationship or classification.",
+      "WACC and the required return on equity are unrelated. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-029",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes FCFF valuation and the enterprise value bridge?",
+    "choices": [
+      "FCFF discounted at WACC produces the intrinsic value of equity directly.",
+      "Discounting FCFF at WACC produces enterprise value; the market value of debt must be subtracted to reach the intrinsic value of equity.",
+      "The market value of debt must be added, not subtracted, to enterprise value."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Discounting FCFF at WACC produces enterprise value; the market value of debt must be subtracted to reach the intrinsic value of equity. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "FCFF discounted at WACC produces the intrinsic value of equity directly. conflicts with the LM6 relationship or classification.",
+      "Correct: Discounting FCFF at WACC produces enterprise value; the market value of debt must be subtracted to reach the intrinsic value of equity.",
+      "The market value of debt must be added, not subtracted, to enterprise value. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "fcff-equity-value-eq-06"
+    ],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-030",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes FCFE and FCFF valuation consistency?",
+    "choices": [
+      "FCFE- and FCFF-based valuations should always differ substantially.",
+      "Consistency between FCFE and FCFF models is not achievable in practice.",
+      "Valuing the same firm with FCFE at the cost of equity and with FCFF at WACC should produce similar equity values if assumptions are applied consistently."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Valuing the same firm with FCFE at the cost of equity and with FCFF at WACC should produce similar equity values if assumptions are applied consistently. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "FCFE- and FCFF-based valuations should always differ substantially. conflicts with the LM6 relationship or classification.",
+      "Consistency between FCFE and FCFF models is not achievable in practice. conflicts with the LM6 relationship or classification.",
+      "Correct: Valuing the same firm with FCFE at the cost of equity and with FCFF at WACC should produce similar equity values if assumptions are applied consistently."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-031",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes terminal value growth rate selection?",
+    "choices": [
+      "Analysts commonly bound the terminal growth rate between the expected inflation rate and the nominal growth rate of the economy.",
+      "Analysts commonly assume terminal growth rates far above nominal GDP growth.",
+      "Terminal growth rate selection ignores inflation and economic growth entirely."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Analysts commonly bound the terminal growth rate between the expected inflation rate and the nominal growth rate of the economy. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Correct: Analysts commonly bound the terminal growth rate between the expected inflation rate and the nominal growth rate of the economy.",
+      "Analysts commonly assume terminal growth rates far above nominal GDP growth. conflicts with the LM6 relationship or classification.",
+      "Terminal growth rate selection ignores inflation and economic growth entirely. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-032",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes negative terminal growth?",
+    "choices": [
+      "A negative growth rate is mathematically impossible in a valuation model.",
+      "A negative stable growth rate is consistent with a firm expected to face a slow decline, not evidence that future share price must be negative.",
+      "A negative growth rate implies the firm’s share price becomes negative."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "A negative stable growth rate is consistent with a firm expected to face a slow decline, not evidence that future share price must be negative. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "A negative growth rate is mathematically impossible in a valuation model. conflicts with the LM6 relationship or classification.",
+      "Correct: A negative stable growth rate is consistent with a firm expected to face a slow decline, not evidence that future share price must be negative.",
+      "A negative growth rate implies the firm’s share price becomes negative. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-033",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes discount rate term matching?",
+    "choices": [
+      "Analysts always use the shortest available benchmark rate regardless of horizon.",
+      "Benchmark rate maturity has no bearing on valuation.",
+      "Analysts typically match the maturity of the benchmark rate to the length of the forecast horizon and favor long-term averages over current short-term rates."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Analysts typically match the maturity of the benchmark rate to the length of the forecast horizon and favor long-term averages over current short-term rates. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Analysts always use the shortest available benchmark rate regardless of horizon. conflicts with the LM6 relationship or classification.",
+      "Benchmark rate maturity has no bearing on valuation. conflicts with the LM6 relationship or classification.",
+      "Correct: Analysts typically match the maturity of the benchmark rate to the length of the forecast horizon and favor long-term averages over current short-term rates."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-034",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes cost of capital sensitivity to rates?",
+    "choices": [
+      "Rising benchmark interest rates raise both the cost of debt and the cost of equity, increasing WACC and reducing intrinsic value, all else equal.",
+      "Rising benchmark interest rates only affect the cost of debt.",
+      "Rising benchmark interest rates increase intrinsic value, all else equal."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Rising benchmark interest rates raise both the cost of debt and the cost of equity, increasing WACC and reducing intrinsic value, all else equal. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Correct: Rising benchmark interest rates raise both the cost of debt and the cost of equity, increasing WACC and reducing intrinsic value, all else equal.",
+      "Rising benchmark interest rates only affect the cost of debt. conflicts with the LM6 relationship or classification.",
+      "Rising benchmark interest rates increase intrinsic value, all else equal. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-035",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes growth models and the company life cycle?",
+    "choices": [
+      "Constant growth models are most appropriate for startup-stage firms.",
+      "Constant growth models are most appropriate for mature-stage firms; multistage models better capture firms transitioning between life-cycle stages.",
+      "Life-cycle stage has no bearing on the choice between constant and multistage growth models."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Constant growth models are most appropriate for mature-stage firms; multistage models better capture firms transitioning between life-cycle stages. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Constant growth models are most appropriate for startup-stage firms. conflicts with the LM6 relationship or classification.",
+      "Correct: Constant growth models are most appropriate for mature-stage firms; multistage models better capture firms transitioning between life-cycle stages.",
+      "Life-cycle stage has no bearing on the choice between constant and multistage growth models. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-036",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes scenario-weighted growth valuation?",
+    "choices": [
+      "Scenario weighting is never used in growth-based valuation.",
+      "A probability-weighted estimate always equals the base-case estimate.",
+      "Combining valuation estimates under alternative growth or survival scenarios, weighted by probability, produces a probability-weighted intrinsic value."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Combining valuation estimates under alternative growth or survival scenarios, weighted by probability, produces a probability-weighted intrinsic value. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Scenario weighting is never used in growth-based valuation. conflicts with the LM6 relationship or classification.",
+      "A probability-weighted estimate always equals the base-case estimate. conflicts with the LM6 relationship or classification.",
+      "Correct: Combining valuation estimates under alternative growth or survival scenarios, weighted by probability, produces a probability-weighted intrinsic value."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-037",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "explain the shortcomings of constant and multistage cash flow growth assumptions in present value models",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes single cash flow metric bias?",
+    "choices": [
+      "A single cash flow metric, such as dividends alone, may understate value if a firm returns cash primarily through buybacks rather than dividends.",
+      "A single cash flow metric always captures every source of shareholder return.",
+      "Buybacks are always reflected in a dividend-only valuation model."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A single cash flow metric, such as dividends alone, may understate value if a firm returns cash primarily through buybacks rather than dividends. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Correct: A single cash flow metric, such as dividends alone, may understate value if a firm returns cash primarily through buybacks rather than dividends.",
+      "A single cash flow metric always captures every source of shareholder return. conflicts with the LM6 relationship or classification.",
+      "Buybacks are always reflected in a dividend-only valuation model. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-038",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "explain the shortcomings of constant and multistage cash flow growth assumptions in present value models",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes dividend versus FCFE valuation discrepancy?",
+    "choices": [
+      "Dividend-based and FCFE-based valuations are always identical.",
+      "Differences between dividend-based and FCFE-based valuations can stem from changes in the dividend payout ratio or in shares outstanding.",
+      "Discrepancies between the two models can only be explained by changes in the tax rate."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Differences between dividend-based and FCFE-based valuations can stem from changes in the dividend payout ratio or in shares outstanding. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Dividend-based and FCFE-based valuations are always identical. conflicts with the LM6 relationship or classification.",
+      "Correct: Differences between dividend-based and FCFE-based valuations can stem from changes in the dividend payout ratio or in shares outstanding.",
+      "Discrepancies between the two models can only be explained by changes in the tax rate. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-039",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "explain the shortcomings of constant and multistage cash flow growth assumptions in present value models",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes FCFE and FCFF estimation challenges?",
+    "choices": [
+      "Both metrics are free from base-year effects.",
+      "FCFE and FCFF require no assumptions about capital expenditures.",
+      "Both metrics face base-year effects and difficulty defining consistent margins, capital expenditures, and working-capital investment over the forecast horizon."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Both metrics face base-year effects and difficulty defining consistent margins, capital expenditures, and working-capital investment over the forecast horizon. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Both metrics are free from base-year effects. conflicts with the LM6 relationship or classification.",
+      "FCFE and FCFF require no assumptions about capital expenditures. conflicts with the LM6 relationship or classification.",
+      "Correct: Both metrics face base-year effects and difficulty defining consistent margins, capital expenditures, and working-capital investment over the forecast horizon."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-040",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "explain the shortcomings of constant and multistage cash flow growth assumptions in present value models",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes going-concern assumption limitation?",
+    "choices": [
+      "Present value models implicitly assume a firm remains a going concern, which understates risk for firms facing a sudden risk of financial distress.",
+      "Present value models always fully price in the risk of financial distress.",
+      "Going-concern assumptions have no effect on a present value estimate."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Present value models implicitly assume a firm remains a going concern, which understates risk for firms facing a sudden risk of financial distress. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Correct: Present value models implicitly assume a firm remains a going concern, which understates risk for firms facing a sudden risk of financial distress.",
+      "Present value models always fully price in the risk of financial distress. conflicts with the LM6 relationship or classification.",
+      "Going-concern assumptions have no effect on a present value estimate. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-041",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "explain the shortcomings of constant and multistage cash flow growth assumptions in present value models",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes transformational growth limitation?",
+    "choices": [
+      "Static growth-rate assumptions capture transformational change accurately.",
+      "Firms undergoing transformational change in leverage, profitability, or business mix are poorly captured by static growth-rate assumptions.",
+      "Transformational growth only affects firms in decline."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Firms undergoing transformational change in leverage, profitability, or business mix are poorly captured by static growth-rate assumptions. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Static growth-rate assumptions capture transformational change accurately. conflicts with the LM6 relationship or classification.",
+      "Correct: Firms undergoing transformational change in leverage, profitability, or business mix are poorly captured by static growth-rate assumptions.",
+      "Transformational growth only affects firms in decline. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-042",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "explain the shortcomings of constant and multistage cash flow growth assumptions in present value models",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes macroeconomic and discount-rate limitation?",
+    "choices": [
+      "Benchmark interest rates never affect the cost of capital.",
+      "Discount-rate estimation challenges arise only from company-specific factors.",
+      "Changing benchmark interest rates create estimation challenges for the cost of capital that are independent of company-specific factors."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Changing benchmark interest rates create estimation challenges for the cost of capital that are independent of company-specific factors. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Benchmark interest rates never affect the cost of capital. conflicts with the LM6 relationship or classification.",
+      "Discount-rate estimation challenges arise only from company-specific factors. conflicts with the LM6 relationship or classification.",
+      "Correct: Changing benchmark interest rates create estimation challenges for the cost of capital that are independent of company-specific factors."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-043",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "explain the shortcomings of constant and multistage cash flow growth assumptions in present value models",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes applicability limitation of growth models?",
+    "choices": [
+      "These models are most useful for stable, dividend-paying, mature firms and least applicable to non-dividend-paying, negative-cash-flow, or early- or late-life-cycle firms.",
+      "These models apply equally well to firms at every life-cycle stage.",
+      "These models are least useful for stable, mature, dividend-paying firms."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "These models are most useful for stable, dividend-paying, mature firms and least applicable to non-dividend-paying, negative-cash-flow, or early- or late-life-cycle firms. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Correct: These models are most useful for stable, dividend-paying, mature firms and least applicable to non-dividend-paying, negative-cash-flow, or early- or late-life-cycle firms.",
+      "These models apply equally well to firms at every life-cycle stage. conflicts with the LM6 relationship or classification.",
+      "These models are least useful for stable, mature, dividend-paying firms. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-044",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "explain the shortcomings of constant and multistage cash flow growth assumptions in present value models",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes multiple-model triangulation?",
+    "choices": [
+      "A single present value model is always sufficient for a defensible valuation.",
+      "Because every present value model involves simplification and uncertainty, analysts typically apply more than one model or approach.",
+      "Applying more than one valuation model is discouraged in practice."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Because every present value model involves simplification and uncertainty, analysts typically apply more than one model or approach. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "A single present value model is always sufficient for a defensible valuation. conflicts with the LM6 relationship or classification.",
+      "Correct: Because every present value model involves simplification and uncertainty, analysts typically apply more than one model or approach.",
+      "Applying more than one valuation model is discouraged in practice. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-045",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate the intrinsic value of a non-callable, non-convertible preferred stock and describe how contingency features affect intrinsic value",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes preferred stock valuation, finite maturity?",
+    "choices": [
+      "Discounts only the par value, ignoring dividends.",
+      "Assumes the dividend grows at a constant rate until maturity.",
+      "Discounts the fixed preferred dividend for each period plus the par value returned at maturity, both at the required return on preferred equity."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Discounts the fixed preferred dividend for each period plus the par value returned at maturity, both at the required return on preferred equity. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Discounts only the par value, ignoring dividends. conflicts with the LM6 relationship or classification.",
+      "Assumes the dividend grows at a constant rate until maturity. conflicts with the LM6 relationship or classification.",
+      "Correct: Discounts the fixed preferred dividend for each period plus the par value returned at maturity, both at the required return on preferred equity."
+    ],
+    "relatedFormulaIds": [
+      "preferred-stock-finite-maturity-eq-06"
+    ],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-046",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate the intrinsic value of a non-callable, non-convertible preferred stock and describe how contingency features affect intrinsic value",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes preferred stock valuation, perpetual?",
+    "choices": [
+      "Discounts the fixed preferred dividend into perpetuity at the required return on preferred equity.",
+      "Discounts the dividend over a fixed finite horizon only.",
+      "Requires an estimated terminal share price."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Discounts the fixed preferred dividend into perpetuity at the required return on preferred equity. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Correct: Discounts the fixed preferred dividend into perpetuity at the required return on preferred equity.",
+      "Discounts the dividend over a fixed finite horizon only. conflicts with the LM6 relationship or classification.",
+      "Requires an estimated terminal share price. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "preferred-perpetuity-eq-06"
+    ],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-047",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate the intrinsic value of a non-callable, non-convertible preferred stock and describe how contingency features affect intrinsic value",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes preferred stock implied required return?",
+    "choices": [
+      "Always equal to the stated dividend rate regardless of price.",
+      "Rearranging the perpetual preferred formula to solve for the market-implied required return given price and the stated dividend.",
+      "Cannot be inferred from market price."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Rearranging the perpetual preferred formula to solve for the market-implied required return given price and the stated dividend. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Always equal to the stated dividend rate regardless of price. conflicts with the LM6 relationship or classification.",
+      "Correct: Rearranging the perpetual preferred formula to solve for the market-implied required return given price and the stated dividend.",
+      "Cannot be inferred from market price. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-048",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate the intrinsic value of a non-callable, non-convertible preferred stock and describe how contingency features affect intrinsic value",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes callable preferred contingency feature?",
+    "choices": [
+      "Reduces the required dividend versus a non-callable share.",
+      "Has no effect on the preferred share’s expected dividend.",
+      "The issuer’s right to redeem preferred shares typically requires a higher dividend to compensate investors, reducing preferred share value relative to non-callable shares."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "The issuer’s right to redeem preferred shares typically requires a higher dividend to compensate investors, reducing preferred share value relative to non-callable shares. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Reduces the required dividend versus a non-callable share. conflicts with the LM6 relationship or classification.",
+      "Has no effect on the preferred share’s expected dividend. conflicts with the LM6 relationship or classification.",
+      "Correct: The issuer’s right to redeem preferred shares typically requires a higher dividend to compensate investors, reducing preferred share value relative to non-callable shares."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-049",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate the intrinsic value of a non-callable, non-convertible preferred stock and describe how contingency features affect intrinsic value",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes putable preferred contingency feature?",
+    "choices": [
+      "The investor’s right to sell shares back to the issuer typically permits a lower dividend, since the feature has economic value to the investor.",
+      "Requires a higher dividend to compensate the issuer.",
+      "Has no effect on the preferred share’s value."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "The investor’s right to sell shares back to the issuer typically permits a lower dividend, since the feature has economic value to the investor. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Correct: The investor’s right to sell shares back to the issuer typically permits a lower dividend, since the feature has economic value to the investor.",
+      "Requires a higher dividend to compensate the issuer. conflicts with the LM6 relationship or classification.",
+      "Has no effect on the preferred share’s value. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-050",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate the intrinsic value of a non-callable, non-convertible preferred stock and describe how contingency features affect intrinsic value",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes convertible preferred contingency feature?",
+    "choices": [
+      "Always requires a higher dividend than a non-convertible share.",
+      "The right to convert to common shares typically permits a lower dividend, combining debt-like seniority with equity-like upside.",
+      "Eliminates the preferred share’s priority claim over common shares."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "The right to convert to common shares typically permits a lower dividend, combining debt-like seniority with equity-like upside. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Always requires a higher dividend than a non-convertible share. conflicts with the LM6 relationship or classification.",
+      "Correct: The right to convert to common shares typically permits a lower dividend, combining debt-like seniority with equity-like upside.",
+      "Eliminates the preferred share’s priority claim over common shares. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-051",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate the intrinsic value of a non-callable, non-convertible preferred stock and describe how contingency features affect intrinsic value",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes preferred versus common discount rate?",
+    "choices": [
+      "Preferred shares always carry a higher required rate of return than common equity.",
+      "Preferred and common shares always share the same required rate of return.",
+      "Preferred shares carry a lower required rate of return than common equity because of their priority claim on dividends and liquidation proceeds."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Preferred shares carry a lower required rate of return than common equity because of their priority claim on dividends and liquidation proceeds. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Preferred shares always carry a higher required rate of return than common equity. conflicts with the LM6 relationship or classification.",
+      "Preferred and common shares always share the same required rate of return. conflicts with the LM6 relationship or classification.",
+      "Correct: Preferred shares carry a lower required rate of return than common equity because of their priority claim on dividends and liquidation proceeds."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-052",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate the intrinsic value of a non-callable, non-convertible preferred stock and describe how contingency features affect intrinsic value",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes preferred share valuation versus the dividend discount model?",
+    "choices": [
+      "Preferred valuation resembles the dividend discount model but uses a fixed dividend, a lower discount rate, and par value in place of an estimated terminal value.",
+      "Preferred valuation requires a growing dividend, just like the dividend discount model.",
+      "Preferred valuation uses an estimated terminal share price rather than par value."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Preferred valuation resembles the dividend discount model but uses a fixed dividend, a lower discount rate, and par value in place of an estimated terminal value. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Correct: Preferred valuation resembles the dividend discount model but uses a fixed dividend, a lower discount rate, and par value in place of an estimated terminal value.",
+      "Preferred valuation requires a growing dividend, just like the dividend discount model. conflicts with the LM6 relationship or classification.",
+      "Preferred valuation uses an estimated terminal share price rather than par value. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-053",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "contrast the inputs used in dividend discount, free cash flow to equity (FCFE), free cash flow to the firm (FCFF), and residual income models, and explain the process for using present value models to value equity",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes “community adjusted” EBITDA red flag?",
+    "choices": [
+      "Adjusted EBITDA disclosures are always a reliable, standardized measure.",
+      "Aggressive add-backs beyond standard adjustments, as seen in some pre-IPO disclosures, can overstate operating performance and mislead investors.",
+      "Regulators require identical EBITDA adjustments across all issuers."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Aggressive add-backs beyond standard adjustments, as seen in some pre-IPO disclosures, can overstate operating performance and mislead investors. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Adjusted EBITDA disclosures are always a reliable, standardized measure. conflicts with the LM6 relationship or classification.",
+      "Correct: Aggressive add-backs beyond standard adjustments, as seen in some pre-IPO disclosures, can overstate operating performance and mislead investors.",
+      "Regulators require identical EBITDA adjustments across all issuers. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-054",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes practice constant growth value?",
+    "choices": [
+      "The intrinsic value is 49.4 million.",
+      "The intrinsic value is 32.8 million.",
+      "A next-period cash flow of 4.2 million, an 8.5% required return, and a 4.3% growth rate give an intrinsic value of 100.0 million."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "A next-period cash flow of 4.2 million, an 8.5% required return, and a 4.3% growth rate give an intrinsic value of 100.0 million. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "The intrinsic value is 49.4 million. conflicts with the LM6 relationship or classification.",
+      "The intrinsic value is 32.8 million. conflicts with the LM6 relationship or classification.",
+      "Correct: A next-period cash flow of 4.2 million, an 8.5% required return, and a 4.3% growth rate give an intrinsic value of 100.0 million."
+    ],
+    "relatedFormulaIds": [
+      "constant-growth-valuation-eq-06"
+    ],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-055",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": true,
+    "difficulty": "medium",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes practice implied growth rate?",
+    "choices": [
+      "A next-period cash flow per share of 8.40, a price of 200, and an 8.5% required return imply a growth rate of 4.3%.",
+      "The implied growth rate is 8.5%.",
+      "The implied growth rate is 12.7%."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A next-period cash flow per share of 8.40, a price of 200, and an 8.5% required return imply a growth rate of 4.3%. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Correct: A next-period cash flow per share of 8.40, a price of 200, and an 8.5% required return imply a growth rate of 4.3%.",
+      "The implied growth rate is 8.5%. conflicts with the LM6 relationship or classification.",
+      "The implied growth rate is 12.7%. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "implied-growth-rate-eq-06"
+    ],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-056",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": true,
+    "difficulty": "hard",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes practice two-stage growth value?",
+    "choices": [
+      "The intrinsic value per share is about 62.13.",
+      "A base cash flow of 3,500,000 growing 12% for three years then 4% thereafter, discounted at 8.5% with 1,500,000 shares, gives an intrinsic value per share of about 66.78.",
+      "The intrinsic value per share is about 83.22."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "A base cash flow of 3,500,000 growing 12% for three years then 4% thereafter, discounted at 8.5% with 1,500,000 shares, gives an intrinsic value per share of about 66.78. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "The intrinsic value per share is about 62.13. conflicts with the LM6 relationship or classification.",
+      "Correct: A base cash flow of 3,500,000 growing 12% for three years then 4% thereafter, discounted at 8.5% with 1,500,000 shares, gives an intrinsic value per share of about 66.78.",
+      "The intrinsic value per share is about 83.22. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "two-stage-growth-valuation-eq-06"
+    ],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-057",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes practice sustainable growth rate, dividends?",
+    "choices": [
+      "The sustainable growth rate is 7.0%.",
+      "The sustainable growth rate is 10.5%.",
+      "A 70% dividend payout ratio and a 15% return on equity give a sustainable growth rate of 4.5%."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "A 70% dividend payout ratio and a 15% return on equity give a sustainable growth rate of 4.5%. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "The sustainable growth rate is 7.0%. conflicts with the LM6 relationship or classification.",
+      "The sustainable growth rate is 10.5%. conflicts with the LM6 relationship or classification.",
+      "Correct: A 70% dividend payout ratio and a 15% return on equity give a sustainable growth rate of 4.5%."
+    ],
+    "relatedFormulaIds": [
+      "sustainable-growth-rate-dividends-eq-06"
+    ],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-058",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": true,
+    "difficulty": "medium",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes practice sustainable-growth-rate price?",
+    "choices": [
+      "A 5.00 current dividend growing at a 4.5% sustainable growth rate, discounted at 10%, gives an intrinsic value of about 95.00.",
+      "The intrinsic value is about 86.67.",
+      "The intrinsic value is about 111.11."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A 5.00 current dividend growing at a 4.5% sustainable growth rate, discounted at 10%, gives an intrinsic value of about 95.00. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Correct: A 5.00 current dividend growing at a 4.5% sustainable growth rate, discounted at 10%, gives an intrinsic value of about 95.00.",
+      "The intrinsic value is about 86.67. conflicts with the LM6 relationship or classification.",
+      "The intrinsic value is about 111.11. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "sustainable-growth-rate-dividends-eq-06",
+      "constant-growth-valuation-eq-06"
+    ],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-059",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes practice WACC calculation?",
+    "choices": [
+      "The WACC is about 12.00%.",
+      "A firm with 20% debt at a 6% pretax cost, a 20% tax rate, and 80% equity at a 12% cost has a WACC of about 10.56%.",
+      "The WACC is about 9.60%."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "A firm with 20% debt at a 6% pretax cost, a 20% tax rate, and 80% equity at a 12% cost has a WACC of about 10.56%. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "The WACC is about 12.00%. conflicts with the LM6 relationship or classification.",
+      "Correct: A firm with 20% debt at a 6% pretax cost, a 20% tax rate, and 80% equity at a 12% cost has a WACC of about 10.56%.",
+      "The WACC is about 9.60%. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "wacc-eq-06"
+    ],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-060",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate and interpret the intrinsic value of an equity security based on present value models that assume constant cash flow growth or multistage cash flow growth",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes practice FCFF-to-equity value?",
+    "choices": [
+      "The intrinsic equity value is about 512.0.",
+      "The intrinsic equity value is about 300.0.",
+      "A firm with base-year FCFF of 40.8, a 2.4% growth rate, a 10.56% WACC, and 104.0 of debt has an intrinsic equity value of about 408.0."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "A firm with base-year FCFF of 40.8, a 2.4% growth rate, a 10.56% WACC, and 104.0 of debt has an intrinsic equity value of about 408.0. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "The intrinsic equity value is about 512.0. conflicts with the LM6 relationship or classification.",
+      "The intrinsic equity value is about 300.0. conflicts with the LM6 relationship or classification.",
+      "Correct: A firm with base-year FCFF of 40.8, a 2.4% growth rate, a 10.56% WACC, and 104.0 of debt has an intrinsic equity value of about 408.0."
+    ],
+    "relatedFormulaIds": [
+      "fcff-equity-value-eq-06"
+    ],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-061",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "explain the shortcomings of constant and multistage cash flow growth assumptions in present value models",
+    "supplementary": true,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes practice probability-weighted going-concern value?",
+    "choices": [
+      "A 2.81 billion going-concern value weighted by a 2/3 survival probability, versus zero under a 1/3 liquidation probability, gives a probability-weighted value of about 1.87 billion.",
+      "The probability-weighted value equals the full going-concern value of 2.81 billion.",
+      "The probability-weighted value is zero."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A 2.81 billion going-concern value weighted by a 2/3 survival probability, versus zero under a 1/3 liquidation probability, gives a probability-weighted value of about 1.87 billion. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Correct: A 2.81 billion going-concern value weighted by a 2/3 survival probability, versus zero under a 1/3 liquidation probability, gives a probability-weighted value of about 1.87 billion.",
+      "The probability-weighted value equals the full going-concern value of 2.81 billion. conflicts with the LM6 relationship or classification.",
+      "The probability-weighted value is zero. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-062",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate the intrinsic value of a non-callable, non-convertible preferred stock and describe how contingency features affect intrinsic value",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes practice finite-maturity preferred value?",
+    "choices": [
+      "The value is about 968.75.",
+      "A 7.75% dividend on 1,000 par value, an 8% required return, and three years to maturity give a value of about 993.56.",
+      "The value is about 1,000.00."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "A 7.75% dividend on 1,000 par value, an 8% required return, and three years to maturity give a value of about 993.56. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "The value is about 968.75. conflicts with the LM6 relationship or classification.",
+      "Correct: A 7.75% dividend on 1,000 par value, an 8% required return, and three years to maturity give a value of about 993.56.",
+      "The value is about 1,000.00. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "preferred-stock-finite-maturity-eq-06"
+    ],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-063",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate the intrinsic value of a non-callable, non-convertible preferred stock and describe how contingency features affect intrinsic value",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes practice perpetual preferred value?",
+    "choices": [
+      "The value is about 993.56.",
+      "The value is about 775.00.",
+      "A 7.75% dividend on 1,000 par value and an 8% required return give a perpetual preferred value of about 968.75."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "A 7.75% dividend on 1,000 par value and an 8% required return give a perpetual preferred value of about 968.75. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "The value is about 993.56. conflicts with the LM6 relationship or classification.",
+      "The value is about 775.00. conflicts with the LM6 relationship or classification.",
+      "Correct: A 7.75% dividend on 1,000 par value and an 8% required return give a perpetual preferred value of about 968.75."
+    ],
+    "relatedFormulaIds": [
+      "preferred-perpetuity-eq-06"
+    ],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-064",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate the intrinsic value of a non-callable, non-convertible preferred stock and describe how contingency features affect intrinsic value",
+    "supplementary": true,
+    "difficulty": "medium",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes practice preferred maturity price difference?",
+    "choices": [
+      "At the same 8% required return, a three-year 7.75% preferred is worth about 24.81 more than an otherwise identical perpetual issue.",
+      "The finite-maturity issue is worth less than the perpetual issue.",
+      "The two issues are worth exactly the same amount."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "At the same 8% required return, a three-year 7.75% preferred is worth about 24.81 more than an otherwise identical perpetual issue. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "Correct: At the same 8% required return, a three-year 7.75% preferred is worth about 24.81 more than an otherwise identical perpetual issue.",
+      "The finite-maturity issue is worth less than the perpetual issue. conflicts with the LM6 relationship or classification.",
+      "The two issues are worth exactly the same amount. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "preferred-stock-finite-maturity-eq-06",
+      "preferred-perpetuity-eq-06"
+    ],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  },
+  {
+    "id": "eq-lm6-q-065",
+    "lessonId": "equity-06-discounted-cash-flow-dcf-and-growth-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM6",
+    "officialLearningOutcome": "calculate the intrinsic value of a non-callable, non-convertible preferred stock and describe how contingency features affect intrinsic value",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes practice implied preferred required return?",
+    "choices": [
+      "The implied required return is exactly 8.00%.",
+      "An 8% dividend on 1,000 par value trading at 1,020 implies a required return of about 7.84%.",
+      "The implied required return is about 8.50%."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "An 8% dividend on 1,000 par value trading at 1,020 implies a required return of about 7.84%. This follows official 2027 Equity LM6's treatment of present value model inputs, growth assumptions, growth-model shortcomings, or preferred stock valuation.",
+    "incorrectChoiceExplanations": [
+      "The implied required return is exactly 8.00%. conflicts with the LM6 relationship or classification.",
+      "Correct: An 8% dividend on 1,000 par value trading at 1,020 implies a required return of about 7.84%.",
+      "The implied required return is about 8.50%. conflicts with the LM6 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM6"
+    ]
+  }
+]
