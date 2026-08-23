@@ -1,0 +1,155 @@
+[
+  {
+    "id": "disaggregated-fcff-eq-08",
+    "name": "Disaggregated FCFF Forecast",
+    "expression": "FCFF = [Revenue - COGS - SG&A - D&A](1-t) - (ΔWorking capital + ΔNet long-term assets)",
+    "variables": {
+      "Revenue, COGS, SG&A, D&A": "forecasted income statement line items",
+      "t": "tax rate",
+      "ΔWorking capital": "forecasted change in net working capital",
+      "ΔNet long-term assets": "forecasted change in net long-term assets"
+    },
+    "workedExample": "Revenue of 200, COGS of 90, SG&A of 50, D&A of 20, a 25% tax rate, working capital growth of 4, and long-term asset growth of 6 give NOPAT of 30 and FCFF of 30-10 = 20.",
+    "commonMistake": "Forgetting to subtract net investment (working capital plus long-term asset growth) after computing NOPAT.",
+    "meaning": "A source-supported Equity LM8 relationship for building a disaggregated financial statement forecast or valuing a company from its forecast outputs.",
+    "intuition": "Forecast income, assets, and financing separately, then combine them into free cash flow, a target-return terminal value, or a financing-need calculation as the situation requires.",
+    "relatedLessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "officialModuleId": "EQ-LM8",
+    "relatedLearningOutcome": "explain the rationale, construction, and uses of financial statement forecast models in equity valuation",
+    "tags": [
+      "equity investments",
+      "LM8",
+      "valuation"
+    ]
+  },
+  {
+    "id": "regression-based-forecast-eq-08",
+    "name": "Regression-Based Line-Item Forecast",
+    "expression": "% Change in line item_t = a + b x (% Change in revenue_t)",
+    "variables": {
+      "a": "intercept, approximating the fixed-cost or fixed-asset component",
+      "b": "slope, approximating the variable sensitivity to revenue",
+      "% Change in revenue_t": "forecasted percentage change in revenue"
+    },
+    "workedExample": "An intercept of 1.0% and a slope of 0.80 applied to 6% expected revenue growth give a forecasted expense growth rate of 1.0% + 0.80(6%) = 5.8%.",
+    "commonMistake": "Regressing raw dollar values instead of percentage changes, which can distort the estimated relationship.",
+    "meaning": "A source-supported Equity LM8 relationship for building a disaggregated financial statement forecast or valuing a company from its forecast outputs.",
+    "intuition": "Forecast income, assets, and financing separately, then combine them into free cash flow, a target-return terminal value, or a financing-need calculation as the situation requires.",
+    "relatedLessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "officialModuleId": "EQ-LM8",
+    "relatedLearningOutcome": "explain the rationale, construction, and uses of financial statement forecast models in equity valuation",
+    "tags": [
+      "equity investments",
+      "LM8",
+      "valuation"
+    ]
+  },
+  {
+    "id": "financing-needs-eq-08",
+    "name": "Financing Needs",
+    "expression": "Financing needs = ΔOperating assets - ΔNon-debt liabilities - ΔRetained earnings",
+    "variables": {
+      "ΔOperating assets": "forecasted change in operating assets",
+      "ΔNon-debt liabilities": "forecasted change in non-debt liabilities",
+      "ΔRetained earnings": "net income less dividends"
+    },
+    "workedExample": "Operating assets rising by 12, non-debt liabilities rising by 5, and retained earnings rising by 8 give financing needs of 12-5-8 = -1, a surplus.",
+    "commonMistake": "Treating a negative result as a financing need rather than a surplus available to add to cash or reduce debt.",
+    "meaning": "A source-supported Equity LM8 relationship for building a disaggregated financial statement forecast or valuing a company from its forecast outputs.",
+    "intuition": "Forecast income, assets, and financing separately, then combine them into free cash flow, a target-return terminal value, or a financing-need calculation as the situation requires.",
+    "relatedLessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "officialModuleId": "EQ-LM8",
+    "relatedLearningOutcome": "explain the rationale, construction, and uses of financial statement forecast models in equity valuation",
+    "tags": [
+      "equity investments",
+      "LM8",
+      "valuation"
+    ]
+  },
+  {
+    "id": "startup-growth-valuation-eq-08",
+    "name": "Start-Up/Growth Valuation via Target ROI",
+    "expression": "IV_t = (Terminal fundamental x Multiple) / ROI",
+    "variables": {
+      "Terminal fundamental": "expected future revenue or earnings at the end of the horizon",
+      "Multiple": "peer price-to-sales or price-to-earnings multiple",
+      "ROI": "target multiple of the original investment"
+    },
+    "workedExample": "Expected revenue of 500 million, a price-to-sales multiple of 4, and a target ROI of 12 times give an intrinsic value of (500 x 4)/12 = 166.7 million.",
+    "commonMistake": "Discounting the terminal value at a period-by-period required return instead of dividing by the target ROI multiple.",
+    "meaning": "A source-supported Equity LM8 relationship for building a disaggregated financial statement forecast or valuing a company from its forecast outputs.",
+    "intuition": "Forecast income, assets, and financing separately, then combine them into free cash flow, a target-return terminal value, or a financing-need calculation as the situation requires.",
+    "relatedLessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "officialModuleId": "EQ-LM8",
+    "relatedLearningOutcome": "evaluate the construction of an equity valuation model based on characteristics of the subject company",
+    "tags": [
+      "equity investments",
+      "LM8",
+      "valuation"
+    ]
+  },
+  {
+    "id": "roi-irr-eq-08",
+    "name": "ROI-IRR Relationship",
+    "expression": "ROI = (1 + IRR)^n",
+    "variables": {
+      "ROI": "target multiple of the original investment",
+      "IRR": "implied annualized internal rate of return",
+      "n": "investment horizon in years"
+    },
+    "workedExample": "A target ROI of 12 times over six years implies an annualized IRR of 12^(1/6) - 1 = 51.3%.",
+    "commonMistake": "Treating the ROI multiple itself as an annualized rate of return instead of solving for IRR.",
+    "meaning": "A source-supported Equity LM8 relationship for building a disaggregated financial statement forecast or valuing a company from its forecast outputs.",
+    "intuition": "Forecast income, assets, and financing separately, then combine them into free cash flow, a target-return terminal value, or a financing-need calculation as the situation requires.",
+    "relatedLessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "officialModuleId": "EQ-LM8",
+    "relatedLearningOutcome": "evaluate the construction of an equity valuation model based on characteristics of the subject company",
+    "tags": [
+      "equity investments",
+      "LM8",
+      "valuation"
+    ]
+  },
+  {
+    "id": "pre-money-valuation-eq-08",
+    "name": "Pre-Money Valuation",
+    "expression": "Pre-money valuation = Post-money valuation - New equity",
+    "variables": {
+      "Post-money valuation": "firm value immediately after a new financing round",
+      "New equity": "new equity capital invested in the round"
+    },
+    "workedExample": "A 166.7 million post-money valuation following a 40 million new equity investment gives a pre-money valuation of 166.7-40 = 126.7 million.",
+    "commonMistake": "Adding, rather than subtracting, the new equity investment when solving for pre-money valuation.",
+    "meaning": "A source-supported Equity LM8 relationship for building a disaggregated financial statement forecast or valuing a company from its forecast outputs.",
+    "intuition": "Forecast income, assets, and financing separately, then combine them into free cash flow, a target-return terminal value, or a financing-need calculation as the situation requires.",
+    "relatedLessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "officialModuleId": "EQ-LM8",
+    "relatedLearningOutcome": "evaluate the construction of an equity valuation model based on characteristics of the subject company",
+    "tags": [
+      "equity investments",
+      "LM8",
+      "valuation"
+    ]
+  },
+  {
+    "id": "fractional-ownership-eq-08",
+    "name": "Fractional Ownership",
+    "expression": "Fractional ownership = New equity / Post-money valuation",
+    "variables": {
+      "New equity": "new equity capital invested in the round",
+      "Post-money valuation": "firm value immediately after the new financing round"
+    },
+    "workedExample": "A 40 million investment into a 166.7 million post-money valuation gives the new investor 40/166.7 = 24.0% fractional ownership.",
+    "commonMistake": "Dividing new equity by the pre-money, rather than the post-money, valuation.",
+    "meaning": "A source-supported Equity LM8 relationship for building a disaggregated financial statement forecast or valuing a company from its forecast outputs.",
+    "intuition": "Forecast income, assets, and financing separately, then combine them into free cash flow, a target-return terminal value, or a financing-need calculation as the situation requires.",
+    "relatedLessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "officialModuleId": "EQ-LM8",
+    "relatedLearningOutcome": "evaluate the construction of an equity valuation model based on characteristics of the subject company",
+    "tags": [
+      "equity investments",
+      "LM8",
+      "valuation"
+    ]
+  }
+]

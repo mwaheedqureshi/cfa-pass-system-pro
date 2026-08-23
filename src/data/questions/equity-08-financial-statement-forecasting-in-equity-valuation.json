@@ -1,0 +1,1711 @@
+[
+  {
+    "id": "eq-lm8-q-001",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "explain the rationale, construction, and uses of financial statement forecast models in equity valuation",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes disaggregated model rationale?",
+    "choices": [
+      "Forecasts a full set of financial statements so cash flow reflects the combined effect of separately modeled revenue, expense, asset, and financing assumptions, rather than one blended growth rate.",
+      "Assumes every cash flow component grows at the same single rate.",
+      "Replaces the need for any present value or relative value model."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Forecasts a full set of financial statements so cash flow reflects the combined effect of separately modeled revenue, expense, asset, and financing assumptions, rather than one blended growth rate. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Correct: Forecasts a full set of financial statements so cash flow reflects the combined effect of separately modeled revenue, expense, asset, and financing assumptions, rather than one blended growth rate.",
+      "Assumes every cash flow component grows at the same single rate. conflicts with the LM8 relationship or classification.",
+      "Replaces the need for any present value or relative value model. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-002",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "explain the rationale, construction, and uses of financial statement forecast models in equity valuation",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes when disaggregated models add the most value?",
+    "choices": [
+      "Only useful when all cash flow components grow at the same rate.",
+      "Most useful when a firm’s cash flow components are expected to grow at differing rates; identical component growth rates collapse the model to a constant growth result.",
+      "Provide no benefit over a constant growth model under any circumstances."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Most useful when a firm’s cash flow components are expected to grow at differing rates; identical component growth rates collapse the model to a constant growth result. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Only useful when all cash flow components grow at the same rate. conflicts with the LM8 relationship or classification.",
+      "Correct: Most useful when a firm’s cash flow components are expected to grow at differing rates; identical component growth rates collapse the model to a constant growth result.",
+      "Provide no benefit over a constant growth model under any circumstances. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-003",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "explain the rationale, construction, and uses of financial statement forecast models in equity valuation",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes four areas of disaggregated model focus?",
+    "choices": [
+      "Only a revenue model is required to forecast free cash flow.",
+      "The financing model alone determines forecasted net income.",
+      "Revenue, expense, asset, and financing models combine to produce a forecasted free cash flow measure."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Revenue, expense, asset, and financing models combine to produce a forecasted free cash flow measure. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Only a revenue model is required to forecast free cash flow. conflicts with the LM8 relationship or classification.",
+      "The financing model alone determines forecasted net income. conflicts with the LM8 relationship or classification.",
+      "Correct: Revenue, expense, asset, and financing models combine to produce a forecasted free cash flow measure."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-004",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "explain the rationale, construction, and uses of financial statement forecast models in equity valuation",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes model complexity trade-off?",
+    "choices": [
+      "More line items allow a richer valuation narrative but increase model noise, error potential, and the frequency of needed updates.",
+      "Additional line items always reduce model error and noise.",
+      "Model complexity has no effect on how often a model must be updated."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "More line items allow a richer valuation narrative but increase model noise, error potential, and the frequency of needed updates. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Correct: More line items allow a richer valuation narrative but increase model noise, error potential, and the frequency of needed updates.",
+      "Additional line items always reduce model error and noise. conflicts with the LM8 relationship or classification.",
+      "Model complexity has no effect on how often a model must be updated. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-005",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "explain the rationale, construction, and uses of financial statement forecast models in equity valuation",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes NOPAT and disaggregated FCFF?",
+    "choices": [
+      "Ignores taxes when forecasting free cash flow from NOPAT.",
+      "Combines a revenue and expense forecast into after-tax operating profit, then subtracts forecasted net investment in working capital and long-term assets.",
+      "Adds, rather than subtracts, forecasted net investment."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Combines a revenue and expense forecast into after-tax operating profit, then subtracts forecasted net investment in working capital and long-term assets. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Ignores taxes when forecasting free cash flow from NOPAT. conflicts with the LM8 relationship or classification.",
+      "Correct: Combines a revenue and expense forecast into after-tax operating profit, then subtracts forecasted net investment in working capital and long-term assets.",
+      "Adds, rather than subtracts, forecasted net investment. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "disaggregated-fcff-eq-08"
+    ],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-006",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "explain the rationale, construction, and uses of financial statement forecast models in equity valuation",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes historical revenue model?",
+    "choices": [
+      "Is most appropriate for early-stage firms with no operating history.",
+      "Ignores all historical information about the company.",
+      "Extrapolates past revenue growth, most defensible for mature firms with a stable product mix and limited expected change."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Extrapolates past revenue growth, most defensible for mature firms with a stable product mix and limited expected change. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Is most appropriate for early-stage firms with no operating history. conflicts with the LM8 relationship or classification.",
+      "Ignores all historical information about the company. conflicts with the LM8 relationship or classification.",
+      "Correct: Extrapolates past revenue growth, most defensible for mature firms with a stable product mix and limited expected change."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-007",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "explain the rationale, construction, and uses of financial statement forecast models in equity valuation",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes bottom-up revenue model?",
+    "choices": [
+      "Builds a revenue forecast from fundamental operating units, such as store counts and same-store sales or capacity and price per unit.",
+      "Starts from total industry size and an assumed market share.",
+      "Relies solely on a company’s historical revenue growth rate."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Builds a revenue forecast from fundamental operating units, such as store counts and same-store sales or capacity and price per unit. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Correct: Builds a revenue forecast from fundamental operating units, such as store counts and same-store sales or capacity and price per unit.",
+      "Starts from total industry size and an assumed market share. conflicts with the LM8 relationship or classification.",
+      "Relies solely on a company’s historical revenue growth rate. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-008",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "explain the rationale, construction, and uses of financial statement forecast models in equity valuation",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes top-down revenue model?",
+    "choices": [
+      "Builds revenue from individual operating units such as stores or subscribers.",
+      "Starts from overall market size and multiplies by an assumed company market share to derive revenue.",
+      "Relies solely on extrapolating historical revenue growth."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Starts from overall market size and multiplies by an assumed company market share to derive revenue. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Builds revenue from individual operating units such as stores or subscribers. conflicts with the LM8 relationship or classification.",
+      "Correct: Starts from overall market size and multiplies by an assumed company market share to derive revenue.",
+      "Relies solely on extrapolating historical revenue growth. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-009",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "explain the rationale, construction, and uses of financial statement forecast models in equity valuation",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes historical expense model via regression?",
+    "choices": [
+      "Assumes all costs are entirely fixed regardless of revenue changes.",
+      "Assumes all costs are entirely variable and grow at exactly the revenue growth rate.",
+      "Regresses percentage change in an expense line item on percentage change in revenue; the intercept approximates the fixed-cost component and the slope approximates variable-cost sensitivity."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Regresses percentage change in an expense line item on percentage change in revenue; the intercept approximates the fixed-cost component and the slope approximates variable-cost sensitivity. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Assumes all costs are entirely fixed regardless of revenue changes. conflicts with the LM8 relationship or classification.",
+      "Assumes all costs are entirely variable and grow at exactly the revenue growth rate. conflicts with the LM8 relationship or classification.",
+      "Correct: Regresses percentage change in an expense line item on percentage change in revenue; the intercept approximates the fixed-cost component and the slope approximates variable-cost sensitivity."
+    ],
+    "relatedFormulaIds": [
+      "regression-based-forecast-eq-08"
+    ],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-010",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "explain the rationale, construction, and uses of financial statement forecast models in equity valuation",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes itemization of expenses?",
+    "choices": [
+      "Analysts may need to consult as-reported financial statements or company disclosures when economically significant expenses are not itemized in standardized data.",
+      "Standardized financial data always itemizes every economically significant expense.",
+      "Itemization is never necessary once standardized data is obtained."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Analysts may need to consult as-reported financial statements or company disclosures when economically significant expenses are not itemized in standardized data. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Correct: Analysts may need to consult as-reported financial statements or company disclosures when economically significant expenses are not itemized in standardized data.",
+      "Standardized financial data always itemizes every economically significant expense. conflicts with the LM8 relationship or classification.",
+      "Itemization is never necessary once standardized data is obtained. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-011",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "explain the rationale, construction, and uses of financial statement forecast models in equity valuation",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes direct profit margin assumptions?",
+    "choices": [
+      "Direct margin assumptions carry no implicit assumptions about expense growth.",
+      "Analysts may directly assume gross, operating, or net margin paths rather than itemizing individual expense line items.",
+      "Direct margin assumptions can only be used for early-stage firms."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Analysts may directly assume gross, operating, or net margin paths rather than itemizing individual expense line items. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Direct margin assumptions carry no implicit assumptions about expense growth. conflicts with the LM8 relationship or classification.",
+      "Correct: Analysts may directly assume gross, operating, or net margin paths rather than itemizing individual expense line items.",
+      "Direct margin assumptions can only be used for early-stage firms. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-012",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "explain the rationale, construction, and uses of financial statement forecast models in equity valuation",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes asset model construction?",
+    "choices": [
+      "Assumes all balance sheet items grow at the revenue growth rate by default.",
+      "Applies only to firms with asset-light business models.",
+      "Forecasts working capital and long-term asset growth needed to support current operations and future revenue growth."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Forecasts working capital and long-term asset growth needed to support current operations and future revenue growth. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Assumes all balance sheet items grow at the revenue growth rate by default. conflicts with the LM8 relationship or classification.",
+      "Applies only to firms with asset-light business models. conflicts with the LM8 relationship or classification.",
+      "Correct: Forecasts working capital and long-term asset growth needed to support current operations and future revenue growth."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-013",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "explain the rationale, construction, and uses of financial statement forecast models in equity valuation",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes asset versus expense regression reliability?",
+    "choices": [
+      "Asset-versus-revenue regressions are typically noisier than expense-versus-revenue regressions because asset purchases and the revenue they support are less likely to occur in the same period.",
+      "Asset-versus-revenue regressions are always more precise than expense-versus-revenue regressions.",
+      "Timing differences between investment and resulting revenue have no effect on regression reliability."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Asset-versus-revenue regressions are typically noisier than expense-versus-revenue regressions because asset purchases and the revenue they support are less likely to occur in the same period. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Correct: Asset-versus-revenue regressions are typically noisier than expense-versus-revenue regressions because asset purchases and the revenue they support are less likely to occur in the same period.",
+      "Asset-versus-revenue regressions are always more precise than expense-versus-revenue regressions. conflicts with the LM8 relationship or classification.",
+      "Timing differences between investment and resulting revenue have no effect on regression reliability. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-014",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "explain the rationale, construction, and uses of financial statement forecast models in equity valuation",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes which balance sheet items to forecast?",
+    "choices": [
+      "Every balance sheet line item should be forecast to grow with revenue.",
+      "Only line items that are both operating in nature and involve a real cash flow should be forecast to grow with the business.",
+      "Only liabilities, never assets, should be forecast to grow with the business."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Only line items that are both operating in nature and involve a real cash flow should be forecast to grow with the business. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Every balance sheet line item should be forecast to grow with revenue. conflicts with the LM8 relationship or classification.",
+      "Correct: Only line items that are both operating in nature and involve a real cash flow should be forecast to grow with the business.",
+      "Only liabilities, never assets, should be forecast to grow with the business. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-015",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "explain the rationale, construction, and uses of financial statement forecast models in equity valuation",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes financing model role?",
+    "choices": [
+      "Has no effect on forecasted FCFE.",
+      "Is only relevant for firms that pay dividends.",
+      "Determines the debt, equity, and cash needed to fund a company’s forecasted growth plan."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Determines the debt, equity, and cash needed to fund a company’s forecasted growth plan. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Has no effect on forecasted FCFE. conflicts with the LM8 relationship or classification.",
+      "Is only relevant for firms that pay dividends. conflicts with the LM8 relationship or classification.",
+      "Correct: Determines the debt, equity, and cash needed to fund a company’s forecasted growth plan."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-016",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "explain the rationale, construction, and uses of financial statement forecast models in equity valuation",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes financing needs?",
+    "choices": [
+      "The change in operating assets, less the change in non-debt liabilities and the change in retained earnings, determines whether a firm needs external funding or generates a surplus.",
+      "Equals the change in operating assets alone, ignoring internal financing sources.",
+      "Is always positive regardless of a firm’s internal financing sources."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "The change in operating assets, less the change in non-debt liabilities and the change in retained earnings, determines whether a firm needs external funding or generates a surplus. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Correct: The change in operating assets, less the change in non-debt liabilities and the change in retained earnings, determines whether a firm needs external funding or generates a surplus.",
+      "Equals the change in operating assets alone, ignoring internal financing sources. conflicts with the LM8 relationship or classification.",
+      "Is always positive regardless of a firm’s internal financing sources. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "financing-needs-eq-08"
+    ],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-017",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "explain the rationale, construction, and uses of financial statement forecast models in equity valuation",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes financing sources hierarchy?",
+    "choices": [
+      "Firms typically prefer new equity over cash or debt to fund financing needs.",
+      "Firms typically prefer cash and debt over new equity to fund a positive financing need, given the cost, dilution, and market-timing concerns associated with issuing equity.",
+      "Financing source choice has no effect on forecasted FCFE."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Firms typically prefer cash and debt over new equity to fund a positive financing need, given the cost, dilution, and market-timing concerns associated with issuing equity. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Firms typically prefer new equity over cash or debt to fund financing needs. conflicts with the LM8 relationship or classification.",
+      "Correct: Firms typically prefer cash and debt over new equity to fund a positive financing need, given the cost, dilution, and market-timing concerns associated with issuing equity.",
+      "Financing source choice has no effect on forecasted FCFE. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-018",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "explain the rationale, construction, and uses of financial statement forecast models in equity valuation",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes dividend policy and financing needs?",
+    "choices": [
+      "Dividend policy has no effect on forecasted financing needs.",
+      "Higher dividends always decrease forecasted financing needs.",
+      "Higher forecasted dividends reduce retained earnings and therefore increase forecasted financing needs, all else equal."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Higher forecasted dividends reduce retained earnings and therefore increase forecasted financing needs, all else equal. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Dividend policy has no effect on forecasted financing needs. conflicts with the LM8 relationship or classification.",
+      "Higher dividends always decrease forecasted financing needs. conflicts with the LM8 relationship or classification.",
+      "Correct: Higher forecasted dividends reduce retained earnings and therefore increase forecasted financing needs, all else equal."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-019",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "explain the rationale, construction, and uses of financial statement forecast models in equity valuation",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes FCFF sensitivity to financing choice?",
+    "choices": [
+      "Forecasted FCFF depends only on profitability and investment, so it is far less sensitive to how a financing need or surplus is allocated than FCFE is.",
+      "FCFF and FCFE are equally sensitive to financing allocation choices.",
+      "FCFF is more sensitive to financing allocation choices than FCFE."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Forecasted FCFF depends only on profitability and investment, so it is far less sensitive to how a financing need or surplus is allocated than FCFE is. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Correct: Forecasted FCFF depends only on profitability and investment, so it is far less sensitive to how a financing need or surplus is allocated than FCFE is.",
+      "FCFF and FCFE are equally sensitive to financing allocation choices. conflicts with the LM8 relationship or classification.",
+      "FCFF is more sensitive to financing allocation choices than FCFE. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-020",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "explain the rationale, construction, and uses of financial statement forecast models in equity valuation",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes level of model detail decision?",
+    "choices": [
+      "Model detail must always exactly match the original financial statement line items.",
+      "Analysts choose the appropriate level of model detail based on their focus and the value drivers involved, which may consolidate or expand upon a company’s reported line items.",
+      "Level of detail has no bearing on model tractability or interpretability."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Analysts choose the appropriate level of model detail based on their focus and the value drivers involved, which may consolidate or expand upon a company’s reported line items. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Model detail must always exactly match the original financial statement line items. conflicts with the LM8 relationship or classification.",
+      "Correct: Analysts choose the appropriate level of model detail based on their focus and the value drivers involved, which may consolidate or expand upon a company’s reported line items.",
+      "Level of detail has no bearing on model tractability or interpretability. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-021",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "evaluate the construction of an equity valuation model based on characteristics of the subject company",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes life-cycle stages and valuation focus?",
+    "choices": [
+      "The same valuation metric applies equally well across every life-cycle stage.",
+      "Historical financial data is equally available across every life-cycle stage.",
+      "Key valuation metrics shift from sales potential in the start-up phase to sustainable profits in the mature phase and capital-return capacity in decline."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Key valuation metrics shift from sales potential in the start-up phase to sustainable profits in the mature phase and capital-return capacity in decline. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "The same valuation metric applies equally well across every life-cycle stage. conflicts with the LM8 relationship or classification.",
+      "Historical financial data is equally available across every life-cycle stage. conflicts with the LM8 relationship or classification.",
+      "Correct: Key valuation metrics shift from sales potential in the start-up phase to sustainable profits in the mature phase and capital-return capacity in decline."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-022",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "evaluate the construction of an equity valuation model based on characteristics of the subject company",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes start-up valuation approach?",
+    "choices": [
+      "Relies almost entirely on a terminal value based on expected future revenue and a price-to-sales multiple, since near-term cash flow forecasts are not useful.",
+      "Relies primarily on a near-term constant-growth cash flow forecast.",
+      "Relies primarily on a price-to-book multiple applied to current book value."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Relies almost entirely on a terminal value based on expected future revenue and a price-to-sales multiple, since near-term cash flow forecasts are not useful. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Correct: Relies almost entirely on a terminal value based on expected future revenue and a price-to-sales multiple, since near-term cash flow forecasts are not useful.",
+      "Relies primarily on a near-term constant-growth cash flow forecast. conflicts with the LM8 relationship or classification.",
+      "Relies primarily on a price-to-book multiple applied to current book value. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-023",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "evaluate the construction of an equity valuation model based on characteristics of the subject company",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes start-up/growth valuation via target ROI?",
+    "choices": [
+      "Divides the terminal fundamental by the required return on equity.",
+      "Divides a terminal fundamental times a peer multiple by a target ROI, rather than discounting period-by-period at a required rate of return.",
+      "Multiplies, rather than divides, the terminal value by the target ROI."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Divides a terminal fundamental times a peer multiple by a target ROI, rather than discounting period-by-period at a required rate of return. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Divides the terminal fundamental by the required return on equity. conflicts with the LM8 relationship or classification.",
+      "Correct: Divides a terminal fundamental times a peer multiple by a target ROI, rather than discounting period-by-period at a required rate of return.",
+      "Multiplies, rather than divides, the terminal value by the target ROI. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "startup-growth-valuation-eq-08"
+    ],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-024",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "evaluate the construction of an equity valuation model based on characteristics of the subject company",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes ROI and IRR relationship?",
+    "choices": [
+      "ROI and IRR are unrelated measures of investment return.",
+      "The ROI multiple itself equals the annualized IRR.",
+      "A target ROI multiple of the original investment over n years equals one plus the annualized IRR raised to the nth power."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "A target ROI multiple of the original investment over n years equals one plus the annualized IRR raised to the nth power. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "ROI and IRR are unrelated measures of investment return. conflicts with the LM8 relationship or classification.",
+      "The ROI multiple itself equals the annualized IRR. conflicts with the LM8 relationship or classification.",
+      "Correct: A target ROI multiple of the original investment over n years equals one plus the annualized IRR raised to the nth power."
+    ],
+    "relatedFormulaIds": [
+      "roi-irr-eq-08"
+    ],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-025",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "evaluate the construction of an equity valuation model based on characteristics of the subject company",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes growth-phase valuation approach?",
+    "choices": [
+      "Targets a terminal value based on an earnings multiple, informed by disaggregated income statement projections, discounted at a target ROI.",
+      "Relies on a price-to-sales multiple in every case, identical to a start-up valuation.",
+      "Assumes a single constant growth rate with no terminal multiple."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Targets a terminal value based on an earnings multiple, informed by disaggregated income statement projections, discounted at a target ROI. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Correct: Targets a terminal value based on an earnings multiple, informed by disaggregated income statement projections, discounted at a target ROI.",
+      "Relies on a price-to-sales multiple in every case, identical to a start-up valuation. conflicts with the LM8 relationship or classification.",
+      "Assumes a single constant growth rate with no terminal multiple. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-026",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "evaluate the construction of an equity valuation model based on characteristics of the subject company",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes pre-money and post-money valuation?",
+    "choices": [
+      "Pre-money valuation equals post-money valuation plus the new equity invested.",
+      "Pre-money valuation equals post-money valuation minus the new equity invested in a financing round.",
+      "Pre-money and post-money valuation are always equal."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Pre-money valuation equals post-money valuation minus the new equity invested in a financing round. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Pre-money valuation equals post-money valuation plus the new equity invested. conflicts with the LM8 relationship or classification.",
+      "Correct: Pre-money valuation equals post-money valuation minus the new equity invested in a financing round.",
+      "Pre-money and post-money valuation are always equal. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "pre-money-valuation-eq-08"
+    ],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-027",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "evaluate the construction of an equity valuation model based on characteristics of the subject company",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes fractional ownership?",
+    "choices": [
+      "Fractional ownership equals the new equity invested divided by the pre-money valuation.",
+      "Fractional ownership is unrelated to the size of the new equity investment.",
+      "A new investor’s fractional ownership equals the new equity invested divided by the post-money valuation."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "A new investor’s fractional ownership equals the new equity invested divided by the post-money valuation. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Fractional ownership equals the new equity invested divided by the pre-money valuation. conflicts with the LM8 relationship or classification.",
+      "Fractional ownership is unrelated to the size of the new equity investment. conflicts with the LM8 relationship or classification.",
+      "Correct: A new investor’s fractional ownership equals the new equity invested divided by the post-money valuation."
+    ],
+    "relatedFormulaIds": [
+      "fractional-ownership-eq-08"
+    ],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-028",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "evaluate the construction of an equity valuation model based on characteristics of the subject company",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes mature-firm valuation approach?",
+    "choices": [
+      "Relies on the present value and relative value approaches introduced earlier, supported by extensive historical financial data.",
+      "Cannot use present value models due to insufficient historical data.",
+      "Requires a target ROI discount rate rather than a required return on equity or WACC."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Relies on the present value and relative value approaches introduced earlier, supported by extensive historical financial data. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Correct: Relies on the present value and relative value approaches introduced earlier, supported by extensive historical financial data.",
+      "Cannot use present value models due to insufficient historical data. conflicts with the LM8 relationship or classification.",
+      "Requires a target ROI discount rate rather than a required return on equity or WACC. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-029",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "evaluate the construction of an equity valuation model based on characteristics of the subject company",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes decline-phase valuation challenges?",
+    "choices": [
+      "Constant-growth models fully capture the risk of financial distress for declining firms.",
+      "Constant-growth or purely historical models understate risk for firms in decline because they implicitly assume the firm remains a going concern.",
+      "Firms in decline require no adjustment to standard present value model assumptions."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Constant-growth or purely historical models understate risk for firms in decline because they implicitly assume the firm remains a going concern. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Constant-growth models fully capture the risk of financial distress for declining firms. conflicts with the LM8 relationship or classification.",
+      "Correct: Constant-growth or purely historical models understate risk for firms in decline because they implicitly assume the firm remains a going concern.",
+      "Firms in decline require no adjustment to standard present value model assumptions. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-030",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "evaluate the construction of an equity valuation model based on characteristics of the subject company",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes decline-phase valuation approach?",
+    "choices": [
+      "Relies solely on a going-concern value with no adjustment for distress risk.",
+      "Assumes distress is impossible for firms with a long operating history.",
+      "Explicitly weights a going-concern value and a distress or liquidation value by their respective probabilities."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Explicitly weights a going-concern value and a distress or liquidation value by their respective probabilities. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Relies solely on a going-concern value with no adjustment for distress risk. conflicts with the LM8 relationship or classification.",
+      "Assumes distress is impossible for firms with a long operating history. conflicts with the LM8 relationship or classification.",
+      "Correct: Explicitly weights a going-concern value and a distress or liquidation value by their respective probabilities."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-031",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "evaluate the construction of an equity valuation model based on characteristics of the subject company",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes cash flow adjustments for declining firms?",
+    "choices": [
+      "Analysts must identify and adjust for firm-specific effects of decline, such as customers or suppliers switching to competitors or asset impairments, whose timing and magnitude are uncertain.",
+      "Declining firms require no adjustment to historical cash flow relationships.",
+      "Asset impairments never affect a declining firm’s valuation model."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Analysts must identify and adjust for firm-specific effects of decline, such as customers or suppliers switching to competitors or asset impairments, whose timing and magnitude are uncertain. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Correct: Analysts must identify and adjust for firm-specific effects of decline, such as customers or suppliers switching to competitors or asset impairments, whose timing and magnitude are uncertain.",
+      "Declining firms require no adjustment to historical cash flow relationships. conflicts with the LM8 relationship or classification.",
+      "Asset impairments never affect a declining firm’s valuation model. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-032",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "evaluate the construction of an equity valuation model based on characteristics of the subject company",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes discount rate challenges for declining firms?",
+    "choices": [
+      "Discount rates are unaffected by a rising probability of insolvency.",
+      "Both the cost of debt and the required return on equity become difficult to estimate reliably as a company’s probability of insolvency rises.",
+      "Only the cost of debt, not the cost of equity, is affected by financial distress risk."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Both the cost of debt and the required return on equity become difficult to estimate reliably as a company’s probability of insolvency rises. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Discount rates are unaffected by a rising probability of insolvency. conflicts with the LM8 relationship or classification.",
+      "Correct: Both the cost of debt and the required return on equity become difficult to estimate reliably as a company’s probability of insolvency rises.",
+      "Only the cost of debt, not the cost of equity, is affected by financial distress risk. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-033",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "evaluate the construction of an equity valuation model based on characteristics of the subject company",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes terminal value issues for declining firms?",
+    "choices": [
+      "Non-distressed peer multiples always produce reliable terminal values for declining firms.",
+      "Terminal value estimation is unnecessary for firms in decline.",
+      "Terminal value estimates based on non-distressed peer multiples introduce distortion if the firm being valued faces restructuring or liquidation."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Terminal value estimates based on non-distressed peer multiples introduce distortion if the firm being valued faces restructuring or liquidation. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Non-distressed peer multiples always produce reliable terminal values for declining firms. conflicts with the LM8 relationship or classification.",
+      "Terminal value estimation is unnecessary for firms in decline. conflicts with the LM8 relationship or classification.",
+      "Correct: Terminal value estimates based on non-distressed peer multiples introduce distortion if the firm being valued faces restructuring or liquidation."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-034",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "evaluate the construction of an equity valuation model based on characteristics of the subject company",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes financial versus controlling investors?",
+    "choices": [
+      "A financial investor typically has no influence over firm operations, while a controlling or activist investor may seek board seats or a takeover to change how the firm is run.",
+      "Financial and controlling investors always have identical influence over firm operations.",
+      "Controlling investors never seek changes to a firm’s assets or capital structure."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A financial investor typically has no influence over firm operations, while a controlling or activist investor may seek board seats or a takeover to change how the firm is run. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Correct: A financial investor typically has no influence over firm operations, while a controlling or activist investor may seek board seats or a takeover to change how the firm is run.",
+      "Financial and controlling investors always have identical influence over firm operations. conflicts with the LM8 relationship or classification.",
+      "Controlling investors never seek changes to a firm’s assets or capital structure. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-035",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "evaluate the construction of an equity valuation model based on characteristics of the subject company",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes incorporating activist investor intentions?",
+    "choices": [
+      "Publicly stated activist intentions should never be incorporated into a valuation model.",
+      "Once a controlling or activist investor’s plans are publicly stated, an analyst can translate those proposed operating, investing, or financing changes into an explicit valuation scenario.",
+      "Activist investor intentions can only affect a firm’s dividend policy, not its operations."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Once a controlling or activist investor’s plans are publicly stated, an analyst can translate those proposed operating, investing, or financing changes into an explicit valuation scenario. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Publicly stated activist intentions should never be incorporated into a valuation model. conflicts with the LM8 relationship or classification.",
+      "Correct: Once a controlling or activist investor’s plans are publicly stated, an analyst can translate those proposed operating, investing, or financing changes into an explicit valuation scenario.",
+      "Activist investor intentions can only affect a firm’s dividend policy, not its operations. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-036",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "evaluate the construction of an equity valuation model based on characteristics of the subject company",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes valuation flexibility across company characteristics?",
+    "choices": [
+      "A single valuation template is equally appropriate for every company regardless of characteristics.",
+      "Only the discount rate needs to be adjusted for differences in company characteristics.",
+      "The cash flow numerator, discount-rate denominator, forecast horizon, and terminal value method should all be adapted to a company’s life-cycle stage and ownership structure."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "The cash flow numerator, discount-rate denominator, forecast horizon, and terminal value method should all be adapted to a company’s life-cycle stage and ownership structure. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "A single valuation template is equally appropriate for every company regardless of characteristics. conflicts with the LM8 relationship or classification.",
+      "Only the discount rate needs to be adjusted for differences in company characteristics. conflicts with the LM8 relationship or classification.",
+      "Correct: The cash flow numerator, discount-rate denominator, forecast horizon, and terminal value method should all be adapted to a company’s life-cycle stage and ownership structure."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-037",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "estimate and interpret the value of an equity security based on the outputs of a financial statement forecast model",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes six-step valuation process, steps 1-2?",
+    "choices": [
+      "Gathering historical financial statements and constructing an income statement forecast are the first two steps of the disaggregated valuation process.",
+      "Estimating terminal value is always the first step.",
+      "Computing free cash flow precedes construction of the income statement forecast."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Gathering historical financial statements and constructing an income statement forecast are the first two steps of the disaggregated valuation process. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Correct: Gathering historical financial statements and constructing an income statement forecast are the first two steps of the disaggregated valuation process.",
+      "Estimating terminal value is always the first step. conflicts with the LM8 relationship or classification.",
+      "Computing free cash flow precedes construction of the income statement forecast. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-038",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "estimate and interpret the value of an equity security based on the outputs of a financial statement forecast model",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes six-step valuation process, steps 3-4?",
+    "choices": [
+      "The balance sheet forecast is unnecessary once free cash flow is computed.",
+      "Constructing a balance sheet forecast and then computing forecasted FCFF and FCFE from the two statement forecasts are the third and fourth steps.",
+      "FCFF and FCFE can be computed without a balance sheet forecast."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Constructing a balance sheet forecast and then computing forecasted FCFF and FCFE from the two statement forecasts are the third and fourth steps. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "The balance sheet forecast is unnecessary once free cash flow is computed. conflicts with the LM8 relationship or classification.",
+      "Correct: Constructing a balance sheet forecast and then computing forecasted FCFF and FCFE from the two statement forecasts are the third and fourth steps.",
+      "FCFF and FCFE can be computed without a balance sheet forecast. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-039",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "estimate and interpret the value of an equity security based on the outputs of a financial statement forecast model",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes six-step valuation process, steps 5-6?",
+    "choices": [
+      "Discounting to present value always precedes terminal value estimation.",
+      "A terminal value is optional and rarely included in the final step.",
+      "Estimating a terminal value and then discounting interim cash flows and the terminal value to a present value are the final two steps."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Estimating a terminal value and then discounting interim cash flows and the terminal value to a present value are the final two steps. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Discounting to present value always precedes terminal value estimation. conflicts with the LM8 relationship or classification.",
+      "A terminal value is optional and rarely included in the final step. conflicts with the LM8 relationship or classification.",
+      "Correct: Estimating a terminal value and then discounting interim cash flows and the terminal value to a present value are the final two steps."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-040",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "estimate and interpret the value of an equity security based on the outputs of a financial statement forecast model",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes terminal value via constant growth?",
+    "choices": [
+      "Uses the forecast’s own sustainable growth rate, derived from the final year’s reinvestment rate and return on capital.",
+      "Requires an external peer group multiple and cannot be derived from the forecast itself.",
+      "Ignores the forecast’s reinvestment rate and return on capital entirely."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Uses the forecast’s own sustainable growth rate, derived from the final year’s reinvestment rate and return on capital. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Correct: Uses the forecast’s own sustainable growth rate, derived from the final year’s reinvestment rate and return on capital.",
+      "Requires an external peer group multiple and cannot be derived from the forecast itself. conflicts with the LM8 relationship or classification.",
+      "Ignores the forecast’s reinvestment rate and return on capital entirely. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-041",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "estimate and interpret the value of an equity security based on the outputs of a financial statement forecast model",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes terminal value via relative valuation?",
+    "choices": [
+      "Cannot be used once a constant-growth terminal value has been estimated.",
+      "Applies a peer multiple to a forecast future fundamental, such as revenue, EBITDA, or earnings, as an alternative to a constant-growth terminal value.",
+      "Requires no assumption about an appropriate peer multiple."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Applies a peer multiple to a forecast future fundamental, such as revenue, EBITDA, or earnings, as an alternative to a constant-growth terminal value. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Cannot be used once a constant-growth terminal value has been estimated. conflicts with the LM8 relationship or classification.",
+      "Correct: Applies a peer multiple to a forecast future fundamental, such as revenue, EBITDA, or earnings, as an alternative to a constant-growth terminal value.",
+      "Requires no assumption about an appropriate peer multiple. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-042",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "estimate and interpret the value of an equity security based on the outputs of a financial statement forecast model",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes FCFF-to-equity value bridge in a disaggregated model?",
+    "choices": [
+      "Discounting FCFF at WACC produces equity value directly.",
+      "The market value of debt must be added, not subtracted, to reach equity value.",
+      "Discounting interim FCFF and the terminal value at WACC produces enterprise value; subtracting the market value of debt gives equity value."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Discounting interim FCFF and the terminal value at WACC produces enterprise value; subtracting the market value of debt gives equity value. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Discounting FCFF at WACC produces equity value directly. conflicts with the LM8 relationship or classification.",
+      "The market value of debt must be added, not subtracted, to reach equity value. conflicts with the LM8 relationship or classification.",
+      "Correct: Discounting interim FCFF and the terminal value at WACC produces enterprise value; subtracting the market value of debt gives equity value."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-043",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "estimate and interpret the value of an equity security based on the outputs of a financial statement forecast model",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes scenario analysis in a disaggregated model?",
+    "choices": [
+      "Building optimistic, pessimistic, and base-case scenarios, each with its own full set of forecast assumptions, communicates how sensitive the valuation is to the underlying narrative.",
+      "A single base-case scenario is sufficient because disaggregated models eliminate forecast uncertainty.",
+      "Scenario assumptions must be identical across all scenarios except for the discount rate."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Building optimistic, pessimistic, and base-case scenarios, each with its own full set of forecast assumptions, communicates how sensitive the valuation is to the underlying narrative. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Correct: Building optimistic, pessimistic, and base-case scenarios, each with its own full set of forecast assumptions, communicates how sensitive the valuation is to the underlying narrative.",
+      "A single base-case scenario is sufficient because disaggregated models eliminate forecast uncertainty. conflicts with the LM8 relationship or classification.",
+      "Scenario assumptions must be identical across all scenarios except for the discount rate. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-044",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "estimate and interpret the value of an equity security based on the outputs of a financial statement forecast model",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes probability weighting of scenario values?",
+    "choices": [
+      "Probability weighting requires objectively knowable probabilities rather than analyst judgment.",
+      "Assigning subjective probabilities to each scenario’s equity value and summing the weighted results produces a single probability-weighted intrinsic value estimate.",
+      "Only the single most likely scenario should be used, with all others discarded."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Assigning subjective probabilities to each scenario’s equity value and summing the weighted results produces a single probability-weighted intrinsic value estimate. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Probability weighting requires objectively knowable probabilities rather than analyst judgment. conflicts with the LM8 relationship or classification.",
+      "Correct: Assigning subjective probabilities to each scenario’s equity value and summing the weighted results produces a single probability-weighted intrinsic value estimate.",
+      "Only the single most likely scenario should be used, with all others discarded. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-045",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "estimate and interpret the value of an equity security based on the outputs of a financial statement forecast model",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes interpreting probability-weighted value versus market price?",
+    "choices": [
+      "The probability-weighted value cannot be compared to the current market price.",
+      "Only the optimistic scenario should be compared to the current market price.",
+      "Comparing the probability-weighted intrinsic value to the current market price supports a conclusion about whether a security is undervalued, overvalued, or fairly valued."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Comparing the probability-weighted intrinsic value to the current market price supports a conclusion about whether a security is undervalued, overvalued, or fairly valued. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "The probability-weighted value cannot be compared to the current market price. conflicts with the LM8 relationship or classification.",
+      "Only the optimistic scenario should be compared to the current market price. conflicts with the LM8 relationship or classification.",
+      "Correct: Comparing the probability-weighted intrinsic value to the current market price supports a conclusion about whether a security is undervalued, overvalued, or fairly valued."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-046",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "estimate and interpret the value of an equity security based on the outputs of a financial statement forecast model",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes sensitivity analysis using disaggregated outputs?",
+    "choices": [
+      "Disaggregated model line items allow analysts to gauge the valuation impact of changing one key variable while holding others constant.",
+      "Sensitivity analysis is not possible using a disaggregated model’s outputs.",
+      "Sensitivity analysis requires discarding the disaggregated forecast entirely."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Disaggregated model line items allow analysts to gauge the valuation impact of changing one key variable while holding others constant. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Correct: Disaggregated model line items allow analysts to gauge the valuation impact of changing one key variable while holding others constant.",
+      "Sensitivity analysis is not possible using a disaggregated model’s outputs. conflicts with the LM8 relationship or classification.",
+      "Sensitivity analysis requires discarding the disaggregated forecast entirely. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-047",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "estimate and interpret the value of an equity security based on the outputs of a financial statement forecast model",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes updating the model with new information?",
+    "choices": [
+      "A disaggregated model, once built, should never be updated with new information.",
+      "Financial statement models are revised as companies release quarterly or semiannual results or as other economic, market, or industry information becomes available.",
+      "Only annual results can trigger a model update."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Financial statement models are revised as companies release quarterly or semiannual results or as other economic, market, or industry information becomes available. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "A disaggregated model, once built, should never be updated with new information. conflicts with the LM8 relationship or classification.",
+      "Correct: Financial statement models are revised as companies release quarterly or semiannual results or as other economic, market, or industry information becomes available.",
+      "Only annual results can trigger a model update. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-048",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "estimate and interpret the value of an equity security based on the outputs of a financial statement forecast model",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes limitations of scenario probability estimates?",
+    "choices": [
+      "Subjective probability estimates are guaranteed to match the true underlying probabilities.",
+      "Multiple scenarios are typically realized simultaneously in practice.",
+      "An analyst’s subjective probability estimates are unlikely to exactly match the true, unknowable probabilities, and only one scenario will ultimately be realized."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "An analyst’s subjective probability estimates are unlikely to exactly match the true, unknowable probabilities, and only one scenario will ultimately be realized. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Subjective probability estimates are guaranteed to match the true underlying probabilities. conflicts with the LM8 relationship or classification.",
+      "Multiple scenarios are typically realized simultaneously in practice. conflicts with the LM8 relationship or classification.",
+      "Correct: An analyst’s subjective probability estimates are unlikely to exactly match the true, unknowable probabilities, and only one scenario will ultimately be realized."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-049",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "explain the rationale, construction, and uses of financial statement forecast models in equity valuation",
+    "supplementary": true,
+    "difficulty": "medium",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes practice NOPAT and disaggregated FCFF?",
+    "choices": [
+      "Revenue of 200, COGS of 90, SG&A of 50, D&A of 20, a 25% tax rate, working capital growth of 4, and long-term asset growth of 6 give NOPAT of 30 and FCFF of 20.",
+      "FCFF equals 30.",
+      "FCFF equals 40."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Revenue of 200, COGS of 90, SG&A of 50, D&A of 20, a 25% tax rate, working capital growth of 4, and long-term asset growth of 6 give NOPAT of 30 and FCFF of 20. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Correct: Revenue of 200, COGS of 90, SG&A of 50, D&A of 20, a 25% tax rate, working capital growth of 4, and long-term asset growth of 6 give NOPAT of 30 and FCFF of 20.",
+      "FCFF equals 30. conflicts with the LM8 relationship or classification.",
+      "FCFF equals 40. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "disaggregated-fcff-eq-08"
+    ],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-050",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "explain the rationale, construction, and uses of financial statement forecast models in equity valuation",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes practice regression-based expense forecast?",
+    "choices": [
+      "The forecasted expense growth rate is 4.8%.",
+      "A regression intercept of 1.0% and a slope of 0.80 applied to 6% expected revenue growth give a forecasted expense growth rate of 5.8%.",
+      "The forecasted expense growth rate is 6.8%."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "A regression intercept of 1.0% and a slope of 0.80 applied to 6% expected revenue growth give a forecasted expense growth rate of 5.8%. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "The forecasted expense growth rate is 4.8%. conflicts with the LM8 relationship or classification.",
+      "Correct: A regression intercept of 1.0% and a slope of 0.80 applied to 6% expected revenue growth give a forecasted expense growth rate of 5.8%.",
+      "The forecasted expense growth rate is 6.8%. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "regression-based-forecast-eq-08"
+    ],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-051",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "explain the rationale, construction, and uses of financial statement forecast models in equity valuation",
+    "supplementary": true,
+    "difficulty": "hard",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes practice financing needs?",
+    "choices": [
+      "Financing needs equal +1, a need for external funds.",
+      "Financing needs equal 0.",
+      "Operating assets rising by 12, non-debt liabilities rising by 5, and retained earnings rising by 8 give financing needs of -1, a surplus."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Operating assets rising by 12, non-debt liabilities rising by 5, and retained earnings rising by 8 give financing needs of -1, a surplus. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Financing needs equal +1, a need for external funds. conflicts with the LM8 relationship or classification.",
+      "Financing needs equal 0. conflicts with the LM8 relationship or classification.",
+      "Correct: Operating assets rising by 12, non-debt liabilities rising by 5, and retained earnings rising by 8 give financing needs of -1, a surplus."
+    ],
+    "relatedFormulaIds": [
+      "financing-needs-eq-08"
+    ],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-052",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "explain the rationale, construction, and uses of financial statement forecast models in equity valuation",
+    "supplementary": true,
+    "difficulty": "medium",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes practice financing surplus and FCFE?",
+    "choices": [
+      "A financing surplus of 1, added entirely to cash with no dividends, repurchases, or issuance, gives FCFE of 1 for the period.",
+      "FCFE equals 0 in this scenario.",
+      "FCFE equals -1 in this scenario."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A financing surplus of 1, added entirely to cash with no dividends, repurchases, or issuance, gives FCFE of 1 for the period. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Correct: A financing surplus of 1, added entirely to cash with no dividends, repurchases, or issuance, gives FCFE of 1 for the period.",
+      "FCFE equals 0 in this scenario. conflicts with the LM8 relationship or classification.",
+      "FCFE equals -1 in this scenario. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "financing-needs-eq-08"
+    ],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-053",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "explain the rationale, construction, and uses of financial statement forecast models in equity valuation",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes practice model detail trade-off?",
+    "choices": [
+      "Consolidating line items never needs to be reversed once assumed.",
+      "Consolidating COGS, SG&A, and depreciation into one line item simplifies a model but must be reversed if the analyst later assumes different growth rates for each component.",
+      "Consolidating line items always improves forecast accuracy."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Consolidating COGS, SG&A, and depreciation into one line item simplifies a model but must be reversed if the analyst later assumes different growth rates for each component. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Consolidating line items never needs to be reversed once assumed. conflicts with the LM8 relationship or classification.",
+      "Correct: Consolidating COGS, SG&A, and depreciation into one line item simplifies a model but must be reversed if the analyst later assumes different growth rates for each component.",
+      "Consolidating line items always improves forecast accuracy. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-054",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "evaluate the construction of an equity valuation model based on characteristics of the subject company",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes practice start-up valuation via target ROI?",
+    "choices": [
+      "The intrinsic value is about 125.0 million.",
+      "The intrinsic value is about 200.0 million.",
+      "Expected revenue of 500 million, a price-to-sales multiple of 4, and a target ROI of 12 times over six years give an intrinsic value of about 166.7 million."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Expected revenue of 500 million, a price-to-sales multiple of 4, and a target ROI of 12 times over six years give an intrinsic value of about 166.7 million. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "The intrinsic value is about 125.0 million. conflicts with the LM8 relationship or classification.",
+      "The intrinsic value is about 200.0 million. conflicts with the LM8 relationship or classification.",
+      "Correct: Expected revenue of 500 million, a price-to-sales multiple of 4, and a target ROI of 12 times over six years give an intrinsic value of about 166.7 million."
+    ],
+    "relatedFormulaIds": [
+      "startup-growth-valuation-eq-08"
+    ],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-055",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "evaluate the construction of an equity valuation model based on characteristics of the subject company",
+    "supplementary": true,
+    "difficulty": "medium",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes practice IRR implied by a target ROI?",
+    "choices": [
+      "A target ROI of 12 times over six years implies an annualized IRR of about 51.3%.",
+      "The implied IRR is about 12.0%.",
+      "The implied IRR is about 100.0%."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A target ROI of 12 times over six years implies an annualized IRR of about 51.3%. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Correct: A target ROI of 12 times over six years implies an annualized IRR of about 51.3%.",
+      "The implied IRR is about 12.0%. conflicts with the LM8 relationship or classification.",
+      "The implied IRR is about 100.0%. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "roi-irr-eq-08"
+    ],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-056",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "evaluate the construction of an equity valuation model based on characteristics of the subject company",
+    "supplementary": true,
+    "difficulty": "hard",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes practice pre-money valuation and fractional ownership?",
+    "choices": [
+      "The pre-money valuation is about 206.7 million.",
+      "A 166.7 million post-money valuation following a 40 million new equity investment implies a pre-money valuation of about 126.7 million and 24.0% fractional ownership for the new investor.",
+      "The fractional ownership is about 40.0%."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "A 166.7 million post-money valuation following a 40 million new equity investment implies a pre-money valuation of about 126.7 million and 24.0% fractional ownership for the new investor. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "The pre-money valuation is about 206.7 million. conflicts with the LM8 relationship or classification.",
+      "Correct: A 166.7 million post-money valuation following a 40 million new equity investment implies a pre-money valuation of about 126.7 million and 24.0% fractional ownership for the new investor.",
+      "The fractional ownership is about 40.0%. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "pre-money-valuation-eq-08",
+      "fractional-ownership-eq-08"
+    ],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-057",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "evaluate the construction of an equity valuation model based on characteristics of the subject company",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes practice distress-weighted valuation?",
+    "choices": [
+      "The probability-weighted value equals the full going-concern value of 80.",
+      "The probability-weighted value equals 44.0.",
+      "A 75% probability of an 80 going-concern value and a 25% probability of an 8 distress value give a probability-weighted value of 62.0."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "A 75% probability of an 80 going-concern value and a 25% probability of an 8 distress value give a probability-weighted value of 62.0. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "The probability-weighted value equals the full going-concern value of 80. conflicts with the LM8 relationship or classification.",
+      "The probability-weighted value equals 44.0. conflicts with the LM8 relationship or classification.",
+      "Correct: A 75% probability of an 80 going-concern value and a 25% probability of an 8 distress value give a probability-weighted value of 62.0."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-058",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "estimate and interpret the value of an equity security based on the outputs of a financial statement forecast model",
+    "supplementary": true,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes practice terminal value and equity value from a forecast?",
+    "choices": [
+      "A Year 5 FCFF of 20.0, NOPAT of 26.0, book value of capital of 210.0, and an 8% WACC give a sustainable growth rate of about 2.86% and a terminal firm value of about 400.0; discounting all cash flows and subtracting 60.0 of debt gives an equity value of about 252.4.",
+      "The equity value is about 312.4.",
+      "The equity value is about 400.0."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A Year 5 FCFF of 20.0, NOPAT of 26.0, book value of capital of 210.0, and an 8% WACC give a sustainable growth rate of about 2.86% and a terminal firm value of about 400.0; discounting all cash flows and subtracting 60.0 of debt gives an equity value of about 252.4. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "Correct: A Year 5 FCFF of 20.0, NOPAT of 26.0, book value of capital of 210.0, and an 8% WACC give a sustainable growth rate of about 2.86% and a terminal firm value of about 400.0; discounting all cash flows and subtracting 60.0 of debt gives an equity value of about 252.4.",
+      "The equity value is about 312.4. conflicts with the LM8 relationship or classification.",
+      "The equity value is about 400.0. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-059",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "estimate and interpret the value of an equity security based on the outputs of a financial statement forecast model",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes practice probability-weighted equity value across scenarios?",
+    "choices": [
+      "The probability-weighted value equals the base case of 252.4.",
+      "Weighting a 252.4 base case at 60%, a 340.0 optimistic case at 15%, a 150.0 stable case at 15%, and a zero downside case at 10% gives a probability-weighted equity value of about 224.9.",
+      "The probability-weighted value equals about 340.0."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Weighting a 252.4 base case at 60%, a 340.0 optimistic case at 15%, a 150.0 stable case at 15%, and a zero downside case at 10% gives a probability-weighted equity value of about 224.9. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "The probability-weighted value equals the base case of 252.4. conflicts with the LM8 relationship or classification.",
+      "Correct: Weighting a 252.4 base case at 60%, a 340.0 optimistic case at 15%, a 150.0 stable case at 15%, and a zero downside case at 10% gives a probability-weighted equity value of about 224.9.",
+      "The probability-weighted value equals about 340.0. conflicts with the LM8 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  },
+  {
+    "id": "eq-lm8-q-060",
+    "lessonId": "equity-08-financial-statement-forecasting-in-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM8",
+    "officialLearningOutcome": "estimate and interpret the value of an equity security based on the outputs of a financial statement forecast model",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes practice interpreting a valuation range against market price?",
+    "choices": [
+      "A probability-weighted value close to market price always signals undervaluation.",
+      "A probability-weighted value close to market price always signals overvaluation.",
+      "If a probability-weighted intrinsic value estimate is close to the current market price, the stock is approximately fairly valued rather than clearly undervalued or overvalued."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "If a probability-weighted intrinsic value estimate is close to the current market price, the stock is approximately fairly valued rather than clearly undervalued or overvalued. This follows official 2027 Equity LM8's treatment of financial statement forecast model construction, company-characteristic-based model adaptation, or estimating and interpreting value from model output.",
+    "incorrectChoiceExplanations": [
+      "A probability-weighted value close to market price always signals undervaluation. conflicts with the LM8 relationship or classification.",
+      "A probability-weighted value close to market price always signals overvaluation. conflicts with the LM8 relationship or classification.",
+      "Correct: If a probability-weighted intrinsic value estimate is close to the current market price, the stock is approximately fairly valued rather than clearly undervalued or overvalued."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM8"
+    ]
+  }
+]
