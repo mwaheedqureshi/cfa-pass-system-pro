@@ -1,0 +1,229 @@
+[
+  {
+    "id": "justified-pb-multiple-eq-07",
+    "name": "Justified Price-to-Book Multiple",
+    "expression": "(P/B)_t = (ROE - g) / (r_e - g)",
+    "variables": {
+      "ROE": "return on equity",
+      "g": "constant expected growth rate",
+      "r_e": "required return on equity"
+    },
+    "workedExample": "A firm with 20% ROE, 5% growth, and a 10% cost of equity has a justified P/B of (0.20-0.05)/(0.10-0.05) = 3.0.",
+    "commonMistake": "Using the cost of equity alone in the denominator without subtracting the growth rate.",
+    "meaning": "A source-supported Equity LM7 relationship for deriving or interpreting a justified relative-value multiple.",
+    "intuition": "Match numerator and denominator claimants, then derive the justified multiple from the same growth, payout, and risk drivers that price the underlying present value model.",
+    "relatedLessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "officialModuleId": "EQ-LM7",
+    "relatedLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "tags": [
+      "equity investments",
+      "LM7",
+      "valuation"
+    ]
+  },
+  {
+    "id": "peg-ratio-eq-07",
+    "name": "PEG Ratio",
+    "expression": "PEG ratio = (P/E multiple) / (Expected EPS growth rate)",
+    "variables": {
+      "P/E multiple": "observed price-to-earnings ratio",
+      "Expected EPS growth rate": "expected annual earnings-per-share growth rate, in percentage points"
+    },
+    "workedExample": "Two firms both trading at a P/E of 30 have PEG ratios of 3.0 and 1.5 given expected growth of 10% and 20% respectively; the second firm looks cheaper once growth is considered.",
+    "commonMistake": "Comparing raw P/E multiples across firms with very different growth rates without adjusting for growth via the PEG ratio.",
+    "meaning": "A source-supported Equity LM7 relationship for deriving or interpreting a justified relative-value multiple.",
+    "intuition": "Match numerator and denominator claimants, then derive the justified multiple from the same growth, payout, and risk drivers that price the underlying present value model.",
+    "relatedLessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "officialModuleId": "EQ-LM7",
+    "relatedLearningOutcome": "explain the process for using multiples to value equity based on the method of comparables and the method of forecasted fundamentals",
+    "tags": [
+      "equity investments",
+      "LM7",
+      "valuation"
+    ]
+  },
+  {
+    "id": "equity-value-pvgo-eq-07",
+    "name": "Equity Value with PVGO",
+    "expression": "P_t = E(EPS_{t+1}) / r_e + PVGO",
+    "variables": {
+      "E(EPS_t+1)": "expected next-period earnings per share",
+      "r_e": "required return on equity",
+      "PVGO": "present value of growth opportunities"
+    },
+    "workedExample": "A firm with expected EPS of 3.00 and a 10% cost of equity has a no-growth value of 30.00; if its price is 50.00, PVGO is 20.00.",
+    "commonMistake": "Treating EPS/r_e as the full price without recognizing the separate PVGO component.",
+    "meaning": "A source-supported Equity LM7 relationship for deriving or interpreting a justified relative-value multiple.",
+    "intuition": "Match numerator and denominator claimants, then derive the justified multiple from the same growth, payout, and risk drivers that price the underlying present value model.",
+    "relatedLessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "officialModuleId": "EQ-LM7",
+    "relatedLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "tags": [
+      "equity investments",
+      "LM7",
+      "valuation"
+    ]
+  },
+  {
+    "id": "pvgo-ratio-eq-07",
+    "name": "PVGO Ratio",
+    "expression": "PVGO_t / P_t = 1 - [(E(EPS_{t+1}) / P_t) / r_e]",
+    "variables": {
+      "P_t": "current share price",
+      "E(EPS_t+1)": "expected next-period earnings per share",
+      "r_e": "required return on equity"
+    },
+    "workedExample": "A 50.00 stock with a 10% cost of equity and 3.00 forward EPS has a PVGO ratio of 1 - (3.00/50.00)/0.10 = 40%.",
+    "commonMistake": "Forgetting to divide the forward earnings yield by the required return before subtracting from one.",
+    "meaning": "A source-supported Equity LM7 relationship for deriving or interpreting a justified relative-value multiple.",
+    "intuition": "Match numerator and denominator claimants, then derive the justified multiple from the same growth, payout, and risk drivers that price the underlying present value model.",
+    "relatedLessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "officialModuleId": "EQ-LM7",
+    "relatedLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "tags": [
+      "equity investments",
+      "LM7",
+      "valuation"
+    ]
+  },
+  {
+    "id": "justified-pe-multiple-eq-07",
+    "name": "Justified Trailing P/E Multiple",
+    "expression": "(P/E)_t = [(Payout ratio) x (1 + g)] / (r_e - g)",
+    "variables": {
+      "Payout ratio": "dividend payout ratio",
+      "g": "constant expected growth rate",
+      "r_e": "required return on equity"
+    },
+    "workedExample": "An 80% payout ratio, 3% growth, and an 8% cost of equity give a justified trailing P/E of 0.80(1.03)/(0.08-0.03) = 16.48.",
+    "commonMistake": "Omitting the (1+g) growth term in the numerator, which instead gives a justified forward P/E.",
+    "meaning": "A source-supported Equity LM7 relationship for deriving or interpreting a justified relative-value multiple.",
+    "intuition": "Match numerator and denominator claimants, then derive the justified multiple from the same growth, payout, and risk drivers that price the underlying present value model.",
+    "relatedLessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "officialModuleId": "EQ-LM7",
+    "relatedLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "tags": [
+      "equity investments",
+      "LM7",
+      "valuation"
+    ]
+  },
+  {
+    "id": "justified-ps-multiple-eq-07",
+    "name": "Justified Price-to-Sales Multiple",
+    "expression": "(P/S)_t = (Net profit margin) x (Payout ratio) x (1 + g) / (r_e - g)",
+    "variables": {
+      "Net profit margin": "net income divided by sales",
+      "Payout ratio": "dividend payout ratio",
+      "g": "constant expected growth rate",
+      "r_e": "required return on equity"
+    },
+    "workedExample": "A 15% net profit margin, 80% payout ratio, 3% growth, and 8% cost of equity give a justified P/S of 0.15(0.80)(1.03)/(0.08-0.03) = 2.47.",
+    "commonMistake": "Omitting the net profit margin term, which instead gives the justified P/E rather than P/S.",
+    "meaning": "A source-supported Equity LM7 relationship for deriving or interpreting a justified relative-value multiple.",
+    "intuition": "Match numerator and denominator claimants, then derive the justified multiple from the same growth, payout, and risk drivers that price the underlying present value model.",
+    "relatedLessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "officialModuleId": "EQ-LM7",
+    "relatedLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "tags": [
+      "equity investments",
+      "LM7",
+      "valuation"
+    ]
+  },
+  {
+    "id": "justified-ev-ebitda-multiple-eq-07",
+    "name": "Justified EV/EBITDA Multiple",
+    "expression": "EV/EBITDA = (1-t)/(WACC-g) + [Dep(t)/EBITDA]/(WACC-g) - [CapEx/EBITDA]/(WACC-g) - [ΔWC/EBITDA]/(WACC-g)",
+    "variables": {
+      "t": "tax rate",
+      "WACC": "weighted average cost of capital",
+      "g": "constant expected growth rate of FCFF",
+      "Dep": "depreciation expense",
+      "CapEx": "capital expenditures",
+      "ΔWC": "change in net working capital"
+    },
+    "workedExample": "EBITDA of 300, depreciation of 150, capital expenditures of 190, a 30% tax rate, 7.1% WACC, and 2% growth give a justified multiple of 13.73 + 2.94 - 12.42 = 4.25.",
+    "commonMistake": "Adding, rather than subtracting, the capital expenditure and working-capital terms.",
+    "meaning": "A source-supported Equity LM7 relationship for deriving or interpreting a justified relative-value multiple.",
+    "intuition": "Match numerator and denominator claimants, then derive the justified multiple from the same growth, payout, and risk drivers that price the underlying present value model.",
+    "relatedLessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "officialModuleId": "EQ-LM7",
+    "relatedLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "tags": [
+      "equity investments",
+      "LM7",
+      "valuation"
+    ]
+  },
+  {
+    "id": "value-to-book-ratio-eq-07",
+    "name": "Value-to-Book (EV-to-Book) Ratio",
+    "expression": "EV-to-book = (MV of equity + MV of debt - Cash) / (BV of equity + BV of debt - Cash)",
+    "variables": {
+      "MV of equity": "market value of equity",
+      "MV of debt": "market value of debt",
+      "BV of equity": "book value of equity",
+      "BV of debt": "book value of debt",
+      "Cash": "cash and short-term investments"
+    },
+    "workedExample": "A firm with 950 of equity market value, 500 of debt, and 100 of cash, against 200 of book equity and 500 of book debt (both net of the same 100 cash), has an EV-to-book ratio of 1,350/600 = 2.25.",
+    "commonMistake": "Comparing price-to-book across firms with materially different leverage instead of switching to an EV-to-book measure.",
+    "meaning": "A source-supported Equity LM7 relationship for deriving or interpreting a justified relative-value multiple.",
+    "intuition": "Match numerator and denominator claimants, then derive the justified multiple from the same growth, payout, and risk drivers that price the underlying present value model.",
+    "relatedLessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "officialModuleId": "EQ-LM7",
+    "relatedLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "tags": [
+      "equity investments",
+      "LM7",
+      "valuation"
+    ]
+  },
+  {
+    "id": "justified-value-to-book-eq-07",
+    "name": "Justified Value-to-Book (Return on Capital) Multiple",
+    "expression": "Value-to-book = [Return on capital x (1 - Reinvestment rate)] / (WACC - g)",
+    "variables": {
+      "Return on capital": "after-tax EBIT divided by book value of capital",
+      "Reinvestment rate": "net new investment divided by after-tax EBIT",
+      "WACC": "weighted average cost of capital",
+      "g": "constant expected growth rate"
+    },
+    "workedExample": "An 8.08% return on capital, a 38.1% reinvestment rate, a 7.5% WACC, and 3% growth give a justified value-to-book of 0.0808(1-0.381)/(0.075-0.03) = 1.11.",
+    "commonMistake": "Using return on equity and a dividend-based retention rate instead of return on capital and the reinvestment rate.",
+    "meaning": "A source-supported Equity LM7 relationship for deriving or interpreting a justified relative-value multiple.",
+    "intuition": "Match numerator and denominator claimants, then derive the justified multiple from the same growth, payout, and risk drivers that price the underlying present value model.",
+    "relatedLessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "officialModuleId": "EQ-LM7",
+    "relatedLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "tags": [
+      "equity investments",
+      "LM7",
+      "valuation"
+    ]
+  },
+  {
+    "id": "trailing-dividend-yield-eq-07",
+    "name": "Justified Trailing Dividend Yield",
+    "expression": "(Div_t / P_t) = (r_e - g) / (1 + g)",
+    "variables": {
+      "Div_t": "trailing dividend per share",
+      "P_t": "current share price",
+      "r_e": "required return on equity",
+      "g": "constant expected growth rate"
+    },
+    "workedExample": "An 80% payout ratio, 3% growth, and an 8% cost of equity give a justified trailing dividend yield of (0.08-0.03)/1.03 = 4.85%.",
+    "commonMistake": "Using the required return alone without adjusting for the growth rate in the numerator and denominator.",
+    "meaning": "A source-supported Equity LM7 relationship for deriving or interpreting a justified relative-value multiple.",
+    "intuition": "Match numerator and denominator claimants, then derive the justified multiple from the same growth, payout, and risk drivers that price the underlying present value model.",
+    "relatedLessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "officialModuleId": "EQ-LM7",
+    "relatedLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "tags": [
+      "equity investments",
+      "LM7",
+      "valuation"
+    ]
+  }
+]

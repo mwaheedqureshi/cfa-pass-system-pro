@@ -1,0 +1,912 @@
+[
+  {
+    "id": "eq-lm7-fc-001",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "explain the process for using multiples to value equity based on the method of comparables and the method of forecasted fundamentals",
+    "supplementary": false,
+    "front": "LM7: relative valuation core assumption?",
+    "back": "Relative valuation assumes similar assets should trade at similar prices, comparing a firm’s multiple to those of comparable companies.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-002",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "explain the process for using multiples to value equity based on the method of comparables and the method of forecasted fundamentals",
+    "supplementary": false,
+    "front": "LM7: relative valuation process step 1?",
+    "back": "Choosing an appropriate peer group of comparable companies is the first step of the relative valuation process.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-003",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "explain the process for using multiples to value equity based on the method of comparables and the method of forecasted fundamentals",
+    "supplementary": false,
+    "front": "LM7: numerator-denominator claimant matching?",
+    "back": "A multiple’s numerator and denominator must reflect the same claimants: an equity numerator needs an equity denominator, and an enterprise-value numerator needs a denominator available to all capital providers.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-004",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "explain the process for using multiples to value equity based on the method of comparables and the method of forecasted fundamentals",
+    "supplementary": false,
+    "front": "LM7: method of comparables?",
+    "back": "Estimates a justified multiple from the central tendency, usually the median, of peer group multiples.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-005",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "explain the process for using multiples to value equity based on the method of comparables and the method of forecasted fundamentals",
+    "supplementary": false,
+    "front": "LM7: method of forecasted fundamentals?",
+    "back": "Derives a justified multiple algebraically from a present value model, expressed as a function of a firm’s own growth, profitability, payout, and risk.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-006",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "explain the process for using multiples to value equity based on the method of comparables and the method of forecasted fundamentals",
+    "supplementary": false,
+    "front": "LM7: median versus mean in a skewed distribution?",
+    "back": "In a positively skewed distribution of multiples, the median is a more representative measure of central tendency than the mean.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-007",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "explain the process for using multiples to value equity based on the method of comparables and the method of forecasted fundamentals",
+    "supplementary": false,
+    "front": "LM7: PEG ratio?",
+    "back": "Divides a P/E multiple by the expected EPS growth rate to standardize for growth differences across peers.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-008",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "explain the process for using multiples to value equity based on the method of comparables and the method of forecasted fundamentals",
+    "supplementary": false,
+    "front": "LM7: cross-sectional regression approach?",
+    "back": "Estimates a multiple as a linear function of several fundamentals across peer firms; a large positive residual suggests undervaluation.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-009",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "explain the process for using multiples to value equity based on the method of comparables and the method of forecasted fundamentals",
+    "supplementary": false,
+    "front": "LM7: direct versus indirect application of multiples?",
+    "back": "A justified multiple can be applied directly to infer a current price, or indirectly as an input to a present value model’s terminal value.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-010",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "explain the process for using multiples to value equity based on the method of comparables and the method of forecasted fundamentals",
+    "supplementary": false,
+    "front": "LM7: outlier treatment in peer comparisons?",
+    "back": "Analysts must decide whether to exclude outliers, such as firms with negative-earnings-driven P/E multiples, from a peer group comparison.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-011",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "supplementary": false,
+    "front": "LM7: justified price-to-book multiple?",
+    "back": "Derived from the constant growth dividend model, equal to the spread between ROE and growth divided by the spread between the cost of equity and growth.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-012",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "supplementary": false,
+    "front": "LM7: trailing versus forward P/E?",
+    "back": "Trailing P/E uses the last four quarters of earnings; forward P/E uses next-period consensus earnings estimates.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-013",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "supplementary": false,
+    "front": "LM7: price with no growth opportunities?",
+    "back": "A firm with no growth opportunities would pay out all earnings as dividends, so its price equals expected earnings per share divided by the cost of equity.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-014",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "supplementary": false,
+    "front": "LM7: equity value with PVGO?",
+    "back": "Price equals expected next-period earnings per share divided by the cost of equity, plus the present value of growth opportunities.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-015",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "supplementary": false,
+    "front": "LM7: PVGO ratio?",
+    "back": "One minus the ratio of the forward earnings yield to the cost of equity.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-016",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "supplementary": false,
+    "front": "LM7: negative PVGO interpretation?",
+    "back": "A negative PVGO signals that reinvestment is expected to diminish value, suggesting earnings should instead be distributed to shareholders.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-017",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "supplementary": false,
+    "front": "LM7: justified trailing P/E?",
+    "back": "Equal to the payout ratio times one plus the growth rate, divided by the spread between the cost of equity and the growth rate.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-018",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "supplementary": false,
+    "front": "LM7: P/E sensitivity to cost of equity?",
+    "back": "Justified P/E falls as the cost of equity rises, holding payout and growth constant.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-019",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "supplementary": false,
+    "front": "LM7: P/E sensitivity to growth?",
+    "back": "Justified P/E rises as the growth rate rises, holding payout and cost of equity constant.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-020",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "supplementary": false,
+    "front": "LM7: drawbacks of P/E?",
+    "back": "P/E is misleading or undefined when earnings are negative, near zero, or distorted by non-recurring items.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-021",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "supplementary": false,
+    "front": "LM7: normalized EPS for cyclical firms?",
+    "back": "Analysts substitute a full-cycle historical average or an average-ROE-based estimate for trailing EPS when valuing cyclical firms.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-022",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "supplementary": false,
+    "front": "LM7: P/S applicability and claimant mismatch?",
+    "back": "Price-to-sales avoids the negative-denominator problem but mismatches an equity numerator against a denominator available to all capital providers, so it is best used for firms with little or no leverage.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-023",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "supplementary": false,
+    "front": "LM7: justified price-to-sales multiple?",
+    "back": "Equal to net profit margin times the payout ratio times one plus the growth rate, divided by the spread between the cost of equity and the growth rate.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-024",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "supplementary": false,
+    "front": "LM7: P/S and P/E relationship?",
+    "back": "Justified P/S equals justified P/E multiplied by the net profit margin.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-025",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "supplementary": false,
+    "front": "LM7: EV/EBITDA rationale?",
+    "back": "Pairs enterprise value with EBITDA to avoid the claimant mismatch of price-based multiples, useful for capital-intensive firms with high leverage or depreciation.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-026",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "supplementary": false,
+    "front": "LM7: justified EV/EBITDA multiple?",
+    "back": "Combines an after-tax base term, a depreciation tax-shield add-back, and subtractions for capital expenditures and working-capital investment, each divided by the spread between WACC and growth.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-027",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "supplementary": false,
+    "front": "LM7: EV/EBITDA sensitivity to capital expenditures?",
+    "back": "Higher capital expenditures reduce the justified EV/EBITDA multiple, holding other factors constant.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-028",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "supplementary": false,
+    "front": "LM7: EV/EBITDA sensitivity to growth and WACC?",
+    "back": "A lower WACC and a higher growth rate both raise the justified EV/EBITDA multiple, holding other factors constant.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-029",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "supplementary": false,
+    "front": "LM7: price-to-book applicability?",
+    "back": "Most meaningful for firms with comparable leverage and asset composition, such as banks.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-030",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "supplementary": false,
+    "front": "LM7: value-to-book (EV-to-book) ratio?",
+    "back": "Compares firm value or enterprise value to book value of total capital, useful when leverage differs materially or book value of equity is negative.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-031",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "supplementary": false,
+    "front": "LM7: justified value-to-book multiple?",
+    "back": "Equal to return on capital times one minus the reinvestment rate, divided by the spread between WACC and growth.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-032",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "supplementary": false,
+    "front": "LM7: dividend yield definition?",
+    "back": "Dividends per share divided by price; the inverse of the price-to-dividend multiple.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-033",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "supplementary": false,
+    "front": "LM7: justified trailing dividend yield?",
+    "back": "Equal to the spread between the cost of equity and the growth rate, divided by one plus the growth rate.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-034",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "supplementary": false,
+    "front": "LM7: dividend yield relationship to growth and cost of equity?",
+    "back": "Justified dividend yield rises with the cost of equity and falls as the growth rate rises.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-035",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "supplementary": false,
+    "front": "LM7: cash-flow-based multiple advantages?",
+    "back": "Cash flow measures are direct inputs to DCF valuation and are generally less susceptible to manipulation than earnings.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-036",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "supplementary": false,
+    "front": "LM7: industry-specific multiples?",
+    "back": "Link value directly to sector-specific drivers, such as reserves or production, but sacrifice comparability across industries.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-037",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "determine a potential peer group for multiples-based equity valuation based on a company’s industry classification or specific drivers of expected return",
+    "supplementary": false,
+    "front": "LM7: industry-based peer group rationale?",
+    "back": "Firms with the same principal business activity typically face similar competitive forces, suppliers, and customers.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-038",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "determine a potential peer group for multiples-based equity valuation based on a company’s industry classification or specific drivers of expected return",
+    "supplementary": false,
+    "front": "LM7: peer group refinement?",
+    "back": "Analysts commonly exclude firms below a size threshold or with outlier multiples distorted by non-recurring items.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-039",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "determine a potential peer group for multiples-based equity valuation based on a company’s industry classification or specific drivers of expected return",
+    "supplementary": false,
+    "front": "LM7: concentrated industry challenge?",
+    "back": "Firms in industries with few competitors have limited peer group candidates, making present value methods more likely to be relied upon.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-040",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "determine a potential peer group for multiples-based equity valuation based on a company’s industry classification or specific drivers of expected return",
+    "supplementary": false,
+    "front": "LM7: life-cycle stage differences within an industry?",
+    "back": "Peer firms at different life-cycle stages may need to be excluded, though over-narrowing the peer group should be avoided.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-041",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "determine a potential peer group for multiples-based equity valuation based on a company’s industry classification or specific drivers of expected return",
+    "supplementary": false,
+    "front": "LM7: multi-industry (diversified) firms?",
+    "back": "A weighted average of industry peer group multiples, based on the proportion of revenue, income, or assets in each segment, is a common approach.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-042",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "determine a potential peer group for multiples-based equity valuation based on a company’s industry classification or specific drivers of expected return",
+    "supplementary": false,
+    "front": "LM7: factor-based peer groups?",
+    "back": "Group companies by statistical characteristics linked to risk and return, such as beta, rather than by industry classification.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-043",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "determine a potential peer group for multiples-based equity valuation based on a company’s industry classification or specific drivers of expected return",
+    "supplementary": false,
+    "front": "LM7: beta and the capital asset pricing model?",
+    "back": "A higher-beta stock has a higher expected return than the market; beta measures a security’s correlation with overall market returns.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-044",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "determine a potential peer group for multiples-based equity valuation based on a company’s industry classification or specific drivers of expected return",
+    "supplementary": false,
+    "front": "LM7: factor-based peer group limitation?",
+    "back": "A factor relationship estimated over one period is not guaranteed to hold over another, risking model misspecification.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-045",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "describe the use of multiples based on past, current, and projected future values in estimating equity value",
+    "supplementary": false,
+    "front": "LM7: current multiples?",
+    "back": "Use the most recent reported period, offering timeliness but exposure to that single period’s non-recurring items, accounting choices, or cyclical position.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-046",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "describe the use of multiples based on past, current, and projected future values in estimating equity value",
+    "supplementary": false,
+    "front": "LM7: historical multiples, own history?",
+    "back": "Comparing a firm’s multiple to its own past values helps assess deterioration or improvement expected to continue.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-047",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "describe the use of multiples based on past, current, and projected future values in estimating equity value",
+    "supplementary": false,
+    "front": "LM7: historical multiples, peer comparison over time?",
+    "back": "Comparing a firm’s historical multiples to peer historical averages over the same period assesses relative performance under similar conditions.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-048",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "describe the use of multiples based on past, current, and projected future values in estimating equity value",
+    "supplementary": false,
+    "front": "LM7: peer group mispricing risk?",
+    "back": "An entire peer group or industry may be over- or undervalued, so a firm’s multiple relative to fairly priced peers can still be misleading.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-049",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "describe the use of multiples based on past, current, and projected future values in estimating equity value",
+    "supplementary": false,
+    "front": "LM7: projected (forward) multiples?",
+    "back": "Use consensus or analyst-forecast fundamentals, useful for firms with an expected earnings inflection.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-050",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "describe the use of multiples based on past, current, and projected future values in estimating equity value",
+    "supplementary": false,
+    "front": "LM7: terminal value via a multiple?",
+    "back": "Applying a peer multiple to a forecast future fundamental provides an alternative to a stable-growth terminal value assumption.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-051",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "describe the use of multiples based on past, current, and projected future values in estimating equity value",
+    "supplementary": false,
+    "front": "LM7: sensitivity of intrinsic value to terminal-value method?",
+    "back": "Switching between a stable-growth terminal value and a multiple-based terminal value can produce materially different intrinsic value estimates.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-052",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "describe the use of multiples based on past, current, and projected future values in estimating equity value",
+    "supplementary": false,
+    "front": "LM7: combining relative and present value approaches?",
+    "back": "Relative valuation is best used together with present value methods rather than in isolation, since neither approach alone captures every element of value.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-053",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "explain the process for using multiples to value equity based on the method of comparables and the method of forecasted fundamentals",
+    "supplementary": true,
+    "front": "LM7: practice PEG ratio interpretation?",
+    "back": "Two firms with an identical P/E of 30 but growth of 10% and 20% have PEG ratios of 3.0 and 1.5 respectively; the higher-growth firm looks cheaper once growth is considered.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-054",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "supplementary": true,
+    "front": "LM7: practice justified P/B?",
+    "back": "A firm with 20% ROE, 5% growth, and a 10% cost of equity has a justified P/B of 3.0.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-055",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "supplementary": true,
+    "front": "LM7: practice PVGO ratio?",
+    "back": "A 50.00 stock with a 10% cost of equity and 3.00 forward EPS has a PVGO ratio of 40%, or 20.00 per share.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-056",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "supplementary": true,
+    "front": "LM7: practice justified P/E?",
+    "back": "An 80% payout ratio, 3% growth, and an 8% cost of equity give a justified trailing P/E of 16.48.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-057",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "supplementary": true,
+    "front": "LM7: practice justified P/S?",
+    "back": "A 15% net profit margin, 80% payout ratio, 3% growth, and 8% cost of equity give a justified P/S of 2.47.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-058",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "supplementary": true,
+    "front": "LM7: practice justified EV/EBITDA?",
+    "back": "EBITDA of 300, depreciation of 150, capital expenditures of 190, a 30% tax rate, 7.1% WACC, and 2% growth give a justified EV/EBITDA of about 4.25.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-059",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "supplementary": true,
+    "front": "LM7: practice justified value-to-book?",
+    "back": "An 8.08% return on capital, a 38.1% reinvestment rate, a 7.5% WACC, and 3% growth give a justified value-to-book of about 1.11.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-060",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "supplementary": true,
+    "front": "LM7: practice justified dividend yield?",
+    "back": "An 80% payout ratio, 3% growth, and an 8% cost of equity give a justified trailing dividend yield of about 4.85%.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-061",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "calculate and interpret price and enterprise value multiples, and describe their appropriate uses",
+    "supplementary": true,
+    "front": "LM7: practice P/S-to-P/E consistency?",
+    "back": "Dividing a justified P/S of 2.47 by a 15% net profit margin recovers the same 16.48 justified P/E computed directly.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-062",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "determine a potential peer group for multiples-based equity valuation based on a company’s industry classification or specific drivers of expected return",
+    "supplementary": true,
+    "front": "LM7: practice weighted peer multiple?",
+    "back": "A firm with 65% of sales from a segment with a 10.5 peer EV/EBITDA and 35% from a segment with an 18.3 peer EV/EBITDA has a weighted peer multiple of about 13.2.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-063",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "describe the use of multiples based on past, current, and projected future values in estimating equity value",
+    "supplementary": true,
+    "front": "LM7: practice terminal value via a multiple?",
+    "back": "A 3,120,000 base FCFE growing 12% for three years, valued with a Year-3 P/FCFE terminal multiple of 15 and a 10% required return, gives an intrinsic value of about 59.1 million.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-064",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "describe the use of multiples based on past, current, and projected future values in estimating equity value",
+    "supplementary": true,
+    "front": "LM7: practice terminal value via a multiple, market cap?",
+    "back": "A firm with 700 million in trailing earnings and a peer median trailing P/E of 16.0 has an estimated market-cap value of 11,200 million.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  },
+  {
+    "id": "eq-lm7-fc-065",
+    "lessonId": "equity-07-relative-value-equity-valuation-approaches",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM7",
+    "officialLearningOutcome": "describe the use of multiples based on past, current, and projected future values in estimating equity value",
+    "supplementary": true,
+    "front": "LM7: practice combined present-value and relative-value estimate?",
+    "back": "Discounting five years of FCFE at 10% gives a present value of 2,771, and a Year-5-net-income terminal value at a 16.0 peer P/E discounted at 10% gives 10,730, for a total market-cap estimate of 13,501.",
+    "tags": [
+      "equity investments",
+      "LM7"
+    ]
+  }
+]
