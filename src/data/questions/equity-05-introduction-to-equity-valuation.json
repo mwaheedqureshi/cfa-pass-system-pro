@@ -1,0 +1,1446 @@
+[
+  {
+    "id": "eq-lm5-q-001",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "contrast price and value for an equity security",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes market price?",
+    "choices": [
+      "The observed, freely traded price reflecting the collective and differing expectations of market participants.",
+      "A value that is fixed and identical to intrinsic value at all times.",
+      "An unobservable estimate based on a single analyst’s model."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "The observed, freely traded price reflecting the collective and differing expectations of market participants. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "Correct: The observed, freely traded price reflecting the collective and differing expectations of market participants.",
+      "A value that is fixed and identical to intrinsic value at all times. conflicts with the LM5 relationship or classification.",
+      "An unobservable estimate based on a single analyst’s model. conflicts with the LM5 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-002",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "contrast price and value for an equity security",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes intrinsic value?",
+    "choices": [
+      "The price printed on a company’s stock certificate.",
+      "An unobserved, unobservable estimate of a share’s true value based on the present value of its expected future cash flows.",
+      "A value that never differs from the observed market price."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "An unobserved, unobservable estimate of a share’s true value based on the present value of its expected future cash flows. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "The price printed on a company’s stock certificate. conflicts with the LM5 relationship or classification.",
+      "Correct: An unobserved, unobservable estimate of a share’s true value based on the present value of its expected future cash flows.",
+      "A value that never differs from the observed market price. conflicts with the LM5 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-003",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "contrast price and value for an equity security",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes investor perceived value?",
+    "choices": [
+      "A value identical across all investors by definition.",
+      "The average of all analysts’ price targets, updated daily.",
+      "Each market participant’s own estimate of value, which may differ significantly from other investors’ estimates and from price."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Each market participant’s own estimate of value, which may differ significantly from other investors’ estimates and from price. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "A value identical across all investors by definition. conflicts with the LM5 relationship or classification.",
+      "The average of all analysts’ price targets, updated daily. conflicts with the LM5 relationship or classification.",
+      "Correct: Each market participant’s own estimate of value, which may differ significantly from other investors’ estimates and from price."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-004",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "contrast price and value for an equity security",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes naive or story-based valuation?",
+    "choices": [
+      "A narrative-driven approach not linked to in-depth economic or financial analysis, common in meme stocks.",
+      "A rigorous discounted cash flow approach.",
+      "A method requiring audited financial statements."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A narrative-driven approach not linked to in-depth economic or financial analysis, common in meme stocks. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "Correct: A narrative-driven approach not linked to in-depth economic or financial analysis, common in meme stocks.",
+      "A rigorous discounted cash flow approach. conflicts with the LM5 relationship or classification.",
+      "A method requiring audited financial statements. conflicts with the LM5 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-005",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "contrast price and value for an equity security",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes relative valuation approach?",
+    "choices": [
+      "Estimating value solely from a firm’s own historical cash flows discounted at its own rate.",
+      "Comparing observed financial or market multiples of a company to a relevant peer group.",
+      "A method used exclusively for private companies."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Comparing observed financial or market multiples of a company to a relevant peer group. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "Estimating value solely from a firm’s own historical cash flows discounted at its own rate. conflicts with the LM5 relationship or classification.",
+      "Correct: Comparing observed financial or market multiples of a company to a relevant peer group.",
+      "A method used exclusively for private companies. conflicts with the LM5 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-006",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "contrast price and value for an equity security",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes absolute or fundamental valuation?",
+    "choices": [
+      "Comparing a firm’s multiple only to its own past multiples.",
+      "Assigning value based on social-media sentiment alone.",
+      "Estimating share value using expected cash flows discounted at an appropriate required rate of return."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Estimating share value using expected cash flows discounted at an appropriate required rate of return. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "Comparing a firm’s multiple only to its own past multiples. conflicts with the LM5 relationship or classification.",
+      "Assigning value based on social-media sentiment alone. conflicts with the LM5 relationship or classification.",
+      "Correct: Estimating share value using expected cash flows discounted at an appropriate required rate of return."
+    ],
+    "relatedFormulaIds": [
+      "generalized-intrinsic-value-eq-05"
+    ],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-007",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "contrast price and value for an equity security",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes undervalued signal?",
+    "choices": [
+      "When perceived value exceeds price, investors tend to buy or increase exposure and issuers tend to repurchase shares.",
+      "When perceived value exceeds price, issuers typically issue new shares.",
+      "When perceived value exceeds price, investors typically sell shares."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "When perceived value exceeds price, investors tend to buy or increase exposure and issuers tend to repurchase shares. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "Correct: When perceived value exceeds price, investors tend to buy or increase exposure and issuers tend to repurchase shares.",
+      "When perceived value exceeds price, issuers typically issue new shares. conflicts with the LM5 relationship or classification.",
+      "When perceived value exceeds price, investors typically sell shares. conflicts with the LM5 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-008",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "contrast price and value for an equity security",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes overvalued signal?",
+    "choices": [
+      "When price exceeds perceived value, issuers typically repurchase shares.",
+      "When price exceeds perceived value, investors tend to sell or reduce exposure and issuers tend to issue new shares.",
+      "When price exceeds perceived value, investors typically increase exposure."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "When price exceeds perceived value, investors tend to sell or reduce exposure and issuers tend to issue new shares. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "When price exceeds perceived value, issuers typically repurchase shares. conflicts with the LM5 relationship or classification.",
+      "Correct: When price exceeds perceived value, investors tend to sell or reduce exposure and issuers tend to issue new shares.",
+      "When price exceeds perceived value, investors typically increase exposure. conflicts with the LM5 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-009",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "contrast price and value for an equity security",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes scenario analysis in valuation?",
+    "choices": [
+      "Ignoring uncertainty by always using only the base case.",
+      "A method that eliminates the need for a discount rate.",
+      "Assigning probabilities to alternative outcomes and using probability-weighted values rather than a single point estimate."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Assigning probabilities to alternative outcomes and using probability-weighted values rather than a single point estimate. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "Ignoring uncertainty by always using only the base case. conflicts with the LM5 relationship or classification.",
+      "A method that eliminates the need for a discount rate. conflicts with the LM5 relationship or classification.",
+      "Correct: Assigning probabilities to alternative outcomes and using probability-weighted values rather than a single point estimate."
+    ],
+    "relatedFormulaIds": [
+      "scenario-weighted-value-eq-05"
+    ],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-010",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "contrast price and value for an equity security",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes floating-bar (football field) chart?",
+    "choices": [
+      "A side-by-side comparison of a stock’s trading-price range and one or more estimated intrinsic-value ranges.",
+      "A chart used only to display historical dividends.",
+      "A chart that replaces the need for any valuation model."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A side-by-side comparison of a stock’s trading-price range and one or more estimated intrinsic-value ranges. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "Correct: A side-by-side comparison of a stock’s trading-price range and one or more estimated intrinsic-value ranges.",
+      "A chart used only to display historical dividends. conflicts with the LM5 relationship or classification.",
+      "A chart that replaces the need for any valuation model. conflicts with the LM5 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-011",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "contrast the use of book value of equity, market capitalization, and enterprise value as indicators of intrinsic value",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes book value of equity?",
+    "choices": [
+      "The market value of a firm’s equity on a given trading day.",
+      "The difference between the book value of a firm’s assets and its book value of liabilities from audited financial statements.",
+      "The present value of a firm’s expected future dividends."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "The difference between the book value of a firm’s assets and its book value of liabilities from audited financial statements. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "The market value of a firm’s equity on a given trading day. conflicts with the LM5 relationship or classification.",
+      "Correct: The difference between the book value of a firm’s assets and its book value of liabilities from audited financial statements.",
+      "The present value of a firm’s expected future dividends. conflicts with the LM5 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "book-value-of-equity-eq-05"
+    ],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-012",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "contrast the use of book value of equity, market capitalization, and enterprise value as indicators of intrinsic value",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes intangibles excluded from book value?",
+    "choices": [
+      "Intangible assets are always included at full market value in book value.",
+      "Goodwill is a liability that increases book value of equity.",
+      "Analysts often exclude goodwill and other intangible assets because they are inconsistently recorded and can distort comparisons across firms."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Analysts often exclude goodwill and other intangible assets because they are inconsistently recorded and can distort comparisons across firms. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "Intangible assets are always included at full market value in book value. conflicts with the LM5 relationship or classification.",
+      "Goodwill is a liability that increases book value of equity. conflicts with the LM5 relationship or classification.",
+      "Correct: Analysts often exclude goodwill and other intangible assets because they are inconsistently recorded and can distort comparisons across firms."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-013",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "contrast the use of book value of equity, market capitalization, and enterprise value as indicators of intrinsic value",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes book value per share?",
+    "choices": [
+      "Shareholders’ equity divided by shares outstanding, a per-share measure of net asset value.",
+      "Market capitalization divided by shares outstanding.",
+      "Total assets divided by shares outstanding, ignoring liabilities."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Shareholders’ equity divided by shares outstanding, a per-share measure of net asset value. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "Correct: Shareholders’ equity divided by shares outstanding, a per-share measure of net asset value.",
+      "Market capitalization divided by shares outstanding. conflicts with the LM5 relationship or classification.",
+      "Total assets divided by shares outstanding, ignoring liabilities. conflicts with the LM5 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "book-value-per-share-eq-05"
+    ],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-014",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "contrast the use of book value of equity, market capitalization, and enterprise value as indicators of intrinsic value",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes market capitalization?",
+    "choices": [
+      "A measure updated only when audited financial statements are released.",
+      "Price per share multiplied by shares outstanding, changing continuously as price moves.",
+      "The sum of book value of equity and enterprise value."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Price per share multiplied by shares outstanding, changing continuously as price moves. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "A measure updated only when audited financial statements are released. conflicts with the LM5 relationship or classification.",
+      "Correct: Price per share multiplied by shares outstanding, changing continuously as price moves.",
+      "The sum of book value of equity and enterprise value. conflicts with the LM5 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "market-capitalization-eq-05"
+    ],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-015",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "contrast the use of book value of equity, market capitalization, and enterprise value as indicators of intrinsic value",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes market cap versus book value timing?",
+    "choices": [
+      "Book value changes daily while market capitalization is fixed each quarter.",
+      "Both measures update only at fiscal year-end.",
+      "Market capitalization changes daily with price, while book value of equity changes only when periodic financial statements are issued."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Market capitalization changes daily with price, while book value of equity changes only when periodic financial statements are issued. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "Book value changes daily while market capitalization is fixed each quarter. conflicts with the LM5 relationship or classification.",
+      "Both measures update only at fiscal year-end. conflicts with the LM5 relationship or classification.",
+      "Correct: Market capitalization changes daily with price, while book value of equity changes only when periodic financial statements are issued."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-016",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "contrast the use of book value of equity, market capitalization, and enterprise value as indicators of intrinsic value",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes price-to-book ratio?",
+    "choices": [
+      "The ratio of price, or market capitalization, to book value of equity per share, or in total.",
+      "The ratio of enterprise value to EBITDA.",
+      "The ratio of dividends to book value of liabilities."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "The ratio of price, or market capitalization, to book value of equity per share, or in total. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "Correct: The ratio of price, or market capitalization, to book value of equity per share, or in total.",
+      "The ratio of enterprise value to EBITDA. conflicts with the LM5 relationship or classification.",
+      "The ratio of dividends to book value of liabilities. conflicts with the LM5 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "price-to-book-eq-05"
+    ],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-017",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "contrast the use of book value of equity, market capitalization, and enterprise value as indicators of intrinsic value",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes P/B leverage caveat?",
+    "choices": [
+      "P/B is unaffected by differences in financial leverage across firms.",
+      "P/B comparisons are only meaningful across firms with similar leverage, since leverage affects the equity claim on a given asset base.",
+      "P/B can only be calculated for firms with zero debt."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "P/B comparisons are only meaningful across firms with similar leverage, since leverage affects the equity claim on a given asset base. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "P/B is unaffected by differences in financial leverage across firms. conflicts with the LM5 relationship or classification.",
+      "Correct: P/B comparisons are only meaningful across firms with similar leverage, since leverage affects the equity claim on a given asset base.",
+      "P/B can only be calculated for firms with zero debt. conflicts with the LM5 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-018",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "contrast the use of book value of equity, market capitalization, and enterprise value as indicators of intrinsic value",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes enterprise value?",
+    "choices": [
+      "The market value of equity alone, ignoring debt and preferred shares.",
+      "The book value of assets minus the book value of liabilities.",
+      "The market value of equity plus the market value of debt and preferred shares, minus cash and short-term investments."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "The market value of equity plus the market value of debt and preferred shares, minus cash and short-term investments. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "The market value of equity alone, ignoring debt and preferred shares. conflicts with the LM5 relationship or classification.",
+      "The book value of assets minus the book value of liabilities. conflicts with the LM5 relationship or classification.",
+      "Correct: The market value of equity plus the market value of debt and preferred shares, minus cash and short-term investments."
+    ],
+    "relatedFormulaIds": [
+      "enterprise-value-eq-05"
+    ],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-019",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "contrast the use of book value of equity, market capitalization, and enterprise value as indicators of intrinsic value",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes why cash is subtracted in enterprise value?",
+    "choices": [
+      "An acquirer could use the target’s cash and short-term investments to help fund the purchase or retire debt, so EV nets it out.",
+      "Cash is subtracted because it is classified as a liability on the balance sheet.",
+      "Cash is subtracted to make enterprise value equal to market capitalization."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "An acquirer could use the target’s cash and short-term investments to help fund the purchase or retire debt, so EV nets it out. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "Correct: An acquirer could use the target’s cash and short-term investments to help fund the purchase or retire debt, so EV nets it out.",
+      "Cash is subtracted because it is classified as a liability on the balance sheet. conflicts with the LM5 relationship or classification.",
+      "Cash is subtracted to make enterprise value equal to market capitalization. conflicts with the LM5 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-020",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "contrast the use of book value of equity, market capitalization, and enterprise value as indicators of intrinsic value",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes enterprise value multiple?",
+    "choices": [
+      "Enterprise value divided by dividends per share.",
+      "Enterprise value divided by a revenue or operating-profit measure such as EBITDA, used to compare firms with different capital structures.",
+      "A measure available only for firms with negative earnings."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Enterprise value divided by a revenue or operating-profit measure such as EBITDA, used to compare firms with different capital structures. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "Enterprise value divided by dividends per share. conflicts with the LM5 relationship or classification.",
+      "Correct: Enterprise value divided by a revenue or operating-profit measure such as EBITDA, used to compare firms with different capital structures.",
+      "A measure available only for firms with negative earnings. conflicts with the LM5 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "ev-multiple-eq-05"
+    ],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-021",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "contrast the use of book value of equity, market capitalization, and enterprise value as indicators of intrinsic value",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes enterprise value currency comparability?",
+    "choices": [
+      "Enterprise value is automatically comparable across currencies without adjustment.",
+      "EV-based multiples cannot be compared across firms reporting in the same currency.",
+      "Enterprise value is measured in a company’s reporting currency, so EVs of firms reporting in different currencies are not directly comparable without translation, though EV-based multiples are not currency-based."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Enterprise value is measured in a company’s reporting currency, so EVs of firms reporting in different currencies are not directly comparable without translation, though EV-based multiples are not currency-based. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "Enterprise value is automatically comparable across currencies without adjustment. conflicts with the LM5 relationship or classification.",
+      "EV-based multiples cannot be compared across firms reporting in the same currency. conflicts with the LM5 relationship or classification.",
+      "Correct: Enterprise value is measured in a company’s reporting currency, so EVs of firms reporting in different currencies are not directly comparable without translation, though EV-based multiples are not currency-based."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-022",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "contrast the use of book value of equity, market capitalization, and enterprise value as indicators of intrinsic value",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes negative book value implication?",
+    "choices": [
+      "A negative book value of equity may signal financial distress, though some profitable firms sustain negative book value through large distributions or intangible-heavy business models.",
+      "A negative book value of equity is mathematically impossible.",
+      "A negative book value of equity always means a firm is unprofitable."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A negative book value of equity may signal financial distress, though some profitable firms sustain negative book value through large distributions or intangible-heavy business models. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "Correct: A negative book value of equity may signal financial distress, though some profitable firms sustain negative book value through large distributions or intangible-heavy business models.",
+      "A negative book value of equity is mathematically impossible. conflicts with the LM5 relationship or classification.",
+      "A negative book value of equity always means a firm is unprofitable. conflicts with the LM5 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-023",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "describe major categories of equity valuation models and explain their advantages and disadvantages",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes absolute versus relative valuation approaches?",
+    "choices": [
+      "Absolute and relative approaches always produce identical value estimates.",
+      "Absolute approaches estimate a firm’s own cash flows or asset value directly; relative approaches compare observable multiples to a peer group.",
+      "Relative valuation requires forecasting a firm’s cash flows over an indefinite horizon."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Absolute approaches estimate a firm’s own cash flows or asset value directly; relative approaches compare observable multiples to a peer group. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "Absolute and relative approaches always produce identical value estimates. conflicts with the LM5 relationship or classification.",
+      "Correct: Absolute approaches estimate a firm’s own cash flows or asset value directly; relative approaches compare observable multiples to a peer group.",
+      "Relative valuation requires forecasting a firm’s cash flows over an indefinite horizon. conflicts with the LM5 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-024",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "describe major categories of equity valuation models and explain their advantages and disadvantages",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes present value model general idea?",
+    "choices": [
+      "Comparing a firm’s price to peer multiples without any discounting.",
+      "Summing a firm’s historical accounting profits without adjustment.",
+      "Discounting a chosen cash flow metric, such as dividends, FCFE, FCFF, or residual income, at an appropriate required rate of return."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Discounting a chosen cash flow metric, such as dividends, FCFE, FCFF, or residual income, at an appropriate required rate of return. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "Comparing a firm’s price to peer multiples without any discounting. conflicts with the LM5 relationship or classification.",
+      "Summing a firm’s historical accounting profits without adjustment. conflicts with the LM5 relationship or classification.",
+      "Correct: Discounting a chosen cash flow metric, such as dividends, FCFE, FCFF, or residual income, at an appropriate required rate of return."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-025",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "describe major categories of equity valuation models and explain their advantages and disadvantages",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes dividend discount model appropriateness?",
+    "choices": [
+      "Most appropriate for mature firms with stable, consistent dividend policies, discounted at the required return on equity.",
+      "Most appropriate for firms that pay no dividends at all.",
+      "Always uses the weighted average cost of capital as the discount rate."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Most appropriate for mature firms with stable, consistent dividend policies, discounted at the required return on equity. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "Correct: Most appropriate for mature firms with stable, consistent dividend policies, discounted at the required return on equity.",
+      "Most appropriate for firms that pay no dividends at all. conflicts with the LM5 relationship or classification.",
+      "Always uses the weighted average cost of capital as the discount rate. conflicts with the LM5 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-026",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "describe major categories of equity valuation models and explain their advantages and disadvantages",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes FCFE model appropriateness?",
+    "choices": [
+      "Appropriate only for firms with a changing capital structure.",
+      "Appropriate for valuing equity of firms with inconsistent or no dividends and an expected stable capital structure.",
+      "Discounted at the weighted average cost of capital."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Appropriate for valuing equity of firms with inconsistent or no dividends and an expected stable capital structure. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "Appropriate only for firms with a changing capital structure. conflicts with the LM5 relationship or classification.",
+      "Correct: Appropriate for valuing equity of firms with inconsistent or no dividends and an expected stable capital structure.",
+      "Discounted at the weighted average cost of capital. conflicts with the LM5 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "fcfe-eq-05"
+    ],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-027",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "describe major categories of equity valuation models and explain their advantages and disadvantages",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes FCFF model appropriateness?",
+    "choices": [
+      "Appropriate only for firms with no debt.",
+      "Discounted at the required return on equity.",
+      "Appropriate when a firm has high or changing leverage, discounted at the weighted average cost of capital."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Appropriate when a firm has high or changing leverage, discounted at the weighted average cost of capital. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "Appropriate only for firms with no debt. conflicts with the LM5 relationship or classification.",
+      "Discounted at the required return on equity. conflicts with the LM5 relationship or classification.",
+      "Correct: Appropriate when a firm has high or changing leverage, discounted at the weighted average cost of capital."
+    ],
+    "relatedFormulaIds": [
+      "fcff-eq-05"
+    ],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-028",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "describe major categories of equity valuation models and explain their advantages and disadvantages",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes residual income model appropriateness?",
+    "choices": [
+      "Appropriate for firms without book-value distortions that have inconsistent dividends or negative free cash flow, placing less emphasis on terminal value.",
+      "Appropriate only for firms with significant book-value distortions.",
+      "A model based purely on market price multiples."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Appropriate for firms without book-value distortions that have inconsistent dividends or negative free cash flow, placing less emphasis on terminal value. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "Correct: Appropriate for firms without book-value distortions that have inconsistent dividends or negative free cash flow, placing less emphasis on terminal value.",
+      "Appropriate only for firms with significant book-value distortions. conflicts with the LM5 relationship or classification.",
+      "A model based purely on market price multiples. conflicts with the LM5 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "residual-income-value-eq-05"
+    ],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-029",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "describe major categories of equity valuation models and explain their advantages and disadvantages",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes present value model discount rate choice?",
+    "choices": [
+      "All four present value models always use the same discount rate.",
+      "Dividend, FCFE, and residual income models discount at the required return on equity; FCFF discounts at the weighted average cost of capital.",
+      "FCFE is discounted at the weighted average cost of capital."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Dividend, FCFE, and residual income models discount at the required return on equity; FCFF discounts at the weighted average cost of capital. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "All four present value models always use the same discount rate. conflicts with the LM5 relationship or classification.",
+      "Correct: Dividend, FCFE, and residual income models discount at the required return on equity; FCFF discounts at the weighted average cost of capital.",
+      "FCFE is discounted at the weighted average cost of capital. conflicts with the LM5 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-030",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "describe major categories of equity valuation models and explain their advantages and disadvantages",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes present value model advantages?",
+    "choices": [
+      "Requires no assumptions about future cash flows.",
+      "Produces identical value estimates regardless of the model or horizon chosen.",
+      "A rigorous, financial-statement-based approach that flexibly incorporates changes in revenue, margins, investment, and distribution policy."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "A rigorous, financial-statement-based approach that flexibly incorporates changes in revenue, margins, investment, and distribution policy. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "Requires no assumptions about future cash flows. conflicts with the LM5 relationship or classification.",
+      "Produces identical value estimates regardless of the model or horizon chosen. conflicts with the LM5 relationship or classification.",
+      "Correct: A rigorous, financial-statement-based approach that flexibly incorporates changes in revenue, margins, investment, and distribution policy."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-031",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "describe major categories of equity valuation models and explain their advantages and disadvantages",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes present value model disadvantages?",
+    "choices": [
+      "Sensitivity to uncertain input assumptions and the level of forecasting detail required, which may obscure equity market dynamics.",
+      "Present value models require no forecast of future cash flows.",
+      "Present value models are never sensitive to the discount rate used."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Sensitivity to uncertain input assumptions and the level of forecasting detail required, which may obscure equity market dynamics. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "Correct: Sensitivity to uncertain input assumptions and the level of forecasting detail required, which may obscure equity market dynamics.",
+      "Present value models require no forecast of future cash flows. conflicts with the LM5 relationship or classification.",
+      "Present value models are never sensitive to the discount rate used. conflicts with the LM5 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-032",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "describe major categories of equity valuation models and explain their advantages and disadvantages",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes asset-based valuation model idea?",
+    "choices": [
+      "Estimating value solely from discounted future dividends.",
+      "Estimating value by summing the fair market value of a firm’s assets and subtracting its liabilities.",
+      "Estimating value solely from a peer group’s price-to-earnings ratio."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Estimating value by summing the fair market value of a firm’s assets and subtracting its liabilities. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "Estimating value solely from discounted future dividends. conflicts with the LM5 relationship or classification.",
+      "Correct: Estimating value by summing the fair market value of a firm’s assets and subtracting its liabilities.",
+      "Estimating value solely from a peer group’s price-to-earnings ratio. conflicts with the LM5 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-033",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "describe major categories of equity valuation models and explain their advantages and disadvantages",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes asset-based model advantages?",
+    "choices": [
+      "Always the most accurate model for a going concern with strong brand value.",
+      "Requires no market-based pricing information.",
+      "Straightforward valuation using market-based asset prices, useful for valuing a division, individual assets, or a liquidation."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Straightforward valuation using market-based asset prices, useful for valuing a division, individual assets, or a liquidation. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "Always the most accurate model for a going concern with strong brand value. conflicts with the LM5 relationship or classification.",
+      "Requires no market-based pricing information. conflicts with the LM5 relationship or classification.",
+      "Correct: Straightforward valuation using market-based asset prices, useful for valuing a division, individual assets, or a liquidation."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-034",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "describe major categories of equity valuation models and explain their advantages and disadvantages",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes asset-based model disadvantages?",
+    "choices": [
+      "Inadequate consideration of going-concern earning power, competitive position, and management effectiveness, and may ignore taxes and other liabilities.",
+      "Fully captures a firm’s competitive position and management quality.",
+      "Always overstates the value of asset-light companies."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Inadequate consideration of going-concern earning power, competitive position, and management effectiveness, and may ignore taxes and other liabilities. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "Correct: Inadequate consideration of going-concern earning power, competitive position, and management effectiveness, and may ignore taxes and other liabilities.",
+      "Fully captures a firm’s competitive position and management quality. conflicts with the LM5 relationship or classification.",
+      "Always overstates the value of asset-light companies. conflicts with the LM5 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-035",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "describe major categories of equity valuation models and explain their advantages and disadvantages",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes relative valuation P/E?",
+    "choices": [
+      "Enterprise value divided by EBITDA.",
+      "Price per share divided by earnings per share, compared to a peer or composite average to assess relative value.",
+      "Book value of equity divided by shares outstanding."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Price per share divided by earnings per share, compared to a peer or composite average to assess relative value. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "Enterprise value divided by EBITDA. conflicts with the LM5 relationship or classification.",
+      "Correct: Price per share divided by earnings per share, compared to a peer or composite average to assess relative value.",
+      "Book value of equity divided by shares outstanding. conflicts with the LM5 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "price-to-earnings-eq-05"
+    ],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-036",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "describe major categories of equity valuation models and explain their advantages and disadvantages",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes relative valuation EV/EBITDA?",
+    "choices": [
+      "A measure that can only be applied to firms with negative earnings.",
+      "Price divided by dividends per share.",
+      "Enterprise value divided by EBITDA, useful when earnings are volatile or negative since EBITDA is less likely to be negative."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Enterprise value divided by EBITDA, useful when earnings are volatile or negative since EBITDA is less likely to be negative. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "A measure that can only be applied to firms with negative earnings. conflicts with the LM5 relationship or classification.",
+      "Price divided by dividends per share. conflicts with the LM5 relationship or classification.",
+      "Correct: Enterprise value divided by EBITDA, useful when earnings are volatile or negative since EBITDA is less likely to be negative."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-037",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "describe major categories of equity valuation models and explain their advantages and disadvantages",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes relative valuation advantages?",
+    "choices": [
+      "Simplicity and straightforward application, facilitating comparisons among similar companies without forecasting a full cash flow horizon.",
+      "Always more accurate than any present value model.",
+      "Eliminates the need to choose a comparable peer group."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Simplicity and straightforward application, facilitating comparisons among similar companies without forecasting a full cash flow horizon. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "Correct: Simplicity and straightforward application, facilitating comparisons among similar companies without forecasting a full cash flow horizon.",
+      "Always more accurate than any present value model. conflicts with the LM5 relationship or classification.",
+      "Eliminates the need to choose a comparable peer group. conflicts with the LM5 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-038",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "describe major categories of equity valuation models and explain their advantages and disadvantages",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes relative valuation disadvantages?",
+    "choices": [
+      "Relative valuation never depends on the choice of peer group.",
+      "Difficulty choosing appropriate comparable companies, and multiples built on a negative denominator, such as negative earnings, are not economically meaningful.",
+      "Multiples are always meaningful regardless of the sign of the denominator."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Difficulty choosing appropriate comparable companies, and multiples built on a negative denominator, such as negative earnings, are not economically meaningful. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "Relative valuation never depends on the choice of peer group. conflicts with the LM5 relationship or classification.",
+      "Correct: Difficulty choosing appropriate comparable companies, and multiples built on a negative denominator, such as negative earnings, are not economically meaningful.",
+      "Multiples are always meaningful regardless of the sign of the denominator. conflicts with the LM5 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-039",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "describe major categories of equity valuation models and explain their advantages and disadvantages",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes reconciling multiple valuation approaches?",
+    "choices": [
+      "Selecting only the single highest value estimate produced by any model.",
+      "Averaging estimates is never useful once more than one model has been applied.",
+      "Combining estimates from several models, sometimes weighted by confidence in each model’s assumptions, to form a synthesis view of intrinsic value."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Combining estimates from several models, sometimes weighted by confidence in each model’s assumptions, to form a synthesis view of intrinsic value. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "Selecting only the single highest value estimate produced by any model. conflicts with the LM5 relationship or classification.",
+      "Averaging estimates is never useful once more than one model has been applied. conflicts with the LM5 relationship or classification.",
+      "Correct: Combining estimates from several models, sometimes weighted by confidence in each model’s assumptions, to form a synthesis view of intrinsic value."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-040",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "describe major categories of equity valuation models and explain their advantages and disadvantages",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes residual income and price-to-book?",
+    "choices": [
+      "If a firm is expected to generate residual income over time, its price-to-book ratio should exceed one.",
+      "Residual income has no relationship to the price-to-book ratio.",
+      "A price-to-book ratio above one implies negative expected residual income."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "If a firm is expected to generate residual income over time, its price-to-book ratio should exceed one. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "Correct: If a firm is expected to generate residual income over time, its price-to-book ratio should exceed one.",
+      "Residual income has no relationship to the price-to-book ratio. conflicts with the LM5 relationship or classification.",
+      "A price-to-book ratio above one implies negative expected residual income. conflicts with the LM5 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-041",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "describe major categories of equity valuation models and explain their advantages and disadvantages",
+    "supplementary": true,
+    "difficulty": "hard",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes practice price-to-book?",
+    "choices": [
+      "It has a price-to-book ratio of 0.21.",
+      "A firm priced at 95 per share with book value per share of 20.00 has a price-to-book ratio of 4.75.",
+      "It has a price-to-book ratio of 20.00."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "A firm priced at 95 per share with book value per share of 20.00 has a price-to-book ratio of 4.75. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "It has a price-to-book ratio of 0.21. conflicts with the LM5 relationship or classification.",
+      "Correct: A firm priced at 95 per share with book value per share of 20.00 has a price-to-book ratio of 4.75.",
+      "It has a price-to-book ratio of 20.00. conflicts with the LM5 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "price-to-book-eq-05"
+    ],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-042",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "describe major categories of equity valuation models and explain their advantages and disadvantages",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes practice enterprise value?",
+    "choices": [
+      "It has an enterprise value of 1,550.",
+      "It has an enterprise value of 450.",
+      "A firm with 950 of equity market value, 500 of debt, and 100 of cash has an enterprise value of 1,350."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "A firm with 950 of equity market value, 500 of debt, and 100 of cash has an enterprise value of 1,350. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "It has an enterprise value of 1,550. conflicts with the LM5 relationship or classification.",
+      "It has an enterprise value of 450. conflicts with the LM5 relationship or classification.",
+      "Correct: A firm with 950 of equity market value, 500 of debt, and 100 of cash has an enterprise value of 1,350."
+    ],
+    "relatedFormulaIds": [
+      "enterprise-value-eq-05"
+    ],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-043",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "describe major categories of equity valuation models and explain their advantages and disadvantages",
+    "supplementary": true,
+    "difficulty": "medium",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes practice EV/EBITDA?",
+    "choices": [
+      "An enterprise value of 1,350 and EBITDA of 150 give an EV/EBITDA multiple of 9.00.",
+      "The multiple is 0.11.",
+      "The multiple is 15.00."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "An enterprise value of 1,350 and EBITDA of 150 give an EV/EBITDA multiple of 9.00. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "Correct: An enterprise value of 1,350 and EBITDA of 150 give an EV/EBITDA multiple of 9.00.",
+      "The multiple is 0.11. conflicts with the LM5 relationship or classification.",
+      "The multiple is 15.00. conflicts with the LM5 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "ev-multiple-eq-05"
+    ],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-044",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "describe major categories of equity valuation models and explain their advantages and disadvantages",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes practice FCFF?",
+    "choices": [
+      "FCFF equals 500.",
+      "Cash flow from operations of 900, after-tax interest expense of 60, and capital expenditures of 400 give FCFF of 560.",
+      "FCFF equals 1,360."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Cash flow from operations of 900, after-tax interest expense of 60, and capital expenditures of 400 give FCFF of 560. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "FCFF equals 500. conflicts with the LM5 relationship or classification.",
+      "Correct: Cash flow from operations of 900, after-tax interest expense of 60, and capital expenditures of 400 give FCFF of 560.",
+      "FCFF equals 1,360. conflicts with the LM5 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "fcff-eq-05"
+    ],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-045",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "describe major categories of equity valuation models and explain their advantages and disadvantages",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes practice FCFE?",
+    "choices": [
+      "FCFE equals 560.",
+      "FCFE equals 1,300.",
+      "Cash flow from operations of 900, capital expenditures of 400, and zero net debt issuance give FCFE of 500."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Cash flow from operations of 900, capital expenditures of 400, and zero net debt issuance give FCFE of 500. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "FCFE equals 560. conflicts with the LM5 relationship or classification.",
+      "FCFE equals 1,300. conflicts with the LM5 relationship or classification.",
+      "Correct: Cash flow from operations of 900, capital expenditures of 400, and zero net debt issuance give FCFE of 500."
+    ],
+    "relatedFormulaIds": [
+      "fcfe-eq-05"
+    ],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-046",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "describe major categories of equity valuation models and explain their advantages and disadvantages",
+    "supplementary": true,
+    "difficulty": "hard",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes practice residual income value?",
+    "choices": [
+      "Book value of equity of 40.00, one year of residual income of 4.00, and a terminal excess of 6.00 discounted at 10% give an intrinsic value of 49.09.",
+      "The intrinsic value is 50.00.",
+      "The intrinsic value is 40.00."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Book value of equity of 40.00, one year of residual income of 4.00, and a terminal excess of 6.00 discounted at 10% give an intrinsic value of 49.09. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "Correct: Book value of equity of 40.00, one year of residual income of 4.00, and a terminal excess of 6.00 discounted at 10% give an intrinsic value of 49.09.",
+      "The intrinsic value is 50.00. conflicts with the LM5 relationship or classification.",
+      "The intrinsic value is 40.00. conflicts with the LM5 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "residual-income-value-eq-05"
+    ],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-047",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "describe major categories of equity valuation models and explain their advantages and disadvantages",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes practice price-to-earnings?",
+    "choices": [
+      "The P/E is 0.11.",
+      "A 95 share price and earnings per share of 10.00 give a trailing P/E of 9.50.",
+      "The P/E is 105.00."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "A 95 share price and earnings per share of 10.00 give a trailing P/E of 9.50. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "The P/E is 0.11. conflicts with the LM5 relationship or classification.",
+      "Correct: A 95 share price and earnings per share of 10.00 give a trailing P/E of 9.50.",
+      "The P/E is 105.00. conflicts with the LM5 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "price-to-earnings-eq-05"
+    ],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-048",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "describe major categories of equity valuation models and explain their advantages and disadvantages",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes practice scenario-weighted value, equal weights?",
+    "choices": [
+      "The weighted value is 34.93.",
+      "The weighted value is 20.32.",
+      "Three equally likely outcomes of 18.25, 26.59, and 34.93 give a probability-weighted value of 26.59."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Three equally likely outcomes of 18.25, 26.59, and 34.93 give a probability-weighted value of 26.59. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "The weighted value is 34.93. conflicts with the LM5 relationship or classification.",
+      "The weighted value is 20.32. conflicts with the LM5 relationship or classification.",
+      "Correct: Three equally likely outcomes of 18.25, 26.59, and 34.93 give a probability-weighted value of 26.59."
+    ],
+    "relatedFormulaIds": [
+      "scenario-weighted-value-eq-05"
+    ],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-049",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "describe major categories of equity valuation models and explain their advantages and disadvantages",
+    "supplementary": true,
+    "difficulty": "medium",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes practice scenario-weighted value, unequal weights?",
+    "choices": [
+      "Weighting the same three outcomes at 30% worst case, 50% base case, and 20% best case gives a probability-weighted value of 25.76.",
+      "The weighted value is 26.59.",
+      "The weighted value is 27.90."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Weighting the same three outcomes at 30% worst case, 50% base case, and 20% best case gives a probability-weighted value of 25.76. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "Correct: Weighting the same three outcomes at 30% worst case, 50% base case, and 20% best case gives a probability-weighted value of 25.76.",
+      "The weighted value is 26.59. conflicts with the LM5 relationship or classification.",
+      "The weighted value is 27.90. conflicts with the LM5 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "scenario-weighted-value-eq-05"
+    ],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  },
+  {
+    "id": "eq-lm5-q-050",
+    "lessonId": "equity-05-introduction-to-equity-valuation",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM5",
+    "officialLearningOutcome": "describe major categories of equity valuation models and explain their advantages and disadvantages",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes practice book value per share?",
+    "choices": [
+      "The book value per share is 2,000.00.",
+      "A firm with book value of equity of 200 and 10 shares outstanding has a book value per share of 20.00.",
+      "The book value per share is 0.05."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "A firm with book value of equity of 200 and 10 shares outstanding has a book value per share of 20.00. This follows official 2027 Equity LM5's treatment of price versus value, observable value indicators, or equity valuation model categories.",
+    "incorrectChoiceExplanations": [
+      "The book value per share is 2,000.00. conflicts with the LM5 relationship or classification.",
+      "Correct: A firm with book value of equity of 200 and 10 shares outstanding has a book value per share of 20.00.",
+      "The book value per share is 0.05. conflicts with the LM5 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "book-value-per-share-eq-05"
+    ],
+    "tags": [
+      "equity investments",
+      "LM5"
+    ]
+  }
+]

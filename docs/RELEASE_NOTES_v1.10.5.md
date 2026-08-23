@@ -1,0 +1,7 @@
+# v1.10.5 — Equity LM5
+
+Equity LM5, **Introduction to Equity Valuation**, is verified from the official 2027 curriculum only (PDF pp. 115–154; printed pp. 105–144). It publishes the three exact LOS through route `equity-05-introduction-to-equity-valuation`.
+
+The release adds 50 questions and 50 flashcards (40 official-target and 10 supplementary each), 12 source-supported formulas (generalized intrinsic-value/DCF model, scenario-weighted value, book value of equity and per share, market capitalization, price-to-book, enterprise value, EV multiple, FCFF, FCFE, price-to-earnings, and the residual income model), 10 original worked examples, 7 original synthesis exhibits, one tested Equity Valuation Building Blocks Lab, and one chapter exam. Every worked-example figure sourced from the official text (the EUR26.59/EUR25.76 scenario-weighted values, the 4.75/4.00 price-to-book comparison, the 1,350/9.00 enterprise-value and EV/EBITDA figures) was independently recalculated and matches. See `KNOWN_ISSUES.md` KI-L26 for an honest reconciliation of the 12-formula count against the mapping-stage "discovery only" placeholder, and KI-L27 for an arithmetic error the lab's own unit test caught and that was corrected before this release was finalized.
+
+Equity is now 5/12 modules and 14/37 LOS published (41.67%). LM1–LM4 are preserved; LM6–LM12 remain pending. Quantitative Methods, Economics, Financial Statement Analysis, and Corporate Issuers content remain frozen. The measured initial bundle is 1,242.26 kB (201.15 kB gzip).

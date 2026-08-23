@@ -42,6 +42,7 @@ import equityQuestions01 from '../data/questions/equity-01-equity-instrument-fea
 import equityQuestions02 from '../data/questions/equity-02-equity-jurisdictions-classes-and-the-voting-process.json';
 import equityQuestions03 from '../data/questions/equity-03-equity-issuance-and-trading.json';
 import equityQuestions04 from '../data/questions/equity-04-sources-of-equity-returns.json';
+import equityQuestions05 from '../data/questions/equity-05-introduction-to-equity-valuation.json';
 import {ComprehensiveAssessment} from '../components/practice/ComprehensiveAssessment';
 import {EconomicsComprehensiveAssessment} from '../components/practice/EconomicsComprehensiveAssessment';
 import {ChapterExam} from '../components/practice/ChapterExam';
@@ -53,7 +54,7 @@ const quantitative=[...returnsQuestions,...benchmarkQuestions,...tvmQuestions,..
 const economics=[...economicsQuestions,...economicsQuestions02,...economicsQuestions03,...economicsQuestions04,...economicsQuestions05,...economicsQuestions06,...economicsQuestions07,...economicsQuestions08] as Question[];
 const fsa=[...fsaQuestions01,...fsaQuestions02,...fsaQuestions03,...fsaQuestions04,...fsaQuestions05,...fsaQuestions06,...fsaQuestions07,...fsaQuestions08,...fsaQuestions09,...fsaQuestions10,...fsaQuestions11,...fsaQuestions12] as unknown as Question[];
 const corporateIssuers=[...corporateIssuersQuestions01,...corporateIssuersQuestions02,...corporateIssuersQuestions03,...corporateIssuersQuestions04,...corporateIssuersQuestions05,...corporateIssuersQuestions06,...corporateIssuersQuestions07] as unknown as Question[];
-const equity=[...equityQuestions01,...equityQuestions02,...equityQuestions03,...equityQuestions04] as unknown as Question[];
+const equity=[...equityQuestions01,...equityQuestions02,...equityQuestions03,...equityQuestions04,...equityQuestions05] as unknown as Question[];
 const questions=[...quantitative,...economics,...fsa,...corporateIssuers,...equity] as Question[];
 
 export function PracticePage(){

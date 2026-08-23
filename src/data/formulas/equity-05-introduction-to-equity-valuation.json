@@ -1,0 +1,262 @@
+[
+  {
+    "id": "generalized-intrinsic-value-eq-05",
+    "name": "Generalized Intrinsic Value (DCF) Model",
+    "expression": "IV_t = sum[E(CF_{t+i}) / (1 + r_e)^i] + E(P_{t+n}) / (1 + r_e)^n",
+    "variables": {
+      "E(CF_t+i)": "expected cash flow available to investors in period t+i",
+      "E(P_t+n)": "expected terminal price at the end of the horizon",
+      "r_e": "required rate of return"
+    },
+    "workedExample": "A one-year expected cash flow of 3.00 and terminal price of 58.00 discounted at 11% give (3.00 + 58.00) / 1.11 = 54.95.",
+    "commonMistake": "Discounting only the terminal price and omitting interim expected cash flows.",
+    "meaning": "A source-supported Equity LM5 relationship for estimating intrinsic value or observable value indicators.",
+    "intuition": "Separate observable measures (book value, market cap, enterprise value) from model-based intrinsic value estimates before comparing price to value.",
+    "relatedLessonId": "equity-05-introduction-to-equity-valuation",
+    "officialModuleId": "EQ-LM5",
+    "relatedLearningOutcome": "contrast price and value for an equity security",
+    "tags": [
+      "equity investments",
+      "LM5",
+      "valuation"
+    ]
+  },
+  {
+    "id": "scenario-weighted-value-eq-05",
+    "name": "Scenario-Weighted Intrinsic Value",
+    "expression": "IV_t = sum[Probability(i) x P_{t,i}]",
+    "variables": {
+      "Probability(i)": "probability assigned to scenario i",
+      "P_t,i": "expected share price under scenario i"
+    },
+    "workedExample": "Three equally likely outcomes of 18.25, 26.59, and 34.93 give a probability-weighted value of 26.59.",
+    "commonMistake": "Using unweighted average scenario prices when probabilities are unequal.",
+    "meaning": "A source-supported Equity LM5 relationship for estimating intrinsic value or observable value indicators.",
+    "intuition": "Separate observable measures (book value, market cap, enterprise value) from model-based intrinsic value estimates before comparing price to value.",
+    "relatedLessonId": "equity-05-introduction-to-equity-valuation",
+    "officialModuleId": "EQ-LM5",
+    "relatedLearningOutcome": "contrast price and value for an equity security",
+    "tags": [
+      "equity investments",
+      "LM5",
+      "valuation"
+    ]
+  },
+  {
+    "id": "book-value-of-equity-eq-05",
+    "name": "Book Value of Equity",
+    "expression": "BVE_t = Book value(Assets)_t - Book value(Liabilities)_t",
+    "variables": {
+      "Book value(Assets)_t": "book value of assets from audited financial statements",
+      "Book value(Liabilities)_t": "book value of liabilities from audited financial statements"
+    },
+    "workedExample": "A firm with assets of 800 and liabilities of 600 has book value of equity of 800 - 600 = 200.",
+    "commonMistake": "Including intangible assets such as goodwill without adjustment when comparing acquisitive firms.",
+    "meaning": "A source-supported Equity LM5 relationship for estimating intrinsic value or observable value indicators.",
+    "intuition": "Separate observable measures (book value, market cap, enterprise value) from model-based intrinsic value estimates before comparing price to value.",
+    "relatedLessonId": "equity-05-introduction-to-equity-valuation",
+    "officialModuleId": "EQ-LM5",
+    "relatedLearningOutcome": "contrast the use of book value of equity, market capitalization, and enterprise value as indicators of intrinsic value",
+    "tags": [
+      "equity investments",
+      "LM5",
+      "valuation"
+    ]
+  },
+  {
+    "id": "book-value-per-share-eq-05",
+    "name": "Book Value of Equity per Share",
+    "expression": "(BVE / Share)_t = Shareholders equity_t / Shares outstanding_t",
+    "variables": {
+      "Shareholders equity_t": "total shareholders equity",
+      "Shares outstanding_t": "common shares outstanding"
+    },
+    "workedExample": "A firm with book value of equity of 200 and 10 shares outstanding has book value per share of 200 / 10 = 20.00.",
+    "commonMistake": "Dividing total assets, rather than shareholders equity, by shares outstanding.",
+    "meaning": "A source-supported Equity LM5 relationship for estimating intrinsic value or observable value indicators.",
+    "intuition": "Separate observable measures (book value, market cap, enterprise value) from model-based intrinsic value estimates before comparing price to value.",
+    "relatedLessonId": "equity-05-introduction-to-equity-valuation",
+    "officialModuleId": "EQ-LM5",
+    "relatedLearningOutcome": "contrast the use of book value of equity, market capitalization, and enterprise value as indicators of intrinsic value",
+    "tags": [
+      "equity investments",
+      "LM5",
+      "valuation"
+    ]
+  },
+  {
+    "id": "market-capitalization-eq-05",
+    "name": "Market Capitalization",
+    "expression": "(Market capitalization)_t = P_t x (Shares outstanding)_t",
+    "variables": {
+      "P_t": "price per share",
+      "Shares outstanding_t": "common shares outstanding"
+    },
+    "workedExample": "A firm with 10 million shares priced at 95 has market capitalization of 950 million.",
+    "commonMistake": "Using book value of equity in place of price per share.",
+    "meaning": "A source-supported Equity LM5 relationship for estimating intrinsic value or observable value indicators.",
+    "intuition": "Separate observable measures (book value, market cap, enterprise value) from model-based intrinsic value estimates before comparing price to value.",
+    "relatedLessonId": "equity-05-introduction-to-equity-valuation",
+    "officialModuleId": "EQ-LM5",
+    "relatedLearningOutcome": "contrast the use of book value of equity, market capitalization, and enterprise value as indicators of intrinsic value",
+    "tags": [
+      "equity investments",
+      "LM5",
+      "valuation"
+    ]
+  },
+  {
+    "id": "price-to-book-eq-05",
+    "name": "Price-to-Book Ratio",
+    "expression": "(P/B)_t = P_t / (BVE/Share)_t",
+    "variables": {
+      "P_t": "price per share",
+      "BVE/Share_t": "book value of equity per share"
+    },
+    "workedExample": "A price of 95 and book value per share of 20.00 give a price-to-book ratio of 95 / 20.00 = 4.75.",
+    "commonMistake": "Comparing P/B across firms with materially different financial leverage.",
+    "meaning": "A source-supported Equity LM5 relationship for estimating intrinsic value or observable value indicators.",
+    "intuition": "Separate observable measures (book value, market cap, enterprise value) from model-based intrinsic value estimates before comparing price to value.",
+    "relatedLessonId": "equity-05-introduction-to-equity-valuation",
+    "officialModuleId": "EQ-LM5",
+    "relatedLearningOutcome": "contrast the use of book value of equity, market capitalization, and enterprise value as indicators of intrinsic value",
+    "tags": [
+      "equity investments",
+      "LM5",
+      "valuation"
+    ]
+  },
+  {
+    "id": "enterprise-value-eq-05",
+    "name": "Enterprise Value",
+    "expression": "EV = Market value of debt + Market value of equity + Market value of preferred shares - Cash and short-term investments",
+    "variables": {
+      "Market value of debt": "market value of interest-bearing debt",
+      "Market value of equity": "market capitalization",
+      "Market value of preferred shares": "market value of preferred stock",
+      "Cash and short-term investments": "cash and near-cash assets"
+    },
+    "workedExample": "Equity market value of 950, debt of 500, no preferred shares, and cash of 100 give EV of 950 + 500 - 100 = 1,350.",
+    "commonMistake": "Omitting preferred shares or failing to subtract cash and short-term investments.",
+    "meaning": "A source-supported Equity LM5 relationship for estimating intrinsic value or observable value indicators.",
+    "intuition": "Separate observable measures (book value, market cap, enterprise value) from model-based intrinsic value estimates before comparing price to value.",
+    "relatedLessonId": "equity-05-introduction-to-equity-valuation",
+    "officialModuleId": "EQ-LM5",
+    "relatedLearningOutcome": "contrast the use of book value of equity, market capitalization, and enterprise value as indicators of intrinsic value",
+    "tags": [
+      "equity investments",
+      "LM5",
+      "valuation"
+    ]
+  },
+  {
+    "id": "ev-multiple-eq-05",
+    "name": "Enterprise Value Multiple",
+    "expression": "EV multiple = Enterprise value / (Revenue or Operating profit measure)",
+    "variables": {
+      "Enterprise value": "firm value to both debt and equity holders",
+      "Revenue or Operating profit measure": "denominator such as revenue or EBITDA"
+    },
+    "workedExample": "An enterprise value of 1,350 and EBITDA of 150 give an EV/EBITDA multiple of 1,350 / 150 = 9.00.",
+    "commonMistake": "Comparing EV multiples across firms without confirming the denominator is calculated consistently.",
+    "meaning": "A source-supported Equity LM5 relationship for estimating intrinsic value or observable value indicators.",
+    "intuition": "Separate observable measures (book value, market cap, enterprise value) from model-based intrinsic value estimates before comparing price to value.",
+    "relatedLessonId": "equity-05-introduction-to-equity-valuation",
+    "officialModuleId": "EQ-LM5",
+    "relatedLearningOutcome": "contrast the use of book value of equity, market capitalization, and enterprise value as indicators of intrinsic value",
+    "tags": [
+      "equity investments",
+      "LM5",
+      "valuation"
+    ]
+  },
+  {
+    "id": "fcff-eq-05",
+    "name": "Free Cash Flow to the Firm",
+    "expression": "FCFF = Cash flow from operations + Interest expense x (1 - Tax rate) - Capital expenditures",
+    "variables": {
+      "Cash flow from operations": "operating cash flow",
+      "Interest expense": "interest paid on debt",
+      "Tax rate": "marginal or effective tax rate",
+      "Capital expenditures": "fixed-asset investment"
+    },
+    "workedExample": "Cash flow from operations of 900, after-tax interest of 60 (80 x (1-0.25)), and capital expenditures of 400 give FCFF of 900 + 60 - 400 = 560.",
+    "commonMistake": "Forgetting to add back the after-tax interest expense that was already deducted in cash flow from operations.",
+    "meaning": "A source-supported Equity LM5 relationship for estimating intrinsic value or observable value indicators.",
+    "intuition": "Separate observable measures (book value, market cap, enterprise value) from model-based intrinsic value estimates before comparing price to value.",
+    "relatedLessonId": "equity-05-introduction-to-equity-valuation",
+    "officialModuleId": "EQ-LM5",
+    "relatedLearningOutcome": "describe major categories of equity valuation models and explain their advantages and disadvantages",
+    "tags": [
+      "equity investments",
+      "LM5",
+      "valuation"
+    ]
+  },
+  {
+    "id": "fcfe-eq-05",
+    "name": "Free Cash Flow to Equity",
+    "expression": "FCFE = Cash flow from operations - Capital expenditures + Net debt issuance",
+    "variables": {
+      "Cash flow from operations": "operating cash flow",
+      "Capital expenditures": "fixed-asset investment",
+      "Net debt issuance": "additional borrowing minus debt repayment"
+    },
+    "workedExample": "Cash flow from operations of 900, capital expenditures of 400, and zero net debt issuance give FCFE of 900 - 400 + 0 = 500.",
+    "commonMistake": "Adding interest expense back to FCFE as is done for FCFF.",
+    "meaning": "A source-supported Equity LM5 relationship for estimating intrinsic value or observable value indicators.",
+    "intuition": "Separate observable measures (book value, market cap, enterprise value) from model-based intrinsic value estimates before comparing price to value.",
+    "relatedLessonId": "equity-05-introduction-to-equity-valuation",
+    "officialModuleId": "EQ-LM5",
+    "relatedLearningOutcome": "describe major categories of equity valuation models and explain their advantages and disadvantages",
+    "tags": [
+      "equity investments",
+      "LM5",
+      "valuation"
+    ]
+  },
+  {
+    "id": "price-to-earnings-eq-05",
+    "name": "Price-to-Earnings Ratio",
+    "expression": "P/E = P_t / EPS_t",
+    "variables": {
+      "P_t": "price per share",
+      "EPS_t": "earnings per share, trailing or forward"
+    },
+    "workedExample": "A price of 95 and earnings per share of 10.00 give a trailing P/E of 95 / 10.00 = 9.50.",
+    "commonMistake": "Comparing P/E across firms with negative or near-zero earnings.",
+    "meaning": "A source-supported Equity LM5 relationship for estimating intrinsic value or observable value indicators.",
+    "intuition": "Separate observable measures (book value, market cap, enterprise value) from model-based intrinsic value estimates before comparing price to value.",
+    "relatedLessonId": "equity-05-introduction-to-equity-valuation",
+    "officialModuleId": "EQ-LM5",
+    "relatedLearningOutcome": "describe major categories of equity valuation models and explain their advantages and disadvantages",
+    "tags": [
+      "equity investments",
+      "LM5",
+      "valuation"
+    ]
+  },
+  {
+    "id": "residual-income-value-eq-05",
+    "name": "Residual Income Valuation Model",
+    "expression": "IV_t = BVE_t + sum[RI_{t+i} / (1 + r_e)^i] + [E(P)_{t+n} - BVE_{t+n}] / (1 + r_e)^n",
+    "variables": {
+      "BVE_t": "current book value of equity",
+      "RI_t+i": "residual income (net income less an equity capital charge) in period t+i",
+      "E(P)_t+n": "expected terminal price",
+      "r_e": "required rate of return"
+    },
+    "workedExample": "Book value of equity of 40.00, one year of residual income of 4.00, and a terminal excess of 6.00 discounted at 10% give 40.00 + 4.00/1.10 + 6.00/1.10 = 49.09.",
+    "commonMistake": "Starting from price instead of book value of equity as the base of the model.",
+    "meaning": "A source-supported Equity LM5 relationship for estimating intrinsic value or observable value indicators.",
+    "intuition": "Separate observable measures (book value, market cap, enterprise value) from model-based intrinsic value estimates before comparing price to value.",
+    "relatedLessonId": "equity-05-introduction-to-equity-valuation",
+    "officialModuleId": "EQ-LM5",
+    "relatedLearningOutcome": "describe major categories of equity valuation models and explain their advantages and disadvantages",
+    "tags": [
+      "equity investments",
+      "LM5",
+      "valuation"
+    ]
+  }
+]
