@@ -46,6 +46,7 @@ import equityQuestions05 from '../data/questions/equity-05-introduction-to-equit
 import equityQuestions06 from '../data/questions/equity-06-discounted-cash-flow-dcf-and-growth-models.json';
 import equityQuestions07 from '../data/questions/equity-07-relative-value-equity-valuation-approaches.json';
 import equityQuestions08 from '../data/questions/equity-08-financial-statement-forecasting-in-equity-valuation.json';
+import equityQuestions09 from '../data/questions/equity-09-industry-and-competitive-analysis.json';
 import {ComprehensiveAssessment} from '../components/practice/ComprehensiveAssessment';
 import {EconomicsComprehensiveAssessment} from '../components/practice/EconomicsComprehensiveAssessment';
 import {ChapterExam} from '../components/practice/ChapterExam';
@@ -57,7 +58,7 @@ const quantitative=[...returnsQuestions,...benchmarkQuestions,...tvmQuestions,..
 const economics=[...economicsQuestions,...economicsQuestions02,...economicsQuestions03,...economicsQuestions04,...economicsQuestions05,...economicsQuestions06,...economicsQuestions07,...economicsQuestions08] as Question[];
 const fsa=[...fsaQuestions01,...fsaQuestions02,...fsaQuestions03,...fsaQuestions04,...fsaQuestions05,...fsaQuestions06,...fsaQuestions07,...fsaQuestions08,...fsaQuestions09,...fsaQuestions10,...fsaQuestions11,...fsaQuestions12] as unknown as Question[];
 const corporateIssuers=[...corporateIssuersQuestions01,...corporateIssuersQuestions02,...corporateIssuersQuestions03,...corporateIssuersQuestions04,...corporateIssuersQuestions05,...corporateIssuersQuestions06,...corporateIssuersQuestions07] as unknown as Question[];
-const equity=[...equityQuestions01,...equityQuestions02,...equityQuestions03,...equityQuestions04,...equityQuestions05,...equityQuestions06,...equityQuestions07,...equityQuestions08] as unknown as Question[];
+const equity=[...equityQuestions01,...equityQuestions02,...equityQuestions03,...equityQuestions04,...equityQuestions05,...equityQuestions06,...equityQuestions07,...equityQuestions08,...equityQuestions09] as unknown as Question[];
 const questions=[...quantitative,...economics,...fsa,...corporateIssuers,...equity] as Question[];
 
 export function PracticePage(){

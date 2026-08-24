@@ -1,0 +1,1706 @@
+[
+  {
+    "id": "eq-lm9-q-001",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe the process of industry and competitive analysis",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the first step in industry and competitive analysis?",
+    "choices": [
+      "Defining the industry and its constituent companies is the first step, forming the basis for all subsequent survey and structural analysis.",
+      "Evaluating industry structure using Porter’s Five Forces is always the first step in the process.",
+      "Assessing external influences using the PESTLE framework is always the first step in the process."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Defining the industry and its constituent companies is the first step, forming the basis for all subsequent survey and structural analysis. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Correct: Defining the industry and its constituent companies is the first step, forming the basis for all subsequent survey and structural analysis.",
+      "Evaluating industry structure using Porter’s Five Forces is always the first step in the process. conflicts with the LM9 relationship or classification.",
+      "Assessing external influences using the PESTLE framework is always the first step in the process. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-002",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe the process of industry and competitive analysis",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the purpose of the industry and competitive analysis process?",
+    "choices": [
+      "It replaces the need for any discounted cash flow or relative value model.",
+      "It grounds a company’s valuation forecast in a coherent narrative about its business environment and risks, rather than relying on freestanding numerical assumptions.",
+      "It is limited to determining a company’s discount rate."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "It grounds a company’s valuation forecast in a coherent narrative about its business environment and risks, rather than relying on freestanding numerical assumptions. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "It replaces the need for any discounted cash flow or relative value model. conflicts with the LM9 relationship or classification.",
+      "Correct: It grounds a company’s valuation forecast in a coherent narrative about its business environment and risks, rather than relying on freestanding numerical assumptions.",
+      "It is limited to determining a company’s discount rate. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-003",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe the process of industry and competitive analysis",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the second step of the process?",
+    "choices": [
+      "Evaluating an individual company’s competitive strategy is the second step of the process.",
+      "Assessing PESTLE influences is the second step of the process.",
+      "Surveying the industry’s size, growth, profitability, and market-share trends follows industry definition and precedes structural analysis."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Surveying the industry’s size, growth, profitability, and market-share trends follows industry definition and precedes structural analysis. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Evaluating an individual company’s competitive strategy is the second step of the process. conflicts with the LM9 relationship or classification.",
+      "Assessing PESTLE influences is the second step of the process. conflicts with the LM9 relationship or classification.",
+      "Correct: Surveying the industry’s size, growth, profitability, and market-share trends follows industry definition and precedes structural analysis."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-004",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe the process of industry and competitive analysis",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the role of Porter’s Five Forces within the process?",
+    "choices": [
+      "It is the third step, used to evaluate an industry’s structure once the industry has been defined and surveyed.",
+      "It is the first step, used before an industry can be defined.",
+      "It replaces the need for a PESTLE assessment of external influences."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "It is the third step, used to evaluate an industry’s structure once the industry has been defined and surveyed. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Correct: It is the third step, used to evaluate an industry’s structure once the industry has been defined and surveyed.",
+      "It is the first step, used before an industry can be defined. conflicts with the LM9 relationship or classification.",
+      "It replaces the need for a PESTLE assessment of external influences. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-005",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe the process of industry and competitive analysis",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the role of the PESTLE framework within the process?",
+    "choices": [
+      "It is used only to evaluate an industry’s internal competitive structure.",
+      "It is the fourth step, used to assess external political, economic, social, technological, legal, and environmental influences on an industry.",
+      "It precedes industry definition as the first step of the process."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "It is the fourth step, used to assess external political, economic, social, technological, legal, and environmental influences on an industry. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "It is used only to evaluate an industry’s internal competitive structure. conflicts with the LM9 relationship or classification.",
+      "Correct: It is the fourth step, used to assess external political, economic, social, technological, legal, and environmental influences on an industry.",
+      "It precedes industry definition as the first step of the process. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-006",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe the process of industry and competitive analysis",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the final step of the process?",
+    "choices": [
+      "Defining the industry is the final step of the process.",
+      "Computing the Herfindahl-Hirschman Index is the final step of the process.",
+      "Evaluating an individual company’s competitive strategy and position translates industry-level context into company-specific analysis."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Evaluating an individual company’s competitive strategy and position translates industry-level context into company-specific analysis. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Defining the industry is the final step of the process. conflicts with the LM9 relationship or classification.",
+      "Computing the Herfindahl-Hirschman Index is the final step of the process. conflicts with the LM9 relationship or classification.",
+      "Correct: Evaluating an individual company’s competitive strategy and position translates industry-level context into company-specific analysis."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-007",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe the process of industry and competitive analysis",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes why industry analysis precedes company-specific competitive strategy analysis?",
+    "choices": [
+      "Company-specific strategy is best evaluated against the context of the industry structure and external influences already established for its industry.",
+      "Company-specific strategy analysis requires no reference to the industry in which a company operates.",
+      "Industry analysis is only useful after a company’s competitive strategy has already been evaluated."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Company-specific strategy is best evaluated against the context of the industry structure and external influences already established for its industry. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Correct: Company-specific strategy is best evaluated against the context of the industry structure and external influences already established for its industry.",
+      "Company-specific strategy analysis requires no reference to the industry in which a company operates. conflicts with the LM9 relationship or classification.",
+      "Industry analysis is only useful after a company’s competitive strategy has already been evaluated. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-008",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe the process of industry and competitive analysis",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes how industry analysis supports valuation models?",
+    "choices": [
+      "It provides a discount rate directly, eliminating the need to estimate a required return.",
+      "It supplies a narrative basis for forecast assumptions, such as revenue growth and margin trends, used in present value, relative value, or disaggregated valuation models.",
+      "It is unrelated to the assumptions used in a financial statement forecast model."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "It supplies a narrative basis for forecast assumptions, such as revenue growth and margin trends, used in present value, relative value, or disaggregated valuation models. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "It provides a discount rate directly, eliminating the need to estimate a required return. conflicts with the LM9 relationship or classification.",
+      "Correct: It supplies a narrative basis for forecast assumptions, such as revenue growth and margin trends, used in present value, relative value, or disaggregated valuation models.",
+      "It is unrelated to the assumptions used in a financial statement forecast model. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-009",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe the process of industry and competitive analysis",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes recording preliminary Five Forces and PESTLE observations early in the process?",
+    "choices": [
+      "Preliminary observations recorded during industry definition can never be revised later in the process.",
+      "Five Forces and PESTLE observations are only relevant after a full valuation model has been built.",
+      "Noting preliminary structural and external observations while defining an industry helps an analyst prioritize which factors deserve the most detailed follow-up analysis."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Noting preliminary structural and external observations while defining an industry helps an analyst prioritize which factors deserve the most detailed follow-up analysis. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Preliminary observations recorded during industry definition can never be revised later in the process. conflicts with the LM9 relationship or classification.",
+      "Five Forces and PESTLE observations are only relevant after a full valuation model has been built. conflicts with the LM9 relationship or classification.",
+      "Correct: Noting preliminary structural and external observations while defining an industry helps an analyst prioritize which factors deserve the most detailed follow-up analysis."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-010",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe the process of industry and competitive analysis",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the sequential nature of the five-step process?",
+    "choices": [
+      "Each step builds on the context established by the prior step, from industry definition through survey, structure, external influences, and company strategy.",
+      "The five steps may be completed in any order with no effect on the analysis.",
+      "Only the first and last steps of the process are relevant to equity valuation."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Each step builds on the context established by the prior step, from industry definition through survey, structure, external influences, and company strategy. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Correct: Each step builds on the context established by the prior step, from industry definition through survey, structure, external influences, and company strategy.",
+      "The five steps may be completed in any order with no effect on the analysis. conflicts with the LM9 relationship or classification.",
+      "Only the first and last steps of the process are relevant to equity valuation. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-011",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe industry classification methods and compare methods by which companies can be grouped",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the structure of the GICS scheme?",
+    "choices": [
+      "GICS assigns each company to every industry in which it generates meaningful revenue.",
+      "GICS assigns each company to a sector, industry group, industry, and sub-industry based on its largest reported business activity.",
+      "GICS classifies companies solely by geography rather than by business activity."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "GICS assigns each company to a sector, industry group, industry, and sub-industry based on its largest reported business activity. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "GICS assigns each company to every industry in which it generates meaningful revenue. conflicts with the LM9 relationship or classification.",
+      "Correct: GICS assigns each company to a sector, industry group, industry, and sub-industry based on its largest reported business activity.",
+      "GICS classifies companies solely by geography rather than by business activity. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-012",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe industry classification methods and compare methods by which companies can be grouped",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes a shared limitation of GICS, ICB, and TRBC?",
+    "choices": [
+      "Each scheme requires companies to disclose segment-level revenue by geography.",
+      "Each scheme is limited to companies listed on European exchanges.",
+      "Each scheme assigns a company to a single classification, which can understate the diversification of a genuinely multi-segment company."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Each scheme assigns a company to a single classification, which can understate the diversification of a genuinely multi-segment company. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Each scheme requires companies to disclose segment-level revenue by geography. conflicts with the LM9 relationship or classification.",
+      "Each scheme is limited to companies listed on European exchanges. conflicts with the LM9 relationship or classification.",
+      "Correct: Each scheme assigns a company to a single classification, which can understate the diversification of a genuinely multi-segment company."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-013",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe industry classification methods and compare methods by which companies can be grouped",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes comparing a multi-segment company to single-segment peers?",
+    "choices": [
+      "A strict single-classification scheme can obscure a multi-segment company’s exposure to businesses outside its largest reported segment.",
+      "A strict single-classification scheme always improves comparability between multi-segment and single-segment peers.",
+      "Multi-segment companies are excluded entirely from third-party classification schemes."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A strict single-classification scheme can obscure a multi-segment company’s exposure to businesses outside its largest reported segment. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Correct: A strict single-classification scheme can obscure a multi-segment company’s exposure to businesses outside its largest reported segment.",
+      "A strict single-classification scheme always improves comparability between multi-segment and single-segment peers. conflicts with the LM9 relationship or classification.",
+      "Multi-segment companies are excluded entirely from third-party classification schemes. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-014",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe industry classification methods and compare methods by which companies can be grouped",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes why same-industry peers can still differ structurally?",
+    "choices": [
+      "Companies assigned to the same sub-industry always share identical asset structures and margins.",
+      "Business-model differences, such as owning versus leasing real estate, can produce materially different asset bases and margins even within the same sub-industry.",
+      "Business-model differences are eliminated once two companies share a GICS sub-industry classification."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Business-model differences, such as owning versus leasing real estate, can produce materially different asset bases and margins even within the same sub-industry. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Companies assigned to the same sub-industry always share identical asset structures and margins. conflicts with the LM9 relationship or classification.",
+      "Correct: Business-model differences, such as owning versus leasing real estate, can produce materially different asset bases and margins even within the same sub-industry.",
+      "Business-model differences are eliminated once two companies share a GICS sub-industry classification. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-015",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe industry classification methods and compare methods by which companies can be grouped",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes interpreting a higher PP&E-to-total-assets ratio for a real-estate-owning retailer?",
+    "choices": [
+      "It always signals lower long-term profitability than a leasing peer.",
+      "It has no relationship to a company’s choice to own versus lease its stores.",
+      "It reflects capitalized property ownership rather than the rent expense a leasing peer records instead."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "It reflects capitalized property ownership rather than the rent expense a leasing peer records instead. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "It always signals lower long-term profitability than a leasing peer. conflicts with the LM9 relationship or classification.",
+      "It has no relationship to a company’s choice to own versus lease its stores. conflicts with the LM9 relationship or classification.",
+      "Correct: It reflects capitalized property ownership rather than the rent expense a leasing peer records instead."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-016",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe industry classification methods and compare methods by which companies can be grouped",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes a risk of comparing operating margins across peers with different real estate strategies?",
+    "choices": [
+      "A leasing peer’s operating margin is reduced by rent expense that an owning peer instead avoids, so unadjusted margin comparisons can overstate the owning peer’s operating efficiency.",
+      "Operating margin is unaffected by whether a company owns or leases its real estate.",
+      "A leasing peer always reports a higher operating margin than an owning peer."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A leasing peer’s operating margin is reduced by rent expense that an owning peer instead avoids, so unadjusted margin comparisons can overstate the owning peer’s operating efficiency. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Correct: A leasing peer’s operating margin is reduced by rent expense that an owning peer instead avoids, so unadjusted margin comparisons can overstate the owning peer’s operating efficiency.",
+      "Operating margin is unaffected by whether a company owns or leases its real estate. conflicts with the LM9 relationship or classification.",
+      "A leasing peer always reports a higher operating margin than an owning peer. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-017",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe industry classification methods and compare methods by which companies can be grouped",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes grouping companies by geography instead of industry classification?",
+    "choices": [
+      "It is only appropriate for companies listed on the same stock exchange.",
+      "It may better capture shared value drivers, such as currency, monetary policy, and household income growth, among companies operating in the same market.",
+      "It eliminates the need to consider a company’s industry entirely."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "It may better capture shared value drivers, such as currency, monetary policy, and household income growth, among companies operating in the same market. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "It is only appropriate for companies listed on the same stock exchange. conflicts with the LM9 relationship or classification.",
+      "Correct: It may better capture shared value drivers, such as currency, monetary policy, and household income growth, among companies operating in the same market.",
+      "It eliminates the need to consider a company’s industry entirely. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-018",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe industry classification methods and compare methods by which companies can be grouped",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes classifying companies as defensive, cyclical, or growth?",
+    "choices": [
+      "Defensive, cyclical, and growth companies are indistinguishable once assigned to the same industry classification.",
+      "Growth companies are, by definition, more sensitive to the business cycle than cyclical companies.",
+      "Defensive companies have revenue relatively insensitive to the business cycle, cyclical companies’ revenue and margins expand and contract with the cycle, and growth companies’ revenue is driven primarily by adoption rather than the cycle."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Defensive companies have revenue relatively insensitive to the business cycle, cyclical companies’ revenue and margins expand and contract with the cycle, and growth companies’ revenue is driven primarily by adoption rather than the cycle. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Defensive, cyclical, and growth companies are indistinguishable once assigned to the same industry classification. conflicts with the LM9 relationship or classification.",
+      "Growth companies are, by definition, more sensitive to the business cycle than cyclical companies. conflicts with the LM9 relationship or classification.",
+      "Correct: Defensive companies have revenue relatively insensitive to the business cycle, cyclical companies’ revenue and margins expand and contract with the cycle, and growth companies’ revenue is driven primarily by adoption rather than the cycle."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-019",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe industry classification methods and compare methods by which companies can be grouped",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes a defensive industry example?",
+    "choices": [
+      "Grocery and utility companies typically exhibit revenue that is relatively insensitive to economic downturns.",
+      "Automobile manufacturers typically exhibit revenue that is relatively insensitive to economic downturns.",
+      "Early-stage financial-technology companies typically exhibit revenue that is relatively insensitive to economic downturns."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Grocery and utility companies typically exhibit revenue that is relatively insensitive to economic downturns. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Correct: Grocery and utility companies typically exhibit revenue that is relatively insensitive to economic downturns.",
+      "Automobile manufacturers typically exhibit revenue that is relatively insensitive to economic downturns. conflicts with the LM9 relationship or classification.",
+      "Early-stage financial-technology companies typically exhibit revenue that is relatively insensitive to economic downturns. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-020",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe industry classification methods and compare methods by which companies can be grouped",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes a cyclical industry example?",
+    "choices": [
+      "Grocery companies typically see revenue and margins expand and contract with the business cycle.",
+      "Automobile and discretionary retail companies typically see revenue and margins expand and contract with the business cycle.",
+      "Utility companies typically see revenue and margins expand and contract with the business cycle."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Automobile and discretionary retail companies typically see revenue and margins expand and contract with the business cycle. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Grocery companies typically see revenue and margins expand and contract with the business cycle. conflicts with the LM9 relationship or classification.",
+      "Correct: Automobile and discretionary retail companies typically see revenue and margins expand and contract with the business cycle.",
+      "Utility companies typically see revenue and margins expand and contract with the business cycle. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-021",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe industry classification methods and compare methods by which companies can be grouped",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the primary driver of growth-company revenue?",
+    "choices": [
+      "Growth-company revenue is driven primarily by broad economic expansion and contraction.",
+      "Growth-company revenue is, by definition, unrelated to any factor other than pricing.",
+      "Growth-company revenue is driven primarily by adoption of a new product or service rather than by the business cycle."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Growth-company revenue is driven primarily by adoption of a new product or service rather than by the business cycle. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Growth-company revenue is driven primarily by broad economic expansion and contraction. conflicts with the LM9 relationship or classification.",
+      "Growth-company revenue is, by definition, unrelated to any factor other than pricing. conflicts with the LM9 relationship or classification.",
+      "Correct: Growth-company revenue is driven primarily by adoption of a new product or service rather than by the business cycle."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-022",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe industry classification methods and compare methods by which companies can be grouped",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes a key practical difference between GICS/ICB/TRBC classification and geographic grouping?",
+    "choices": [
+      "Third-party classification groups companies by business activity regardless of location, while geographic grouping emphasizes shared local economic and policy conditions regardless of business activity.",
+      "Geographic grouping and third-party classification always produce identical peer groups.",
+      "Third-party classification schemes are based on geography rather than business activity."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Third-party classification groups companies by business activity regardless of location, while geographic grouping emphasizes shared local economic and policy conditions regardless of business activity. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Correct: Third-party classification groups companies by business activity regardless of location, while geographic grouping emphasizes shared local economic and policy conditions regardless of business activity.",
+      "Geographic grouping and third-party classification always produce identical peer groups. conflicts with the LM9 relationship or classification.",
+      "Third-party classification schemes are based on geography rather than business activity. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-023",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe industry classification methods and compare methods by which companies can be grouped",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes why classification limitations matter for valuation?",
+    "choices": [
+      "Classification limitations have no bearing on the selection of a peer group for relative valuation.",
+      "An analyst who relies solely on a single third-party classification may select an inappropriate peer group for relative valuation or industry survey purposes.",
+      "Classification limitations only affect flashcard and question design, not actual valuation practice."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "An analyst who relies solely on a single third-party classification may select an inappropriate peer group for relative valuation or industry survey purposes. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Classification limitations have no bearing on the selection of a peer group for relative valuation. conflicts with the LM9 relationship or classification.",
+      "Correct: An analyst who relies solely on a single third-party classification may select an inappropriate peer group for relative valuation or industry survey purposes.",
+      "Classification limitations only affect flashcard and question design, not actual valuation practice. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-024",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe industry classification methods and compare methods by which companies can be grouped",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes combining classification approaches?",
+    "choices": [
+      "Only one classification approach may be used at a time, with no supplementation permitted.",
+      "Supplementing a third-party scheme with additional groupings is never appropriate for equity research.",
+      "An analyst may supplement a third-party scheme with segment-level, geographic, or business-cycle-sensitivity groupings to better capture a company’s true competitive set."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "An analyst may supplement a third-party scheme with segment-level, geographic, or business-cycle-sensitivity groupings to better capture a company’s true competitive set. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Only one classification approach may be used at a time, with no supplementation permitted. conflicts with the LM9 relationship or classification.",
+      "Supplementing a third-party scheme with additional groupings is never appropriate for equity research. conflicts with the LM9 relationship or classification.",
+      "Correct: An analyst may supplement a third-party scheme with segment-level, geographic, or business-cycle-sensitivity groupings to better capture a company’s true competitive set."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-025",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the top-down approach to industry size?",
+    "choices": [
+      "It starts from an economy-wide or government statistical estimate and narrows to the specific industry.",
+      "It sums the disclosed revenue of individual industry participants.",
+      "It is only applicable to industries composed entirely of private companies."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "It starts from an economy-wide or government statistical estimate and narrows to the specific industry. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Correct: It starts from an economy-wide or government statistical estimate and narrows to the specific industry.",
+      "It sums the disclosed revenue of individual industry participants. conflicts with the LM9 relationship or classification.",
+      "It is only applicable to industries composed entirely of private companies. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-026",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the bottom-up approach to industry size?",
+    "choices": [
+      "It starts from a government statistical estimate and narrows to the industry.",
+      "It sums the reported revenue of individual industry participants to estimate total industry size.",
+      "It requires no company-specific revenue data of any kind."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "It sums the reported revenue of individual industry participants to estimate total industry size. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "It starts from a government statistical estimate and narrows to the industry. conflicts with the LM9 relationship or classification.",
+      "Correct: It sums the reported revenue of individual industry participants to estimate total industry size.",
+      "It requires no company-specific revenue data of any kind. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-027",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes a key limitation of the bottom-up approach?",
+    "choices": [
+      "It cannot be used for industries with any publicly listed participants.",
+      "It requires government statistics that may not exist for narrowly defined industries.",
+      "It is difficult to apply when an industry includes a large proportion of private companies or small businesses whose revenue is not disclosed."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "It is difficult to apply when an industry includes a large proportion of private companies or small businesses whose revenue is not disclosed. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "It cannot be used for industries with any publicly listed participants. conflicts with the LM9 relationship or classification.",
+      "It requires government statistics that may not exist for narrowly defined industries. conflicts with the LM9 relationship or classification.",
+      "Correct: It is difficult to apply when an industry includes a large proportion of private companies or small businesses whose revenue is not disclosed."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-028",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes a key limitation of the top-down approach?",
+    "choices": [
+      "Government or third-party statistics may not exist for narrowly defined industries.",
+      "It cannot be applied to industries with any private company participants.",
+      "It always overstates industry size relative to a bottom-up estimate."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Government or third-party statistics may not exist for narrowly defined industries. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Correct: Government or third-party statistics may not exist for narrowly defined industries.",
+      "It cannot be applied to industries with any private company participants. conflicts with the LM9 relationship or classification.",
+      "It always overstates industry size relative to a bottom-up estimate. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-029",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes reconciling top-down and bottom-up estimates?",
+    "choices": [
+      "Top-down and bottom-up estimates can never be reconciled to a common total.",
+      "The gap between a bottom-up sum of disclosed participant revenue and a top-down total can be attributed to industry participants not captured in the bottom-up sum, such as private or small companies.",
+      "A reconciliation is only possible when every industry participant is privately held."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "The gap between a bottom-up sum of disclosed participant revenue and a top-down total can be attributed to industry participants not captured in the bottom-up sum, such as private or small companies. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Top-down and bottom-up estimates can never be reconciled to a common total. conflicts with the LM9 relationship or classification.",
+      "Correct: The gap between a bottom-up sum of disclosed participant revenue and a top-down total can be attributed to industry participants not captured in the bottom-up sum, such as private or small companies.",
+      "A reconciliation is only possible when every industry participant is privately held. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-030",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the formula for return on invested capital?",
+    "choices": [
+      "ROIC equals net operating profit after tax divided by ending invested capital only.",
+      "ROIC equals revenue divided by average invested capital.",
+      "ROIC equals net operating profit after tax divided by average invested capital."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "ROIC equals net operating profit after tax divided by average invested capital. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "ROIC equals net operating profit after tax divided by ending invested capital only. conflicts with the LM9 relationship or classification.",
+      "ROIC equals revenue divided by average invested capital. conflicts with the LM9 relationship or classification.",
+      "Correct: ROIC equals net operating profit after tax divided by average invested capital."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-031",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes computing ROIC from NOPAT and invested capital?",
+    "choices": [
+      "NOPAT of 45 and average invested capital of (300+340)/2 = 320 give ROIC of 45/320 = 14.06%.",
+      "ROIC in this scenario equals 45/300 = 15.00%.",
+      "ROIC in this scenario equals 45/340 = 13.24%."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "NOPAT of 45 and average invested capital of (300+340)/2 = 320 give ROIC of 45/320 = 14.06%. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Correct: NOPAT of 45 and average invested capital of (300+340)/2 = 320 give ROIC of 45/320 = 14.06%.",
+      "ROIC in this scenario equals 45/300 = 15.00%. conflicts with the LM9 relationship or classification.",
+      "ROIC in this scenario equals 45/340 = 13.24%. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "roic-eq-09"
+    ],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-032",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes interpreting ROIC relative to WACC?",
+    "choices": [
+      "ROIC exceeding WACC indicates that a company destroyed economic value during the period.",
+      "ROIC exceeding WACC indicates that a company created economic value for its capital providers rather than merely covering its cost of capital.",
+      "ROIC and WACC measure identical concepts and can never diverge."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "ROIC exceeding WACC indicates that a company created economic value for its capital providers rather than merely covering its cost of capital. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "ROIC exceeding WACC indicates that a company destroyed economic value during the period. conflicts with the LM9 relationship or classification.",
+      "Correct: ROIC exceeding WACC indicates that a company created economic value for its capital providers rather than merely covering its cost of capital.",
+      "ROIC and WACC measure identical concepts and can never diverge. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "roic-eq-09"
+    ],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-033",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes why average, rather than ending, invested capital is used in the ROIC denominator?",
+    "choices": [
+      "Ending invested capital always produces a more accurate ROIC than average invested capital.",
+      "The choice between average and ending invested capital has no effect on the computed ROIC.",
+      "NOPAT is a flow measure earned over the period, so it should be matched against the average capital invested over that same period rather than a single point-in-time balance."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "NOPAT is a flow measure earned over the period, so it should be matched against the average capital invested over that same period rather than a single point-in-time balance. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Ending invested capital always produces a more accurate ROIC than average invested capital. conflicts with the LM9 relationship or classification.",
+      "The choice between average and ending invested capital has no effect on the computed ROIC. conflicts with the LM9 relationship or classification.",
+      "Correct: NOPAT is a flow measure earned over the period, so it should be matched against the average capital invested over that same period rather than a single point-in-time balance."
+    ],
+    "relatedFormulaIds": [
+      "roic-eq-09"
+    ],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-034",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes the definition of the Herfindahl-Hirschman Index?",
+    "choices": [
+      "HHI equals the sum of the squared market shares of all industry participants, with shares expressed as whole numbers.",
+      "HHI equals the sum of the market shares of all industry participants, with shares expressed as whole numbers.",
+      "HHI equals the average market share of the industry’s five largest participants."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "HHI equals the sum of the squared market shares of all industry participants, with shares expressed as whole numbers. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Correct: HHI equals the sum of the squared market shares of all industry participants, with shares expressed as whole numbers.",
+      "HHI equals the sum of the market shares of all industry participants, with shares expressed as whole numbers. conflicts with the LM9 relationship or classification.",
+      "HHI equals the average market share of the industry’s five largest participants. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "hhi-eq-09"
+    ],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-035",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes expressing market shares correctly when computing HHI?",
+    "choices": [
+      "Market shares should be expressed as decimals, such as 0.30 for a 30% share.",
+      "Market shares should be expressed as whole numbers, such as 30 for a 30% share, rather than as decimals.",
+      "The unit used for market shares has no effect on the computed HHI."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Market shares should be expressed as whole numbers, such as 30 for a 30% share, rather than as decimals. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Market shares should be expressed as decimals, such as 0.30 for a 30% share. conflicts with the LM9 relationship or classification.",
+      "Correct: Market shares should be expressed as whole numbers, such as 30 for a 30% share, rather than as decimals.",
+      "The unit used for market shares has no effect on the computed HHI. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "hhi-eq-09"
+    ],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-036",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes interpreting an HHI above 1,800?",
+    "choices": [
+      "It indicates an unconcentrated industry.",
+      "It indicates that no single participant holds more than a 10% market share.",
+      "It indicates a highly concentrated industry."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "It indicates a highly concentrated industry. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "It indicates an unconcentrated industry. conflicts with the LM9 relationship or classification.",
+      "It indicates that no single participant holds more than a 10% market share. conflicts with the LM9 relationship or classification.",
+      "Correct: It indicates a highly concentrated industry."
+    ],
+    "relatedFormulaIds": [
+      "hhi-eq-09"
+    ],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-037",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes the regulatory scrutiny threshold for a merger’s HHI increase?",
+    "choices": [
+      "A merger that increases HHI by more than 100 points in an already concentrated industry is more likely to draw antitrust scrutiny.",
+      "A merger that increases HHI by any amount always proceeds without antitrust scrutiny.",
+      "A merger’s effect on HHI is irrelevant to antitrust regulators."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A merger that increases HHI by more than 100 points in an already concentrated industry is more likely to draw antitrust scrutiny. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Correct: A merger that increases HHI by more than 100 points in an already concentrated industry is more likely to draw antitrust scrutiny.",
+      "A merger that increases HHI by any amount always proceeds without antitrust scrutiny. conflicts with the LM9 relationship or classification.",
+      "A merger’s effect on HHI is irrelevant to antitrust regulators. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "hhi-eq-09"
+    ],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-038",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes computing HHI before a proposed merger?",
+    "choices": [
+      "HHI in this scenario equals 30+25+20+15+10 = 100.",
+      "Market shares of 30, 25, 20, 15, and 10 give HHI of 30²+25²+20²+15²+10² = 2,250.",
+      "HHI in this scenario equals 2,500."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Market shares of 30, 25, 20, 15, and 10 give HHI of 30²+25²+20²+15²+10² = 2,250. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "HHI in this scenario equals 30+25+20+15+10 = 100. conflicts with the LM9 relationship or classification.",
+      "Correct: Market shares of 30, 25, 20, 15, and 10 give HHI of 30²+25²+20²+15²+10² = 2,250.",
+      "HHI in this scenario equals 2,500. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "hhi-eq-09"
+    ],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-039",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes computing HHI after a proposed merger of the two largest firms?",
+    "choices": [
+      "The post-merger HHI in this scenario equals 2,350.",
+      "The post-merger HHI in this scenario equals 3,025.",
+      "Combining 30% and 25% shares into a 55% share gives a post-merger HHI of 55²+20²+15²+10² = 3,750."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Combining 30% and 25% shares into a 55% share gives a post-merger HHI of 55²+20²+15²+10² = 3,750. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "The post-merger HHI in this scenario equals 2,350. conflicts with the LM9 relationship or classification.",
+      "The post-merger HHI in this scenario equals 3,025. conflicts with the LM9 relationship or classification.",
+      "Correct: Combining 30% and 25% shares into a 55% share gives a post-merger HHI of 55²+20²+15²+10² = 3,750."
+    ],
+    "relatedFormulaIds": [
+      "hhi-eq-09"
+    ],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-040",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes assessing whether a proposed merger warrants antitrust scrutiny?",
+    "choices": [
+      "An HHI increase from 2,250 to 3,750, a 1,500-point increase, far exceeds the 100-point threshold and would likely face regulatory resistance.",
+      "A 1,500-point HHI increase is below the threshold that typically draws regulatory scrutiny.",
+      "HHI increases are only relevant when the post-merger HHI falls below 1,000."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "An HHI increase from 2,250 to 3,750, a 1,500-point increase, far exceeds the 100-point threshold and would likely face regulatory resistance. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Correct: An HHI increase from 2,250 to 3,750, a 1,500-point increase, far exceeds the 100-point threshold and would likely face regulatory resistance.",
+      "A 1,500-point HHI increase is below the threshold that typically draws regulatory scrutiny. conflicts with the LM9 relationship or classification.",
+      "HHI increases are only relevant when the post-merger HHI falls below 1,000. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "hhi-eq-09"
+    ],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-041",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes choosing the denominator for a market-share calculation?",
+    "choices": [
+      "The choice of denominator has no effect on computed market shares or HHI.",
+      "Using only the revenue of the largest disclosed participants as the denominator, rather than a top-down total industry estimate, overstates their true market shares and inflates the computed HHI.",
+      "Using a top-down total industry estimate as the denominator always understates the largest participants’ true market shares."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Using only the revenue of the largest disclosed participants as the denominator, rather than a top-down total industry estimate, overstates their true market shares and inflates the computed HHI. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "The choice of denominator has no effect on computed market shares or HHI. conflicts with the LM9 relationship or classification.",
+      "Correct: Using only the revenue of the largest disclosed participants as the denominator, rather than a top-down total industry estimate, overstates their true market shares and inflates the computed HHI.",
+      "Using a top-down total industry estimate as the denominator always understates the largest participants’ true market shares. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "hhi-eq-09"
+    ],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-042",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes computing HHI using a top-down total industry estimate?",
+    "choices": [
+      "The total industry HHI in this scenario equals 2,250.",
+      "The total industry HHI in this scenario equals 390.0.",
+      "Five firms with revenue of 120, 90, 75, 60, and 45 against a top-down industry total of 750 have shares of 16.0%, 12.0%, 10.0%, 8.0%, and 6.0%, contributing 600 to HHI; adding 24.0 from 96 smaller firms at a 0.50% share each gives a total industry HHI of 624.0."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Five firms with revenue of 120, 90, 75, 60, and 45 against a top-down industry total of 750 have shares of 16.0%, 12.0%, 10.0%, 8.0%, and 6.0%, contributing 600 to HHI; adding 24.0 from 96 smaller firms at a 0.50% share each gives a total industry HHI of 624.0. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "The total industry HHI in this scenario equals 2,250. conflicts with the LM9 relationship or classification.",
+      "The total industry HHI in this scenario equals 390.0. conflicts with the LM9 relationship or classification.",
+      "Correct: Five firms with revenue of 120, 90, 75, 60, and 45 against a top-down industry total of 750 have shares of 16.0%, 12.0%, 10.0%, 8.0%, and 6.0%, contributing 600 to HHI; adding 24.0 from 96 smaller firms at a 0.50% share each gives a total industry HHI of 624.0."
+    ],
+    "relatedFormulaIds": [
+      "hhi-eq-09"
+    ],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-043",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the five forces in Porter’s framework?",
+    "choices": [
+      "They are the threat of new entrants, the threat of substitutes, the bargaining power of suppliers, the bargaining power of customers, and rivalry among existing competitors.",
+      "They are political, economic, social, technological, legal, and environmental influences.",
+      "They are GICS, ICB, TRBC, geography, and business-cycle sensitivity."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "They are the threat of new entrants, the threat of substitutes, the bargaining power of suppliers, the bargaining power of customers, and rivalry among existing competitors. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Correct: They are the threat of new entrants, the threat of substitutes, the bargaining power of suppliers, the bargaining power of customers, and rivalry among existing competitors.",
+      "They are political, economic, social, technological, legal, and environmental influences. conflicts with the LM9 relationship or classification.",
+      "They are GICS, ICB, TRBC, geography, and business-cycle sensitivity. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-044",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes what an economic moat represents?",
+    "choices": [
+      "A company’s total market capitalization relative to its industry peers.",
+      "The durability of the competitive advantage that protects a company’s returns from being competed away.",
+      "The percentage of an industry’s revenue generated outside its home country."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "The durability of the competitive advantage that protects a company’s returns from being competed away. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "A company’s total market capitalization relative to its industry peers. conflicts with the LM9 relationship or classification.",
+      "Correct: The durability of the competitive advantage that protects a company’s returns from being competed away.",
+      "The percentage of an industry’s revenue generated outside its home country. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-045",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes factors that widen a company’s economic moat?",
+    "choices": [
+      "A low market share relative to industry peers.",
+      "A high degree of product commoditization.",
+      "Strong intangible assets, high switching costs, network effects, cost advantages, and efficient-scale constraints on new capacity."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Strong intangible assets, high switching costs, network effects, cost advantages, and efficient-scale constraints on new capacity. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "A low market share relative to industry peers. conflicts with the LM9 relationship or classification.",
+      "A high degree of product commoditization. conflicts with the LM9 relationship or classification.",
+      "Correct: Strong intangible assets, high switching costs, network effects, cost advantages, and efficient-scale constraints on new capacity."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-046",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the durability of patents and licensing requirements as barriers to entry?",
+    "choices": [
+      "They create temporary barriers with a defined expiration, unlike more durable sources of competitive advantage such as network effects.",
+      "They create permanent barriers that never expire.",
+      "They have no effect on the threat of new entrants."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "They create temporary barriers with a defined expiration, unlike more durable sources of competitive advantage such as network effects. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Correct: They create temporary barriers with a defined expiration, unlike more durable sources of competitive advantage such as network effects.",
+      "They create permanent barriers that never expire. conflicts with the LM9 relationship or classification.",
+      "They have no effect on the threat of new entrants. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-047",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes a network effect as a barrier to entry?",
+    "choices": [
+      "A network effect has no bearing on the threat of new industry entrants.",
+      "A network’s value to each side of its market grows as participation by the other side increases, creating a coordination problem for prospective entrants who must attract both sides simultaneously.",
+      "A network effect only benefits new entrants, never established incumbents."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "A network’s value to each side of its market grows as participation by the other side increases, creating a coordination problem for prospective entrants who must attract both sides simultaneously. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "A network effect has no bearing on the threat of new industry entrants. conflicts with the LM9 relationship or classification.",
+      "Correct: A network’s value to each side of its market grows as participation by the other side increases, creating a coordination problem for prospective entrants who must attract both sides simultaneously.",
+      "A network effect only benefits new entrants, never established incumbents. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-048",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes switching costs as a barrier to entry?",
+    "choices": [
+      "Switching costs only affect supplier bargaining power, not the threat of new entrants.",
+      "Switching costs are eliminated whenever a network effect is present.",
+      "High costs of changing to an alternative provider, such as reintegrating point-of-sale software, discourage customers from switching to a new entrant."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "High costs of changing to an alternative provider, such as reintegrating point-of-sale software, discourage customers from switching to a new entrant. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Switching costs only affect supplier bargaining power, not the threat of new entrants. conflicts with the LM9 relationship or classification.",
+      "Switching costs are eliminated whenever a network effect is present. conflicts with the LM9 relationship or classification.",
+      "Correct: High costs of changing to an alternative provider, such as reintegrating point-of-sale software, discourage customers from switching to a new entrant."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-049",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": true,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes when the threat of substitutes rises?",
+    "choices": [
+      "It rises when an alternative product or service meets the same customer need, particularly at a lower price.",
+      "It rises only when a substitute is offered at a higher price than the existing product.",
+      "It is unrelated to whether an alternative product meets the same customer need."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "It rises when an alternative product or service meets the same customer need, particularly at a lower price. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Correct: It rises when an alternative product or service meets the same customer need, particularly at a lower price.",
+      "It rises only when a substitute is offered at a higher price than the existing product. conflicts with the LM9 relationship or classification.",
+      "It is unrelated to whether an alternative product meets the same customer need. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-050",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes factors that increase supplier bargaining power?",
+    "choices": [
+      "A large number of small, commoditized suppliers.",
+      "Supplier concentration, tailored or specialized inputs, and high switching costs between suppliers.",
+      "Low switching costs between suppliers."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Supplier concentration, tailored or specialized inputs, and high switching costs between suppliers. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "A large number of small, commoditized suppliers. conflicts with the LM9 relationship or classification.",
+      "Correct: Supplier concentration, tailored or specialized inputs, and high switching costs between suppliers.",
+      "Low switching costs between suppliers. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-051",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": true,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes factors that increase customer bargaining power?",
+    "choices": [
+      "Highly differentiated products with high switching costs.",
+      "A small, fragmented customer base with no bargaining leverage.",
+      "Commoditized products, low switching costs, and a large, concentrated customer base."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Commoditized products, low switching costs, and a large, concentrated customer base. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Highly differentiated products with high switching costs. conflicts with the LM9 relationship or classification.",
+      "A small, fragmented customer base with no bargaining leverage. conflicts with the LM9 relationship or classification.",
+      "Correct: Commoditized products, low switching costs, and a large, concentrated customer base."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-052",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": true,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes vertical integration as a competitive strategy?",
+    "choices": [
+      "A firm may expand operations into an earlier or later stage of its production or supply chain to offset supplier or customer bargaining power.",
+      "Vertical integration always involves outsourcing production to third parties.",
+      "Vertical integration has no effect on a firm’s exposure to supplier or customer bargaining power."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A firm may expand operations into an earlier or later stage of its production or supply chain to offset supplier or customer bargaining power. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Correct: A firm may expand operations into an earlier or later stage of its production or supply chain to offset supplier or customer bargaining power.",
+      "Vertical integration always involves outsourcing production to third parties. conflicts with the LM9 relationship or classification.",
+      "Vertical integration has no effect on a firm’s exposure to supplier or customer bargaining power. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-053",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes drivers of rivalry among existing competitors?",
+    "choices": [
+      "Rivalry among existing competitors is determined solely by the threat of new entrants.",
+      "Price competition, product differentiation, relative competitor size and market-share changes, and industry growth rates and profitability.",
+      "Rivalry among existing competitors is unrelated to an industry’s growth rate."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Price competition, product differentiation, relative competitor size and market-share changes, and industry growth rates and profitability. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Rivalry among existing competitors is determined solely by the threat of new entrants. conflicts with the LM9 relationship or classification.",
+      "Correct: Price competition, product differentiation, relative competitor size and market-share changes, and industry growth rates and profitability.",
+      "Rivalry among existing competitors is unrelated to an industry’s growth rate. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-054",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes assessing rivalry for a regional grocery retail industry?",
+    "choices": [
+      "High new-entrant threat and low customer bargaining power together constrain long-run industry profitability.",
+      "Rivalry in this industry is determined solely by supplier bargaining power.",
+      "Low new-entrant threat from high capital costs, moderate substitute threat from online delivery, low supplier power, high customer power from low switching costs, and high rivalry from thin margins and slow growth together constrain long-run industry profitability."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Low new-entrant threat from high capital costs, moderate substitute threat from online delivery, low supplier power, high customer power from low switching costs, and high rivalry from thin margins and slow growth together constrain long-run industry profitability. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "High new-entrant threat and low customer bargaining power together constrain long-run industry profitability. conflicts with the LM9 relationship or classification.",
+      "Rivalry in this industry is determined solely by supplier bargaining power. conflicts with the LM9 relationship or classification.",
+      "Correct: Low new-entrant threat from high capital costs, moderate substitute threat from online delivery, low supplier power, high customer power from low switching costs, and high rivalry from thin margins and slow growth together constrain long-run industry profitability."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-055",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": true,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the purpose of the PESTLE framework relative to Porter’s Five Forces?",
+    "choices": [
+      "PESTLE analyzes external influences on an industry’s growth rate and market-share dynamics, while Five Forces addresses internal determinants of industry profitability.",
+      "PESTLE and Five Forces analyze identical internal structural factors.",
+      "PESTLE replaces the need for any Five Forces analysis of industry structure."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "PESTLE analyzes external influences on an industry’s growth rate and market-share dynamics, while Five Forces addresses internal determinants of industry profitability. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Correct: PESTLE analyzes external influences on an industry’s growth rate and market-share dynamics, while Five Forces addresses internal determinants of industry profitability.",
+      "PESTLE and Five Forces analyze identical internal structural factors. conflicts with the LM9 relationship or classification.",
+      "PESTLE replaces the need for any Five Forces analysis of industry structure. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-056",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": true,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes political influences under the PESTLE framework?",
+    "choices": [
+      "Demographic change and shifting consumer preferences.",
+      "Trade policy, government purchasing or ownership of industry participants, and regulatory or licensing changes.",
+      "Basic research and disruptive innovation."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Trade policy, government purchasing or ownership of industry participants, and regulatory or licensing changes. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Demographic change and shifting consumer preferences. conflicts with the LM9 relationship or classification.",
+      "Correct: Trade policy, government purchasing or ownership of industry participants, and regulatory or licensing changes.",
+      "Basic research and disruptive innovation. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-057",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes economic influences under the PESTLE framework?",
+    "choices": [
+      "Court rulings and legislation affecting industry activity.",
+      "Climate policy and resource scarcity.",
+      "Business-cycle sensitivity, inflation, exchange rates, and an economy’s stage of development."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Business-cycle sensitivity, inflation, exchange rates, and an economy’s stage of development. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Court rulings and legislation affecting industry activity. conflicts with the LM9 relationship or classification.",
+      "Climate policy and resource scarcity. conflicts with the LM9 relationship or classification.",
+      "Correct: Business-cycle sensitivity, inflation, exchange rates, and an economy’s stage of development."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-058",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": true,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes social influences under the PESTLE framework?",
+    "choices": [
+      "Demographic change, shifting consumer preferences, and cultural or lifestyle trends.",
+      "Trade policy and government ownership of industry participants.",
+      "Exchange rates and an economy’s stage of development."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Demographic change, shifting consumer preferences, and cultural or lifestyle trends. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Correct: Demographic change, shifting consumer preferences, and cultural or lifestyle trends.",
+      "Trade policy and government ownership of industry participants. conflicts with the LM9 relationship or classification.",
+      "Exchange rates and an economy’s stage of development. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-059",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes legal and environmental influences under the PESTLE framework?",
+    "choices": [
+      "Legal influences include exchange rates, while environmental influences include demographic change.",
+      "Legal influences include court rulings and legislation that constrain or permit industry activity, while environmental influences include climate policy and the transition to lower-emission processes.",
+      "Legal and environmental influences are identical to political influences under the PESTLE framework."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Legal influences include court rulings and legislation that constrain or permit industry activity, while environmental influences include climate policy and the transition to lower-emission processes. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Legal influences include exchange rates, while environmental influences include demographic change. conflicts with the LM9 relationship or classification.",
+      "Correct: Legal influences include court rulings and legislation that constrain or permit industry activity, while environmental influences include climate policy and the transition to lower-emission processes.",
+      "Legal and environmental influences are identical to political influences under the PESTLE framework. conflicts with the LM9 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-q-060",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes classifying innovation using the innovation matrix?",
+    "choices": [
+      "Sustaining and disruptive innovation are identical classifications under the innovation matrix.",
+      "The innovation matrix classifies innovations solely by their effect on a company’s market capitalization.",
+      "Sustaining innovation addresses a distinct problem within a distinct domain, disruptive innovation addresses an indistinct problem within a distinct domain, breakthrough innovation addresses a distinct problem within an indistinct domain, and basic research addresses an indistinct problem within an indistinct domain."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Sustaining innovation addresses a distinct problem within a distinct domain, disruptive innovation addresses an indistinct problem within a distinct domain, breakthrough innovation addresses a distinct problem within an indistinct domain, and basic research addresses an indistinct problem within an indistinct domain. This follows official 2027 Equity LM9's treatment of the industry and competitive analysis process, industry classification, industry survey measures, or Porter's Five Forces and the PESTLE framework.",
+    "incorrectChoiceExplanations": [
+      "Sustaining and disruptive innovation are identical classifications under the innovation matrix. conflicts with the LM9 relationship or classification.",
+      "The innovation matrix classifies innovations solely by their effect on a company’s market capitalization. conflicts with the LM9 relationship or classification.",
+      "Correct: Sustaining innovation addresses a distinct problem within a distinct domain, disruptive innovation addresses an indistinct problem within a distinct domain, breakthrough innovation addresses a distinct problem within an indistinct domain, and basic research addresses an indistinct problem within an indistinct domain."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  }
+]

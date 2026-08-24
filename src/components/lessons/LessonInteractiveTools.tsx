@@ -12,6 +12,7 @@ const EquityValuationBuildingBlocksLab=load('EquityValuationBuildingBlocksLab');
 const DcfGrowthPreferredValuationLab=load('DcfGrowthPreferredValuationLab');
 const RelativeValueMultiplesLab=load('RelativeValueMultiplesLab');
 const FinancialStatementForecastLab=load('FinancialStatementForecastLab');
+const IndustryAnalysisLab=load('IndustryAnalysisLab');
 function toolsFor(lessonId:string):ReactNode{
  switch(lessonId){
   case'equity-01-equity-instrument-features':return <EquityInstrumentFeatureComparator/>;
@@ -22,6 +23,7 @@ function toolsFor(lessonId:string):ReactNode{
   case'equity-06-discounted-cash-flow-dcf-and-growth-models':return <DcfGrowthPreferredValuationLab/>;
   case'equity-07-relative-value-equity-valuation-approaches':return <RelativeValueMultiplesLab/>;
   case'equity-08-financial-statement-forecasting-in-equity-valuation':return <FinancialStatementForecastLab/>;
+  case'equity-09-industry-and-competitive-analysis':return <IndustryAnalysisLab/>;
   case'quant-benchmarking-03':return <BenchmarkDiagram/>;
   case'economics-firm-market-01':return <><MarketStructureSupplyExplorer/><BreakevenShutdownExplorer/><ConcentrationMeasureExplorer/></>;
   case'economics-02-understanding-business-cycles':return <><BusinessCycleIndicatorTimeline/><CreditCycleExplorer/></>;

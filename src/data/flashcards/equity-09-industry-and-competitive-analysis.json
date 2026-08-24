@@ -1,0 +1,842 @@
+[
+  {
+    "id": "eq-lm9-fc-001",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe the process of industry and competitive analysis",
+    "supplementary": false,
+    "front": "LM9: the first step in industry and competitive analysis?",
+    "back": "Defining the industry and its constituent companies is the first step, forming the basis for all subsequent survey and structural analysis.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-002",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe the process of industry and competitive analysis",
+    "supplementary": false,
+    "front": "LM9: the purpose of the industry and competitive analysis process?",
+    "back": "It grounds a company’s valuation forecast in a coherent narrative about its business environment and risks, rather than relying on freestanding numerical assumptions.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-003",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe the process of industry and competitive analysis",
+    "supplementary": false,
+    "front": "LM9: the second step of the process?",
+    "back": "Surveying the industry’s size, growth, profitability, and market-share trends follows industry definition and precedes structural analysis.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-004",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe the process of industry and competitive analysis",
+    "supplementary": false,
+    "front": "LM9: the role of Porter’s Five Forces within the process?",
+    "back": "It is the third step, used to evaluate an industry’s structure once the industry has been defined and surveyed.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-005",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe the process of industry and competitive analysis",
+    "supplementary": false,
+    "front": "LM9: the role of the PESTLE framework within the process?",
+    "back": "It is the fourth step, used to assess external political, economic, social, technological, legal, and environmental influences on an industry.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-006",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe the process of industry and competitive analysis",
+    "supplementary": false,
+    "front": "LM9: the final step of the process?",
+    "back": "Evaluating an individual company’s competitive strategy and position translates industry-level context into company-specific analysis.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-007",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe the process of industry and competitive analysis",
+    "supplementary": false,
+    "front": "LM9: why industry analysis precedes company-specific competitive strategy analysis?",
+    "back": "Company-specific strategy is best evaluated against the context of the industry structure and external influences already established for its industry.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-008",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe the process of industry and competitive analysis",
+    "supplementary": false,
+    "front": "LM9: how industry analysis supports valuation models?",
+    "back": "It supplies a narrative basis for forecast assumptions, such as revenue growth and margin trends, used in present value, relative value, or disaggregated valuation models.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-009",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe the process of industry and competitive analysis",
+    "supplementary": false,
+    "front": "LM9: recording preliminary Five Forces and PESTLE observations early in the process?",
+    "back": "Noting preliminary structural and external observations while defining an industry helps an analyst prioritize which factors deserve the most detailed follow-up analysis.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-010",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe the process of industry and competitive analysis",
+    "supplementary": false,
+    "front": "LM9: the sequential nature of the five-step process?",
+    "back": "Each step builds on the context established by the prior step, from industry definition through survey, structure, external influences, and company strategy.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-011",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe industry classification methods and compare methods by which companies can be grouped",
+    "supplementary": false,
+    "front": "LM9: the structure of the GICS scheme?",
+    "back": "GICS assigns each company to a sector, industry group, industry, and sub-industry based on its largest reported business activity.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-012",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe industry classification methods and compare methods by which companies can be grouped",
+    "supplementary": false,
+    "front": "LM9: a shared limitation of GICS, ICB, and TRBC?",
+    "back": "Each scheme assigns a company to a single classification, which can understate the diversification of a genuinely multi-segment company.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-013",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe industry classification methods and compare methods by which companies can be grouped",
+    "supplementary": false,
+    "front": "LM9: comparing a multi-segment company to single-segment peers?",
+    "back": "A strict single-classification scheme can obscure a multi-segment company’s exposure to businesses outside its largest reported segment.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-014",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe industry classification methods and compare methods by which companies can be grouped",
+    "supplementary": false,
+    "front": "LM9: why same-industry peers can still differ structurally?",
+    "back": "Business-model differences, such as owning versus leasing real estate, can produce materially different asset bases and margins even within the same sub-industry.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-015",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe industry classification methods and compare methods by which companies can be grouped",
+    "supplementary": false,
+    "front": "LM9: interpreting a higher PP&E-to-total-assets ratio for a real-estate-owning retailer?",
+    "back": "It reflects capitalized property ownership rather than the rent expense a leasing peer records instead.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-016",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe industry classification methods and compare methods by which companies can be grouped",
+    "supplementary": false,
+    "front": "LM9: a risk of comparing operating margins across peers with different real estate strategies?",
+    "back": "A leasing peer’s operating margin is reduced by rent expense that an owning peer instead avoids, so unadjusted margin comparisons can overstate the owning peer’s operating efficiency.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-017",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe industry classification methods and compare methods by which companies can be grouped",
+    "supplementary": false,
+    "front": "LM9: grouping companies by geography instead of industry classification?",
+    "back": "It may better capture shared value drivers, such as currency, monetary policy, and household income growth, among companies operating in the same market.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-018",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe industry classification methods and compare methods by which companies can be grouped",
+    "supplementary": false,
+    "front": "LM9: classifying companies as defensive, cyclical, or growth?",
+    "back": "Defensive companies have revenue relatively insensitive to the business cycle, cyclical companies’ revenue and margins expand and contract with the cycle, and growth companies’ revenue is driven primarily by adoption rather than the cycle.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-019",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe industry classification methods and compare methods by which companies can be grouped",
+    "supplementary": false,
+    "front": "LM9: a defensive industry example?",
+    "back": "Grocery and utility companies typically exhibit revenue that is relatively insensitive to economic downturns.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-020",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe industry classification methods and compare methods by which companies can be grouped",
+    "supplementary": false,
+    "front": "LM9: a cyclical industry example?",
+    "back": "Automobile and discretionary retail companies typically see revenue and margins expand and contract with the business cycle.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-021",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe industry classification methods and compare methods by which companies can be grouped",
+    "supplementary": false,
+    "front": "LM9: the primary driver of growth-company revenue?",
+    "back": "Growth-company revenue is driven primarily by adoption of a new product or service rather than by the business cycle.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-022",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe industry classification methods and compare methods by which companies can be grouped",
+    "supplementary": false,
+    "front": "LM9: a key practical difference between GICS/ICB/TRBC classification and geographic grouping?",
+    "back": "Third-party classification groups companies by business activity regardless of location, while geographic grouping emphasizes shared local economic and policy conditions regardless of business activity.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-023",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe industry classification methods and compare methods by which companies can be grouped",
+    "supplementary": false,
+    "front": "LM9: why classification limitations matter for valuation?",
+    "back": "An analyst who relies solely on a single third-party classification may select an inappropriate peer group for relative valuation or industry survey purposes.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-024",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "describe industry classification methods and compare methods by which companies can be grouped",
+    "supplementary": false,
+    "front": "LM9: combining classification approaches?",
+    "back": "An analyst may supplement a third-party scheme with segment-level, geographic, or business-cycle-sensitivity groupings to better capture a company’s true competitive set.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-025",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "front": "LM9: the top-down approach to industry size?",
+    "back": "It starts from an economy-wide or government statistical estimate and narrows to the specific industry.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-026",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "front": "LM9: the bottom-up approach to industry size?",
+    "back": "It sums the reported revenue of individual industry participants to estimate total industry size.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-027",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "front": "LM9: a key limitation of the bottom-up approach?",
+    "back": "It is difficult to apply when an industry includes a large proportion of private companies or small businesses whose revenue is not disclosed.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-028",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "front": "LM9: a key limitation of the top-down approach?",
+    "back": "Government or third-party statistics may not exist for narrowly defined industries.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-029",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "front": "LM9: reconciling top-down and bottom-up estimates?",
+    "back": "The gap between a bottom-up sum of disclosed participant revenue and a top-down total can be attributed to industry participants not captured in the bottom-up sum, such as private or small companies.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-030",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "front": "LM9: the formula for return on invested capital?",
+    "back": "ROIC equals net operating profit after tax divided by average invested capital.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-031",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "front": "LM9: computing ROIC from NOPAT and invested capital?",
+    "back": "NOPAT of 45 and average invested capital of (300+340)/2 = 320 give ROIC of 45/320 = 14.06%.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-032",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "front": "LM9: interpreting ROIC relative to WACC?",
+    "back": "ROIC exceeding WACC indicates that a company created economic value for its capital providers rather than merely covering its cost of capital.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-033",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "front": "LM9: why average, rather than ending, invested capital is used in the ROIC denominator?",
+    "back": "NOPAT is a flow measure earned over the period, so it should be matched against the average capital invested over that same period rather than a single point-in-time balance.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-034",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "front": "LM9: the definition of the Herfindahl-Hirschman Index?",
+    "back": "HHI equals the sum of the squared market shares of all industry participants, with shares expressed as whole numbers.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-035",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "front": "LM9: expressing market shares correctly when computing HHI?",
+    "back": "Market shares should be expressed as whole numbers, such as 30 for a 30% share, rather than as decimals.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-036",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "front": "LM9: interpreting an HHI above 1,800?",
+    "back": "It indicates a highly concentrated industry.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-037",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "front": "LM9: the regulatory scrutiny threshold for a merger’s HHI increase?",
+    "back": "A merger that increases HHI by more than 100 points in an already concentrated industry is more likely to draw antitrust scrutiny.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-038",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "front": "LM9: computing HHI before a proposed merger?",
+    "back": "Market shares of 30, 25, 20, 15, and 10 give HHI of 30²+25²+20²+15²+10² = 2,250.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-039",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "front": "LM9: computing HHI after a proposed merger of the two largest firms?",
+    "back": "Combining 30% and 25% shares into a 55% share gives a post-merger HHI of 55²+20²+15²+10² = 3,750.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-040",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "front": "LM9: assessing whether a proposed merger warrants antitrust scrutiny?",
+    "back": "An HHI increase from 2,250 to 3,750, a 1,500-point increase, far exceeds the 100-point threshold and would likely face regulatory resistance.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-041",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "front": "LM9: choosing the denominator for a market-share calculation?",
+    "back": "Using only the revenue of the largest disclosed participants as the denominator, rather than a top-down total industry estimate, overstates their true market shares and inflates the computed HHI.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-042",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "supplementary": false,
+    "front": "LM9: computing HHI using a top-down total industry estimate?",
+    "back": "Five firms with revenue of 120, 90, 75, 60, and 45 against a top-down industry total of 750 have shares of 16.0%, 12.0%, 10.0%, 8.0%, and 6.0%, contributing 600 to HHI; adding 24.0 from 96 smaller firms at a 0.50% share each gives a total industry HHI of 624.0.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-043",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": false,
+    "front": "LM9: the five forces in Porter’s framework?",
+    "back": "They are the threat of new entrants, the threat of substitutes, the bargaining power of suppliers, the bargaining power of customers, and rivalry among existing competitors.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-044",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": false,
+    "front": "LM9: what an economic moat represents?",
+    "back": "The durability of the competitive advantage that protects a company’s returns from being competed away.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-045",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": false,
+    "front": "LM9: factors that widen a company’s economic moat?",
+    "back": "Strong intangible assets, high switching costs, network effects, cost advantages, and efficient-scale constraints on new capacity.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-046",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": false,
+    "front": "LM9: the durability of patents and licensing requirements as barriers to entry?",
+    "back": "They create temporary barriers with a defined expiration, unlike more durable sources of competitive advantage such as network effects.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-047",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": false,
+    "front": "LM9: a network effect as a barrier to entry?",
+    "back": "A network’s value to each side of its market grows as participation by the other side increases, creating a coordination problem for prospective entrants who must attract both sides simultaneously.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-048",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": false,
+    "front": "LM9: switching costs as a barrier to entry?",
+    "back": "High costs of changing to an alternative provider, such as reintegrating point-of-sale software, discourage customers from switching to a new entrant.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-049",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": true,
+    "front": "LM9: when the threat of substitutes rises?",
+    "back": "It rises when an alternative product or service meets the same customer need, particularly at a lower price.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-050",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": true,
+    "front": "LM9: factors that increase supplier bargaining power?",
+    "back": "Supplier concentration, tailored or specialized inputs, and high switching costs between suppliers.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-051",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": true,
+    "front": "LM9: factors that increase customer bargaining power?",
+    "back": "Commoditized products, low switching costs, and a large, concentrated customer base.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-052",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": true,
+    "front": "LM9: vertical integration as a competitive strategy?",
+    "back": "A firm may expand operations into an earlier or later stage of its production or supply chain to offset supplier or customer bargaining power.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-053",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": true,
+    "front": "LM9: drivers of rivalry among existing competitors?",
+    "back": "Price competition, product differentiation, relative competitor size and market-share changes, and industry growth rates and profitability.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-054",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": true,
+    "front": "LM9: assessing rivalry for a regional grocery retail industry?",
+    "back": "Low new-entrant threat from high capital costs, moderate substitute threat from online delivery, low supplier power, high customer power from low switching costs, and high rivalry from thin margins and slow growth together constrain long-run industry profitability.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-055",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": true,
+    "front": "LM9: the purpose of the PESTLE framework relative to Porter’s Five Forces?",
+    "back": "PESTLE analyzes external influences on an industry’s growth rate and market-share dynamics, while Five Forces addresses internal determinants of industry profitability.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-056",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": true,
+    "front": "LM9: political influences under the PESTLE framework?",
+    "back": "Trade policy, government purchasing or ownership of industry participants, and regulatory or licensing changes.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-057",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": true,
+    "front": "LM9: economic influences under the PESTLE framework?",
+    "back": "Business-cycle sensitivity, inflation, exchange rates, and an economy’s stage of development.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-058",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": true,
+    "front": "LM9: social influences under the PESTLE framework?",
+    "back": "Demographic change, shifting consumer preferences, and cultural or lifestyle trends.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-059",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": true,
+    "front": "LM9: legal and environmental influences under the PESTLE framework?",
+    "back": "Legal influences include court rulings and legislation that constrain or permit industry activity, while environmental influences include climate policy and the transition to lower-emission processes.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  },
+  {
+    "id": "eq-lm9-fc-060",
+    "lessonId": "equity-09-industry-and-competitive-analysis",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM9",
+    "officialLearningOutcome": "analyze an industry’s structure and external influences using Porter’s Five Forces and the PESTLE framework",
+    "supplementary": true,
+    "front": "LM9: classifying innovation using the innovation matrix?",
+    "back": "Sustaining innovation addresses a distinct problem within a distinct domain, disruptive innovation addresses an indistinct problem within a distinct domain, breakthrough innovation addresses a distinct problem within an indistinct domain, and basic research addresses an indistinct problem within an indistinct domain.",
+    "tags": [
+      "equity investments",
+      "LM9"
+    ]
+  }
+]

@@ -1,0 +1,7 @@
+# v1.10.9 — Equity LM9
+
+Equity LM9, **Industry and Competitive Analysis**, is verified from the official 2027 curriculum only (PDF pp. 346-391; printed pp. 337-382) — a 46-printed-page module. It publishes the four exact LOS through route `equity-09-industry-and-competitive-analysis`.
+
+The release adds 60 questions and 60 flashcards (48 official-target and 12 supplementary each), 2 source-supported formulas (return on invested capital and the Herfindahl-Hirschman Index), 10 original worked examples, 8 original synthesis exhibits, one tested Industry Analysis Lab, and one chapter exam. Every worked-example figure was independently recalculated against the lesson's own inputs and matched on the first pass — ROIC of 14.06% against a 9.5% WACC (a 4.56 percentage point spread), the pre-merger and post-merger HHI of 2,250 and 3,750 (a 1,500-point increase), and the top-down-denominator HHI of 624.0 for a five-firm-plus-96-small-firm industry. See `KNOWN_ISSUES.md` KI-L33 for an honest reconciliation of the 2-formula count: LM9 is a qualitative industry-analysis module in which the official source presents only two numbered equations across 22 worked examples, the lowest count of any Equity module since LM1/LM2.
+
+Equity is now 9/12 modules and 29/37 LOS published (75.0%). LM1–LM8 are preserved; LM10–LM12 remain pending. Quantitative Methods, Economics, Financial Statement Analysis, and Corporate Issuers content remain frozen. The measured initial bundle is 1,823.31 kB (261.49 kB gzip).
