@@ -1,6 +1,6 @@
 # Equity Instrument Features
 
-Equity instruments represent ownership. That simple statement drives their priority, return potential, rights, and risks. This module distinguishes common and preferred equity, then contrasts the environment surrounding publicly listed and private equity securities. Detailed jurisdictional voting mechanics belong to LM2; issuance venues and trading systems belong to LM3.
+Official 2027 Equity LM1 (PDF pp. 13-34; printed pp. 3-24). Equity instruments represent ownership. That simple statement drives their priority, return potential, rights, and risks. This module distinguishes common and preferred equity, then contrasts the environment surrounding publicly listed and private equity securities. Detailed jurisdictional voting mechanics belong to LM2; issuance venues and trading systems belong to LM3.
 
 ## 1. The equity claim
 

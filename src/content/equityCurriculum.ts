@@ -17,4 +17,4 @@ export const officialEquityModuleCount=officialEquityModules.length;
 export const verifiedOfficialEquityModules=officialEquityModules.filter(module=>module.status==='verified');
 export const equityLessonIds=officialEquityModules.map(module=>module.studyLessonId).filter((id):id is string=>id!==null);
 export const officialEquityModuleForLesson=(lessonId:string)=>officialEquityModules.find(module=>module.studyLessonId===lessonId);
-export const equityProgress={version:'1.10.12',status:'in-production' as const,officialModuleCount:12,verifiedModuleCount:12,officialLosCount:37,verifiedLosCount:37,completionPercent:100.0};
+export const equityProgress={version:'1.10.13',status:'verified-and-content-frozen' as const,officialModuleCount:12,verifiedModuleCount:12,officialLosCount:37,verifiedLosCount:37,completionPercent:100.0};

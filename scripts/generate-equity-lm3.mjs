@@ -19,7 +19,7 @@ const formulas=[
 ].map(([id,name,expression,variables,workedExample,commonMistake])=>({id,name,expression,variables,workedExample,commonMistake,meaning:'Measures an LM3 trading or liquidity relationship using consistent share and price units.',intuition:'Use comparable units and identify the best bid/ask or freely tradable share base before calculating.',relatedLessonId:lessonId,officialModuleId:moduleId,relatedLearningOutcome:los[id.includes('float')||id.includes('volume')||id.includes('turnover')?2:1],tags:['equity investments','LM3','trading liquidity']}));
 const lesson=`# Equity Issuance and Trading
 
-Official 2027 Equity LM3 (PDF pp. 55–84; printed pp. 47–76) explains how equity reaches public investors, where it trades, how liquidity is measured, and how indexes organize market performance.
+Official 2027 Equity LM3 (PDF pp. 55–84; printed pp. 45–74) explains how equity reaches public investors, where it trades, how liquidity is measured, and how indexes organize market performance.
 
 ## Learning outcomes
 ${los.map((x,i)=>`${i+1}. ${x}.`).join('\n')}

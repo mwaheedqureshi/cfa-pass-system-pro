@@ -1,6 +1,6 @@
 # v1.10.2 — Equity LM2: Equity Jurisdictions, Classes, and the Voting Process
 
-This release produces and verifies official 2027 Equity LM2, **Equity Jurisdictions, Classes, and the Voting Process** (PDF pp. 35–54; printed pp. 27–46), under the stable lesson ID `equity-02-equity-jurisdictions-classes-and-the-voting-process`.
+This release produces and verifies official 2027 Equity LM2, **Equity Jurisdictions, Classes, and the Voting Process** (PDF pp. 35–54; printed pp. 25–44), under the stable lesson ID `equity-02-equity-jurisdictions-classes-and-the-voting-process`.
 
 Both official LOS are covered by one original lesson, 8 worked examples, 8 original synthesis exhibits, 32 official-target plus 8 supplementary questions, 40 matching flashcards, a chapter exam, and the tested Jurisdiction, Class, and Voting Explorer. Questions and cards are distributed 20/20 across the two LOS; answer positions are balanced 14/13/13.
 

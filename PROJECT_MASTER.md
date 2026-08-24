@@ -12,13 +12,13 @@ Build a reliable, premium-quality study system in deliberate, verifiable release
 
 ## Release state
 
-- **Current release:** v1.10.12 — Equity LM12: The Capital Asset Pricing Model, Market Model, and Other Factor-Based Equity Models
-- **Current status:** Equity is 12 of 12 modules published (100%); LM1–LM12 are verified and all 37 official LOS are produced. Aggregate certification and content freeze remain a separate, unauthorized step. Corporate Issuers remains verified and content-frozen.
-- **Next release:** Requires separate authorization; do not begin Equity aggregate certification/freeze without approval.
+- **Current release:** v1.10.13 — Equity full verification and content freeze
+- **Current status:** Equity Investments is VERIFIED AND CONTENT-FROZEN: 12 of 12 official modules and all 37 official LOS, aggregate-certified. Corporate Issuers remains verified and content-frozen.
+- **Next release:** Requires separate authorization; do not begin any new topic without approval.
 
 ## Current repository statistics
 
-Measured on 2026-08-24 for the v1.10.12 release candidate.
+Measured on 2026-08-24 for the v1.10.13 release.
 
 | Measure | Current value |
 |---|---:|
@@ -27,16 +27,16 @@ Measured on 2026-08-24 for the v1.10.12 release candidate.
 | Economics lessons | 8 |
 | FSA study lessons | 12 (all verified and content-frozen) |
 | Corporate Issuers study lessons | 7 (verified and content-frozen) |
-| Equity Investments study lessons | 12 of 12 verified (100%) |
+| Equity Investments study lessons | 12 of 12 verified and content-frozen (100%) |
 | Questions | 2,555 total; Equity LM1–LM12 635 (505 official / 130 supplementary) |
 | Flashcards | 2,555 total; Equity LM1–LM12 635 (505 official / 130 supplementary) |
 | Formulas | 397 total; 165 Quantitative; 42 Economics; 110 FSA; 10 Corporate Issuers; 70 Equity |
 | Registered interactive tools | 87 |
-| Comprehensive assessments | 2 (Quantitative 90-question; Economics 60-question) |
-| Automated tests | 671 |
-| Test files | 111 |
-| Initial JavaScript bundle | 2,183.64 kB |
-| Initial JavaScript gzip | 301.14 kB |
+| Comprehensive assessments | 3 (Quantitative 90-question; Economics 60-question; Equity 84-question) |
+| Automated tests | 675 |
+| Test files | 112 |
+| Initial JavaScript bundle | 2,183.81 kB |
+| Initial JavaScript gzip | 301.18 kB |
 | Documentation | Foundation set complete; curriculum and verification records remain iterative |
 
 ## Topic completion
@@ -47,7 +47,7 @@ Measured on 2026-08-24 for the v1.10.12 release candidate.
 | Economics | 8 (8 of 8 official modules verified: ECO-LM1, ECO-LM2, ECO-LM3, ECO-LM4, ECO-LM5, ECO-LM6, ECO-LM7, ECO-LM8) | VERIFIED AND CONTENT-FROZEN |
 | Financial Statement Analysis | 12 | VERIFIED AND CONTENT-FROZEN |
 | Corporate Issuers | 7 (CI-LM1–CI-LM7; 22/22 LOS certified) | VERIFIED AND CONTENT-FROZEN |
-| Equity Investments | 12 of 12 (EQ-LM1–LM12; 37/37 LOS produced) | PRODUCED — 100%; aggregate certification/freeze pending |
+| Equity Investments | 12 of 12 (EQ-LM1–LM12; 37/37 LOS certified) | VERIFIED AND CONTENT-FROZEN |
 | Fixed Income | 0 | Planned |
 | Derivatives | 0 | Planned |
 | Alternative Investments | 0 | Planned |
@@ -62,7 +62,7 @@ Measured on 2026-08-24 for the v1.10.12 release candidate.
 - Economics is VERIFIED AND CONTENT-FROZEN as of v1.7.9 across all 8 official 2027 modules, presented through 8 stable study lessons.
 - Financial Statement Analysis is verified and content-frozen across all 12 official 2027 modules as of v1.8.12.
 - Corporate Issuers is mapped across 7 official 2027 modules; CI-LM1–CI-LM7 and all 22 LOS are aggregate-certified and content-frozen as of v1.9.8.
-- Equity Investments is mapped from the official 2027-only source across 12 modules and 37 LOS. EQ-LM1–LM12 are verified as of v1.10.12, completing all 12 modules and 37 LOS; aggregate certification and content freeze remain a separate, unauthorized step.
+- Equity Investments is mapped from the official 2027-only source across 12 modules and 37 LOS. EQ-LM1–LM12 are verified and the topic is aggregate-certified and content-frozen as of v1.10.13.
 - Other topics remain intentionally unpublished.
 - Detailed status belongs in `docs/CURRICULUM_STATUS.md`.
 - Source alignment and mathematical verification are distinct gates. “Published” never means “fully verified” unless the verification column explicitly says so.

@@ -1,6 +1,6 @@
 # Equity Jurisdictions, Classes, and the Voting Process
 
-This lesson covers official 2027 Equity LM2 (PDF pp. 35–54; printed pp. 27–46). It uses only the official 2027 module and original teaching prose, scenarios, and exhibits.
+This lesson covers official 2027 Equity LM2 (PDF pp. 35–54; printed pp. 25–44). It uses only the official 2027 module and original teaching prose, scenarios, and exhibits.
 
 ## Learning outcomes
 

@@ -1,6 +1,6 @@
 # Equity Issuance and Trading
 
-Official 2027 Equity LM3 (PDF pp. 55–84; printed pp. 47–76) explains how equity reaches public investors, where it trades, how liquidity is measured, and how indexes organize market performance.
+Official 2027 Equity LM3 (PDF pp. 55–84; printed pp. 45–74) explains how equity reaches public investors, where it trades, how liquidity is measured, and how indexes organize market performance.
 
 ## Learning outcomes
 1. describe primary and secondary public equity markets and their functions.
