@@ -1,0 +1,190 @@
+[
+  {
+    "id": "capm-eq-12",
+    "name": "Capital Asset Pricing Model (CAPM / Security Market Line)",
+    "expression": "E(r_i) = r_f + beta_i x (E(r_m) - r_f)",
+    "variables": {
+      "r_f": "risk-free rate",
+      "beta_i": "beta of security i, its sensitivity to market movements",
+      "E(r_m) - r_f": "expected equity market risk premium (MRP)"
+    },
+    "workedExample": "A beta of 1.30, a 3.5% risk-free rate, and a 9.0% expected market return give a required return of 3.5% + 1.30 x 5.5% = 10.65%.",
+    "commonMistake": "Multiplying beta by the risk-free rate instead of by the expected market risk premium.",
+    "meaning": "A source-supported Equity LM12 relationship for estimating a company’s required return on equity via the CAPM, beta estimation, or arbitrage-pricing/multi-factor models.",
+    "intuition": "Combine a risk-free rate with one or more risk-premium terms, each scaled by the security’s estimated sensitivity to that source of systematic risk, to arrive at the required return used to discount a company’s expected cash flows.",
+    "relatedLessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "officialModuleId": "EQ-LM12",
+    "relatedLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "beta-covariance-eq-12",
+    "name": "Beta from Covariance and Correlation",
+    "expression": "beta_i = Cov(r_i, r_m) / Var(r_m) = (rho_(i,m) x sigma_i) / sigma_m",
+    "variables": {
+      "Cov(r_i, r_m)": "covariance of security i and market returns",
+      "Var(r_m)": "variance of market returns",
+      "rho_(i,m)": "correlation of security i and market returns",
+      "sigma_i, sigma_m": "standard deviations of security i and market returns"
+    },
+    "workedExample": "A correlation of 0.55, a security standard deviation of 38%, and a market standard deviation of 19% give a beta of 0.55 x 38% / 19% = 1.10.",
+    "commonMistake": "Placing the market standard deviation in the numerator and the security standard deviation in the denominator.",
+    "meaning": "A source-supported Equity LM12 relationship for estimating a company’s required return on equity via the CAPM, beta estimation, or arbitrage-pricing/multi-factor models.",
+    "intuition": "Combine a risk-free rate with one or more risk-premium terms, each scaled by the security’s estimated sensitivity to that source of systematic risk, to arrive at the required return used to discount a company’s expected cash flows.",
+    "relatedLessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "officialModuleId": "EQ-LM12",
+    "relatedLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "adjusted-beta-eq-12",
+    "name": "Adjusted Beta",
+    "expression": "Adjusted BETA = w_1 x Raw BETA + w_2 x 1.0, where w_2 = 1 - w_1",
+    "variables": {
+      "Raw BETA": "the unadjusted regression beta estimate",
+      "w_1, w_2": "weights applied to the raw beta and to 1.0, summing to 1.0"
+    },
+    "workedExample": "A raw beta of 1.35 with w_1 = 0.67 and w_2 = 0.33 gives an adjusted beta of 0.67 x 1.35 + 0.33 x 1.0 = 1.23.",
+    "commonMistake": "Applying the weights in reverse, which pulls the adjusted beta away from, rather than toward, 1.0.",
+    "meaning": "A source-supported Equity LM12 relationship for estimating a company’s required return on equity via the CAPM, beta estimation, or arbitrage-pricing/multi-factor models.",
+    "intuition": "Combine a risk-free rate with one or more risk-premium terms, each scaled by the security’s estimated sensitivity to that source of systematic risk, to arrive at the required return used to discount a company’s expected cash flows.",
+    "relatedLessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "officialModuleId": "EQ-LM12",
+    "relatedLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "market-model-eq-12",
+    "name": "Market Model",
+    "expression": "r_(i,t) = alpha_i + beta_i x r_(m,t) + epsilon_(i,t)",
+    "variables": {
+      "alpha_i": "intercept",
+      "beta_i": "market-model beta estimate",
+      "r_(m,t)": "market return in period t",
+      "epsilon_(i,t)": "residual error term"
+    },
+    "workedExample": "Regressing a stock’s weekly returns directly on a market index’s weekly returns, without first subtracting a risk-free rate from either series, yields a market-model beta estimate.",
+    "commonMistake": "Subtracting the risk-free rate from the returns before running a market-model regression, which instead produces an excess-return regression.",
+    "meaning": "A source-supported Equity LM12 relationship for estimating a company’s required return on equity via the CAPM, beta estimation, or arbitrage-pricing/multi-factor models.",
+    "intuition": "Combine a risk-free rate with one or more risk-premium terms, each scaled by the security’s estimated sensitivity to that source of systematic risk, to arrive at the required return used to discount a company’s expected cash flows.",
+    "relatedLessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "officialModuleId": "EQ-LM12",
+    "relatedLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "unlever-beta-eq-12",
+    "name": "Unlevering Beta",
+    "expression": "beta_u = beta_(L,Comps) / [1 + (1 - t) x (D / MVE)]",
+    "variables": {
+      "beta_(L,Comps)": "average levered beta of the comparable company set",
+      "t": "average tax rate of the comparable company set",
+      "D / MVE": "average debt-to-market-value-of-equity ratio of the comparable company set"
+    },
+    "workedExample": "An average levered beta of 1.40, a 50% debt-to-market-value-of-equity ratio, and a 25% tax rate give an unlevered beta of 1.40 / [1 + (1-0.25) x 0.50] = 1.02.",
+    "commonMistake": "Using the sum of debt and market value of equity, rather than market value of equity alone, in the denominator ratio.",
+    "meaning": "A source-supported Equity LM12 relationship for estimating a company’s required return on equity via the CAPM, beta estimation, or arbitrage-pricing/multi-factor models.",
+    "intuition": "Combine a risk-free rate with one or more risk-premium terms, each scaled by the security’s estimated sensitivity to that source of systematic risk, to arrive at the required return used to discount a company’s expected cash flows.",
+    "relatedLessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "officialModuleId": "EQ-LM12",
+    "relatedLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "relever-beta-eq-12",
+    "name": "Relevering Beta",
+    "expression": "beta_(L,firm) = beta_u x [1 + (1 - t) x (D_firm / MVE_firm)]",
+    "variables": {
+      "beta_u": "unlevered beta from the comparable company set",
+      "t": "the specific firm’s tax rate",
+      "D_firm / MVE_firm": "the specific firm’s debt-to-market-value-of-equity ratio"
+    },
+    "workedExample": "An unlevered beta of 1.02 with an 80% debt-to-market-value-of-equity ratio and a 28% tax rate for the target firm gives a relevered beta of 1.02 x [1 + (1-0.28) x 0.80] = 1.61.",
+    "commonMistake": "Applying the comparable group’s leverage ratio instead of the specific firm’s own leverage ratio when relevering.",
+    "meaning": "A source-supported Equity LM12 relationship for estimating a company’s required return on equity via the CAPM, beta estimation, or arbitrage-pricing/multi-factor models.",
+    "intuition": "Combine a risk-free rate with one or more risk-premium terms, each scaled by the security’s estimated sensitivity to that source of systematic risk, to arrive at the required return used to discount a company’s expected cash flows.",
+    "relatedLessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "officialModuleId": "EQ-LM12",
+    "relatedLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "capm-crp-eq-12",
+    "name": "CAPM with a Country Risk Premium",
+    "expression": "E(r_i) = r_f + beta_i x (MRP_developed + CRP), where CRP = Sovereign bond yield spread x (Equity market standard deviation / Bond market standard deviation)",
+    "variables": {
+      "MRP_developed": "expected market risk premium for a developed-market benchmark",
+      "CRP": "country risk premium for the target market"
+    },
+    "workedExample": "A 200-basis-point sovereign spread, a 2.5 equity-to-bond volatility ratio, a 5.0% developed-market MRP, a 4.5% risk-free rate, and a 1.20 beta give a required return of 4.5% + 1.20 x (5.0% + 5.0%) = 16.5%.",
+    "commonMistake": "Multiplying beta only by the CRP, rather than by the sum of the developed-market MRP and the CRP.",
+    "meaning": "A source-supported Equity LM12 relationship for estimating a company’s required return on equity via the CAPM, beta estimation, or arbitrage-pricing/multi-factor models.",
+    "intuition": "Combine a risk-free rate with one or more risk-premium terms, each scaled by the security’s estimated sensitivity to that source of systematic risk, to arrive at the required return used to discount a company’s expected cash flows.",
+    "relatedLessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "officialModuleId": "EQ-LM12",
+    "relatedLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "apt-eq-12",
+    "name": "Arbitrage Pricing Theory (General Multi-Factor Model)",
+    "expression": "E(r_i) = r_f + beta_(i,1) x E(f_1) + beta_(i,2) x E(f_2) + ... + beta_(i,k) x E(f_k)",
+    "variables": {
+      "beta_(i,k)": "beta (risk exposure) of security i to factor k",
+      "E(f_k)": "expected risk premium of factor k"
+    },
+    "workedExample": "A 3.0% risk-free rate, a 0.80 beta to a factor with a 4.0% premium, and a 1.20 beta to a factor with a 2.5% premium give a required return of 3.0% + 0.80 x 4.0% + 1.20 x 2.5% = 9.2%.",
+    "commonMistake": "Omitting the risk-free rate and summing only the factor beta-times-premium terms.",
+    "meaning": "A source-supported Equity LM12 relationship for estimating a company’s required return on equity via the CAPM, beta estimation, or arbitrage-pricing/multi-factor models.",
+    "intuition": "Combine a risk-free rate with one or more risk-premium terms, each scaled by the security’s estimated sensitivity to that source of systematic risk, to arrive at the required return used to discount a company’s expected cash flows.",
+    "relatedLessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "officialModuleId": "EQ-LM12",
+    "relatedLearningOutcome": "describe the arbitrage pricing theory and the importance of multi-factor models used in equity investing",
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "four-factor-model-eq-12",
+    "name": "Four-Factor Model (Market, Size, Value, Momentum)",
+    "expression": "E(r_i) = r_f + beta_(i,Market) x E(r_m - r_f) + beta_(i,Size) x E(SMB) + beta_(i,Value) x E(HML) + beta_(i,Momentum) x E(UMD)",
+    "variables": {
+      "E(SMB)": "expected size-factor premium (small minus big)",
+      "E(HML)": "expected value-factor premium (high minus low book-to-market)",
+      "E(UMD)": "expected momentum-factor premium (up minus down)"
+    },
+    "workedExample": "A 4.0% risk-free rate with betas of 1.15/-0.25/0.30/0.15 against premiums of 6.0%/2.0%/3.5%/5.0% give a required return of 4.0% + 1.15x6.0% - 0.25x2.0% + 0.30x3.5% + 0.15x5.0% = 12.2%.",
+    "commonMistake": "Treating a negative size or momentum beta as automatically reducing the required return, rather than multiplying it by its (positive) premium to get a negative contribution.",
+    "meaning": "A source-supported Equity LM12 relationship for estimating a company’s required return on equity via the CAPM, beta estimation, or arbitrage-pricing/multi-factor models.",
+    "intuition": "Combine a risk-free rate with one or more risk-premium terms, each scaled by the security’s estimated sensitivity to that source of systematic risk, to arrive at the required return used to discount a company’s expected cash flows.",
+    "relatedLessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "officialModuleId": "EQ-LM12",
+    "relatedLearningOutcome": "describe the arbitrage pricing theory and the importance of multi-factor models used in equity investing",
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  }
+]

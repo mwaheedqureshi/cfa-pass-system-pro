@@ -1,0 +1,1450 @@
+[
+  {
+    "id": "eq-lm12-q-001",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the CAPM’s required-return equation?",
+    "choices": [
+      "E(r_i)=r_f+beta_i×(E(r_m)-r_f), also known as the security market line equation.",
+      "E(r_i)=r_f×beta_i+(E(r_m)-r_f), with beta multiplying the risk-free rate rather than the market risk premium.",
+      "E(r_i)=beta_i×E(r_m), with no reference to the risk-free rate."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "E(r_i)=r_f+beta_i×(E(r_m)-r_f), also known as the security market line equation. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "Correct: E(r_i)=r_f+beta_i×(E(r_m)-r_f), also known as the security market line equation.",
+      "E(r_i)=r_f×beta_i+(E(r_m)-r_f), with beta multiplying the risk-free rate rather than the market risk premium. conflicts with the LM12 relationship or classification.",
+      "E(r_i)=beta_i×E(r_m), with no reference to the risk-free rate. conflicts with the LM12 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-002",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes why the CAPM is described as a single-factor model?",
+    "choices": [
+      "It requires a single analyst to produce every input to the model.",
+      "It attributes a security’s expected return to a single systematic source of risk: exposure to market movements.",
+      "It applies to only a single security at a time, never to a portfolio."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "It attributes a security’s expected return to a single systematic source of risk: exposure to market movements. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "It requires a single analyst to produce every input to the model. conflicts with the LM12 relationship or classification.",
+      "Correct: It attributes a security’s expected return to a single systematic source of risk: exposure to market movements.",
+      "It applies to only a single security at a time, never to a portfolio. conflicts with the LM12 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-003",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the source of differences in CAPM required-return estimates across companies at a single point in time?",
+    "choices": [
+      "Differences in the risk-free rate used for each company.",
+      "Differences in the expected market risk premium used for each company.",
+      "Differences in beta estimates, since the risk-free rate and expected MRP reflect macroeconomic conditions common to all securities at that time."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Differences in beta estimates, since the risk-free rate and expected MRP reflect macroeconomic conditions common to all securities at that time. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "Differences in the risk-free rate used for each company. conflicts with the LM12 relationship or classification.",
+      "Differences in the expected market risk premium used for each company. conflicts with the LM12 relationship or classification.",
+      "Correct: Differences in beta estimates, since the risk-free rate and expected MRP reflect macroeconomic conditions common to all securities at that time."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-004",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes computing beta from correlation and standard deviations?",
+    "choices": [
+      "Beta equals the correlation between the security and the market multiplied by the security’s standard deviation, divided by the market’s standard deviation.",
+      "Beta equals the market’s standard deviation divided by the security’s standard deviation, multiplied by correlation.",
+      "Beta equals correlation alone, with no adjustment for either standard deviation."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Beta equals the correlation between the security and the market multiplied by the security’s standard deviation, divided by the market’s standard deviation. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "Correct: Beta equals the correlation between the security and the market multiplied by the security’s standard deviation, divided by the market’s standard deviation.",
+      "Beta equals the market’s standard deviation divided by the security’s standard deviation, multiplied by correlation. conflicts with the LM12 relationship or classification.",
+      "Beta equals correlation alone, with no adjustment for either standard deviation. conflicts with the LM12 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "beta-covariance-eq-12"
+    ],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-005",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes computing a required return from a beta estimate?",
+    "choices": [
+      "The required return in this scenario equals 5.5%×1.10=6.05%, with no addition of the risk-free rate.",
+      "A beta of 1.10 with a 3.5% risk-free rate and 5.5% expected MRP gives a required return of 3.5%+1.10×5.5%=9.55%.",
+      "The required return in this scenario equals 3.5%+5.5%=9.0%, with no reference to beta."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "A beta of 1.10 with a 3.5% risk-free rate and 5.5% expected MRP gives a required return of 3.5%+1.10×5.5%=9.55%. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "The required return in this scenario equals 5.5%×1.10=6.05%, with no addition of the risk-free rate. conflicts with the LM12 relationship or classification.",
+      "Correct: A beta of 1.10 with a 3.5% risk-free rate and 5.5% expected MRP gives a required return of 3.5%+1.10×5.5%=9.55%.",
+      "The required return in this scenario equals 3.5%+5.5%=9.0%, with no reference to beta. conflicts with the LM12 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "capm-eq-12"
+    ],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-006",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes the effect of an increase in correlation on beta and required return, holding standard deviations constant?",
+    "choices": [
+      "Beta falls because correlation is in the denominator of the decomposition.",
+      "Correlation has no effect on beta, only on the required return directly.",
+      "Beta rises because correlation is in the numerator of the covariance/standard-deviation decomposition, raising the required return."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Beta rises because correlation is in the numerator of the covariance/standard-deviation decomposition, raising the required return. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "Beta falls because correlation is in the denominator of the decomposition. conflicts with the LM12 relationship or classification.",
+      "Correlation has no effect on beta, only on the required return directly. conflicts with the LM12 relationship or classification.",
+      "Correct: Beta rises because correlation is in the numerator of the covariance/standard-deviation decomposition, raising the required return."
+    ],
+    "relatedFormulaIds": [
+      "beta-covariance-eq-12"
+    ],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-007",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes why analysts rarely compute beta directly from covariance and standard deviations?",
+    "choices": [
+      "Beta is more commonly estimated through linear regression of historical returns, as introduced in the Quantitative Methods curriculum.",
+      "The covariance/standard-deviation decomposition is mathematically incorrect.",
+      "Regression-based beta estimates are never used by financial data providers."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Beta is more commonly estimated through linear regression of historical returns, as introduced in the Quantitative Methods curriculum. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "Correct: Beta is more commonly estimated through linear regression of historical returns, as introduced in the Quantitative Methods curriculum.",
+      "The covariance/standard-deviation decomposition is mathematically incorrect. conflicts with the LM12 relationship or classification.",
+      "Regression-based beta estimates are never used by financial data providers. conflicts with the LM12 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-008",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes an adjusted beta estimate?",
+    "choices": [
+      "A beta estimate computed without any reference to a regression.",
+      "A weighted average of the raw regression beta and 1.0, accounting for the tendency of beta to mean-revert toward the market average over time.",
+      "An estimate used exclusively to unlever an industry beta."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "A weighted average of the raw regression beta and 1.0, accounting for the tendency of beta to mean-revert toward the market average over time. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "A beta estimate computed without any reference to a regression. conflicts with the LM12 relationship or classification.",
+      "Correct: A weighted average of the raw regression beta and 1.0, accounting for the tendency of beta to mean-revert toward the market average over time.",
+      "An estimate used exclusively to unlever an industry beta. conflicts with the LM12 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "adjusted-beta-eq-12"
+    ],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-009",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes computing an adjusted beta?",
+    "choices": [
+      "The adjusted beta in this scenario equals 1.35×0.33=0.4455.",
+      "The adjusted beta in this scenario equals 1.35+0.33=1.68.",
+      "A raw beta of 1.35 with weights of 0.67 on the raw beta and 0.33 on 1.0 gives an adjusted beta of 0.67×1.35+0.33×1.0=1.23."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "A raw beta of 1.35 with weights of 0.67 on the raw beta and 0.33 on 1.0 gives an adjusted beta of 0.67×1.35+0.33×1.0=1.23. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "The adjusted beta in this scenario equals 1.35×0.33=0.4455. conflicts with the LM12 relationship or classification.",
+      "The adjusted beta in this scenario equals 1.35+0.33=1.68. conflicts with the LM12 relationship or classification.",
+      "Correct: A raw beta of 1.35 with weights of 0.67 on the raw beta and 0.33 on 1.0 gives an adjusted beta of 0.67×1.35+0.33×1.0=1.23."
+    ],
+    "relatedFormulaIds": [
+      "adjusted-beta-eq-12"
+    ],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-010",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes the effect of adjusted beta on raw betas above and below 1.0?",
+    "choices": [
+      "Adjusted beta pulls a raw beta above 1.0 downward and a raw beta below 1.0 upward, moving both closer to 1.0.",
+      "Adjusted beta always increases the raw beta regardless of its starting value.",
+      "Adjusted beta has no systematic effect on raw betas in either direction."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Adjusted beta pulls a raw beta above 1.0 downward and a raw beta below 1.0 upward, moving both closer to 1.0. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "Correct: Adjusted beta pulls a raw beta above 1.0 downward and a raw beta below 1.0 upward, moving both closer to 1.0.",
+      "Adjusted beta always increases the raw beta regardless of its starting value. conflicts with the LM12 relationship or classification.",
+      "Adjusted beta has no systematic effect on raw betas in either direction. conflicts with the LM12 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "adjusted-beta-eq-12"
+    ],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-011",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes the market model?",
+    "choices": [
+      "Regresses excess security returns on excess market returns, requiring a risk-free-rate series for both variables.",
+      "Regresses a security’s returns directly on the market’s returns without first subtracting the risk-free rate from either series.",
+      "Requires no historical return data of any kind."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Regresses a security’s returns directly on the market’s returns without first subtracting the risk-free rate from either series. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "Regresses excess security returns on excess market returns, requiring a risk-free-rate series for both variables. conflicts with the LM12 relationship or classification.",
+      "Correct: Regresses a security’s returns directly on the market’s returns without first subtracting the risk-free rate from either series.",
+      "Requires no historical return data of any kind. conflicts with the LM12 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "market-model-eq-12"
+    ],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-012",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes a practical advantage of the market model over the excess-return regression form?",
+    "choices": [
+      "It always produces a materially different beta estimate than the excess-return regression.",
+      "It cannot be used to estimate beta for any individual security.",
+      "It omits the need to gather a matching risk-free-rate series, making it easier to implement."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "It omits the need to gather a matching risk-free-rate series, making it easier to implement. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "It always produces a materially different beta estimate than the excess-return regression. conflicts with the LM12 relationship or classification.",
+      "It cannot be used to estimate beta for any individual security. conflicts with the LM12 relationship or classification.",
+      "Correct: It omits the need to gather a matching risk-free-rate series, making it easier to implement."
+    ],
+    "relatedFormulaIds": [
+      "market-model-eq-12"
+    ],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-013",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes using an industry comparable approach to estimate a company’s beta?",
+    "choices": [
+      "Averaging levered betas across a set of comparable companies, then unlevering and relevering the result to reflect the specific company’s financial leverage.",
+      "Using the comparable companies’ average beta directly with no adjustment for financial leverage.",
+      "Applying the approach only to companies with extensive public trading histories of their own."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Averaging levered betas across a set of comparable companies, then unlevering and relevering the result to reflect the specific company’s financial leverage. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "Correct: Averaging levered betas across a set of comparable companies, then unlevering and relevering the result to reflect the specific company’s financial leverage.",
+      "Using the comparable companies’ average beta directly with no adjustment for financial leverage. conflicts with the LM12 relationship or classification.",
+      "Applying the approach only to companies with extensive public trading histories of their own. conflicts with the LM12 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-014",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes the unlevering formula for beta?",
+    "choices": [
+      "Unlevered beta equals the comparable group’s average levered beta multiplied by one plus after-tax debt-to-market-value-of-equity.",
+      "Unlevered beta equals the comparable group’s average levered beta divided by one plus after-tax debt-to-market-value-of-equity.",
+      "Unlevered beta equals the comparable group’s average levered beta with no adjustment for leverage or taxes."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Unlevered beta equals the comparable group’s average levered beta divided by one plus after-tax debt-to-market-value-of-equity. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "Unlevered beta equals the comparable group’s average levered beta multiplied by one plus after-tax debt-to-market-value-of-equity. conflicts with the LM12 relationship or classification.",
+      "Correct: Unlevered beta equals the comparable group’s average levered beta divided by one plus after-tax debt-to-market-value-of-equity.",
+      "Unlevered beta equals the comparable group’s average levered beta with no adjustment for leverage or taxes. conflicts with the LM12 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "unlever-beta-eq-12"
+    ],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-015",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes computing an unlevered beta from comparable companies?",
+    "choices": [
+      "The unlevered beta in this scenario equals 1.40×1.375=1.925.",
+      "The unlevered beta in this scenario equals 1.40/0.50=2.80.",
+      "An average levered beta of 1.40, a 50% average debt-to-market-value-of-equity ratio, and a 25% average tax rate give an unlevered beta of 1.40/[1+(1-0.25)×0.50]=1.02."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "An average levered beta of 1.40, a 50% average debt-to-market-value-of-equity ratio, and a 25% average tax rate give an unlevered beta of 1.40/[1+(1-0.25)×0.50]=1.02. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "The unlevered beta in this scenario equals 1.40×1.375=1.925. conflicts with the LM12 relationship or classification.",
+      "The unlevered beta in this scenario equals 1.40/0.50=2.80. conflicts with the LM12 relationship or classification.",
+      "Correct: An average levered beta of 1.40, a 50% average debt-to-market-value-of-equity ratio, and a 25% average tax rate give an unlevered beta of 1.40/[1+(1-0.25)×0.50]=1.02."
+    ],
+    "relatedFormulaIds": [
+      "unlever-beta-eq-12"
+    ],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-016",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes the relevering formula for beta?",
+    "choices": [
+      "Relevered beta equals the unlevered beta multiplied by one plus after-tax debt-to-market-value-of-equity for the specific firm.",
+      "Relevered beta equals the unlevered beta divided by one plus after-tax debt-to-market-value-of-equity for the specific firm.",
+      "Relevered beta equals the unlevered beta alone, with no adjustment for the firm’s own leverage."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Relevered beta equals the unlevered beta multiplied by one plus after-tax debt-to-market-value-of-equity for the specific firm. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "Correct: Relevered beta equals the unlevered beta multiplied by one plus after-tax debt-to-market-value-of-equity for the specific firm.",
+      "Relevered beta equals the unlevered beta divided by one plus after-tax debt-to-market-value-of-equity for the specific firm. conflicts with the LM12 relationship or classification.",
+      "Relevered beta equals the unlevered beta alone, with no adjustment for the firm’s own leverage. conflicts with the LM12 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "relever-beta-eq-12"
+    ],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-017",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes computing a relevered beta for a target company?",
+    "choices": [
+      "The relevered beta in this scenario equals 1.02/1.576=0.65.",
+      "An unlevered beta of 1.02 with an 80% debt-to-market-value-of-equity ratio and a 28% tax rate for the target firm gives a relevered beta of 1.02×[1+(1-0.28)×0.80]=1.61.",
+      "The relevered beta in this scenario equals 1.02+0.80=1.82."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "An unlevered beta of 1.02 with an 80% debt-to-market-value-of-equity ratio and a 28% tax rate for the target firm gives a relevered beta of 1.02×[1+(1-0.28)×0.80]=1.61. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "The relevered beta in this scenario equals 1.02/1.576=0.65. conflicts with the LM12 relationship or classification.",
+      "Correct: An unlevered beta of 1.02 with an 80% debt-to-market-value-of-equity ratio and a 28% tax rate for the target firm gives a relevered beta of 1.02×[1+(1-0.28)×0.80]=1.61.",
+      "The relevered beta in this scenario equals 1.02+0.80=1.82. conflicts with the LM12 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "relever-beta-eq-12"
+    ],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-018",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the relationship among a comparable group’s levered beta, the unlevered beta, and a specific firm’s relevered beta?",
+    "choices": [
+      "A levered beta is always lower than its associated unlevered beta.",
+      "The unlevered beta always exceeds every firm’s relevered beta, regardless of relative leverage.",
+      "The relevered beta of a more highly levered firm exceeds both the comparable group’s average levered beta and the shared unlevered beta."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "The relevered beta of a more highly levered firm exceeds both the comparable group’s average levered beta and the shared unlevered beta. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "A levered beta is always lower than its associated unlevered beta. conflicts with the LM12 relationship or classification.",
+      "The unlevered beta always exceeds every firm’s relevered beta, regardless of relative leverage. conflicts with the LM12 relationship or classification.",
+      "Correct: The relevered beta of a more highly levered firm exceeds both the comparable group’s average levered beta and the shared unlevered beta."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-019",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes situations favoring an industry-comparable approach to beta estimation?",
+    "choices": [
+      "A statistically noisy single-company regression (low R-squared, high standard error), a privately held company with no trading history, or a company that recently changed its financial leverage materially.",
+      "A company with an extremely long, stable public trading history and no recent leverage changes.",
+      "A company operating in an industry with only one publicly traded participant."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A statistically noisy single-company regression (low R-squared, high standard error), a privately held company with no trading history, or a company that recently changed its financial leverage materially. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "Correct: A statistically noisy single-company regression (low R-squared, high standard error), a privately held company with no trading history, or a company that recently changed its financial leverage materially.",
+      "A company with an extremely long, stable public trading history and no recent leverage changes. conflicts with the LM12 relationship or classification.",
+      "A company operating in an industry with only one publicly traded participant. conflicts with the LM12 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-020",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the equity market risk premium (MRP)?",
+    "choices": [
+      "The total return earned on a risk-free government security.",
+      "The incremental return investors demand for holding risky equities rather than a risk-free asset.",
+      "The difference between two companies’ beta estimates."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "The incremental return investors demand for holding risky equities rather than a risk-free asset. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "The total return earned on a risk-free government security. conflicts with the LM12 relationship or classification.",
+      "Correct: The incremental return investors demand for holding risky equities rather than a risk-free asset.",
+      "The difference between two companies’ beta estimates. conflicts with the LM12 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-021",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes the country risk premium (CRP)?",
+    "choices": [
+      "Subtracted from a developed-market MRP to reflect lower risk in developing markets.",
+      "A fixed premium applied identically to every developing market regardless of its own bond market data.",
+      "Added to a developed-market MRP for markets outside the most developed economies, computed as the sovereign bond yield spread times the ratio of equity to bond market volatility."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Added to a developed-market MRP for markets outside the most developed economies, computed as the sovereign bond yield spread times the ratio of equity to bond market volatility. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "Subtracted from a developed-market MRP to reflect lower risk in developing markets. conflicts with the LM12 relationship or classification.",
+      "A fixed premium applied identically to every developing market regardless of its own bond market data. conflicts with the LM12 relationship or classification.",
+      "Correct: Added to a developed-market MRP for markets outside the most developed economies, computed as the sovereign bond yield spread times the ratio of equity to bond market volatility."
+    ],
+    "relatedFormulaIds": [
+      "capm-crp-eq-12"
+    ],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-022",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes computing a required return using a country risk premium?",
+    "choices": [
+      "A 200-basis-point sovereign spread, an equity-to-bond volatility ratio of 2.5, a 5.0% developed-market MRP, a 4.5% risk-free rate, and a 1.20 beta give a required return of 4.5%+1.20×(5.0%+5.0%)=16.5%.",
+      "The required return in this scenario equals 4.5%+1.20×5.0%=10.5%, omitting the country risk premium.",
+      "The required return in this scenario equals 4.5%+5.0%+5.0%=14.5%, omitting beta."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A 200-basis-point sovereign spread, an equity-to-bond volatility ratio of 2.5, a 5.0% developed-market MRP, a 4.5% risk-free rate, and a 1.20 beta give a required return of 4.5%+1.20×(5.0%+5.0%)=16.5%. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "Correct: A 200-basis-point sovereign spread, an equity-to-bond volatility ratio of 2.5, a 5.0% developed-market MRP, a 4.5% risk-free rate, and a 1.20 beta give a required return of 4.5%+1.20×(5.0%+5.0%)=16.5%.",
+      "The required return in this scenario equals 4.5%+1.20×5.0%=10.5%, omitting the country risk premium. conflicts with the LM12 relationship or classification.",
+      "The required return in this scenario equals 4.5%+5.0%+5.0%=14.5%, omitting beta. conflicts with the LM12 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "capm-crp-eq-12"
+    ],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-023",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes why a historical MRP estimated using long-term government bonds is generally lower than one estimated using short-term bills?",
+    "choices": [
+      "Short-term bills always earn a higher return than long-term bonds in every historical period.",
+      "Long-term securities carry a maturity risk premium over short-term bills, raising the risk-free benchmark and lowering the resulting spread over equities.",
+      "Historical MRPs are unaffected by the choice between short-term and long-term government securities."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Long-term securities carry a maturity risk premium over short-term bills, raising the risk-free benchmark and lowering the resulting spread over equities. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "Short-term bills always earn a higher return than long-term bonds in every historical period. conflicts with the LM12 relationship or classification.",
+      "Correct: Long-term securities carry a maturity risk premium over short-term bills, raising the risk-free benchmark and lowering the resulting spread over equities.",
+      "Historical MRPs are unaffected by the choice between short-term and long-term government securities. conflicts with the LM12 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-024",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes why a geometric-average historical MRP is lower than an arithmetic-average MRP using the same data?",
+    "choices": [
+      "Geometric averages always overstate returns relative to arithmetic averages for volatile assets.",
+      "The choice between arithmetic and geometric averaging has no effect on the estimated MRP.",
+      "Volatility reduces the compounding effect of returns on riskier assets, so compound (geometric) average returns are lower than simple (arithmetic) average returns."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Volatility reduces the compounding effect of returns on riskier assets, so compound (geometric) average returns are lower than simple (arithmetic) average returns. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "Geometric averages always overstate returns relative to arithmetic averages for volatile assets. conflicts with the LM12 relationship or classification.",
+      "The choice between arithmetic and geometric averaging has no effect on the estimated MRP. conflicts with the LM12 relationship or classification.",
+      "Correct: Volatility reduces the compounding effect of returns on riskier assets, so compound (geometric) average returns are lower than simple (arithmetic) average returns."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-025",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes an implied (forward-looking) market risk premium?",
+    "choices": [
+      "Derived from a current market index price, expected dividends, and a long-run growth assumption using a constant-growth model, then subtracting the current risk-free rate.",
+      "Derived exclusively from historical average stock and government security returns.",
+      "A premium that remains fixed regardless of changes in current index prices or interest rates."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Derived from a current market index price, expected dividends, and a long-run growth assumption using a constant-growth model, then subtracting the current risk-free rate. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "Correct: Derived from a current market index price, expected dividends, and a long-run growth assumption using a constant-growth model, then subtracting the current risk-free rate.",
+      "Derived exclusively from historical average stock and government security returns. conflicts with the LM12 relationship or classification.",
+      "A premium that remains fixed regardless of changes in current index prices or interest rates. conflicts with the LM12 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-026",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes computing an implied market risk premium?",
+    "choices": [
+      "The implied MRP in this scenario equals 120/6,000=2.0%, ignoring the growth rate and risk-free rate.",
+      "An index priced at 6,000 with expected dividends of 120 and 5.0% long-run growth implies an expected market return of 120/6,000+5.0%=7.0%; subtracting a 4.2% risk-free rate gives an implied MRP of 2.8%.",
+      "The implied MRP in this scenario equals 5.0%+4.2%=9.2%, adding rather than using the dividend yield and subtracting the risk-free rate."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "An index priced at 6,000 with expected dividends of 120 and 5.0% long-run growth implies an expected market return of 120/6,000+5.0%=7.0%; subtracting a 4.2% risk-free rate gives an implied MRP of 2.8%. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "The implied MRP in this scenario equals 120/6,000=2.0%, ignoring the growth rate and risk-free rate. conflicts with the LM12 relationship or classification.",
+      "Correct: An index priced at 6,000 with expected dividends of 120 and 5.0% long-run growth implies an expected market return of 120/6,000+5.0%=7.0%; subtracting a 4.2% risk-free rate gives an implied MRP of 2.8%.",
+      "The implied MRP in this scenario equals 5.0%+4.2%=9.2%, adding rather than using the dividend yield and subtracting the risk-free rate. conflicts with the LM12 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-027",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes why forward-looking and historical approaches to MRP estimation can diverge during a rising stock market?",
+    "choices": [
+      "Both approaches always move in the same direction during a rising market.",
+      "Forward-looking MRP estimates are mathematically required to equal historical MRP estimates at all times.",
+      "Rising prices increase historical average stock returns (raising a historical MRP) while often signaling investors require less compensation for risk on a forward-looking basis (lowering an implied MRP)."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Rising prices increase historical average stock returns (raising a historical MRP) while often signaling investors require less compensation for risk on a forward-looking basis (lowering an implied MRP). This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "Both approaches always move in the same direction during a rising market. conflicts with the LM12 relationship or classification.",
+      "Forward-looking MRP estimates are mathematically required to equal historical MRP estimates at all times. conflicts with the LM12 relationship or classification.",
+      "Correct: Rising prices increase historical average stock returns (raising a historical MRP) while often signaling investors require less compensation for risk on a forward-looking basis (lowering an implied MRP)."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-028",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes why MRP estimates vary across geographies?",
+    "choices": [
+      "Developed-market MRPs are typically in the low-to-middle single digits, while developing-market MRPs, which may incorporate a country risk premium, can reach high single digits or more.",
+      "MRP estimates are identical across all geographies once currency effects are removed.",
+      "Only historical, never forward-looking, MRP estimates vary by geography."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Developed-market MRPs are typically in the low-to-middle single digits, while developing-market MRPs, which may incorporate a country risk premium, can reach high single digits or more. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "Correct: Developed-market MRPs are typically in the low-to-middle single digits, while developing-market MRPs, which may incorporate a country risk premium, can reach high single digits or more.",
+      "MRP estimates are identical across all geographies once currency effects are removed. conflicts with the LM12 relationship or classification.",
+      "Only historical, never forward-looking, MRP estimates vary by geography. conflicts with the LM12 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-029",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes a key limitation shared by both beta and MRP estimation?",
+    "choices": [
+      "Beta estimation is always precise, while only MRP estimation is subject to error.",
+      "Both are subject to meaningful estimation error and disagreement among analysts, regardless of the specific methodology used.",
+      "MRP estimation is always precise, while only beta estimation is subject to error."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Both are subject to meaningful estimation error and disagreement among analysts, regardless of the specific methodology used. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "Beta estimation is always precise, while only MRP estimation is subject to error. conflicts with the LM12 relationship or classification.",
+      "Correct: Both are subject to meaningful estimation error and disagreement among analysts, regardless of the specific methodology used.",
+      "MRP estimation is always precise, while only beta estimation is subject to error. conflicts with the LM12 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-030",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "explain the use of the CAPM and the market model to estimate a company’s required return on equity",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes why an analyst’s choice of MRP estimation methodology matters for a valuation conclusion?",
+    "choices": [
+      "The choice of MRP methodology has no effect on a company’s estimated intrinsic value.",
+      "A higher assumed MRP always increases, rather than decreases, a company’s estimated intrinsic value.",
+      "A higher assumed MRP increases the required return on equity, which lowers the present value of a given cash flow forecast, and vice versa."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "A higher assumed MRP increases the required return on equity, which lowers the present value of a given cash flow forecast, and vice versa. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "The choice of MRP methodology has no effect on a company’s estimated intrinsic value. conflicts with the LM12 relationship or classification.",
+      "A higher assumed MRP always increases, rather than decreases, a company’s estimated intrinsic value. conflicts with the LM12 relationship or classification.",
+      "Correct: A higher assumed MRP increases the required return on equity, which lowers the present value of a given cash flow forecast, and vice versa."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-031",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "describe the arbitrage pricing theory and the importance of multi-factor models used in equity investing",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes arbitrage pricing theory (APT) relative to the CAPM?",
+    "choices": [
+      "Generalizes the CAPM to allow multiple systematic risk factors, without specifying the identity or number of those factors.",
+      "Restricts the CAPM to a single, precisely defined risk factor.",
+      "Relates total risk, rather than systematic risk, to expected return."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Generalizes the CAPM to allow multiple systematic risk factors, without specifying the identity or number of those factors. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "Correct: Generalizes the CAPM to allow multiple systematic risk factors, without specifying the identity or number of those factors.",
+      "Restricts the CAPM to a single, precisely defined risk factor. conflicts with the LM12 relationship or classification.",
+      "Relates total risk, rather than systematic risk, to expected return. conflicts with the LM12 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "apt-eq-12"
+    ],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-032",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "describe the arbitrage pricing theory and the importance of multi-factor models used in equity investing",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes the general APT equation’s structure?",
+    "choices": [
+      "A risk-free rate multiplied by the sum of all factor betas.",
+      "A risk-free rate plus the sum of each factor’s beta multiplied by that factor’s expected risk premium.",
+      "The sum of factor betas alone, with no risk-free rate or risk premium terms."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "A risk-free rate plus the sum of each factor’s beta multiplied by that factor’s expected risk premium. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "A risk-free rate multiplied by the sum of all factor betas. conflicts with the LM12 relationship or classification.",
+      "Correct: A risk-free rate plus the sum of each factor’s beta multiplied by that factor’s expected risk premium.",
+      "The sum of factor betas alone, with no risk-free rate or risk premium terms. conflicts with the LM12 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "apt-eq-12"
+    ],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-033",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "describe the arbitrage pricing theory and the importance of multi-factor models used in equity investing",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes computing a required return using a two-factor APT model?",
+    "choices": [
+      "The required return in this scenario equals 0.80×4.0%+1.20×2.5%=6.2%, omitting the risk-free rate.",
+      "The required return in this scenario equals 3.0%+4.0%+2.5%=9.5%, ignoring both betas.",
+      "A 3.0% risk-free rate, a beta of 0.80 to a factor with a 4.0% premium, and a beta of 1.20 to a factor with a 2.5% premium give a required return of 3.0%+0.80×4.0%+1.20×2.5%=9.2%."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "A 3.0% risk-free rate, a beta of 0.80 to a factor with a 4.0% premium, and a beta of 1.20 to a factor with a 2.5% premium give a required return of 3.0%+0.80×4.0%+1.20×2.5%=9.2%. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "The required return in this scenario equals 0.80×4.0%+1.20×2.5%=6.2%, omitting the risk-free rate. conflicts with the LM12 relationship or classification.",
+      "The required return in this scenario equals 3.0%+4.0%+2.5%=9.5%, ignoring both betas. conflicts with the LM12 relationship or classification.",
+      "Correct: A 3.0% risk-free rate, a beta of 0.80 to a factor with a 4.0% premium, and a beta of 1.20 to a factor with a 2.5% premium give a required return of 3.0%+0.80×4.0%+1.20×2.5%=9.2%."
+    ],
+    "relatedFormulaIds": [
+      "apt-eq-12"
+    ],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-034",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "describe the arbitrage pricing theory and the importance of multi-factor models used in equity investing",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes whether APT requires the market portfolio to be one of its risk factors?",
+    "choices": [
+      "No; APT does not require that any specific factor, including the market portfolio, be included.",
+      "Yes; APT requires the market portfolio to be included as the first factor.",
+      "Yes; APT requires the market portfolio to be the only factor, making it identical to the CAPM."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "No; APT does not require that any specific factor, including the market portfolio, be included. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "Correct: No; APT does not require that any specific factor, including the market portfolio, be included.",
+      "Yes; APT requires the market portfolio to be included as the first factor. conflicts with the LM12 relationship or classification.",
+      "Yes; APT requires the market portfolio to be the only factor, making it identical to the CAPM. conflicts with the LM12 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "apt-eq-12"
+    ],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-035",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "describe the arbitrage pricing theory and the importance of multi-factor models used in equity investing",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes sources of candidate factors in multi-factor model research?",
+    "choices": [
+      "Only macroeconomic data, to the exclusion of company-specific data.",
+      "Company stock market data, macroeconomic data, and company accounting data.",
+      "Only data generated internally by a single research firm."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Company stock market data, macroeconomic data, and company accounting data. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "Only macroeconomic data, to the exclusion of company-specific data. conflicts with the LM12 relationship or classification.",
+      "Correct: Company stock market data, macroeconomic data, and company accounting data.",
+      "Only data generated internally by a single research firm. conflicts with the LM12 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-036",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "describe the arbitrage pricing theory and the importance of multi-factor models used in equity investing",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes why practitioners are skeptical of the hundreds of factors proposed in published research?",
+    "choices": [
+      "Every proposed factor has been conclusively proven to explain stock returns.",
+      "Regulatory bodies restrict the number of factors a model may legally include.",
+      "Many proposed factors likely reflect data mining or spurious correlation rather than genuine, persistent sources of systematic risk."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Many proposed factors likely reflect data mining or spurious correlation rather than genuine, persistent sources of systematic risk. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "Every proposed factor has been conclusively proven to explain stock returns. conflicts with the LM12 relationship or classification.",
+      "Regulatory bodies restrict the number of factors a model may legally include. conflicts with the LM12 relationship or classification.",
+      "Correct: Many proposed factors likely reflect data mining or spurious correlation rather than genuine, persistent sources of systematic risk."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-037",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "describe the arbitrage pricing theory and the importance of multi-factor models used in equity investing",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the four-factor model’s market factor?",
+    "choices": [
+      "Uses the same market-risk concept as the CAPM’s single factor.",
+      "Is defined differently from the CAPM’s market factor and cannot be compared to it.",
+      "Measures firm size rather than market-wide risk."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Uses the same market-risk concept as the CAPM’s single factor. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "Correct: Uses the same market-risk concept as the CAPM’s single factor.",
+      "Is defined differently from the CAPM’s market factor and cannot be compared to it. conflicts with the LM12 relationship or classification.",
+      "Measures firm size rather than market-wide risk. conflicts with the LM12 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-038",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "describe the arbitrage pricing theory and the importance of multi-factor models used in equity investing",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the size factor (SMB) in the four-factor model?",
+    "choices": [
+      "The expected return on a zero-investment portfolio long large-capitalization stocks and short small-capitalization stocks.",
+      "The expected return on a zero-investment portfolio long small-capitalization stocks and short large-capitalization stocks.",
+      "A measure of a single company’s market capitalization relative to the overall index."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "The expected return on a zero-investment portfolio long small-capitalization stocks and short large-capitalization stocks. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "The expected return on a zero-investment portfolio long large-capitalization stocks and short small-capitalization stocks. conflicts with the LM12 relationship or classification.",
+      "Correct: The expected return on a zero-investment portfolio long small-capitalization stocks and short large-capitalization stocks.",
+      "A measure of a single company’s market capitalization relative to the overall index. conflicts with the LM12 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-039",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "describe the arbitrage pricing theory and the importance of multi-factor models used in equity investing",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the value factor (HML) in the four-factor model?",
+    "choices": [
+      "The expected return on a zero-investment portfolio long low book-to-market stocks and short high book-to-market stocks.",
+      "A measure of a single company’s price-to-book ratio in isolation.",
+      "The expected return on a zero-investment portfolio long high book-to-market stocks and short low book-to-market stocks."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "The expected return on a zero-investment portfolio long high book-to-market stocks and short low book-to-market stocks. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "The expected return on a zero-investment portfolio long low book-to-market stocks and short high book-to-market stocks. conflicts with the LM12 relationship or classification.",
+      "A measure of a single company’s price-to-book ratio in isolation. conflicts with the LM12 relationship or classification.",
+      "Correct: The expected return on a zero-investment portfolio long high book-to-market stocks and short low book-to-market stocks."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-040",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "describe the arbitrage pricing theory and the importance of multi-factor models used in equity investing",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes the momentum factor (UMD) in the four-factor model?",
+    "choices": [
+      "The expected return on a zero-investment portfolio long recent high-return stocks and short recent low-return stocks.",
+      "The expected return on a zero-investment portfolio long recent low-return stocks and short recent high-return stocks.",
+      "A measure of trading volume rather than recent price performance."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "The expected return on a zero-investment portfolio long recent high-return stocks and short recent low-return stocks. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "Correct: The expected return on a zero-investment portfolio long recent high-return stocks and short recent low-return stocks.",
+      "The expected return on a zero-investment portfolio long recent low-return stocks and short recent high-return stocks. conflicts with the LM12 relationship or classification.",
+      "A measure of trading volume rather than recent price performance. conflicts with the LM12 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "four-factor-model-eq-12"
+    ],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-041",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "describe the arbitrage pricing theory and the importance of multi-factor models used in equity investing",
+    "supplementary": true,
+    "difficulty": "hard",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes the four-factor model’s structure?",
+    "choices": [
+      "The average of the four factor betas, with no risk-free rate or risk premium terms.",
+      "A risk-free rate plus the sum of the market, size, value, and momentum factor betas each multiplied by their respective expected risk premiums.",
+      "The market factor alone, with the other three factors used only for descriptive purposes."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "A risk-free rate plus the sum of the market, size, value, and momentum factor betas each multiplied by their respective expected risk premiums. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "The average of the four factor betas, with no risk-free rate or risk premium terms. conflicts with the LM12 relationship or classification.",
+      "Correct: A risk-free rate plus the sum of the market, size, value, and momentum factor betas each multiplied by their respective expected risk premiums.",
+      "The market factor alone, with the other three factors used only for descriptive purposes. conflicts with the LM12 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "four-factor-model-eq-12"
+    ],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-042",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "describe the arbitrage pricing theory and the importance of multi-factor models used in equity investing",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes computing a required return using the four-factor model?",
+    "choices": [
+      "The required return in this scenario equals 4.0%+1.15×6.0%=10.9%, ignoring the size, value, and momentum terms.",
+      "The required return in this scenario equals 6.0%+2.0%+3.5%+5.0%=16.5%, ignoring the risk-free rate and all betas.",
+      "A 4.0% risk-free rate with betas of 1.15 (market), -0.25 (size), 0.30 (value), and 0.15 (momentum) against premiums of 6.0%, 2.0%, 3.5%, and 5.0% give a required return of 4.0%+1.15×6.0%-0.25×2.0%+0.30×3.5%+0.15×5.0%=12.2%."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "A 4.0% risk-free rate with betas of 1.15 (market), -0.25 (size), 0.30 (value), and 0.15 (momentum) against premiums of 6.0%, 2.0%, 3.5%, and 5.0% give a required return of 4.0%+1.15×6.0%-0.25×2.0%+0.30×3.5%+0.15×5.0%=12.2%. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "The required return in this scenario equals 4.0%+1.15×6.0%=10.9%, ignoring the size, value, and momentum terms. conflicts with the LM12 relationship or classification.",
+      "The required return in this scenario equals 6.0%+2.0%+3.5%+5.0%=16.5%, ignoring the risk-free rate and all betas. conflicts with the LM12 relationship or classification.",
+      "Correct: A 4.0% risk-free rate with betas of 1.15 (market), -0.25 (size), 0.30 (value), and 0.15 (momentum) against premiums of 6.0%, 2.0%, 3.5%, and 5.0% give a required return of 4.0%+1.15×6.0%-0.25×2.0%+0.30×3.5%+0.15×5.0%=12.2%."
+    ],
+    "relatedFormulaIds": [
+      "four-factor-model-eq-12"
+    ],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-043",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "describe the arbitrage pricing theory and the importance of multi-factor models used in equity investing",
+    "supplementary": true,
+    "difficulty": "medium",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes an average-risk stock’s factor exposures in the four-factor model?",
+    "choices": [
+      "A beta of 1.0 to the market factor and approximately zero exposure to the size, value, and momentum factors.",
+      "A beta of 1.0 to all four factors simultaneously.",
+      "Zero exposure to the market factor and a beta of 1.0 to the other three factors."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A beta of 1.0 to the market factor and approximately zero exposure to the size, value, and momentum factors. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "Correct: A beta of 1.0 to the market factor and approximately zero exposure to the size, value, and momentum factors.",
+      "A beta of 1.0 to all four factors simultaneously. conflicts with the LM12 relationship or classification.",
+      "Zero exposure to the market factor and a beta of 1.0 to the other three factors. conflicts with the LM12 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "four-factor-model-eq-12"
+    ],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-044",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "describe the arbitrage pricing theory and the importance of multi-factor models used in equity investing",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes why a stock’s market-factor beta can differ between a single-factor and a multi-factor estimation?",
+    "choices": [
+      "The market-factor beta is mathematically guaranteed to be identical across single-factor and multi-factor estimations.",
+      "Including additional factors in the regression can change the estimated sensitivity to the market factor itself, in either direction.",
+      "Including additional factors always increases the estimated market-factor beta."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Including additional factors in the regression can change the estimated sensitivity to the market factor itself, in either direction. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "The market-factor beta is mathematically guaranteed to be identical across single-factor and multi-factor estimations. conflicts with the LM12 relationship or classification.",
+      "Correct: Including additional factors in the regression can change the estimated sensitivity to the market factor itself, in either direction.",
+      "Including additional factors always increases the estimated market-factor beta. conflicts with the LM12 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "four-factor-model-eq-12"
+    ],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-045",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "describe the arbitrage pricing theory and the importance of multi-factor models used in equity investing",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes interpreting a lower four-factor cost-of-equity estimate relative to the single-factor CAPM estimate for the same stock?",
+    "choices": [
+      "The four-factor model always produces a lower estimate than the CAPM for every stock.",
+      "The four-factor model estimate can only be lower if the market-factor beta itself is lower than in the CAPM.",
+      "The additional factors’ net exposure is negative, more than offsetting any positive contribution from the market factor beta alone."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "The additional factors’ net exposure is negative, more than offsetting any positive contribution from the market factor beta alone. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "The four-factor model always produces a lower estimate than the CAPM for every stock. conflicts with the LM12 relationship or classification.",
+      "The four-factor model estimate can only be lower if the market-factor beta itself is lower than in the CAPM. conflicts with the LM12 relationship or classification.",
+      "Correct: The additional factors’ net exposure is negative, more than offsetting any positive contribution from the market factor beta alone."
+    ],
+    "relatedFormulaIds": [
+      "four-factor-model-eq-12"
+    ],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-046",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "describe the arbitrage pricing theory and the importance of multi-factor models used in equity investing",
+    "supplementary": true,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes why multi-factor cost-of-equity estimates can differ meaningfully from single-factor CAPM estimates for the same company?",
+    "choices": [
+      "The direction and magnitude of the difference depend on the company’s specific exposures to the additional risk factors.",
+      "Multi-factor estimates are always higher than CAPM estimates, regardless of the company’s factor exposures.",
+      "Multi-factor estimates are always lower than CAPM estimates, regardless of the company’s factor exposures."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "The direction and magnitude of the difference depend on the company’s specific exposures to the additional risk factors. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "Correct: The direction and magnitude of the difference depend on the company’s specific exposures to the additional risk factors.",
+      "Multi-factor estimates are always higher than CAPM estimates, regardless of the company’s factor exposures. conflicts with the LM12 relationship or classification.",
+      "Multi-factor estimates are always lower than CAPM estimates, regardless of the company’s factor exposures. conflicts with the LM12 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-047",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "describe the arbitrage pricing theory and the importance of multi-factor models used in equity investing",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the economic rationale for treating each four-factor model factor as a zero-investment portfolio?",
+    "choices": [
+      "It guarantees that each factor’s expected risk premium is always positive.",
+      "It isolates the return attributable to a specific characteristic (size, value, or momentum) by financing a long position in one group with a matching short position in the opposite group.",
+      "It eliminates the need to estimate any risk-free rate when applying the model."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "It isolates the return attributable to a specific characteristic (size, value, or momentum) by financing a long position in one group with a matching short position in the opposite group. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "It guarantees that each factor’s expected risk premium is always positive. conflicts with the LM12 relationship or classification.",
+      "Correct: It isolates the return attributable to a specific characteristic (size, value, or momentum) by financing a long position in one group with a matching short position in the opposite group.",
+      "It eliminates the need to estimate any risk-free rate when applying the model. conflicts with the LM12 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-048",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "describe the arbitrage pricing theory and the importance of multi-factor models used in equity investing",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes why beta estimates from a four-factor model are sensitive to the chosen time horizon and return frequency?",
+    "choices": [
+      "Multi-factor beta estimates, unlike single-factor beta estimates, are unaffected by the choice of time horizon or return frequency.",
+      "Only the market-factor beta, and none of the other three factor betas, is sensitive to the chosen time horizon.",
+      "The same statistical sensitivity that affects single-factor beta estimates from regression also applies to multi-factor beta estimates."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "The same statistical sensitivity that affects single-factor beta estimates from regression also applies to multi-factor beta estimates. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "Multi-factor beta estimates, unlike single-factor beta estimates, are unaffected by the choice of time horizon or return frequency. conflicts with the LM12 relationship or classification.",
+      "Only the market-factor beta, and none of the other three factor betas, is sensitive to the chosen time horizon. conflicts with the LM12 relationship or classification.",
+      "Correct: The same statistical sensitivity that affects single-factor beta estimates from regression also applies to multi-factor beta estimates."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-049",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "describe the arbitrage pricing theory and the importance of multi-factor models used in equity investing",
+    "supplementary": true,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes an ongoing challenge for multi-factor model research?",
+    "choices": [
+      "Distilling a very large population of proposed factors down to a small set with genuine, persistent explanatory power for equity returns.",
+      "Identifying a single factor capable of fully replacing the CAPM’s market factor.",
+      "Eliminating the need for any risk-free rate in future factor-model research."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Distilling a very large population of proposed factors down to a small set with genuine, persistent explanatory power for equity returns. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "Correct: Distilling a very large population of proposed factors down to a small set with genuine, persistent explanatory power for equity returns.",
+      "Identifying a single factor capable of fully replacing the CAPM’s market factor. conflicts with the LM12 relationship or classification.",
+      "Eliminating the need for any risk-free rate in future factor-model research. conflicts with the LM12 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  },
+  {
+    "id": "eq-lm12-q-050",
+    "lessonId": "equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM12",
+    "officialLearningOutcome": "describe the arbitrage pricing theory and the importance of multi-factor models used in equity investing",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the practical use of multi-factor cost-of-equity estimates alongside single-factor CAPM estimates?",
+    "choices": [
+      "Multi-factor models entirely replace the CAPM in professional practice, which no longer uses single-factor estimates.",
+      "Both may be used as reasonable inputs to equity valuation, since neither model is definitively correct; the choice affects the resulting required return and, therefore, valuation conclusions.",
+      "Single-factor and multi-factor models always converge to identical required-return estimates for any company."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Both may be used as reasonable inputs to equity valuation, since neither model is definitively correct; the choice affects the resulting required return and, therefore, valuation conclusions. This follows official 2027 Equity LM12's treatment of the CAPM and market model for estimating required return on equity, or arbitrage pricing theory and multi-factor models.",
+    "incorrectChoiceExplanations": [
+      "Multi-factor models entirely replace the CAPM in professional practice, which no longer uses single-factor estimates. conflicts with the LM12 relationship or classification.",
+      "Correct: Both may be used as reasonable inputs to equity valuation, since neither model is definitively correct; the choice affects the resulting required return and, therefore, valuation conclusions.",
+      "Single-factor and multi-factor models always converge to identical required-return estimates for any company. conflicts with the LM12 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM12"
+    ]
+  }
+]

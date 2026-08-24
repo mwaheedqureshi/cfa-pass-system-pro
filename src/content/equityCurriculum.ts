@@ -11,10 +11,10 @@ export const officialEquityModules:OfficialEquityModule[]=[
  {id:'EQ-LM9',order:9,title:'Industry and Competitive Analysis',studyLessonId:'equity-09-industry-and-competitive-analysis',status:'verified'},
  {id:'EQ-LM10',order:10,title:'Company Analysis: Past, Present, and Future',studyLessonId:'equity-10-company-analysis-past-present-and-future',status:'verified'},
  {id:'EQ-LM11',order:11,title:'Equity Analyst Research Reports',studyLessonId:'equity-11-equity-analyst-research-reports',status:'verified'},
- {id:'EQ-LM12',order:12,title:'The Capital Asset Pricing Model, Market Model, and Other Factor-Based Equity Models',studyLessonId:null,status:'pending'}
+ {id:'EQ-LM12',order:12,title:'The Capital Asset Pricing Model, Market Model, and Other Factor-Based Equity Models',studyLessonId:'equity-12-the-capital-asset-pricing-model-market-model-and-other-factor-based-equity-models',status:'verified'}
 ];
 export const officialEquityModuleCount=officialEquityModules.length;
 export const verifiedOfficialEquityModules=officialEquityModules.filter(module=>module.status==='verified');
 export const equityLessonIds=officialEquityModules.map(module=>module.studyLessonId).filter((id):id is string=>id!==null);
 export const officialEquityModuleForLesson=(lessonId:string)=>officialEquityModules.find(module=>module.studyLessonId===lessonId);
-export const equityProgress={version:'1.10.11',status:'in-production' as const,officialModuleCount:12,verifiedModuleCount:11,officialLosCount:37,verifiedLosCount:35,completionPercent:91.67};
+export const equityProgress={version:'1.10.12',status:'in-production' as const,officialModuleCount:12,verifiedModuleCount:12,officialLosCount:37,verifiedLosCount:37,completionPercent:100.0};
