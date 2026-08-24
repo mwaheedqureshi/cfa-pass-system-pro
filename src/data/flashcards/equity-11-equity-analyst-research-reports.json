@@ -1,0 +1,632 @@
+[
+  {
+    "id": "eq-lm11-fc-001",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "describe the elements that should be covered in a detailed company research report",
+    "supplementary": false,
+    "front": "LM11: the primary elements of an equity research report?",
+    "back": "Analyst opinion and investment summary, business description/industry/competitive positioning, financial analysis and valuation, investment risks, and sustainability/other factors.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-002",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "describe the elements that should be covered in a detailed company research report",
+    "supplementary": false,
+    "front": "LM11: why a report initiating coverage differs from a periodic update report?",
+    "back": "Initiating coverage typically requires a comprehensive discussion of the business, industry, and competitive position, while periodic reports respond to a specific event such as an earnings release.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-003",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "describe the elements that should be covered in a detailed company research report",
+    "supplementary": false,
+    "front": "LM11: the purpose of the price target and recommendation?",
+    "back": "Summarizes the analyst’s view of expected share price performance over a stated time horizon, supported by the detailed analysis that follows.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-004",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "describe the elements that should be covered in a detailed company research report",
+    "supplementary": false,
+    "front": "LM11: general return-threshold conventions for buy, hold, and sell ratings?",
+    "back": "A buy typically implies expected outperformance of roughly 10%-15% or more, a sell implies underperformance of a similar magnitude, and a hold falls in between.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-005",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "describe the elements that should be covered in a detailed company research report",
+    "supplementary": false,
+    "front": "LM11: evaluating a positive absolute return against relative recommendation criteria?",
+    "back": "A stock can still warrant an underweight or sell-leaning rating if its expected return falls well short of the benchmark or peer group despite being positive in absolute terms.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-006",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "describe the elements that should be covered in a detailed company research report",
+    "supplementary": false,
+    "front": "LM11: an effective investment thesis?",
+    "back": "Succinctly articulates why the analyst believes the stock is mispriced and identifies the catalysts expected to close the gap within the stated time horizon.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-007",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "describe the elements that should be covered in a detailed company research report",
+    "supplementary": false,
+    "front": "LM11: catalysts in an investment thesis?",
+    "back": "Specific expected events or developments, such as earnings releases or regulatory decisions, that could prompt a revaluation toward intrinsic value.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-008",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "describe the elements that should be covered in a detailed company research report",
+    "supplementary": false,
+    "front": "LM11: why the summary section of a report is often written last?",
+    "back": "It must be properly integrated with the detailed analysis and conclusions developed in the remainder of the report.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-009",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "describe the elements that should be covered in a detailed company research report",
+    "supplementary": false,
+    "front": "LM11: the business description, industry, and competitive positioning section?",
+    "back": "Explains how the company generates value, its strategy, and its competitive environment, tailored to a broad population of potential investors.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-010",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "describe the elements that should be covered in a detailed company research report",
+    "supplementary": false,
+    "front": "LM11: constructing a peer group when competitors are not named in filings?",
+    "back": "Analysts may supplement filing-based information with data-provider industry classification tools, then refine the list to reflect genuine business-model competitors.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-011",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "describe the elements that should be covered in a detailed company research report",
+    "supplementary": false,
+    "front": "LM11: the focus of the financial analysis section?",
+    "back": "A focused set of key financial measures and ratios that support the investment thesis and valuation narrative, grounded in the company’s own disclosures.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-012",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "describe the elements that should be covered in a detailed company research report",
+    "supplementary": false,
+    "front": "LM11: industry-specific metrics in financial analysis?",
+    "back": "Metrics such as revenue per available room in hotels or capacity-based metrics in airlines that allow direct comparison of unit economics across industry peers.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-013",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "describe the elements that should be covered in a detailed company research report",
+    "supplementary": false,
+    "front": "LM11: the investment risks section?",
+    "back": "Identifies company-specific, industry-wide, and macroeconomic risks that could adversely affect the firm’s performance relative to the price target.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-014",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "describe the elements that should be covered in a detailed company research report",
+    "supplementary": false,
+    "front": "LM11: the sustainability section of a research report?",
+    "back": "Addresses ESG or other factors material to a company’s revenue and earnings, with depth varying by jurisdiction and industry.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-015",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "describe the elements that should be covered in a detailed company research report",
+    "supplementary": false,
+    "front": "LM11: first-page summary information in an equity research report?",
+    "back": "Ticker symbol, sector/industry, market capitalization, market float, recent developments, and a summary of recent and forecasted financial data.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-016",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "describe the elements that should be covered in a detailed company research report",
+    "supplementary": false,
+    "front": "LM11: computing expected one-year price appreciation for a recommendation?",
+    "back": "(Target price - Current price) / Current price expresses the analyst’s expected return implied by the price target.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-017",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "compare sell-side and buy-side equity analyst reports and their conclusions",
+    "supplementary": false,
+    "front": "LM11: the primary audience for sell-side versus buy-side research?",
+    "back": "Sell-side research targets external clients, while buy-side research supports internal investment teams and portfolio managers.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-018",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "compare sell-side and buy-side equity analyst reports and their conclusions",
+    "supplementary": false,
+    "front": "LM11: regulatory constraints distinguishing sell-side and buy-side research?",
+    "back": "Sell-side research is subject to restrictions separating research from investment banking activity, while buy-side research is largely unconstrained.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-019",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "compare sell-side and buy-side equity analyst reports and their conclusions",
+    "supplementary": false,
+    "front": "LM11: why sell-side analysts may be reluctant to issue negative ratings?",
+    "back": "A negative rating could jeopardize the firm’s investment-banking relationship with the covered company.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-020",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "compare sell-side and buy-side equity analyst reports and their conclusions",
+    "supplementary": false,
+    "front": "LM11: the purpose of separating research from investment banking at sell-side firms?",
+    "back": "Reduces potential conflicts of interest between independent research conclusions and the firm’s incentive to solicit banking business from covered companies.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-021",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "compare sell-side and buy-side equity analyst reports and their conclusions",
+    "supplementary": false,
+    "front": "LM11: the buy-side stock-screening process?",
+    "back": "Narrows an initial universe of stocks using primary and then secondary criteria consistent with the firm’s investment strategy, until a manageable set remains for in-depth research.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-022",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "compare sell-side and buy-side equity analyst reports and their conclusions",
+    "supplementary": false,
+    "front": "LM11: a risk of using arbitrary screening thresholds?",
+    "back": "A single failed criterion, even a narrow miss, can exclude an otherwise attractive candidate from further research.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-023",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "compare sell-side and buy-side equity analyst reports and their conclusions",
+    "supplementary": false,
+    "front": "LM11: applying multiple screening criteria simultaneously?",
+    "back": "A stock must clear every specified criterion (such as above-average return on capital and below-average debt and beta) to pass a multi-criteria screen.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-024",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "compare sell-side and buy-side equity analyst reports and their conclusions",
+    "supplementary": false,
+    "front": "LM11: an alternative to threshold-based screening?",
+    "back": "Rank-ordering each stock across the screening characteristics and combining the ranks, rather than relying solely on pass/fail thresholds.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-025",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "compare sell-side and buy-side equity analyst reports and their conclusions",
+    "supplementary": false,
+    "front": "LM11: activist short sellers?",
+    "back": "Conduct buy-side-style research identifying suspected misinformation or fraud not yet reflected in a stock’s price, then publicize findings to influence market consensus.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-026",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "compare sell-side and buy-side equity analyst reports and their conclusions",
+    "supplementary": false,
+    "front": "LM11: why activist short sellers publicize research that started as confidential?",
+    "back": "Broad circulation after sharing with limited partners is used to influence market consensus and the stock’s price, as well as to attract new investors.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-027",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "compare sell-side and buy-side equity analyst reports and their conclusions",
+    "supplementary": false,
+    "front": "LM11: qualities of an effective equity research report?",
+    "back": "Timely, clearly written, objective with assumptions identified, internally consistent, and transparent about risks and conflicts of interest.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-028",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "compare sell-side and buy-side equity analyst reports and their conclusions",
+    "supplementary": false,
+    "front": "LM11: why buy-side firms may pursue different research priorities than sell-side firms?",
+    "back": "Buy-side research may have greater flexibility to pursue smaller stocks that receive less institutional attention, unlike sell-side coverage that tends to focus on larger, actively traded companies.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-029",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "compare sell-side and buy-side equity analyst reports and their conclusions",
+    "supplementary": false,
+    "front": "LM11: the relationship between buy-side firms and sell-side research?",
+    "back": "Buy-side firms regularly follow sell-side research for its detailed knowledge without necessarily adopting sell-side recommendations.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-030",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "compare sell-side and buy-side equity analyst reports and their conclusions",
+    "supplementary": false,
+    "front": "LM11: consensus data aggregation tools for analyst estimates?",
+    "back": "Summarize forecasts such as EPS and revenue across many analysts, helping analysts benchmark their own estimates against the market consensus.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-031",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "explain why value estimates from the same modeling approach may differ based on analyst assumptions regarding revenue, profitability, investment, and financing",
+    "supplementary": false,
+    "front": "LM11: why analysts using the same modeling approach can reach different price targets?",
+    "back": "Differing assumptions about revenue growth, profitability, investment, financing, and terminal value produce different value estimates even under an identical modeling framework.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-032",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "explain why value estimates from the same modeling approach may differ based on analyst assumptions regarding revenue, profitability, investment, and financing",
+    "supplementary": false,
+    "front": "LM11: \"hard-to-value\" equities?",
+    "back": "Stocks exhibiting significant dispersion across well-informed market participants about intrinsic value, often because of highly uncertain growth prospects.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-033",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "explain why value estimates from the same modeling approach may differ based on analyst assumptions regarding revenue, profitability, investment, and financing",
+    "supplementary": false,
+    "front": "LM11: the logic of solving for the market-implied long-run growth rate?",
+    "back": "Setting intrinsic value equal to the current market price and solving for the long-run growth rate consistent with that price makes an analyst’s embedded growth assumption explicit.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-034",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "explain why value estimates from the same modeling approach may differ based on analyst assumptions regarding revenue, profitability, investment, and financing",
+    "supplementary": false,
+    "front": "LM11: the components of the market-implied long-run growth rate formula?",
+    "back": "The required return on equity, the first-year-beyond-horizon FCFE, the forecast horizon length, and the gap between price and the present value of explicit FCFE forecasts.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-035",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "explain why value estimates from the same modeling approach may differ based on analyst assumptions regarding revenue, profitability, investment, and financing",
+    "supplementary": false,
+    "front": "LM11: computing the market-implied long-run growth rate?",
+    "back": "A required return of 10%, a Year 4 FCFE of 950, a price of 20,000, and explicit-year FCFE of 400/600/900 (summing to a present value of 1,535.69) give an implied long-run growth rate of 10.0% - 3.87% = 6.13%.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-036",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "explain why value estimates from the same modeling approach may differ based on analyst assumptions regarding revenue, profitability, investment, and financing",
+    "supplementary": true,
+    "front": "LM11: interpreting a lower implied long-run growth rate for a longer forecast horizon?",
+    "back": "When an analyst’s explicit forecast already embeds several years of strong growth, a lower long-run growth rate is needed thereafter to remain consistent with the same current price.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-037",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "explain why value estimates from the same modeling approach may differ based on analyst assumptions regarding revenue, profitability, investment, and financing",
+    "supplementary": true,
+    "front": "LM11: why the bracketed price-minus-present-value term matters in the market-implied growth rate formula?",
+    "back": "It represents the implied present-value gap the terminal value must fill for intrinsic value to equal the current price.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-038",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "explain why value estimates from the same modeling approach may differ based on analyst assumptions regarding revenue, profitability, investment, and financing",
+    "supplementary": true,
+    "front": "LM11: a common error when computing the market-implied long-run growth rate?",
+    "back": "Omitting the (1 + required return)^n compounding factor overstates the second term and understates the implied growth rate.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-039",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "explain why value estimates from the same modeling approach may differ based on analyst assumptions regarding revenue, profitability, investment, and financing",
+    "supplementary": true,
+    "front": "LM11: the FCFE relationship recalled from prior Equities content?",
+    "back": "FCFE equals net income minus net investment plus net debt issued.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-040",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "explain why value estimates from the same modeling approach may differ based on analyst assumptions regarding revenue, profitability, investment, and financing",
+    "supplementary": true,
+    "front": "LM11: the equity reinvestment rate and long-run FCFE growth?",
+    "back": "Long-run FCFE growth equals the equity reinvestment rate multiplied by return on equity, where the reinvestment rate equals 1 minus the ratio of FCFE to net income.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-041",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "explain why value estimates from the same modeling approach may differ based on analyst assumptions regarding revenue, profitability, investment, and financing",
+    "supplementary": true,
+    "front": "LM11: the effect of revenue growth combined with margin compression on FCFE?",
+    "back": "Margin compression can offset or reverse the FCFE benefit of higher revenue, so the direction of the value change cannot be inferred from the revenue change alone.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-042",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "explain why value estimates from the same modeling approach may differ based on analyst assumptions regarding revenue, profitability, investment, and financing",
+    "supplementary": true,
+    "front": "LM11: the effect of higher investment assumptions on near-term FCFE?",
+    "back": "Holding net income and net debt issued constant, higher net investment directly reduces FCFE in the near term.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-043",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "explain why value estimates from the same modeling approach may differ based on analyst assumptions regarding revenue, profitability, investment, and financing",
+    "supplementary": true,
+    "front": "LM11: why financing assumptions do not by themselves create firm value?",
+    "back": "Financing choices redistribute cash flow between debt and equity holders rather than creating value, which is predominantly driven by a company’s operating strategy and results.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-044",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "explain why value estimates from the same modeling approach may differ based on analyst assumptions regarding revenue, profitability, investment, and financing",
+    "supplementary": true,
+    "front": "LM11: why a small change in the assumed long-run growth rate can have an outsized effect on price?",
+    "back": "The long-run growth assumption compounds over the terminal period, which typically represents the largest share of a company’s estimated intrinsic value.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  },
+  {
+    "id": "eq-lm11-fc-045",
+    "lessonId": "equity-11-equity-analyst-research-reports",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM11",
+    "officialLearningOutcome": "explain why value estimates from the same modeling approach may differ based on analyst assumptions regarding revenue, profitability, investment, and financing",
+    "supplementary": true,
+    "front": "LM11: why divergence of opinion among equity analysts supports efficient markets?",
+    "back": "Differing views encourage price discovery and provide valuable challenges to consensus views, including through contrarian research.",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  }
+]

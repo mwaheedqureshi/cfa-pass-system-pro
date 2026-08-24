@@ -1,0 +1,25 @@
+[
+  {
+    "id": "implied-long-run-growth-rate-eq-11",
+    "name": "Market-Implied Long-Run FCFE Growth Rate",
+    "expression": "g_l = r_e - FCFE_(t+n+1) / [(1+r_e)^n x (P_t - Sum of PV(FCFE, years 1 to n))]",
+    "variables": {
+      "r_e": "required return on equity",
+      "FCFE_(t+n+1)": "forecasted FCFE for the first year beyond the explicit forecast horizon",
+      "n": "length of the explicit forecast horizon, in years",
+      "P_t": "current market capitalization of equity",
+      "Sum of PV(FCFE, years 1 to n)": "present value of the explicitly forecasted FCFE over the horizon"
+    },
+    "workedExample": "A required return of 10%, a Year 4 FCFE of 950, a price of 20,000, and explicit-year FCFE of 400/600/900 (present value 1,535.69) give an implied long-run growth rate of 10.0% - 3.87% = 6.13%.",
+    "commonMistake": "Omitting the (1+r_e)^n compounding factor, which overstates the second term and understates the implied growth rate.",
+    "meaning": "A source-supported Equity LM11 relationship for solving backward from a stock's current price to the long-run FCFE growth rate the market is implicitly assuming.",
+    "intuition": "Set intrinsic value equal to price in the standard multi-stage FCFE model and solve for the long-run growth rate, making an analyst's embedded terminal-growth assumption explicit and comparable across analysts.",
+    "relatedLessonId": "equity-11-equity-analyst-research-reports",
+    "officialModuleId": "EQ-LM11",
+    "relatedLearningOutcome": "explain why value estimates from the same modeling approach may differ based on analyst assumptions regarding revenue, profitability, investment, and financing",
+    "tags": [
+      "equity investments",
+      "LM11"
+    ]
+  }
+]

@@ -1,0 +1,7 @@
+# v1.10.11 — Equity LM11
+
+Equity LM11, **Equity Analyst Research Reports**, is verified from the official 2027 curriculum only (PDF pp. 434-474; printed pp. 425-465) — a 41-printed-page module. It publishes the three exact LOS through route `equity-11-equity-analyst-research-reports`.
+
+The release adds 45 questions and 45 flashcards (35 official-target and 10 supplementary each), 1 source-supported formula (the market-implied long-run FCFE growth rate), 10 original worked examples, 7 original synthesis exhibits, one tested Analyst Research Lab, and one chapter exam. Every worked-example figure was independently recalculated against the lesson's own inputs and matched on the first pass — the 6.13% implied long-run growth rate for a three-year explicit FCFE forecast and the 4.56% implied rate for a longer, stronger four-year forecast against the same price. See `KNOWN_ISSUES.md` KI-L36 for an honest reconciliation of the 1-formula count: the source explicitly introduces four of its five numbered equations as recalled from prior Equities content (restating formulas already delivered in LM5 and LM6), leaving only the market-implied growth rate as genuinely new.
+
+Equity is now 11/12 modules and 35/37 LOS published (91.67%). LM1–LM10 are preserved; LM12 remains pending. Quantitative Methods, Economics, Financial Statement Analysis, and Corporate Issuers content remain frozen. The measured initial bundle is 2,052.48 kB (286.57 kB gzip).
