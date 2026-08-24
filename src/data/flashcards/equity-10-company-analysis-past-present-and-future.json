@@ -1,0 +1,772 @@
+[
+  {
+    "id": "eq-lm10-fc-001",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "explain a company’s competitive strategy and position within an industry",
+    "supplementary": false,
+    "front": "LM10: the three dimensions used to evaluate a competitive strategy?",
+    "back": "How well the strategy defends against Porter’s Five Forces, whether it aligns with PESTLE external influences, and whether the firm has the resources and capabilities to execute it.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-002",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "explain a company’s competitive strategy and position within an industry",
+    "supplementary": false,
+    "front": "LM10: an intentional versus an unintentional competitive strategy?",
+    "back": "An intentional strategy informs the business model, sets measurable goals, and incorporates a feedback loop; an unintentional strategy results from managers pursuing their own incentives or copying industry norms.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-003",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "explain a company’s competitive strategy and position within an industry",
+    "supplementary": false,
+    "front": "LM10: the start-up phase of the company life cycle?",
+    "back": "Little or no revenue, negative cash flow, and a primary focus on establishing a viable business model.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-004",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "explain a company’s competitive strategy and position within an industry",
+    "supplementary": false,
+    "front": "LM10: the growth phase of the company life cycle?",
+    "back": "A firm scales within its addressable market, often exhibiting above-trend revenue and earnings growth.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-005",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "explain a company’s competitive strategy and position within an industry",
+    "supplementary": false,
+    "front": "LM10: the decline phase of the company life cycle?",
+    "back": "Revenue is falling or growing well below nominal GDP or industry peers, often in an industry with excess capacity that intensifies rivalry.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-006",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "explain a company’s competitive strategy and position within an industry",
+    "supplementary": false,
+    "front": "LM10: the total addressable market (TAM)?",
+    "back": "The largest potential market for a company’s good or service.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-007",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "explain a company’s competitive strategy and position within an industry",
+    "supplementary": false,
+    "front": "LM10: the serviceable market?",
+    "back": "The portion of the total addressable market reachable given a company’s geographic presence and focus.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-008",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "explain a company’s competitive strategy and position within an industry",
+    "supplementary": false,
+    "front": "LM10: the obtainable market?",
+    "back": "The portion of the serviceable market reachable given a company’s current scale, capacity, and strategy.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-009",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "explain a company’s competitive strategy and position within an industry",
+    "supplementary": false,
+    "front": "LM10: why misapplying the addressable-market framework overstates growth potential?",
+    "back": "Treating the full total addressable market as reachable ignores the geographic, focus, and capacity constraints that narrow it to a serviceable and then an obtainable market.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-010",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "explain a company’s competitive strategy and position within an industry",
+    "supplementary": false,
+    "front": "LM10: common strategies for firms in the decline phase?",
+    "back": "Cost management, restructuring operations, and downsizing or exiting weak business lines.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-011",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "explain a company’s competitive strategy and position within an industry",
+    "supplementary": false,
+    "front": "LM10: a cost leadership strategy?",
+    "back": "Becoming the lowest-cost provider of goods or services within an industry, often via scale, scope, or cost control.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-012",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "explain a company’s competitive strategy and position within an industry",
+    "supplementary": false,
+    "front": "LM10: a differentiation strategy?",
+    "back": "Offering a distinct product quality, brand positioning, or customer experience that competitors cannot easily replicate.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-013",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "explain a company’s competitive strategy and position within an industry",
+    "supplementary": false,
+    "front": "LM10: a focus strategy?",
+    "back": "Applying elements of cost leadership or differentiation to a narrow segment, such as a specific region, product, or customer group.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-014",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "explain a company’s competitive strategy and position within an industry",
+    "supplementary": false,
+    "front": "LM10: \"stuck in the middle\" as a competitive outcome?",
+    "back": "An unsatisfactory position in which a firm is neither a cost leader, differentiated, nor focused.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-015",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "explain a company’s competitive strategy and position within an industry",
+    "supplementary": false,
+    "front": "LM10: measuring cost leadership via capacity utilization in the airline industry?",
+    "back": "The load factor, or the ratio of revenue passenger kilometers to available seat kilometers, indicates how efficiently a carrier fills its available capacity.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-016",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "explain a company’s competitive strategy and position within an industry",
+    "supplementary": false,
+    "front": "LM10: the primary Five Forces addressed by a focus strategy?",
+    "back": "The threat of new entrants and substitutes and customer bargaining power within the narrow segment being served.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-017",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "front": "LM10: the top-down approach to revenue forecasting?",
+    "back": "Starts from the economy and industry and narrows to the firm’s expected market share.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-018",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "front": "LM10: the bottom-up approach to revenue forecasting?",
+    "back": "Decomposes revenue into firm-specific drivers such as sales volume, price, product mix, and geography.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-019",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "front": "LM10: reconciling top-down and bottom-up revenue forecasts?",
+    "back": "When both approaches independently converge on a similar revenue estimate, an analyst gains greater confidence in the forecast than either approach alone would provide.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-020",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "front": "LM10: net margin as a profitability measure?",
+    "back": "The most comprehensive measure of profitability, but the most difficult to compare across firms or over time given sensitivity to capital structure and non-recurring items.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-021",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "front": "LM10: operating margin as a profitability measure?",
+    "back": "A more comparable core measure of profitability, though it can be affected by differing depreciation and investment policies across firms.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-022",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "front": "LM10: EBITDA margin as a profitability measure?",
+    "back": "A non-standardized operating profitability measure before discretionary expenditures, useful for comparing firms with different leverage, tax, and investment policies.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-023",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "front": "LM10: why net margin is the most cycle-sensitive profitability measure?",
+    "back": "Fixed financing costs and taxes are more fully absorbed once operating income clears a higher fixed base in an expansion, causing net margin to widen proportionally more than operating or EBITDA margin.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-024",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "front": "LM10: a firm’s pricing power?",
+    "back": "Its ability to set prices and other economic terms without materially affecting demand.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-025",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "front": "LM10: price elasticity of demand and pricing power?",
+    "back": "Firms selling price-inelastic goods generally have greater pricing power, since a price increase produces a proportionally smaller decline in quantity demanded.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-026",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "front": "LM10: market structure and pricing power?",
+    "back": "Firms operating under monopolistic competition, oligopoly, or monopoly generally have more pricing power than price takers in a perfectly competitive market.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-027",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "front": "LM10: interpreting an elasticity of -0.20 for a price increase?",
+    "back": "Demand is inelastic, so total revenue rises because the price increase outweighs the small volume loss.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-028",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "front": "LM10: interpreting an elasticity of -1.60 for a price increase?",
+    "back": "Demand is elastic, so total revenue falls because the volume loss outweighs the price increase.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-029",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "front": "LM10: price takers in a highly competitive market?",
+    "back": "Prices are dictated by supply and demand, with capital returns tending toward the cost of capital over the long run as competition drives prices to marginal cost.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-030",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "front": "LM10: operating leverage?",
+    "back": "The proportion of a firm’s costs that are fixed rather than variable with output, which drives the sensitivity of operating profit to changes in revenue.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-031",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "front": "LM10: the components of the operating profit formula?",
+    "back": "Quantity sold times the difference between price and variable cost per unit, less total fixed costs.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-032",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "front": "LM10: computing operating profit from quantity, price, and cost structure?",
+    "back": "10,000 units at a price of 50, a variable cost of 30 per unit, and fixed costs of 120,000 give operating profit of [10,000 x (50-30)] - 120,000 = 80,000.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-033",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "front": "LM10: the effect of a 10% volume increase under high operating leverage?",
+    "back": "Operating profit rising from 80,000 to 100,000, a 25.0% increase, illustrates a degree of operating leverage above 1.0x, where profit changes proportionally more than revenue.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-034",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "front": "LM10: why a higher proportion of fixed costs increases the volatility of operating profit?",
+    "back": "Fixed costs do not scale down when volume falls, so profit absorbs a larger proportional swing for a given change in revenue.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-035",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "front": "LM10: comparing income statement effects of cost leadership versus differentiation strategies?",
+    "back": "Cost leadership produces resilient margins through a lower cost per unit, while differentiation supports margin through premium pricing.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-036",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": false,
+    "front": "LM10: the composition of free cash flow to equity from balance sheet changes?",
+    "back": "Net income plus depreciation and amortization, less increases in working capital and long-term assets, plus net new debt issuance.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-037",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": false,
+    "front": "LM10: why FCFE built from balance sheet changes matches the cash flow statement definition?",
+    "back": "Both express the same underlying relationship: cash flow from operations less capital expenditures plus net debt issuance is equivalent to net income plus non-cash charges less net investment plus net new debt.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-038",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": false,
+    "front": "LM10: the cash conversion cycle?",
+    "back": "Days of inventory on hand plus days of sales outstanding, less days of payables outstanding.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-039",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": false,
+    "front": "LM10: computing the cash conversion cycle?",
+    "back": "45 days of inventory on hand, 30 days of sales outstanding, and 40 days of payables outstanding give a cash conversion cycle of 45+30-40 = 35 days.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-040",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": false,
+    "front": "LM10: interpreting a negative cash conversion cycle?",
+    "back": "Suppliers effectively finance the business, since payables outstanding exceeds the combined days of inventory and receivables, freeing cash for other uses.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-041",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": false,
+    "front": "LM10: the effect of a lengthening cash conversion cycle on financing needs?",
+    "back": "A longer cash conversion cycle is a use of cash that increases financing needs.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-042",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": false,
+    "front": "LM10: improving working capital efficiency?",
+    "back": "Reducing days of inventory on hand and days of sales outstanding, or increasing days of payables outstanding, shortens the cash conversion cycle.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-043",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": false,
+    "front": "LM10: net capital expenditure?",
+    "back": "Total capital expenditure less depreciation and amortization, measuring the change in a firm’s productive capacity after replacing worn-out assets.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-044",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": true,
+    "front": "LM10: a decline in net capital expenditure?",
+    "back": "Most consistent with reduced investment in long-term assets relative to depreciation and amortization.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-045",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": true,
+    "front": "LM10: evaluating whether capital investment creates value?",
+    "back": "Comparing the firm’s return on invested capital to its weighted average cost of capital indicates whether recent investment is creating or destroying economic value.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-046",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": true,
+    "front": "LM10: computing ROIC and its spread over WACC for capital investment analysis?",
+    "back": "NOPAT of 60 and average invested capital of (400+440)/2 = 420 give ROIC of 60/420 = 14.29%; against an 8.5% WACC, the firm earns an excess return of 5.79 percentage points.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-047",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": true,
+    "front": "LM10: the availability of debt financing across the company life cycle?",
+    "back": "Start-up and growth firms typically rely on equity given high business risk and unstable cash flow, while mature firms with stable cash flow can support debt financing.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-048",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": true,
+    "front": "LM10: the degree of financial leverage?",
+    "back": "The percentage change in net income divided by the percentage change in operating income.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-049",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": true,
+    "front": "LM10: computing the degree of financial leverage?",
+    "back": "Operating income rising 10% while net income rises 25% gives a degree of financial leverage of 25%/10% = 2.5x.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-050",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": true,
+    "front": "LM10: interpreting a degree of financial leverage of 2.5x versus 1.2x?",
+    "back": "A firm with a 2.5x degree of financial leverage has net income far more sensitive to changes in operating income than a more conservatively financed firm at 1.2x.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-051",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": true,
+    "front": "LM10: the risk financial leverage introduces?",
+    "back": "It amplifies both gains and losses, raising the likelihood of financial distress if operating income falls sharply.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-052",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": true,
+    "front": "LM10: evidence of deleveraging after a debt-financed acquisition?",
+    "back": "A gradually declining debt-to-total-assets ratio and improving interest coverage ratio over the years following the acquisition.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-053",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": true,
+    "front": "LM10: tracking a stalled deleveraging path after an acquisition?",
+    "back": "A stalled or reversing improvement in the debt ratio and interest coverage signals that expected synergies or cash generation are falling short of the plan that justified the acquisition.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-054",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": true,
+    "front": "LM10: why capital-intensive businesses often rely more on long-term debt?",
+    "back": "Their long-lived tangible assets are well suited to financing with long-term bonds that match the assets’ useful lives.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-fc-055",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": true,
+    "front": "LM10: linking competitive strategy to balance sheet composition?",
+    "back": "A differentiation strategy built on content or brand investment tends to show a higher proportion of intangible or content-related assets than a cost-leadership strategy focused on efficient asset utilization.",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  }
+]

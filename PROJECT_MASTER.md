@@ -12,31 +12,31 @@ Build a reliable, premium-quality study system in deliberate, verifiable release
 
 ## Release state
 
-- **Current release:** v1.10.9 — Equity LM9: Industry and Competitive Analysis
-- **Current status:** Equity is 9 of 12 modules published (75.0%); LM1–LM9 are verified and LM10–LM12 remain pending. Corporate Issuers remains verified and content-frozen.
-- **Next release:** Requires separate authorization; do not begin Equity LM10 without approval.
+- **Current release:** v1.10.10 — Equity LM10: Company Analysis: Past, Present, and Future
+- **Current status:** Equity is 10 of 12 modules published (83.33%); LM1–LM10 are verified and LM11–LM12 remain pending. Corporate Issuers remains verified and content-frozen.
+- **Next release:** Requires separate authorization; do not begin Equity LM11 without approval.
 
 ## Current repository statistics
 
-Measured on 2026-08-24 for the v1.10.9 release candidate.
+Measured on 2026-08-24 for the v1.10.10 release candidate.
 
 | Measure | Current value |
 |---|---:|
-| Published lessons | 48 |
+| Published lessons | 49 |
 | Quantitative study lessons | 12 |
 | Economics lessons | 8 |
 | FSA study lessons | 12 (all verified and content-frozen) |
 | Corporate Issuers study lessons | 7 (verified and content-frozen) |
-| Equity Investments study lessons | 9 of 12 verified |
-| Questions | 2,405 total; Equity LM1–LM9 485 (387 official / 98 supplementary) |
-| Flashcards | 2,405 total; Equity LM1–LM9 485 (387 official / 98 supplementary) |
-| Formulas | 384 total; 165 Quantitative; 42 Economics; 110 FSA; 10 Corporate Issuers; 57 Equity |
-| Registered interactive tools | 84 |
+| Equity Investments study lessons | 10 of 12 verified |
+| Questions | 2,460 total; Equity LM1–LM10 540 (430 official / 110 supplementary) |
+| Flashcards | 2,460 total; Equity LM1–LM10 540 (430 official / 110 supplementary) |
+| Formulas | 387 total; 165 Quantitative; 42 Economics; 110 FSA; 10 Corporate Issuers; 60 Equity |
+| Registered interactive tools | 85 |
 | Comprehensive assessments | 2 (Quantitative 90-question; Economics 60-question) |
-| Automated tests | 648 |
-| Test files | 108 |
-| Initial JavaScript bundle | 1,823.31 kB |
-| Initial JavaScript gzip | 261.49 kB |
+| Automated tests | 656 |
+| Test files | 109 |
+| Initial JavaScript bundle | 1,947.79 kB |
+| Initial JavaScript gzip | 274.84 kB |
 | Documentation | Foundation set complete; curriculum and verification records remain iterative |
 
 ## Topic completion
@@ -47,7 +47,7 @@ Measured on 2026-08-24 for the v1.10.9 release candidate.
 | Economics | 8 (8 of 8 official modules verified: ECO-LM1, ECO-LM2, ECO-LM3, ECO-LM4, ECO-LM5, ECO-LM6, ECO-LM7, ECO-LM8) | VERIFIED AND CONTENT-FROZEN |
 | Financial Statement Analysis | 12 | VERIFIED AND CONTENT-FROZEN |
 | Corporate Issuers | 7 (CI-LM1–CI-LM7; 22/22 LOS certified) | VERIFIED AND CONTENT-FROZEN |
-| Equity Investments | 9 of 12 (EQ-LM1–LM9; 29/37 LOS produced) | IN PRODUCTION — 75.0% |
+| Equity Investments | 10 of 12 (EQ-LM1–LM10; 32/37 LOS produced) | IN PRODUCTION — 83.33% |
 | Fixed Income | 0 | Planned |
 | Derivatives | 0 | Planned |
 | Alternative Investments | 0 | Planned |
@@ -62,7 +62,7 @@ Measured on 2026-08-24 for the v1.10.9 release candidate.
 - Economics is VERIFIED AND CONTENT-FROZEN as of v1.7.9 across all 8 official 2027 modules, presented through 8 stable study lessons.
 - Financial Statement Analysis is verified and content-frozen across all 12 official 2027 modules as of v1.8.12.
 - Corporate Issuers is mapped across 7 official 2027 modules; CI-LM1–CI-LM7 and all 22 LOS are aggregate-certified and content-frozen as of v1.9.8.
-- Equity Investments is mapped from the official 2027-only source across 12 modules and 37 LOS. EQ-LM1–LM9 are verified as of v1.10.9; EQ-LM10–LM12 remain unpublished.
+- Equity Investments is mapped from the official 2027-only source across 12 modules and 37 LOS. EQ-LM1–LM10 are verified as of v1.10.10; EQ-LM11–LM12 remain unpublished.
 - Other topics remain intentionally unpublished.
 - Detailed status belongs in `docs/CURRICULUM_STATUS.md`.
 - Source alignment and mathematical verification are distinct gates. “Published” never means “fully verified” unless the verification column explicitly says so.

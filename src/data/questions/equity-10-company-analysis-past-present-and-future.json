@@ -1,0 +1,1568 @@
+[
+  {
+    "id": "eq-lm10-q-001",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "explain a company’s competitive strategy and position within an industry",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the three dimensions used to evaluate a competitive strategy?",
+    "choices": [
+      "How well the strategy defends against Porter’s Five Forces, whether it aligns with PESTLE external influences, and whether the firm has the resources and capabilities to execute it.",
+      "Only whether the strategy defends against Porter’s Five Forces, with PESTLE and firm resources excluded.",
+      "Only the firm’s historical stock price performance relative to its industry peers."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "How well the strategy defends against Porter’s Five Forces, whether it aligns with PESTLE external influences, and whether the firm has the resources and capabilities to execute it. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Correct: How well the strategy defends against Porter’s Five Forces, whether it aligns with PESTLE external influences, and whether the firm has the resources and capabilities to execute it.",
+      "Only whether the strategy defends against Porter’s Five Forces, with PESTLE and firm resources excluded. conflicts with the LM10 relationship or classification.",
+      "Only the firm’s historical stock price performance relative to its industry peers. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-002",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "explain a company’s competitive strategy and position within an industry",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes an intentional versus an unintentional competitive strategy?",
+    "choices": [
+      "An unintentional strategy is defined by having no measurable goals of any kind, while an intentional strategy has no feedback loop.",
+      "An intentional strategy informs the business model, sets measurable goals, and incorporates a feedback loop; an unintentional strategy results from managers pursuing their own incentives or copying industry norms.",
+      "Intentional and unintentional strategies are indistinguishable once a firm becomes profitable."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "An intentional strategy informs the business model, sets measurable goals, and incorporates a feedback loop; an unintentional strategy results from managers pursuing their own incentives or copying industry norms. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "An unintentional strategy is defined by having no measurable goals of any kind, while an intentional strategy has no feedback loop. conflicts with the LM10 relationship or classification.",
+      "Correct: An intentional strategy informs the business model, sets measurable goals, and incorporates a feedback loop; an unintentional strategy results from managers pursuing their own incentives or copying industry norms.",
+      "Intentional and unintentional strategies are indistinguishable once a firm becomes profitable. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-003",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "explain a company’s competitive strategy and position within an industry",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the start-up phase of the company life cycle?",
+    "choices": [
+      "Above-trend revenue growth with cash flow just turning positive.",
+      "Stable revenue supported by a defensible cost leadership or differentiation strategy.",
+      "Little or no revenue, negative cash flow, and a primary focus on establishing a viable business model."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Little or no revenue, negative cash flow, and a primary focus on establishing a viable business model. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Above-trend revenue growth with cash flow just turning positive. conflicts with the LM10 relationship or classification.",
+      "Stable revenue supported by a defensible cost leadership or differentiation strategy. conflicts with the LM10 relationship or classification.",
+      "Correct: Little or no revenue, negative cash flow, and a primary focus on establishing a viable business model."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-004",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "explain a company’s competitive strategy and position within an industry",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the growth phase of the company life cycle?",
+    "choices": [
+      "A firm scales within its addressable market, often exhibiting above-trend revenue and earnings growth.",
+      "A firm has little or no revenue and is still proving its business model.",
+      "A firm manages cost-cutting, restructuring, or the exit of weak business lines."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A firm scales within its addressable market, often exhibiting above-trend revenue and earnings growth. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Correct: A firm scales within its addressable market, often exhibiting above-trend revenue and earnings growth.",
+      "A firm has little or no revenue and is still proving its business model. conflicts with the LM10 relationship or classification.",
+      "A firm manages cost-cutting, restructuring, or the exit of weak business lines. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-005",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "explain a company’s competitive strategy and position within an industry",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the decline phase of the company life cycle?",
+    "choices": [
+      "Revenue grows at an above-trend rate independent of the business cycle.",
+      "Revenue is falling or growing well below nominal GDP or industry peers, often in an industry with excess capacity that intensifies rivalry.",
+      "The firm’s primary focus is establishing a viable business model."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Revenue is falling or growing well below nominal GDP or industry peers, often in an industry with excess capacity that intensifies rivalry. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Revenue grows at an above-trend rate independent of the business cycle. conflicts with the LM10 relationship or classification.",
+      "Correct: Revenue is falling or growing well below nominal GDP or industry peers, often in an industry with excess capacity that intensifies rivalry.",
+      "The firm’s primary focus is establishing a viable business model. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-006",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "explain a company’s competitive strategy and position within an industry",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the total addressable market (TAM)?",
+    "choices": [
+      "The portion of the market reachable given the company’s current scale and strategy.",
+      "The portion of the market reachable given the company’s geographic presence and focus.",
+      "The largest potential market for a company’s good or service."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "The largest potential market for a company’s good or service. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "The portion of the market reachable given the company’s current scale and strategy. conflicts with the LM10 relationship or classification.",
+      "The portion of the market reachable given the company’s geographic presence and focus. conflicts with the LM10 relationship or classification.",
+      "Correct: The largest potential market for a company’s good or service."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-007",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "explain a company’s competitive strategy and position within an industry",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the serviceable market?",
+    "choices": [
+      "The portion of the total addressable market reachable given a company’s geographic presence and focus.",
+      "The largest potential market for the company’s good or service.",
+      "The portion of the market a company can reach given only its current productive capacity."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "The portion of the total addressable market reachable given a company’s geographic presence and focus. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Correct: The portion of the total addressable market reachable given a company’s geographic presence and focus.",
+      "The largest potential market for the company’s good or service. conflicts with the LM10 relationship or classification.",
+      "The portion of the market a company can reach given only its current productive capacity. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-008",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "explain a company’s competitive strategy and position within an industry",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the obtainable market?",
+    "choices": [
+      "The largest potential market for the company’s good or service, before any constraints are applied.",
+      "The portion of the serviceable market reachable given a company’s current scale, capacity, and strategy.",
+      "The portion of the serviceable market reachable given only geographic presence."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "The portion of the serviceable market reachable given a company’s current scale, capacity, and strategy. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "The largest potential market for the company’s good or service, before any constraints are applied. conflicts with the LM10 relationship or classification.",
+      "Correct: The portion of the serviceable market reachable given a company’s current scale, capacity, and strategy.",
+      "The portion of the serviceable market reachable given only geographic presence. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-009",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "explain a company’s competitive strategy and position within an industry",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes why misapplying the addressable-market framework overstates growth potential?",
+    "choices": [
+      "The total addressable market is always smaller than the obtainable market.",
+      "The addressable-market framework has no bearing on revenue forecasting.",
+      "Treating the full total addressable market as reachable ignores the geographic, focus, and capacity constraints that narrow it to a serviceable and then an obtainable market."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Treating the full total addressable market as reachable ignores the geographic, focus, and capacity constraints that narrow it to a serviceable and then an obtainable market. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "The total addressable market is always smaller than the obtainable market. conflicts with the LM10 relationship or classification.",
+      "The addressable-market framework has no bearing on revenue forecasting. conflicts with the LM10 relationship or classification.",
+      "Correct: Treating the full total addressable market as reachable ignores the geographic, focus, and capacity constraints that narrow it to a serviceable and then an obtainable market."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-010",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "explain a company’s competitive strategy and position within an industry",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes common strategies for firms in the decline phase?",
+    "choices": [
+      "Cost management, restructuring operations, and downsizing or exiting weak business lines.",
+      "Aggressive capital investment to expand productive capacity.",
+      "Reducing prices below marginal cost to defend market share indefinitely."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Cost management, restructuring operations, and downsizing or exiting weak business lines. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Correct: Cost management, restructuring operations, and downsizing or exiting weak business lines.",
+      "Aggressive capital investment to expand productive capacity. conflicts with the LM10 relationship or classification.",
+      "Reducing prices below marginal cost to defend market share indefinitely. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-011",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "explain a company’s competitive strategy and position within an industry",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes a cost leadership strategy?",
+    "choices": [
+      "Offering a distinct product quality, brand, or customer experience at a premium price.",
+      "Becoming the lowest-cost provider of goods or services within an industry, often via scale, scope, or cost control.",
+      "Applying elements of both cost leadership and differentiation to a narrow market segment."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Becoming the lowest-cost provider of goods or services within an industry, often via scale, scope, or cost control. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Offering a distinct product quality, brand, or customer experience at a premium price. conflicts with the LM10 relationship or classification.",
+      "Correct: Becoming the lowest-cost provider of goods or services within an industry, often via scale, scope, or cost control.",
+      "Applying elements of both cost leadership and differentiation to a narrow market segment. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-012",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "explain a company’s competitive strategy and position within an industry",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes a differentiation strategy?",
+    "choices": [
+      "Becoming the lowest-cost provider of goods or services within an industry.",
+      "Being neither a cost leader, differentiated, nor focused within an industry.",
+      "Offering a distinct product quality, brand positioning, or customer experience that competitors cannot easily replicate."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Offering a distinct product quality, brand positioning, or customer experience that competitors cannot easily replicate. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Becoming the lowest-cost provider of goods or services within an industry. conflicts with the LM10 relationship or classification.",
+      "Being neither a cost leader, differentiated, nor focused within an industry. conflicts with the LM10 relationship or classification.",
+      "Correct: Offering a distinct product quality, brand positioning, or customer experience that competitors cannot easily replicate."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-013",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "explain a company’s competitive strategy and position within an industry",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes a focus strategy?",
+    "choices": [
+      "Applying elements of cost leadership or differentiation to a narrow segment, such as a specific region, product, or customer group.",
+      "Competing broadly across an entire industry on price alone.",
+      "Avoiding any specialization in favor of the broadest possible product line."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Applying elements of cost leadership or differentiation to a narrow segment, such as a specific region, product, or customer group. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Correct: Applying elements of cost leadership or differentiation to a narrow segment, such as a specific region, product, or customer group.",
+      "Competing broadly across an entire industry on price alone. conflicts with the LM10 relationship or classification.",
+      "Avoiding any specialization in favor of the broadest possible product line. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-014",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "explain a company’s competitive strategy and position within an industry",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes \"stuck in the middle\" as a competitive outcome?",
+    "choices": [
+      "The most desirable competitive position for a mature firm.",
+      "An unsatisfactory position in which a firm is neither a cost leader, differentiated, nor focused.",
+      "A temporary phase that all successful firms pass through before achieving cost leadership."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "An unsatisfactory position in which a firm is neither a cost leader, differentiated, nor focused. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "The most desirable competitive position for a mature firm. conflicts with the LM10 relationship or classification.",
+      "Correct: An unsatisfactory position in which a firm is neither a cost leader, differentiated, nor focused.",
+      "A temporary phase that all successful firms pass through before achieving cost leadership. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-015",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "explain a company’s competitive strategy and position within an industry",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes measuring cost leadership via capacity utilization in the airline industry?",
+    "choices": [
+      "The load factor measures a carrier’s total fleet size relative to its competitors.",
+      "The load factor is unrelated to a carrier’s cost leadership strategy.",
+      "The load factor, or the ratio of revenue passenger kilometers to available seat kilometers, indicates how efficiently a carrier fills its available capacity."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "The load factor, or the ratio of revenue passenger kilometers to available seat kilometers, indicates how efficiently a carrier fills its available capacity. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "The load factor measures a carrier’s total fleet size relative to its competitors. conflicts with the LM10 relationship or classification.",
+      "The load factor is unrelated to a carrier’s cost leadership strategy. conflicts with the LM10 relationship or classification.",
+      "Correct: The load factor, or the ratio of revenue passenger kilometers to available seat kilometers, indicates how efficiently a carrier fills its available capacity."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-016",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "explain a company’s competitive strategy and position within an industry",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the primary Five Forces addressed by a focus strategy?",
+    "choices": [
+      "The threat of new entrants and substitutes and customer bargaining power within the narrow segment being served.",
+      "Only the bargaining power of suppliers across the entire industry.",
+      "A focus strategy addresses no Five Forces element, only industry-wide PESTLE factors."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "The threat of new entrants and substitutes and customer bargaining power within the narrow segment being served. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Correct: The threat of new entrants and substitutes and customer bargaining power within the narrow segment being served.",
+      "Only the bargaining power of suppliers across the entire industry. conflicts with the LM10 relationship or classification.",
+      "A focus strategy addresses no Five Forces element, only industry-wide PESTLE factors. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-017",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the top-down approach to revenue forecasting?",
+    "choices": [
+      "Decomposes revenue into firm-specific drivers such as sales volume, price, product mix, and geography.",
+      "Starts from the economy and industry and narrows to the firm’s expected market share.",
+      "Relies solely on the firm’s historical revenue growth rate with no external reference point."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Starts from the economy and industry and narrows to the firm’s expected market share. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Decomposes revenue into firm-specific drivers such as sales volume, price, product mix, and geography. conflicts with the LM10 relationship or classification.",
+      "Correct: Starts from the economy and industry and narrows to the firm’s expected market share.",
+      "Relies solely on the firm’s historical revenue growth rate with no external reference point. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-018",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the bottom-up approach to revenue forecasting?",
+    "choices": [
+      "Starts from the economy and industry and narrows to the firm’s expected market share.",
+      "Relies solely on macroeconomic forecasts with no firm-specific detail.",
+      "Decomposes revenue into firm-specific drivers such as sales volume, price, product mix, and geography."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Decomposes revenue into firm-specific drivers such as sales volume, price, product mix, and geography. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Starts from the economy and industry and narrows to the firm’s expected market share. conflicts with the LM10 relationship or classification.",
+      "Relies solely on macroeconomic forecasts with no firm-specific detail. conflicts with the LM10 relationship or classification.",
+      "Correct: Decomposes revenue into firm-specific drivers such as sales volume, price, product mix, and geography."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-019",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes reconciling top-down and bottom-up revenue forecasts?",
+    "choices": [
+      "When both approaches independently converge on a similar revenue estimate, an analyst gains greater confidence in the forecast than either approach alone would provide.",
+      "The two approaches can never be reconciled to a common estimate.",
+      "A bottom-up forecast is always more reliable and should be used exclusively."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "When both approaches independently converge on a similar revenue estimate, an analyst gains greater confidence in the forecast than either approach alone would provide. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Correct: When both approaches independently converge on a similar revenue estimate, an analyst gains greater confidence in the forecast than either approach alone would provide.",
+      "The two approaches can never be reconciled to a common estimate. conflicts with the LM10 relationship or classification.",
+      "A bottom-up forecast is always more reliable and should be used exclusively. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-020",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes net margin as a profitability measure?",
+    "choices": [
+      "The easiest measure of profitability to compare across firms with different capital structures.",
+      "The most comprehensive measure of profitability, but the most difficult to compare across firms or over time given sensitivity to capital structure and non-recurring items.",
+      "A measure that excludes financing costs and taxes entirely."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "The most comprehensive measure of profitability, but the most difficult to compare across firms or over time given sensitivity to capital structure and non-recurring items. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "The easiest measure of profitability to compare across firms with different capital structures. conflicts with the LM10 relationship or classification.",
+      "Correct: The most comprehensive measure of profitability, but the most difficult to compare across firms or over time given sensitivity to capital structure and non-recurring items.",
+      "A measure that excludes financing costs and taxes entirely. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-021",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes operating margin as a profitability measure?",
+    "choices": [
+      "The most comprehensive profitability measure, incorporating financing and investing activities.",
+      "A non-standardized measure with no basis in GAAP or IFRS accounting.",
+      "A more comparable core measure of profitability, though it can be affected by differing depreciation and investment policies across firms."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "A more comparable core measure of profitability, though it can be affected by differing depreciation and investment policies across firms. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "The most comprehensive profitability measure, incorporating financing and investing activities. conflicts with the LM10 relationship or classification.",
+      "A non-standardized measure with no basis in GAAP or IFRS accounting. conflicts with the LM10 relationship or classification.",
+      "Correct: A more comparable core measure of profitability, though it can be affected by differing depreciation and investment policies across firms."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-022",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes EBITDA margin as a profitability measure?",
+    "choices": [
+      "A non-standardized operating profitability measure before discretionary expenditures, useful for comparing firms with different leverage, tax, and investment policies.",
+      "A GAAP- and IFRS-recognized measure of comprehensive earnings.",
+      "The measure most sensitive to a firm’s capital structure and financing choices."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A non-standardized operating profitability measure before discretionary expenditures, useful for comparing firms with different leverage, tax, and investment policies. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Correct: A non-standardized operating profitability measure before discretionary expenditures, useful for comparing firms with different leverage, tax, and investment policies.",
+      "A GAAP- and IFRS-recognized measure of comprehensive earnings. conflicts with the LM10 relationship or classification.",
+      "The measure most sensitive to a firm’s capital structure and financing choices. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-023",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes why net margin is the most cycle-sensitive profitability measure?",
+    "choices": [
+      "Net margin is calculated without reference to revenue and is therefore immune to cyclicality.",
+      "Fixed financing costs and taxes are more fully absorbed once operating income clears a higher fixed base in an expansion, causing net margin to widen proportionally more than operating or EBITDA margin.",
+      "EBITDA margin is always the most cycle-sensitive of the three measures."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Fixed financing costs and taxes are more fully absorbed once operating income clears a higher fixed base in an expansion, causing net margin to widen proportionally more than operating or EBITDA margin. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Net margin is calculated without reference to revenue and is therefore immune to cyclicality. conflicts with the LM10 relationship or classification.",
+      "Correct: Fixed financing costs and taxes are more fully absorbed once operating income clears a higher fixed base in an expansion, causing net margin to widen proportionally more than operating or EBITDA margin.",
+      "EBITDA margin is always the most cycle-sensitive of the three measures. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-024",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes a firm’s pricing power?",
+    "choices": [
+      "Its total revenue relative to its largest competitor.",
+      "Its ability to reduce fixed costs during an economic downturn.",
+      "Its ability to set prices and other economic terms without materially affecting demand."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Its ability to set prices and other economic terms without materially affecting demand. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Its total revenue relative to its largest competitor. conflicts with the LM10 relationship or classification.",
+      "Its ability to reduce fixed costs during an economic downturn. conflicts with the LM10 relationship or classification.",
+      "Correct: Its ability to set prices and other economic terms without materially affecting demand."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-025",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes price elasticity of demand and pricing power?",
+    "choices": [
+      "Firms selling price-inelastic goods generally have greater pricing power, since a price increase produces a proportionally smaller decline in quantity demanded.",
+      "Firms selling price-elastic goods generally have greater pricing power.",
+      "Price elasticity has no relationship to a firm’s pricing power."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Firms selling price-inelastic goods generally have greater pricing power, since a price increase produces a proportionally smaller decline in quantity demanded. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Correct: Firms selling price-inelastic goods generally have greater pricing power, since a price increase produces a proportionally smaller decline in quantity demanded.",
+      "Firms selling price-elastic goods generally have greater pricing power. conflicts with the LM10 relationship or classification.",
+      "Price elasticity has no relationship to a firm’s pricing power. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-026",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes market structure and pricing power?",
+    "choices": [
+      "Firms in perfectly competitive markets generally have the most pricing power.",
+      "Firms operating under monopolistic competition, oligopoly, or monopoly generally have more pricing power than price takers in a perfectly competitive market.",
+      "Market structure has no bearing on a firm’s ability to set prices."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Firms operating under monopolistic competition, oligopoly, or monopoly generally have more pricing power than price takers in a perfectly competitive market. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Firms in perfectly competitive markets generally have the most pricing power. conflicts with the LM10 relationship or classification.",
+      "Correct: Firms operating under monopolistic competition, oligopoly, or monopoly generally have more pricing power than price takers in a perfectly competitive market.",
+      "Market structure has no bearing on a firm’s ability to set prices. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-027",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes interpreting an elasticity of -0.20 for a price increase?",
+    "choices": [
+      "Demand is elastic, so total revenue falls because volume losses outweigh the price increase.",
+      "The price change had no effect on quantity demanded.",
+      "Demand is inelastic, so total revenue rises because the price increase outweighs the small volume loss."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Demand is inelastic, so total revenue rises because the price increase outweighs the small volume loss. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Demand is elastic, so total revenue falls because volume losses outweigh the price increase. conflicts with the LM10 relationship or classification.",
+      "The price change had no effect on quantity demanded. conflicts with the LM10 relationship or classification.",
+      "Correct: Demand is inelastic, so total revenue rises because the price increase outweighs the small volume loss."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-028",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes interpreting an elasticity of -1.60 for a price increase?",
+    "choices": [
+      "Demand is elastic, so total revenue falls because the volume loss outweighs the price increase.",
+      "Demand is inelastic, so total revenue rises despite the volume loss.",
+      "An elasticity below -1 indicates no pricing power exists in either direction."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Demand is elastic, so total revenue falls because the volume loss outweighs the price increase. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Correct: Demand is elastic, so total revenue falls because the volume loss outweighs the price increase.",
+      "Demand is inelastic, so total revenue rises despite the volume loss. conflicts with the LM10 relationship or classification.",
+      "An elasticity below -1 indicates no pricing power exists in either direction. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-029",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes price takers in a highly competitive market?",
+    "choices": [
+      "Price takers can freely raise prices without any effect on sales volume.",
+      "Prices are dictated by supply and demand, with capital returns tending toward the cost of capital over the long run as competition drives prices to marginal cost.",
+      "Price takers earn persistently higher returns than differentiated competitors."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Prices are dictated by supply and demand, with capital returns tending toward the cost of capital over the long run as competition drives prices to marginal cost. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Price takers can freely raise prices without any effect on sales volume. conflicts with the LM10 relationship or classification.",
+      "Correct: Prices are dictated by supply and demand, with capital returns tending toward the cost of capital over the long run as competition drives prices to marginal cost.",
+      "Price takers earn persistently higher returns than differentiated competitors. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-030",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes operating leverage?",
+    "choices": [
+      "The proportion of a firm’s financing provided by debt rather than equity.",
+      "A measure of a firm’s total addressable market relative to its obtainable market.",
+      "The proportion of a firm’s costs that are fixed rather than variable with output, which drives the sensitivity of operating profit to changes in revenue."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "The proportion of a firm’s costs that are fixed rather than variable with output, which drives the sensitivity of operating profit to changes in revenue. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "The proportion of a firm’s financing provided by debt rather than equity. conflicts with the LM10 relationship or classification.",
+      "A measure of a firm’s total addressable market relative to its obtainable market. conflicts with the LM10 relationship or classification.",
+      "Correct: The proportion of a firm’s costs that are fixed rather than variable with output, which drives the sensitivity of operating profit to changes in revenue."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-031",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes the components of the operating profit formula?",
+    "choices": [
+      "Quantity sold times the difference between price and variable cost per unit, less total fixed costs.",
+      "Quantity sold times price, with no adjustment for variable or fixed costs.",
+      "Total fixed costs less total variable costs, with no reference to quantity or price."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Quantity sold times the difference between price and variable cost per unit, less total fixed costs. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Correct: Quantity sold times the difference between price and variable cost per unit, less total fixed costs.",
+      "Quantity sold times price, with no adjustment for variable or fixed costs. conflicts with the LM10 relationship or classification.",
+      "Total fixed costs less total variable costs, with no reference to quantity or price. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "operating-profit-eq-10"
+    ],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-032",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes computing operating profit from quantity, price, and cost structure?",
+    "choices": [
+      "Operating profit in this scenario equals 200,000, ignoring fixed costs.",
+      "10,000 units at a price of 50, a variable cost of 30 per unit, and fixed costs of 120,000 give operating profit of [10,000 x (50-30)] - 120,000 = 80,000.",
+      "Operating profit in this scenario equals 500,000."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "10,000 units at a price of 50, a variable cost of 30 per unit, and fixed costs of 120,000 give operating profit of [10,000 x (50-30)] - 120,000 = 80,000. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Operating profit in this scenario equals 200,000, ignoring fixed costs. conflicts with the LM10 relationship or classification.",
+      "Correct: 10,000 units at a price of 50, a variable cost of 30 per unit, and fixed costs of 120,000 give operating profit of [10,000 x (50-30)] - 120,000 = 80,000.",
+      "Operating profit in this scenario equals 500,000. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "operating-profit-eq-10"
+    ],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-033",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes the effect of a 10% volume increase under high operating leverage?",
+    "choices": [
+      "Operating profit rises by exactly 10%, matching the change in volume.",
+      "Operating profit falls when volume rises under high operating leverage.",
+      "Operating profit rising from 80,000 to 100,000, a 25.0% increase, illustrates a degree of operating leverage above 1.0x, where profit changes proportionally more than revenue."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Operating profit rising from 80,000 to 100,000, a 25.0% increase, illustrates a degree of operating leverage above 1.0x, where profit changes proportionally more than revenue. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Operating profit rises by exactly 10%, matching the change in volume. conflicts with the LM10 relationship or classification.",
+      "Operating profit falls when volume rises under high operating leverage. conflicts with the LM10 relationship or classification.",
+      "Correct: Operating profit rising from 80,000 to 100,000, a 25.0% increase, illustrates a degree of operating leverage above 1.0x, where profit changes proportionally more than revenue."
+    ],
+    "relatedFormulaIds": [
+      "operating-profit-eq-10"
+    ],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-034",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes why a higher proportion of fixed costs increases the volatility of operating profit?",
+    "choices": [
+      "Fixed costs do not scale down when volume falls, so profit absorbs a larger proportional swing for a given change in revenue.",
+      "A higher proportion of fixed costs guarantees higher profit at every level of volume.",
+      "Fixed costs have no bearing on the sensitivity of operating profit to volume changes."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Fixed costs do not scale down when volume falls, so profit absorbs a larger proportional swing for a given change in revenue. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Correct: Fixed costs do not scale down when volume falls, so profit absorbs a larger proportional swing for a given change in revenue.",
+      "A higher proportion of fixed costs guarantees higher profit at every level of volume. conflicts with the LM10 relationship or classification.",
+      "Fixed costs have no bearing on the sensitivity of operating profit to volume changes. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "operating-profit-eq-10"
+    ],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-035",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes comparing income statement effects of cost leadership versus differentiation strategies?",
+    "choices": [
+      "Both strategies produce identical income statement effects.",
+      "Cost leadership produces resilient margins through a lower cost per unit, while differentiation supports margin through premium pricing.",
+      "Cost leadership relies on premium pricing while differentiation relies on the lowest cost per unit."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Cost leadership produces resilient margins through a lower cost per unit, while differentiation supports margin through premium pricing. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Both strategies produce identical income statement effects. conflicts with the LM10 relationship or classification.",
+      "Correct: Cost leadership produces resilient margins through a lower cost per unit, while differentiation supports margin through premium pricing.",
+      "Cost leadership relies on premium pricing while differentiation relies on the lowest cost per unit. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-036",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the composition of free cash flow to equity from balance sheet changes?",
+    "choices": [
+      "Net income alone, with no adjustment for non-cash items or balance sheet changes.",
+      "Revenue less total operating expenses, with no reference to financing activity.",
+      "Net income plus depreciation and amortization, less increases in working capital and long-term assets, plus net new debt issuance."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Net income plus depreciation and amortization, less increases in working capital and long-term assets, plus net new debt issuance. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Net income alone, with no adjustment for non-cash items or balance sheet changes. conflicts with the LM10 relationship or classification.",
+      "Revenue less total operating expenses, with no reference to financing activity. conflicts with the LM10 relationship or classification.",
+      "Correct: Net income plus depreciation and amortization, less increases in working capital and long-term assets, plus net new debt issuance."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-037",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes why FCFE built from balance sheet changes matches the cash flow statement definition?",
+    "choices": [
+      "Both express the same underlying relationship: cash flow from operations less capital expenditures plus net debt issuance is equivalent to net income plus non-cash charges less net investment plus net new debt.",
+      "The two definitions of FCFE are unrelated and typically produce materially different values.",
+      "The balance-sheet-based definition of FCFE excludes financing activity entirely."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Both express the same underlying relationship: cash flow from operations less capital expenditures plus net debt issuance is equivalent to net income plus non-cash charges less net investment plus net new debt. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Correct: Both express the same underlying relationship: cash flow from operations less capital expenditures plus net debt issuance is equivalent to net income plus non-cash charges less net investment plus net new debt.",
+      "The two definitions of FCFE are unrelated and typically produce materially different values. conflicts with the LM10 relationship or classification.",
+      "The balance-sheet-based definition of FCFE excludes financing activity entirely. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-038",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes the cash conversion cycle?",
+    "choices": [
+      "Days of inventory on hand plus days of payables outstanding, less days of sales outstanding.",
+      "Days of inventory on hand plus days of sales outstanding, less days of payables outstanding.",
+      "Days of sales outstanding alone, with no reference to inventory or payables."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Days of inventory on hand plus days of sales outstanding, less days of payables outstanding. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Days of inventory on hand plus days of payables outstanding, less days of sales outstanding. conflicts with the LM10 relationship or classification.",
+      "Correct: Days of inventory on hand plus days of sales outstanding, less days of payables outstanding.",
+      "Days of sales outstanding alone, with no reference to inventory or payables. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "cash-conversion-cycle-eq-10"
+    ],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-039",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes computing the cash conversion cycle?",
+    "choices": [
+      "The cash conversion cycle in this scenario equals 115 days.",
+      "The cash conversion cycle in this scenario equals 5 days.",
+      "45 days of inventory on hand, 30 days of sales outstanding, and 40 days of payables outstanding give a cash conversion cycle of 45+30-40 = 35 days."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "45 days of inventory on hand, 30 days of sales outstanding, and 40 days of payables outstanding give a cash conversion cycle of 45+30-40 = 35 days. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "The cash conversion cycle in this scenario equals 115 days. conflicts with the LM10 relationship or classification.",
+      "The cash conversion cycle in this scenario equals 5 days. conflicts with the LM10 relationship or classification.",
+      "Correct: 45 days of inventory on hand, 30 days of sales outstanding, and 40 days of payables outstanding give a cash conversion cycle of 45+30-40 = 35 days."
+    ],
+    "relatedFormulaIds": [
+      "cash-conversion-cycle-eq-10"
+    ],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-040",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes interpreting a negative cash conversion cycle?",
+    "choices": [
+      "Suppliers effectively finance the business, since payables outstanding exceeds the combined days of inventory and receivables, freeing cash for other uses.",
+      "A negative cash conversion cycle is mathematically impossible.",
+      "A negative cash conversion cycle indicates the firm has no accounts payable."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Suppliers effectively finance the business, since payables outstanding exceeds the combined days of inventory and receivables, freeing cash for other uses. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Correct: Suppliers effectively finance the business, since payables outstanding exceeds the combined days of inventory and receivables, freeing cash for other uses.",
+      "A negative cash conversion cycle is mathematically impossible. conflicts with the LM10 relationship or classification.",
+      "A negative cash conversion cycle indicates the firm has no accounts payable. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-041",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": false,
+    "difficulty": "hard",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes the effect of a lengthening cash conversion cycle on financing needs?",
+    "choices": [
+      "A longer cash conversion cycle has no effect on a firm’s financing needs.",
+      "A longer cash conversion cycle is a use of cash that increases financing needs.",
+      "A longer cash conversion cycle reduces financing needs by delaying supplier payments."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "A longer cash conversion cycle is a use of cash that increases financing needs. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "A longer cash conversion cycle has no effect on a firm’s financing needs. conflicts with the LM10 relationship or classification.",
+      "Correct: A longer cash conversion cycle is a use of cash that increases financing needs.",
+      "A longer cash conversion cycle reduces financing needs by delaying supplier payments. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "cash-conversion-cycle-eq-10"
+    ],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-042",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": false,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes improving working capital efficiency?",
+    "choices": [
+      "Increasing days of inventory on hand always shortens the cash conversion cycle.",
+      "Reducing days of payables outstanding always shortens the cash conversion cycle.",
+      "Reducing days of inventory on hand and days of sales outstanding, or increasing days of payables outstanding, shortens the cash conversion cycle."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Reducing days of inventory on hand and days of sales outstanding, or increasing days of payables outstanding, shortens the cash conversion cycle. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Increasing days of inventory on hand always shortens the cash conversion cycle. conflicts with the LM10 relationship or classification.",
+      "Reducing days of payables outstanding always shortens the cash conversion cycle. conflicts with the LM10 relationship or classification.",
+      "Correct: Reducing days of inventory on hand and days of sales outstanding, or increasing days of payables outstanding, shortens the cash conversion cycle."
+    ],
+    "relatedFormulaIds": [
+      "cash-conversion-cycle-eq-10"
+    ],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-043",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": false,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes net capital expenditure?",
+    "choices": [
+      "Total capital expenditure less depreciation and amortization, measuring the change in a firm’s productive capacity after replacing worn-out assets.",
+      "Total capital expenditure alone, with no adjustment for depreciation.",
+      "Depreciation and amortization alone, with no reference to capital spending."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Total capital expenditure less depreciation and amortization, measuring the change in a firm’s productive capacity after replacing worn-out assets. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Correct: Total capital expenditure less depreciation and amortization, measuring the change in a firm’s productive capacity after replacing worn-out assets.",
+      "Total capital expenditure alone, with no adjustment for depreciation. conflicts with the LM10 relationship or classification.",
+      "Depreciation and amortization alone, with no reference to capital spending. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-044",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes a decline in net capital expenditure?",
+    "choices": [
+      "Most consistent with an aggressive expansion strategy.",
+      "Most consistent with reduced investment in long-term assets relative to depreciation and amortization.",
+      "Always caused by an increase in depreciation charges alone."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Most consistent with reduced investment in long-term assets relative to depreciation and amortization. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Most consistent with an aggressive expansion strategy. conflicts with the LM10 relationship or classification.",
+      "Correct: Most consistent with reduced investment in long-term assets relative to depreciation and amortization.",
+      "Always caused by an increase in depreciation charges alone. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-045",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes evaluating whether capital investment creates value?",
+    "choices": [
+      "Capital investment always creates value regardless of the return earned relative to the cost of capital.",
+      "Net capital expenditure alone, without reference to ROIC or WACC, is sufficient to judge value creation.",
+      "Comparing the firm’s return on invested capital to its weighted average cost of capital indicates whether recent investment is creating or destroying economic value."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Comparing the firm’s return on invested capital to its weighted average cost of capital indicates whether recent investment is creating or destroying economic value. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Capital investment always creates value regardless of the return earned relative to the cost of capital. conflicts with the LM10 relationship or classification.",
+      "Net capital expenditure alone, without reference to ROIC or WACC, is sufficient to judge value creation. conflicts with the LM10 relationship or classification.",
+      "Correct: Comparing the firm’s return on invested capital to its weighted average cost of capital indicates whether recent investment is creating or destroying economic value."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-046",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": true,
+    "difficulty": "hard",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes computing ROIC and its spread over WACC for capital investment analysis?",
+    "choices": [
+      "NOPAT of 60 and average invested capital of (400+440)/2 = 420 give ROIC of 60/420 = 14.29%; against an 8.5% WACC, the firm earns an excess return of 5.79 percentage points.",
+      "ROIC in this scenario equals 60/400 = 15.00%.",
+      "ROIC in this scenario equals 60/440 = 13.64%."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "NOPAT of 60 and average invested capital of (400+440)/2 = 420 give ROIC of 60/420 = 14.29%; against an 8.5% WACC, the firm earns an excess return of 5.79 percentage points. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Correct: NOPAT of 60 and average invested capital of (400+440)/2 = 420 give ROIC of 60/420 = 14.29%; against an 8.5% WACC, the firm earns an excess return of 5.79 percentage points.",
+      "ROIC in this scenario equals 60/400 = 15.00%. conflicts with the LM10 relationship or classification.",
+      "ROIC in this scenario equals 60/440 = 13.64%. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "roic-eq-09"
+    ],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-047",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes the availability of debt financing across the company life cycle?",
+    "choices": [
+      "Start-up firms typically rely on debt financing given their low business risk.",
+      "Start-up and growth firms typically rely on equity given high business risk and unstable cash flow, while mature firms with stable cash flow can support debt financing.",
+      "The availability of debt financing is unrelated to a firm’s stage in the company life cycle."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Start-up and growth firms typically rely on equity given high business risk and unstable cash flow, while mature firms with stable cash flow can support debt financing. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Start-up firms typically rely on debt financing given their low business risk. conflicts with the LM10 relationship or classification.",
+      "Correct: Start-up and growth firms typically rely on equity given high business risk and unstable cash flow, while mature firms with stable cash flow can support debt financing.",
+      "The availability of debt financing is unrelated to a firm’s stage in the company life cycle. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-048",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes the degree of financial leverage?",
+    "choices": [
+      "The percentage change in operating income divided by the percentage change in net income.",
+      "Total debt divided by total assets.",
+      "The percentage change in net income divided by the percentage change in operating income."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "The percentage change in net income divided by the percentage change in operating income. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "The percentage change in operating income divided by the percentage change in net income. conflicts with the LM10 relationship or classification.",
+      "Total debt divided by total assets. conflicts with the LM10 relationship or classification.",
+      "Correct: The percentage change in net income divided by the percentage change in operating income."
+    ],
+    "relatedFormulaIds": [
+      "degree-of-financial-leverage-eq-10"
+    ],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-049",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": true,
+    "difficulty": "medium",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes computing the degree of financial leverage?",
+    "choices": [
+      "Operating income rising 10% while net income rises 25% gives a degree of financial leverage of 25%/10% = 2.5x.",
+      "The degree of financial leverage in this scenario equals 10%/25% = 0.4x.",
+      "The degree of financial leverage in this scenario equals 15%, the difference between the two growth rates."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Operating income rising 10% while net income rises 25% gives a degree of financial leverage of 25%/10% = 2.5x. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Correct: Operating income rising 10% while net income rises 25% gives a degree of financial leverage of 25%/10% = 2.5x.",
+      "The degree of financial leverage in this scenario equals 10%/25% = 0.4x. conflicts with the LM10 relationship or classification.",
+      "The degree of financial leverage in this scenario equals 15%, the difference between the two growth rates. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "degree-of-financial-leverage-eq-10"
+    ],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-050",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes interpreting a degree of financial leverage of 2.5x versus 1.2x?",
+    "choices": [
+      "A higher degree of financial leverage always indicates a lower level of outstanding debt.",
+      "A firm with a 2.5x degree of financial leverage has net income far more sensitive to changes in operating income than a more conservatively financed firm at 1.2x.",
+      "The degree of financial leverage is unrelated to a firm’s use of debt financing."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "A firm with a 2.5x degree of financial leverage has net income far more sensitive to changes in operating income than a more conservatively financed firm at 1.2x. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "A higher degree of financial leverage always indicates a lower level of outstanding debt. conflicts with the LM10 relationship or classification.",
+      "Correct: A firm with a 2.5x degree of financial leverage has net income far more sensitive to changes in operating income than a more conservatively financed firm at 1.2x.",
+      "The degree of financial leverage is unrelated to a firm’s use of debt financing. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [
+      "degree-of-financial-leverage-eq-10"
+    ],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-051",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": true,
+    "difficulty": "hard",
+    "estimatedSeconds": 100,
+    "stem": "Which statement best describes the risk financial leverage introduces?",
+    "choices": [
+      "It only amplifies gains, with no effect on downside risk.",
+      "It has no effect on the sensitivity of net income to operating income changes.",
+      "It amplifies both gains and losses, raising the likelihood of financial distress if operating income falls sharply."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "It amplifies both gains and losses, raising the likelihood of financial distress if operating income falls sharply. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "It only amplifies gains, with no effect on downside risk. conflicts with the LM10 relationship or classification.",
+      "It has no effect on the sensitivity of net income to operating income changes. conflicts with the LM10 relationship or classification.",
+      "Correct: It amplifies both gains and losses, raising the likelihood of financial distress if operating income falls sharply."
+    ],
+    "relatedFormulaIds": [
+      "degree-of-financial-leverage-eq-10"
+    ],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-052",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": true,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes evidence of deleveraging after a debt-financed acquisition?",
+    "choices": [
+      "A gradually declining debt-to-total-assets ratio and improving interest coverage ratio over the years following the acquisition.",
+      "A rising debt-to-total-assets ratio and declining interest coverage ratio.",
+      "Rising return on equity driven entirely by increased borrowing."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A gradually declining debt-to-total-assets ratio and improving interest coverage ratio over the years following the acquisition. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Correct: A gradually declining debt-to-total-assets ratio and improving interest coverage ratio over the years following the acquisition.",
+      "A rising debt-to-total-assets ratio and declining interest coverage ratio. conflicts with the LM10 relationship or classification.",
+      "Rising return on equity driven entirely by increased borrowing. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-053",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes tracking a stalled deleveraging path after an acquisition?",
+    "choices": [
+      "A stalled deleveraging path has no implications for the acquirer’s competitive strategy.",
+      "A stalled or reversing improvement in the debt ratio and interest coverage signals that expected synergies or cash generation are falling short of the plan that justified the acquisition.",
+      "Deleveraging always proceeds on a fixed, predictable schedule regardless of business performance."
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "A stalled or reversing improvement in the debt ratio and interest coverage signals that expected synergies or cash generation are falling short of the plan that justified the acquisition. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "A stalled deleveraging path has no implications for the acquirer’s competitive strategy. conflicts with the LM10 relationship or classification.",
+      "Correct: A stalled or reversing improvement in the debt ratio and interest coverage signals that expected synergies or cash generation are falling short of the plan that justified the acquisition.",
+      "Deleveraging always proceeds on a fixed, predictable schedule regardless of business performance. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-054",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": true,
+    "difficulty": "easy",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes why capital-intensive businesses often rely more on long-term debt?",
+    "choices": [
+      "Capital-intensive businesses are always prohibited from accessing long-term debt markets.",
+      "Retail and service-based businesses typically carry more long-term debt than capital-intensive manufacturers.",
+      "Their long-lived tangible assets are well suited to financing with long-term bonds that match the assets’ useful lives."
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Their long-lived tangible assets are well suited to financing with long-term bonds that match the assets’ useful lives. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Capital-intensive businesses are always prohibited from accessing long-term debt markets. conflicts with the LM10 relationship or classification.",
+      "Retail and service-based businesses typically carry more long-term debt than capital-intensive manufacturers. conflicts with the LM10 relationship or classification.",
+      "Correct: Their long-lived tangible assets are well suited to financing with long-term bonds that match the assets’ useful lives."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "eq-lm10-q-055",
+    "lessonId": "equity-10-company-analysis-past-present-and-future",
+    "topicId": "equity-investments",
+    "officialModuleId": "EQ-LM10",
+    "officialLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "supplementary": true,
+    "difficulty": "medium",
+    "estimatedSeconds": 75,
+    "stem": "Which statement best describes linking competitive strategy to balance sheet composition?",
+    "choices": [
+      "A differentiation strategy built on content or brand investment tends to show a higher proportion of intangible or content-related assets than a cost-leadership strategy focused on efficient asset utilization.",
+      "Competitive strategy has no observable effect on balance sheet composition.",
+      "A cost leadership strategy always results in a higher proportion of intangible assets than a differentiation strategy."
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A differentiation strategy built on content or brand investment tends to show a higher proportion of intangible or content-related assets than a cost-leadership strategy focused on efficient asset utilization. This follows official 2027 Equity LM10's treatment of competitive strategy and industry position, revenue drivers/operating profitability/pricing power, or working capital/capital investments/capital structure.",
+    "incorrectChoiceExplanations": [
+      "Correct: A differentiation strategy built on content or brand investment tends to show a higher proportion of intangible or content-related assets than a cost-leadership strategy focused on efficient asset utilization.",
+      "Competitive strategy has no observable effect on balance sheet composition. conflicts with the LM10 relationship or classification.",
+      "A cost leadership strategy always results in a higher proportion of intangible assets than a differentiation strategy. conflicts with the LM10 relationship or classification."
+    ],
+    "relatedFormulaIds": [],
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  }
+]

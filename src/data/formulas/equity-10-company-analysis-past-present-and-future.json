@@ -1,0 +1,65 @@
+[
+  {
+    "id": "operating-profit-eq-10",
+    "name": "Operating Profit (Cost-Structure Form)",
+    "expression": "Operating profit = [Q x (P - VC)] - FC",
+    "variables": {
+      "Q": "quantity of goods sold in the period",
+      "P": "unit price of goods sold",
+      "VC": "variable operating cost per unit",
+      "FC": "total fixed operating costs"
+    },
+    "workedExample": "10,000 units at a price of 50, a variable cost of 30 per unit, and fixed costs of 120,000 give operating profit of [10,000 x (50-30)] - 120,000 = 80,000; a 10% rise in units to 11,000 raises operating profit to 100,000, a 25.0% increase.",
+    "commonMistake": "Treating variable cost per unit as a total figure rather than multiplying it by quantity before subtracting from price.",
+    "meaning": "A source-supported Equity LM10 relationship for measuring a company’s operating profit sensitivity to volume, working capital efficiency, or the sensitivity of net income to operating income.",
+    "intuition": "Use operating profit to see how fixed versus variable costs magnify profit swings from revenue changes, the cash conversion cycle to see how quickly operations convert into cash, and the degree of financial leverage to see how debt financing magnifies net income swings from operating income changes.",
+    "relatedLessonId": "equity-10-company-analysis-past-present-and-future",
+    "officialModuleId": "EQ-LM10",
+    "relatedLearningOutcome": "evaluate a company’s revenue drivers, operating profitability, and pricing power",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "cash-conversion-cycle-eq-10",
+    "name": "Cash Conversion Cycle",
+    "expression": "Cash conversion cycle = Days of inventory on hand + Days of sales outstanding - Days of payables outstanding",
+    "variables": {
+      "Days of inventory on hand": "average days inventory is held before sale",
+      "Days of sales outstanding": "average days to collect receivables",
+      "Days of payables outstanding": "average days taken to pay suppliers"
+    },
+    "workedExample": "45 days of inventory on hand, 30 days of sales outstanding, and 40 days of payables outstanding give a cash conversion cycle of 45+30-40 = 35 days.",
+    "commonMistake": "Adding, rather than subtracting, days of payables outstanding, which overstates the financing burden of the operating cycle.",
+    "meaning": "A source-supported Equity LM10 relationship for measuring a company’s operating profit sensitivity to volume, working capital efficiency, or the sensitivity of net income to operating income.",
+    "intuition": "Use operating profit to see how fixed versus variable costs magnify profit swings from revenue changes, the cash conversion cycle to see how quickly operations convert into cash, and the degree of financial leverage to see how debt financing magnifies net income swings from operating income changes.",
+    "relatedLessonId": "equity-10-company-analysis-past-present-and-future",
+    "officialModuleId": "EQ-LM10",
+    "relatedLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  },
+  {
+    "id": "degree-of-financial-leverage-eq-10",
+    "name": "Degree of Financial Leverage",
+    "expression": "Degree of financial leverage = %Change in net income / %Change in operating income",
+    "variables": {
+      "%Change in net income": "percentage change in net income between two periods",
+      "%Change in operating income": "percentage change in operating income between the same two periods"
+    },
+    "workedExample": "Operating income rising 10% while net income rises 25% gives a degree of financial leverage of 25%/10% = 2.5x.",
+    "commonMistake": "Inverting the ratio (dividing the percentage change in operating income by the percentage change in net income) instead of the reverse.",
+    "meaning": "A source-supported Equity LM10 relationship for measuring a company’s operating profit sensitivity to volume, working capital efficiency, or the sensitivity of net income to operating income.",
+    "intuition": "Use operating profit to see how fixed versus variable costs magnify profit swings from revenue changes, the cash conversion cycle to see how quickly operations convert into cash, and the degree of financial leverage to see how debt financing magnifies net income swings from operating income changes.",
+    "relatedLessonId": "equity-10-company-analysis-past-present-and-future",
+    "officialModuleId": "EQ-LM10",
+    "relatedLearningOutcome": "evaluate a company’s working capital, capital investments, and capital structure",
+    "tags": [
+      "equity investments",
+      "LM10"
+    ]
+  }
+]
