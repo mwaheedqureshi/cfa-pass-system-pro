@@ -3,7 +3,7 @@
 
 ## Current Version
 
-**v1.10.13**
+**v1.11.0**
 
 ## Calculated Content Inventory
 
@@ -56,7 +56,12 @@ Current development verification contains **604 passing tests across 100 test fi
 - Generative AI tools are scenario-based and make no live API calls.
 - Two high-severity React Router advisories require a breaking forced dependency change.
 
-## Current Development
+## Historical development notes (v1.7.1)
 
 - Economics Module 1, **The Firm and Market Structures**, is implemented with authorized 2027 curriculum mapping.
 - The next unfinished official 2027 chapter is Economics Module 2, **Understanding Business Cycles**.
+
+
+## Fixed Income mapping milestone v1.11.0
+
+Official 2027 Fixed Income mapping is verified: 19 modules, 51 LOS, zero public lessons or other learning assets. Planned estimates: 819 official-target + 204 supplementary questions and flashcards, 193 examples, 63 formula candidates, 66 original exhibits and 19 tools. A 114-question comprehensive assessment is designed only. See `docs/FIXED_INCOME_2027_MAPPING.md`, `docs/FIXED_INCOME_2027_TARGET_MANIFEST.md` and `docs/FIXED_INCOME_RELEASE_PLAN.md`. Production and mathematical verification remain pending. Existing frozen subjects and learner progress are preserved. FI-LM1 requires a separately authorized sprint.

@@ -1,0 +1,3873 @@
+{
+  "sha256": "a26bb009cb63e72d8643657ebc3cfb21ec9e7438e51cbde47666d63a4b663b14",
+  "sourcePdfPages": 553,
+  "officialYear": 2027,
+  "officialModuleCount": 19,
+  "officialLearningOutcomeCount": 51,
+  "release": "v1.11.0",
+  "status": "mapping_verified",
+  "contentGenerated": false,
+  "fullyVerifiedModules": [],
+  "source": "Curriculum 2027/FI 2027.pdf",
+  "modules": [
+    {
+      "officialModuleId": "FI-LM1",
+      "officialModuleNumber": 1,
+      "officialModuleTitle": "Fixed-Income Instrument Features",
+      "officialPdfStartPage": 13,
+      "officialPdfEndPage": 32,
+      "printedStartPage": 3,
+      "printedEndPage": 22,
+      "learningOutcomeCount": 2,
+      "sections": [
+        {
+          "title": "Introduction",
+          "pdfPage": 13
+        },
+        {
+          "title": "Features of Fixed-Income Securities",
+          "pdfPage": 16
+        },
+        {
+          "title": "Issuer",
+          "pdfPage": 18
+        },
+        {
+          "title": "Maturity",
+          "pdfPage": 18
+        },
+        {
+          "title": "Principal (Par or Face Value)",
+          "pdfPage": 19
+        },
+        {
+          "title": "Coupon Rate and Frequency",
+          "pdfPage": 19
+        },
+        {
+          "title": "Seniority",
+          "pdfPage": 20
+        },
+        {
+          "title": "Contingency Provisions",
+          "pdfPage": 20
+        },
+        {
+          "title": "Yield Measures",
+          "pdfPage": 21
+        },
+        {
+          "title": "Yield Curves",
+          "pdfPage": 21
+        },
+        {
+          "title": "Bond Indentures and Covenants",
+          "pdfPage": 24
+        },
+        {
+          "title": "Bond Indentures",
+          "pdfPage": 24
+        },
+        {
+          "title": "Sources of Repayment",
+          "pdfPage": 24
+        },
+        {
+          "title": "Bond Covenants",
+          "pdfPage": 26
+        },
+        {
+          "title": "Practice Problems",
+          "pdfPage": 30
+        },
+        {
+          "title": "Solutions",
+          "pdfPage": 32
+        }
+      ],
+      "practice": {
+        "pdfStart": 30,
+        "solutionsStart": 32,
+        "questionNumbers": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "anchors": [
+          {
+            "number": 1,
+            "pdfPage": 30
+          },
+          {
+            "number": 2,
+            "pdfPage": 30
+          },
+          {
+            "number": 3,
+            "pdfPage": 30
+          },
+          {
+            "number": 4,
+            "pdfPage": 31
+          },
+          {
+            "number": 5,
+            "pdfPage": 31
+          }
+        ]
+      },
+      "futureStudyLessonId": "fixed-income-01-fixed-income-instrument-features",
+      "futureRoute": "/lessons/fixed-income-01-fixed-income-instrument-features",
+      "majorConcepts": "Features, indenture, repayment sources, seniority and covenants; interpret coupon and yield distinctions without new calculation records.",
+      "dependencies": [],
+      "questionTarget": 32,
+      "supplementaryQuestionTarget": 8,
+      "flashcardTarget": 32,
+      "supplementaryFlashcardTarget": 8,
+      "formulaTarget": 0,
+      "exhibitTarget": 3,
+      "workedExampleTarget": 6,
+      "toolTarget": 1,
+      "chapterExamTarget": 12,
+      "officialQuestionAllocation": [
+        16,
+        16
+      ],
+      "calculationQuestionPercentEstimate": 0,
+      "status": "mapping_verified",
+      "contentStatus": "content_pending"
+    },
+    {
+      "officialModuleId": "FI-LM2",
+      "officialModuleNumber": 2,
+      "officialModuleTitle": "Fixed-Income Cash Flows and Types",
+      "officialPdfStartPage": 33,
+      "officialPdfEndPage": 63,
+      "printedStartPage": 23,
+      "printedEndPage": 53,
+      "learningOutcomeCount": 2,
+      "sections": [
+        {
+          "title": "Introduction",
+          "pdfPage": 33
+        },
+        {
+          "title": "Fixed-Income Cash Flow Structures",
+          "pdfPage": 36
+        },
+        {
+          "title": "Amortizing Debt",
+          "pdfPage": 37
+        },
+        {
+          "title": "Variable Interest Debt",
+          "pdfPage": 42
+        },
+        {
+          "title": "Zero-Coupon Structures",
+          "pdfPage": 46
+        },
+        {
+          "title": "Deferred Coupon Structures",
+          "pdfPage": 46
+        },
+        {
+          "title": "Fixed-Income Contingency Provisions",
+          "pdfPage": 49
+        },
+        {
+          "title": "Callable Bonds",
+          "pdfPage": 49
+        },
+        {
+          "title": "Putable Bonds",
+          "pdfPage": 50
+        },
+        {
+          "title": "Convertible Bonds",
+          "pdfPage": 50
+        },
+        {
+          "title": "Legal, Regulatory, and Tax Considerations",
+          "pdfPage": 54
+        },
+        {
+          "title": "Legal and Regulatory Considerations",
+          "pdfPage": 54
+        },
+        {
+          "title": "Tax Considerations",
+          "pdfPage": 57
+        },
+        {
+          "title": "Practice Problems",
+          "pdfPage": 61
+        },
+        {
+          "title": "Solutions",
+          "pdfPage": 63
+        }
+      ],
+      "practice": {
+        "pdfStart": 61,
+        "solutionsStart": 63,
+        "questionNumbers": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "anchors": [
+          {
+            "number": 1,
+            "pdfPage": 61
+          },
+          {
+            "number": 2,
+            "pdfPage": 62
+          },
+          {
+            "number": 3,
+            "pdfPage": 62
+          },
+          {
+            "number": 4,
+            "pdfPage": 62
+          },
+          {
+            "number": 5,
+            "pdfPage": 62
+          }
+        ]
+      },
+      "futureStudyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+      "futureRoute": "/lessons/fixed-income-02-fixed-income-cash-flows-and-types",
+      "majorConcepts": "Bullet, amortizing, floating, inflation-linked and deferred flows; callable, putable and convertible contingencies; legal and tax treatment.",
+      "dependencies": [
+        "FI-LM1"
+      ],
+      "questionTarget": 40,
+      "supplementaryQuestionTarget": 10,
+      "flashcardTarget": 40,
+      "supplementaryFlashcardTarget": 10,
+      "formulaTarget": 4,
+      "exhibitTarget": 4,
+      "workedExampleTarget": 10,
+      "toolTarget": 1,
+      "chapterExamTarget": 12,
+      "officialQuestionAllocation": [
+        30,
+        10
+      ],
+      "calculationQuestionPercentEstimate": 50,
+      "status": "mapping_verified",
+      "contentStatus": "content_pending"
+    },
+    {
+      "officialModuleId": "FI-LM3",
+      "officialModuleNumber": 3,
+      "officialModuleTitle": "Fixed-Income Issuance and Trading",
+      "officialPdfStartPage": 65,
+      "officialPdfEndPage": 87,
+      "printedStartPage": 55,
+      "printedEndPage": 77,
+      "learningOutcomeCount": 3,
+      "sections": [
+        {
+          "title": "Introduction",
+          "pdfPage": 65
+        },
+        {
+          "title": "Fixed-Income Segments, Issuers, and Investors",
+          "pdfPage": 67
+        },
+        {
+          "title": "Fixed-Income Indexes",
+          "pdfPage": 76
+        },
+        {
+          "title": "Primary and Secondary Fixed-Income Markets",
+          "pdfPage": 81
+        },
+        {
+          "title": "Primary Fixed-Income Markets",
+          "pdfPage": 81
+        },
+        {
+          "title": "Secondary Fixed-Income Markets",
+          "pdfPage": 83
+        },
+        {
+          "title": "Practice Problems",
+          "pdfPage": 86
+        },
+        {
+          "title": "Solutions",
+          "pdfPage": 87
+        }
+      ],
+      "practice": {
+        "pdfStart": 86,
+        "solutionsStart": 87,
+        "questionNumbers": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "anchors": [
+          {
+            "number": 1,
+            "pdfPage": 86
+          },
+          {
+            "number": 2,
+            "pdfPage": 86
+          },
+          {
+            "number": 3,
+            "pdfPage": 86
+          },
+          {
+            "number": 4,
+            "pdfPage": 86
+          },
+          {
+            "number": 5,
+            "pdfPage": 86
+          }
+        ]
+      },
+      "futureStudyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+      "futureRoute": "/lessons/fixed-income-03-fixed-income-issuance-and-trading",
+      "majorConcepts": "Issuer/investor segments, indexes, issuance processes and liquidity; compare dealer bond markets with equity trading.",
+      "dependencies": [
+        "FI-LM1",
+        "FI-LM2"
+      ],
+      "questionTarget": 36,
+      "supplementaryQuestionTarget": 9,
+      "flashcardTarget": 36,
+      "supplementaryFlashcardTarget": 9,
+      "formulaTarget": 0,
+      "exhibitTarget": 3,
+      "workedExampleTarget": 6,
+      "toolTarget": 1,
+      "chapterExamTarget": 12,
+      "officialQuestionAllocation": [
+        12,
+        12,
+        12
+      ],
+      "calculationQuestionPercentEstimate": 0,
+      "status": "mapping_verified",
+      "contentStatus": "content_pending"
+    },
+    {
+      "officialModuleId": "FI-LM4",
+      "officialModuleNumber": 4,
+      "officialModuleTitle": "Fixed-Income Markets for Corporate Issuers",
+      "officialPdfStartPage": 89,
+      "officialPdfEndPage": 116,
+      "printedStartPage": 79,
+      "printedEndPage": 106,
+      "learningOutcomeCount": 3,
+      "sections": [
+        {
+          "title": "Introduction",
+          "pdfPage": 89
+        },
+        {
+          "title": "Short-Term Funding Alternatives",
+          "pdfPage": 92
+        },
+        {
+          "title": "External Loan Financing",
+          "pdfPage": 92
+        },
+        {
+          "title": "External, Security-Based Financing",
+          "pdfPage": 94
+        },
+        {
+          "title": "Short-Term Funding Alternatives for Financial Institutions",
+          "pdfPage": 94
+        },
+        {
+          "title": "Repurchase Agreements",
+          "pdfPage": 98
+        },
+        {
+          "title": "Repurchase Agreement Applications and Benefits",
+          "pdfPage": 101
+        },
+        {
+          "title": "Risks Associated with Repurchase Agreements",
+          "pdfPage": 104
+        },
+        {
+          "title": "Long-Term Corporate Debt",
+          "pdfPage": 107
+        },
+        {
+          "title": "Similarities between Long-Term Investment-Grade and High-Yield Issuance",
+          "pdfPage": 108
+        },
+        {
+          "title": "Differences between IG and HY Issuance",
+          "pdfPage": 108
+        },
+        {
+          "title": "Practice Problems",
+          "pdfPage": 114
+        },
+        {
+          "title": "Solutions",
+          "pdfPage": 116
+        }
+      ],
+      "practice": {
+        "pdfStart": 114,
+        "solutionsStart": 116,
+        "questionNumbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "anchors": [
+          {
+            "number": 1,
+            "pdfPage": 114
+          },
+          {
+            "number": 2,
+            "pdfPage": 114
+          },
+          {
+            "number": 3,
+            "pdfPage": 114
+          },
+          {
+            "number": 4,
+            "pdfPage": 114
+          },
+          {
+            "number": 5,
+            "pdfPage": 114
+          },
+          {
+            "number": 6,
+            "pdfPage": 115
+          }
+        ]
+      },
+      "futureStudyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+      "futureRoute": "/lessons/fixed-income-04-fixed-income-markets-for-corporate-issuers",
+      "majorConcepts": "Loan and security funding, bank funding, repo collateral/margin and IG versus HY issuance; repo amount and collateral calls.",
+      "dependencies": [
+        "FI-LM1",
+        "FI-LM2",
+        "FI-LM3"
+      ],
+      "questionTarget": 40,
+      "supplementaryQuestionTarget": 10,
+      "flashcardTarget": 40,
+      "supplementaryFlashcardTarget": 10,
+      "formulaTarget": 4,
+      "exhibitTarget": 4,
+      "workedExampleTarget": 9,
+      "toolTarget": 1,
+      "chapterExamTarget": 12,
+      "officialQuestionAllocation": [
+        10,
+        20,
+        10
+      ],
+      "calculationQuestionPercentEstimate": 35,
+      "status": "mapping_verified",
+      "contentStatus": "content_pending"
+    },
+    {
+      "officialModuleId": "FI-LM5",
+      "officialModuleNumber": 5,
+      "officialModuleTitle": "Fixed-Income Markets for Government Issuers",
+      "officialPdfStartPage": 117,
+      "officialPdfEndPage": 136,
+      "printedStartPage": 107,
+      "printedEndPage": 126,
+      "learningOutcomeCount": 2,
+      "sections": [
+        {
+          "title": "Introduction",
+          "pdfPage": 117
+        },
+        {
+          "title": "Sovereign Debt",
+          "pdfPage": 119
+        },
+        {
+          "title": "Sovereign Debt Issuance and Trading",
+          "pdfPage": 126
+        },
+        {
+          "title": "Non-Sovereign, Quasi-Government, and Supranational Agency Debt",
+          "pdfPage": 130
+        },
+        {
+          "title": "Government Agencies",
+          "pdfPage": 131
+        },
+        {
+          "title": "Local and Regional Government Authorities",
+          "pdfPage": 131
+        },
+        {
+          "title": "Supranational Organizations",
+          "pdfPage": 132
+        },
+        {
+          "title": "Practice Problems",
+          "pdfPage": 135
+        },
+        {
+          "title": "Solutions",
+          "pdfPage": 136
+        }
+      ],
+      "practice": {
+        "pdfStart": 135,
+        "solutionsStart": 136,
+        "questionNumbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "anchors": [
+          {
+            "number": 1,
+            "pdfPage": 135
+          },
+          {
+            "number": 2,
+            "pdfPage": 135
+          },
+          {
+            "number": 3,
+            "pdfPage": 135
+          },
+          {
+            "number": 4,
+            "pdfPage": 135
+          },
+          {
+            "number": 5,
+            "pdfPage": 135
+          },
+          {
+            "number": 6,
+            "pdfPage": 135
+          }
+        ]
+      },
+      "futureStudyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+      "futureRoute": "/lessons/fixed-income-05-fixed-income-markets-for-government-issuers",
+      "majorConcepts": "Sovereign funding, auctions, on/off-the-run trading; agencies, regional authorities and supranationals.",
+      "dependencies": [
+        "FI-LM3",
+        "FI-LM4"
+      ],
+      "questionTarget": 30,
+      "supplementaryQuestionTarget": 8,
+      "flashcardTarget": 30,
+      "supplementaryFlashcardTarget": 8,
+      "formulaTarget": 0,
+      "exhibitTarget": 2,
+      "workedExampleTarget": 5,
+      "toolTarget": 1,
+      "chapterExamTarget": 12,
+      "officialQuestionAllocation": [
+        15,
+        15
+      ],
+      "calculationQuestionPercentEstimate": 0,
+      "status": "mapping_verified",
+      "contentStatus": "content_pending"
+    },
+    {
+      "officialModuleId": "FI-LM6",
+      "officialModuleNumber": 6,
+      "officialModuleTitle": "Fixed-Income Bond Valuation: Prices and Yields",
+      "officialPdfStartPage": 137,
+      "officialPdfEndPage": 166,
+      "printedStartPage": 127,
+      "printedEndPage": 156,
+      "learningOutcomeCount": 3,
+      "sections": [
+        {
+          "title": "Introduction",
+          "pdfPage": 137
+        },
+        {
+          "title": "Bond Pricing and the Time Value of Money",
+          "pdfPage": 141
+        },
+        {
+          "title": "Bond Pricing with a Market Discount Rate",
+          "pdfPage": 142
+        },
+        {
+          "title": "Yield-to-Maturity",
+          "pdfPage": 144
+        },
+        {
+          "title": "Flat Price, Accrued Interest, and the Full Price",
+          "pdfPage": 146
+        },
+        {
+          "title": "Relationships between Bond Prices and Bond Features",
+          "pdfPage": 153
+        },
+        {
+          "title": "Inverse Relationship",
+          "pdfPage": 154
+        },
+        {
+          "title": "Coupon Effect",
+          "pdfPage": 154
+        },
+        {
+          "title": "Maturity Effect",
+          "pdfPage": 155
+        },
+        {
+          "title": "Constant-Yield Price Trajectory",
+          "pdfPage": 155
+        },
+        {
+          "title": "Convexity Effect",
+          "pdfPage": 156
+        },
+        {
+          "title": "Matrix Pricing",
+          "pdfPage": 158
+        },
+        {
+          "title": "Matrix Pricing Process",
+          "pdfPage": 159
+        },
+        {
+          "title": "Practice Problems",
+          "pdfPage": 163
+        },
+        {
+          "title": "Solutions",
+          "pdfPage": 165
+        }
+      ],
+      "practice": {
+        "pdfStart": 163,
+        "solutionsStart": 165,
+        "questionNumbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "anchors": [
+          {
+            "number": 1,
+            "pdfPage": 163
+          },
+          {
+            "number": 2,
+            "pdfPage": 163
+          },
+          {
+            "number": 3,
+            "pdfPage": 163
+          },
+          {
+            "number": 4,
+            "pdfPage": 163
+          },
+          {
+            "number": 5,
+            "pdfPage": 163
+          },
+          {
+            "number": 6,
+            "pdfPage": 163
+          },
+          {
+            "number": 7,
+            "pdfPage": 164
+          }
+        ]
+      },
+      "futureStudyLessonId": "fixed-income-06-fixed-income-bond-valuation-prices-and-yields",
+      "futureRoute": "/lessons/fixed-income-06-fixed-income-bond-valuation-prices-and-yields",
+      "majorConcepts": "Discount promised cash flows; solve YTM; clean/full prices and day counts; price-feature relations and matrix interpolation.",
+      "dependencies": [
+        "FI-LM1",
+        "FI-LM2"
+      ],
+      "questionTarget": 48,
+      "supplementaryQuestionTarget": 12,
+      "flashcardTarget": 48,
+      "supplementaryFlashcardTarget": 12,
+      "formulaTarget": 4,
+      "exhibitTarget": 4,
+      "workedExampleTarget": 12,
+      "toolTarget": 1,
+      "chapterExamTarget": 12,
+      "officialQuestionAllocation": [
+        24,
+        16,
+        8
+      ],
+      "calculationQuestionPercentEstimate": 70,
+      "status": "mapping_verified",
+      "contentStatus": "content_pending"
+    },
+    {
+      "officialModuleId": "FI-LM7",
+      "officialModuleNumber": 7,
+      "officialModuleTitle": "Yield and Yield Spread Measures for Fixed-Rate Bonds",
+      "officialPdfStartPage": 167,
+      "officialPdfEndPage": 196,
+      "printedStartPage": 157,
+      "printedEndPage": 186,
+      "learningOutcomeCount": 2,
+      "sections": [
+        {
+          "title": "Introduction",
+          "pdfPage": 167
+        },
+        {
+          "title": "Periodicity and Annualized Yields",
+          "pdfPage": 170
+        },
+        {
+          "title": "Other Yield Measures, Conventions, and Accounting for Embedded Options",
+          "pdfPage": 175
+        },
+        {
+          "title": "Other Yield Measures and Conventions",
+          "pdfPage": 175
+        },
+        {
+          "title": "Bonds with Embedded Options",
+          "pdfPage": 178
+        },
+        {
+          "title": "Yield Spread Measures for Fixed-Rate Bonds and Matrix Pricing",
+          "pdfPage": 183
+        },
+        {
+          "title": "Yield Spreads over Benchmark Rates",
+          "pdfPage": 183
+        },
+        {
+          "title": "Yield Spreads over the Benchmark Yield Curve",
+          "pdfPage": 187
+        },
+        {
+          "title": "Practice Problems",
+          "pdfPage": 193
+        },
+        {
+          "title": "Solutions",
+          "pdfPage": 195
+        }
+      ],
+      "practice": {
+        "pdfStart": 193,
+        "solutionsStart": 195,
+        "questionNumbers": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "anchors": [
+          {
+            "number": 1,
+            "pdfPage": 193
+          },
+          {
+            "number": 2,
+            "pdfPage": 193
+          },
+          {
+            "number": 3,
+            "pdfPage": 193
+          },
+          {
+            "number": 4,
+            "pdfPage": 193
+          },
+          {
+            "number": 5,
+            "pdfPage": 193
+          }
+        ]
+      },
+      "futureStudyLessonId": "fixed-income-07-yield-and-yield-spread-measures-for-fixed-rate-bonds",
+      "futureRoute": "/lessons/fixed-income-07-yield-and-yield-spread-measures-for-fixed-rate-bonds",
+      "majorConcepts": "Periodicity conversions, current/call/worst yields and benchmark, zero-volatility and option-adjusted spreads; do not implement an option valuation model.",
+      "dependencies": [
+        "FI-LM6"
+      ],
+      "questionTarget": 48,
+      "supplementaryQuestionTarget": 12,
+      "flashcardTarget": 48,
+      "supplementaryFlashcardTarget": 12,
+      "formulaTarget": 8,
+      "exhibitTarget": 4,
+      "workedExampleTarget": 12,
+      "toolTarget": 1,
+      "chapterExamTarget": 12,
+      "officialQuestionAllocation": [
+        12,
+        36
+      ],
+      "calculationQuestionPercentEstimate": 65,
+      "status": "mapping_verified",
+      "contentStatus": "content_pending"
+    },
+    {
+      "officialModuleId": "FI-LM8",
+      "officialModuleNumber": 8,
+      "officialModuleTitle": "Yield and Yield Spread Measures for Floating-Rate Instruments",
+      "officialPdfStartPage": 197,
+      "officialPdfEndPage": 219,
+      "printedStartPage": 187,
+      "printedEndPage": 209,
+      "learningOutcomeCount": 2,
+      "sections": [
+        {
+          "title": "Introduction",
+          "pdfPage": 197
+        },
+        {
+          "title": "Yield and Yield Spread Measures for Floating-Rate Notes",
+          "pdfPage": 200
+        },
+        {
+          "title": "Yield and Yield Spread Measures for Floating-Rate Instruments",
+          "pdfPage": 200
+        },
+        {
+          "title": "Yield Measures for Money Market Instruments",
+          "pdfPage": 207
+        },
+        {
+          "title": "Practice Problems",
+          "pdfPage": 216
+        },
+        {
+          "title": "Solutions",
+          "pdfPage": 218
+        }
+      ],
+      "practice": {
+        "pdfStart": 216,
+        "solutionsStart": 218,
+        "questionNumbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "anchors": [
+          {
+            "number": 1,
+            "pdfPage": 216
+          },
+          {
+            "number": 2,
+            "pdfPage": 216
+          },
+          {
+            "number": 3,
+            "pdfPage": 216
+          },
+          {
+            "number": 4,
+            "pdfPage": 216
+          },
+          {
+            "number": 5,
+            "pdfPage": 216
+          },
+          {
+            "number": 6,
+            "pdfPage": 217
+          },
+          {
+            "number": 7,
+            "pdfPage": 217
+          }
+        ]
+      },
+      "futureStudyLessonId": "fixed-income-08-yield-and-yield-spread-measures-for-floating-rate-instruments",
+      "futureRoute": "/lessons/fixed-income-08-yield-and-yield-spread-measures-for-floating-rate-instruments",
+      "majorConcepts": "Quoted versus discount margin in simplified reset-date FRN valuation; discount/add-on quotes and 360/365-day comparisons.",
+      "dependencies": [
+        "FI-LM4",
+        "FI-LM6",
+        "FI-LM7"
+      ],
+      "questionTarget": 45,
+      "supplementaryQuestionTarget": 10,
+      "flashcardTarget": 45,
+      "supplementaryFlashcardTarget": 10,
+      "formulaTarget": 3,
+      "exhibitTarget": 3,
+      "workedExampleTarget": 12,
+      "toolTarget": 1,
+      "chapterExamTarget": 12,
+      "officialQuestionAllocation": [
+        15,
+        30
+      ],
+      "calculationQuestionPercentEstimate": 75,
+      "status": "mapping_verified",
+      "contentStatus": "content_pending"
+    },
+    {
+      "officialModuleId": "FI-LM9",
+      "officialModuleNumber": 9,
+      "officialModuleTitle": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves",
+      "officialPdfStartPage": 221,
+      "officialPdfEndPage": 248,
+      "printedStartPage": 211,
+      "printedEndPage": 238,
+      "learningOutcomeCount": 3,
+      "sections": [
+        {
+          "title": "Introduction",
+          "pdfPage": 221
+        },
+        {
+          "title": "Maturity Structure of Interest Rates and Spot Rates",
+          "pdfPage": 224
+        },
+        {
+          "title": "Maturity Structure of Interest Rates",
+          "pdfPage": 224
+        },
+        {
+          "title": "Bond Pricing Using Spot Rates",
+          "pdfPage": 226
+        },
+        {
+          "title": "Par and Forward Rates",
+          "pdfPage": 231
+        },
+        {
+          "title": "Par Rates from Spot Rates",
+          "pdfPage": 231
+        },
+        {
+          "title": "Forward Rates from Spot Rates",
+          "pdfPage": 232
+        },
+        {
+          "title": "Spot Rates from Forward Rates and Bond Pricing with Forward Rates",
+          "pdfPage": 234
+        },
+        {
+          "title": "Spot, Par, and Forward Yield Curves and Interpreting Their Relationship",
+          "pdfPage": 238
+        },
+        {
+          "title": "Practice Problems",
+          "pdfPage": 244
+        },
+        {
+          "title": "Solutions",
+          "pdfPage": 247
+        }
+      ],
+      "practice": {
+        "pdfStart": 244,
+        "solutionsStart": 247,
+        "questionNumbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "anchors": [
+          {
+            "number": 1,
+            "pdfPage": 244
+          },
+          {
+            "number": 2,
+            "pdfPage": 244
+          },
+          {
+            "number": 3,
+            "pdfPage": 244
+          },
+          {
+            "number": 4,
+            "pdfPage": 245
+          },
+          {
+            "number": 1,
+            "pdfPage": 245
+          },
+          {
+            "number": 2,
+            "pdfPage": 245
+          },
+          {
+            "number": 3,
+            "pdfPage": 245
+          },
+          {
+            "number": 5,
+            "pdfPage": 245
+          },
+          {
+            "number": 6,
+            "pdfPage": 245
+          },
+          {
+            "number": 1,
+            "pdfPage": 245
+          },
+          {
+            "number": 2,
+            "pdfPage": 245
+          },
+          {
+            "number": 3,
+            "pdfPage": 245
+          },
+          {
+            "number": 7,
+            "pdfPage": 245
+          },
+          {
+            "number": 8,
+            "pdfPage": 245
+          },
+          {
+            "number": 1,
+            "pdfPage": 245
+          },
+          {
+            "number": 2,
+            "pdfPage": 245
+          },
+          {
+            "number": 3,
+            "pdfPage": 245
+          },
+          {
+            "number": 9,
+            "pdfPage": 245
+          },
+          {
+            "number": 1,
+            "pdfPage": 246
+          },
+          {
+            "number": 2,
+            "pdfPage": 246
+          },
+          {
+            "number": 3,
+            "pdfPage": 246
+          }
+        ]
+      },
+      "futureStudyLessonId": "fixed-income-09-the-term-structure-of-interest-rates-spot-par-and-forward-curves",
+      "futureRoute": "/lessons/fixed-income-09-the-term-structure-of-interest-rates-spot-par-and-forward-curves",
+      "majorConcepts": "Spot discounting, par coupon, forward no-arbitrage and curve relationships; chain forward rates into spot discounts.",
+      "dependencies": [
+        "FI-LM6",
+        "FI-LM7"
+      ],
+      "questionTarget": 48,
+      "supplementaryQuestionTarget": 12,
+      "flashcardTarget": 48,
+      "supplementaryFlashcardTarget": 12,
+      "formulaTarget": 4,
+      "exhibitTarget": 3,
+      "workedExampleTarget": 12,
+      "toolTarget": 1,
+      "chapterExamTarget": 12,
+      "officialQuestionAllocation": [
+        16,
+        24,
+        8
+      ],
+      "calculationQuestionPercentEstimate": 75,
+      "status": "mapping_verified",
+      "contentStatus": "content_pending"
+    },
+    {
+      "officialModuleId": "FI-LM10",
+      "officialModuleNumber": 10,
+      "officialModuleTitle": "Interest Rate Risk and Return",
+      "officialPdfStartPage": 249,
+      "officialPdfEndPage": 275,
+      "printedStartPage": 239,
+      "printedEndPage": 265,
+      "learningOutcomeCount": 3,
+      "sections": [
+        {
+          "title": "Introduction",
+          "pdfPage": 249
+        },
+        {
+          "title": "Sources of Return from Investing in a Fixed-Rate Bond",
+          "pdfPage": 253
+        },
+        {
+          "title": "Investment Horizon and Interest Rate Risk",
+          "pdfPage": 259
+        },
+        {
+          "title": "Macaulay Duration",
+          "pdfPage": 265
+        },
+        {
+          "title": "Practice Problems",
+          "pdfPage": 272
+        },
+        {
+          "title": "Solutions",
+          "pdfPage": 274
+        }
+      ],
+      "practice": {
+        "pdfStart": 272,
+        "solutionsStart": 274,
+        "questionNumbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "anchors": [
+          {
+            "number": 1,
+            "pdfPage": 272
+          },
+          {
+            "number": 2,
+            "pdfPage": 272
+          },
+          {
+            "number": 3,
+            "pdfPage": 272
+          },
+          {
+            "number": 4,
+            "pdfPage": 272
+          },
+          {
+            "number": 5,
+            "pdfPage": 272
+          },
+          {
+            "number": 6,
+            "pdfPage": 272
+          },
+          {
+            "number": 7,
+            "pdfPage": 273
+          },
+          {
+            "number": 8,
+            "pdfPage": 273
+          }
+        ]
+      },
+      "futureStudyLessonId": "fixed-income-10-interest-rate-risk-and-return",
+      "futureRoute": "/lessons/fixed-income-10-interest-rate-risk-and-return",
+      "majorConcepts": "Coupon, reinvestment and sale-price return; investment horizon versus duration; Macaulay PV weights and duration gap.",
+      "dependencies": [
+        "FI-LM6",
+        "FI-LM9"
+      ],
+      "questionTarget": 48,
+      "supplementaryQuestionTarget": 12,
+      "flashcardTarget": 48,
+      "supplementaryFlashcardTarget": 12,
+      "formulaTarget": 4,
+      "exhibitTarget": 3,
+      "workedExampleTarget": 12,
+      "toolTarget": 1,
+      "chapterExamTarget": 12,
+      "officialQuestionAllocation": [
+        14,
+        14,
+        20
+      ],
+      "calculationQuestionPercentEstimate": 75,
+      "status": "mapping_verified",
+      "contentStatus": "content_pending"
+    },
+    {
+      "officialModuleId": "FI-LM11",
+      "officialModuleNumber": 11,
+      "officialModuleTitle": "Yield-Based Bond Duration Measures and Properties",
+      "officialPdfStartPage": 277,
+      "officialPdfEndPage": 306,
+      "printedStartPage": 267,
+      "printedEndPage": 296,
+      "learningOutcomeCount": 2,
+      "sections": [
+        {
+          "title": "Introduction",
+          "pdfPage": 277
+        },
+        {
+          "title": "Modified Duration",
+          "pdfPage": 280
+        },
+        {
+          "title": "Approximate Modified Duration",
+          "pdfPage": 284
+        },
+        {
+          "title": "Money Duration and Price Value of a Basis Point",
+          "pdfPage": 291
+        },
+        {
+          "title": "Yield Duration of Zero-Coupon and Perpetual Bonds",
+          "pdfPage": 293
+        },
+        {
+          "title": "Duration of Floating-Rate Notes and Loans",
+          "pdfPage": 293
+        },
+        {
+          "title": "Properties of Duration",
+          "pdfPage": 298
+        },
+        {
+          "title": "Practice Problems",
+          "pdfPage": 303
+        },
+        {
+          "title": "Solutions",
+          "pdfPage": 305
+        }
+      ],
+      "practice": {
+        "pdfStart": 303,
+        "solutionsStart": 305,
+        "questionNumbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "anchors": [
+          {
+            "number": 1,
+            "pdfPage": 303
+          },
+          {
+            "number": 2,
+            "pdfPage": 303
+          },
+          {
+            "number": 3,
+            "pdfPage": 303
+          },
+          {
+            "number": 4,
+            "pdfPage": 303
+          },
+          {
+            "number": 5,
+            "pdfPage": 303
+          },
+          {
+            "number": 6,
+            "pdfPage": 304
+          },
+          {
+            "number": 7,
+            "pdfPage": 304
+          }
+        ]
+      },
+      "futureStudyLessonId": "fixed-income-11-yield-based-bond-duration-measures-and-properties",
+      "futureRoute": "/lessons/fixed-income-11-yield-based-bond-duration-measures-and-properties",
+      "majorConcepts": "Modified/approximate/money duration and PVBP; annual versus periodic units; zero, perpetuity and FRN reset properties.",
+      "dependencies": [
+        "FI-LM6",
+        "FI-LM10"
+      ],
+      "questionTarget": 48,
+      "supplementaryQuestionTarget": 12,
+      "flashcardTarget": 48,
+      "supplementaryFlashcardTarget": 12,
+      "formulaTarget": 8,
+      "exhibitTarget": 4,
+      "workedExampleTarget": 12,
+      "toolTarget": 1,
+      "chapterExamTarget": 12,
+      "officialQuestionAllocation": [
+        36,
+        12
+      ],
+      "calculationQuestionPercentEstimate": 75,
+      "status": "mapping_verified",
+      "contentStatus": "content_pending"
+    },
+    {
+      "officialModuleId": "FI-LM12",
+      "officialModuleNumber": 12,
+      "officialModuleTitle": "Yield-Based Bond Convexity and Portfolio Properties",
+      "officialPdfStartPage": 307,
+      "officialPdfEndPage": 329,
+      "printedStartPage": 297,
+      "printedEndPage": 319,
+      "learningOutcomeCount": 3,
+      "sections": [
+        {
+          "title": "Introduction",
+          "pdfPage": 307
+        },
+        {
+          "title": "Bond Convexity and Convexity Adjustment",
+          "pdfPage": 311
+        },
+        {
+          "title": "Bond Risk and Return Using Duration and Convexity",
+          "pdfPage": 317
+        },
+        {
+          "title": "Portfolio Duration and Convexity",
+          "pdfPage": 321
+        },
+        {
+          "title": "Practice Problems",
+          "pdfPage": 326
+        },
+        {
+          "title": "Solutions",
+          "pdfPage": 328
+        }
+      ],
+      "practice": {
+        "pdfStart": 326,
+        "solutionsStart": 328,
+        "questionNumbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "anchors": [
+          {
+            "number": 1,
+            "pdfPage": 326
+          },
+          {
+            "number": 2,
+            "pdfPage": 326
+          },
+          {
+            "number": 3,
+            "pdfPage": 326
+          },
+          {
+            "number": 4,
+            "pdfPage": 326
+          },
+          {
+            "number": 5,
+            "pdfPage": 326
+          },
+          {
+            "number": 6,
+            "pdfPage": 327
+          },
+          {
+            "number": 7,
+            "pdfPage": 327
+          },
+          {
+            "number": 8,
+            "pdfPage": 327
+          },
+          {
+            "number": 9,
+            "pdfPage": 327
+          }
+        ]
+      },
+      "futureStudyLessonId": "fixed-income-12-yield-based-bond-convexity-and-portfolio-properties",
+      "futureRoute": "/lessons/fixed-income-12-yield-based-bond-convexity-and-portfolio-properties",
+      "majorConcepts": "Convexity and linear approximation errors; money convexity; value-weighted portfolio measures and parallel-shift limitations.",
+      "dependencies": [
+        "FI-LM10",
+        "FI-LM11"
+      ],
+      "questionTarget": 48,
+      "supplementaryQuestionTarget": 12,
+      "flashcardTarget": 48,
+      "supplementaryFlashcardTarget": 12,
+      "formulaTarget": 7,
+      "exhibitTarget": 3,
+      "workedExampleTarget": 12,
+      "toolTarget": 1,
+      "chapterExamTarget": 12,
+      "officialQuestionAllocation": [
+        14,
+        20,
+        14
+      ],
+      "calculationQuestionPercentEstimate": 80,
+      "status": "mapping_verified",
+      "contentStatus": "content_pending"
+    },
+    {
+      "officialModuleId": "FI-LM13",
+      "officialModuleNumber": 13,
+      "officialModuleTitle": "Curve-Based and Empirical Fixed-Income Risk Measures",
+      "officialPdfStartPage": 331,
+      "officialPdfEndPage": 354,
+      "printedStartPage": 321,
+      "printedEndPage": 344,
+      "learningOutcomeCount": 4,
+      "sections": [
+        {
+          "title": "Introduction",
+          "pdfPage": 331
+        },
+        {
+          "title": "Curve-Based Interest Rate Risk Measures",
+          "pdfPage": 335
+        },
+        {
+          "title": "Bond Risk and Return Using Curve-Based Duration and Convexity",
+          "pdfPage": 340
+        },
+        {
+          "title": "Key Rate Duration as a Measure of Yield Curve Risk",
+          "pdfPage": 343
+        },
+        {
+          "title": "Empirical Duration",
+          "pdfPage": 347
+        },
+        {
+          "title": "Practice Problems",
+          "pdfPage": 352
+        },
+        {
+          "title": "Solutions",
+          "pdfPage": 354
+        }
+      ],
+      "practice": {
+        "pdfStart": 352,
+        "solutionsStart": 354,
+        "questionNumbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "anchors": [
+          {
+            "number": 1,
+            "pdfPage": 352
+          },
+          {
+            "number": 2,
+            "pdfPage": 352
+          },
+          {
+            "number": 3,
+            "pdfPage": 352
+          },
+          {
+            "number": 4,
+            "pdfPage": 352
+          },
+          {
+            "number": 5,
+            "pdfPage": 353
+          },
+          {
+            "number": 6,
+            "pdfPage": 353
+          },
+          {
+            "number": 7,
+            "pdfPage": 353
+          },
+          {
+            "number": 8,
+            "pdfPage": 353
+          }
+        ]
+      },
+      "futureStudyLessonId": "fixed-income-13-curve-based-and-empirical-fixed-income-risk-measures",
+      "futureRoute": "/lessons/fixed-income-13-curve-based-and-empirical-fixed-income-risk-measures",
+      "majorConcepts": "Curve-based effective measures with supplied repriced values; key rate sensitivities and empirical versus analytical duration.",
+      "dependencies": [
+        "FI-LM2",
+        "FI-LM9",
+        "FI-LM11",
+        "FI-LM12"
+      ],
+      "questionTarget": 48,
+      "supplementaryQuestionTarget": 12,
+      "flashcardTarget": 48,
+      "supplementaryFlashcardTarget": 12,
+      "formulaTarget": 5,
+      "exhibitTarget": 4,
+      "workedExampleTarget": 12,
+      "toolTarget": 1,
+      "chapterExamTarget": 16,
+      "officialQuestionAllocation": [
+        12,
+        18,
+        12,
+        6
+      ],
+      "calculationQuestionPercentEstimate": 60,
+      "status": "mapping_verified",
+      "contentStatus": "content_pending"
+    },
+    {
+      "officialModuleId": "FI-LM14",
+      "officialModuleNumber": 14,
+      "officialModuleTitle": "Credit Risk",
+      "officialPdfStartPage": 355,
+      "officialPdfEndPage": 392,
+      "printedStartPage": 345,
+      "printedEndPage": 382,
+      "learningOutcomeCount": 3,
+      "sections": [
+        {
+          "title": "Introduction",
+          "pdfPage": 355
+        },
+        {
+          "title": "Sources of Credit Risk",
+          "pdfPage": 358
+        },
+        {
+          "title": "Sources of Credit Risk",
+          "pdfPage": 360
+        },
+        {
+          "title": "Measuring Credit Risk",
+          "pdfPage": 363
+        },
+        {
+          "title": "Credit Rating Agencies and Credit Ratings",
+          "pdfPage": 369
+        },
+        {
+          "title": "Credit Ratings",
+          "pdfPage": 370
+        },
+        {
+          "title": "Credit Rating Considerations",
+          "pdfPage": 371
+        },
+        {
+          "title": "Factors Impacting Yield Spreads",
+          "pdfPage": 375
+        },
+        {
+          "title": "Macroeconomic Factors",
+          "pdfPage": 375
+        },
+        {
+          "title": "Market Factors",
+          "pdfPage": 378
+        },
+        {
+          "title": "Issuer-Specific Factors",
+          "pdfPage": 379
+        },
+        {
+          "title": "The Price Impact of Spread Changes",
+          "pdfPage": 381
+        },
+        {
+          "title": "Practice Problems",
+          "pdfPage": 389
+        },
+        {
+          "title": "Solutions",
+          "pdfPage": 391
+        }
+      ],
+      "practice": {
+        "pdfStart": 389,
+        "solutionsStart": 391,
+        "questionNumbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "anchors": [
+          {
+            "number": 1,
+            "pdfPage": 389
+          },
+          {
+            "number": 2,
+            "pdfPage": 389
+          },
+          {
+            "number": 3,
+            "pdfPage": 389
+          },
+          {
+            "number": 4,
+            "pdfPage": 389
+          },
+          {
+            "number": 5,
+            "pdfPage": 389
+          },
+          {
+            "number": 6,
+            "pdfPage": 390
+          }
+        ]
+      },
+      "futureStudyLessonId": "fixed-income-14-credit-risk",
+      "futureRoute": "/lessons/fixed-income-14-credit-risk",
+      "majorConcepts": "Default probability, exposure, recovery and loss; rating limits and spread drivers; reuse duration/convexity for spread shocks.",
+      "dependencies": [
+        "FI-LM7",
+        "FI-LM11",
+        "FI-LM12"
+      ],
+      "questionTarget": 45,
+      "supplementaryQuestionTarget": 10,
+      "flashcardTarget": 45,
+      "supplementaryFlashcardTarget": 10,
+      "formulaTarget": 3,
+      "exhibitTarget": 4,
+      "workedExampleTarget": 10,
+      "toolTarget": 1,
+      "chapterExamTarget": 12,
+      "officialQuestionAllocation": [
+        18,
+        9,
+        18
+      ],
+      "calculationQuestionPercentEstimate": 40,
+      "status": "mapping_verified",
+      "contentStatus": "content_pending"
+    },
+    {
+      "officialModuleId": "FI-LM15",
+      "officialModuleNumber": 15,
+      "officialModuleTitle": "Credit Analysis for Government Issuers",
+      "officialPdfStartPage": 393,
+      "officialPdfEndPage": 419,
+      "printedStartPage": 383,
+      "printedEndPage": 409,
+      "learningOutcomeCount": 1,
+      "sections": [
+        {
+          "title": "Introduction",
+          "pdfPage": 393
+        },
+        {
+          "title": "Sovereign Credit Analysis",
+          "pdfPage": 396
+        },
+        {
+          "title": "Qualitative Factors",
+          "pdfPage": 397
+        },
+        {
+          "title": "Quantitative Factors",
+          "pdfPage": 401
+        },
+        {
+          "title": "Non-Sovereign Credit Risk",
+          "pdfPage": 409
+        },
+        {
+          "title": "Non-Sovereign Government Debt",
+          "pdfPage": 409
+        },
+        {
+          "title": "Agencies",
+          "pdfPage": 410
+        },
+        {
+          "title": "Government Sector Banks and Development Financing Institutions",
+          "pdfPage": 410
+        },
+        {
+          "title": "Supranational Issuers",
+          "pdfPage": 411
+        },
+        {
+          "title": "Regional Government Issuers",
+          "pdfPage": 411
+        },
+        {
+          "title": "Practice Problems",
+          "pdfPage": 416
+        },
+        {
+          "title": "Solutions",
+          "pdfPage": 418
+        }
+      ],
+      "practice": {
+        "pdfStart": 416,
+        "solutionsStart": 418,
+        "questionNumbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "anchors": [
+          {
+            "number": 1,
+            "pdfPage": 416
+          },
+          {
+            "number": 2,
+            "pdfPage": 416
+          },
+          {
+            "number": 3,
+            "pdfPage": 416
+          },
+          {
+            "number": 4,
+            "pdfPage": 416
+          },
+          {
+            "number": 5,
+            "pdfPage": 417
+          },
+          {
+            "number": 6,
+            "pdfPage": 417
+          }
+        ]
+      },
+      "futureStudyLessonId": "fixed-income-15-credit-analysis-for-government-issuers",
+      "futureRoute": "/lessons/fixed-income-15-credit-analysis-for-government-issuers",
+      "majorConcepts": "Sovereign ability/willingness to pay; qualitative/quantitative evidence; local, agency, development bank and supranational credit.",
+      "dependencies": [
+        "FI-LM5",
+        "FI-LM14"
+      ],
+      "questionTarget": 32,
+      "supplementaryQuestionTarget": 8,
+      "flashcardTarget": 32,
+      "supplementaryFlashcardTarget": 8,
+      "formulaTarget": 0,
+      "exhibitTarget": 3,
+      "workedExampleTarget": 8,
+      "toolTarget": 1,
+      "chapterExamTarget": 12,
+      "officialQuestionAllocation": [
+        32
+      ],
+      "calculationQuestionPercentEstimate": 0,
+      "status": "mapping_verified",
+      "contentStatus": "content_pending"
+    },
+    {
+      "officialModuleId": "FI-LM16",
+      "officialModuleNumber": 16,
+      "officialModuleTitle": "Credit Analysis for Corporate Issuers",
+      "officialPdfStartPage": 421,
+      "officialPdfEndPage": 451,
+      "printedStartPage": 411,
+      "printedEndPage": 441,
+      "learningOutcomeCount": 3,
+      "sections": [
+        {
+          "title": "Introduction",
+          "pdfPage": 421
+        },
+        {
+          "title": "Assessing Corporate Creditworthiness",
+          "pdfPage": 424
+        },
+        {
+          "title": "Qualitative Factors",
+          "pdfPage": 424
+        },
+        {
+          "title": "Financial Ratios in Corporate Credit Analysis",
+          "pdfPage": 431
+        },
+        {
+          "title": "Seniority Rankings, Recovery Rates, and Credit Ratings",
+          "pdfPage": 438
+        },
+        {
+          "title": "Seniority Rankings",
+          "pdfPage": 439
+        },
+        {
+          "title": "Secured versus Unsecured Debt",
+          "pdfPage": 439
+        },
+        {
+          "title": "Recovery Rates",
+          "pdfPage": 441
+        },
+        {
+          "title": "Issuer and Issue Ratings",
+          "pdfPage": 443
+        },
+        {
+          "title": "Practice Problems",
+          "pdfPage": 447
+        },
+        {
+          "title": "Solutions",
+          "pdfPage": 450
+        }
+      ],
+      "practice": {
+        "pdfStart": 447,
+        "solutionsStart": 450,
+        "questionNumbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "anchors": [
+          {
+            "number": 1,
+            "pdfPage": 447
+          },
+          {
+            "number": 2,
+            "pdfPage": 447
+          },
+          {
+            "number": 3,
+            "pdfPage": 448
+          },
+          {
+            "number": 4,
+            "pdfPage": 448
+          },
+          {
+            "number": 5,
+            "pdfPage": 448
+          },
+          {
+            "number": 6,
+            "pdfPage": 448
+          },
+          {
+            "number": 7,
+            "pdfPage": 448
+          },
+          {
+            "number": 8,
+            "pdfPage": 449
+          },
+          {
+            "number": 9,
+            "pdfPage": 449
+          }
+        ]
+      },
+      "futureStudyLessonId": "fixed-income-16-credit-analysis-for-corporate-issuers",
+      "futureRoute": "/lessons/fixed-income-16-credit-analysis-for-corporate-issuers",
+      "majorConcepts": "Business and financial risk, coverage/leverage/profitability ratios; secured/unsecured seniority, recovery and issuer/issue ratings.",
+      "dependencies": [
+        "FI-LM14"
+      ],
+      "questionTarget": 48,
+      "supplementaryQuestionTarget": 12,
+      "flashcardTarget": 48,
+      "supplementaryFlashcardTarget": 12,
+      "formulaTarget": 4,
+      "exhibitTarget": 4,
+      "workedExampleTarget": 12,
+      "toolTarget": 1,
+      "chapterExamTarget": 12,
+      "officialQuestionAllocation": [
+        14,
+        20,
+        14
+      ],
+      "calculationQuestionPercentEstimate": 55,
+      "status": "mapping_verified",
+      "contentStatus": "content_pending"
+    },
+    {
+      "officialModuleId": "FI-LM17",
+      "officialModuleNumber": 17,
+      "officialModuleTitle": "Fixed-Income Securitization",
+      "officialPdfStartPage": 453,
+      "officialPdfEndPage": 474,
+      "printedStartPage": 443,
+      "printedEndPage": 464,
+      "learningOutcomeCount": 2,
+      "sections": [
+        {
+          "title": "Introduction",
+          "pdfPage": 453
+        },
+        {
+          "title": "The Benefits of Securitization",
+          "pdfPage": 456
+        },
+        {
+          "title": "Benefits to Issuers",
+          "pdfPage": 458
+        },
+        {
+          "title": "Benefits to Investors",
+          "pdfPage": 459
+        },
+        {
+          "title": "Benefits to Economies and Financial Markets",
+          "pdfPage": 460
+        },
+        {
+          "title": "The Securitization Process",
+          "pdfPage": 462
+        },
+        {
+          "title": "An Example of a Securitization",
+          "pdfPage": 463
+        },
+        {
+          "title": "Parties to a Securitization",
+          "pdfPage": 466
+        },
+        {
+          "title": "The Role of the SPE",
+          "pdfPage": 467
+        },
+        {
+          "title": "Practice Problems",
+          "pdfPage": 470
+        },
+        {
+          "title": "Solutions",
+          "pdfPage": 473
+        }
+      ],
+      "practice": {
+        "pdfStart": 470,
+        "solutionsStart": 473,
+        "questionNumbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "anchors": [
+          {
+            "number": 1,
+            "pdfPage": 470
+          },
+          {
+            "number": 2,
+            "pdfPage": 470
+          },
+          {
+            "number": 3,
+            "pdfPage": 470
+          },
+          {
+            "number": 3,
+            "pdfPage": 470
+          },
+          {
+            "number": 6,
+            "pdfPage": 470
+          },
+          {
+            "number": 2,
+            "pdfPage": 470
+          },
+          {
+            "number": 1,
+            "pdfPage": 470
+          },
+          {
+            "number": 4,
+            "pdfPage": 470
+          },
+          {
+            "number": 5,
+            "pdfPage": 470
+          },
+          {
+            "number": 7,
+            "pdfPage": 470
+          },
+          {
+            "number": 9,
+            "pdfPage": 470
+          },
+          {
+            "number": 4,
+            "pdfPage": 471
+          },
+          {
+            "number": 3,
+            "pdfPage": 471
+          },
+          {
+            "number": 6,
+            "pdfPage": 471
+          },
+          {
+            "number": 2,
+            "pdfPage": 471
+          },
+          {
+            "number": 1,
+            "pdfPage": 471
+          },
+          {
+            "number": 4,
+            "pdfPage": 471
+          },
+          {
+            "number": 5,
+            "pdfPage": 471
+          },
+          {
+            "number": 7,
+            "pdfPage": 471
+          },
+          {
+            "number": 9,
+            "pdfPage": 471
+          },
+          {
+            "number": 5,
+            "pdfPage": 471
+          },
+          {
+            "number": 6,
+            "pdfPage": 471
+          },
+          {
+            "number": 7,
+            "pdfPage": 472
+          },
+          {
+            "number": 8,
+            "pdfPage": 472
+          }
+        ]
+      },
+      "futureStudyLessonId": "fixed-income-17-fixed-income-securitization",
+      "futureRoute": "/lessons/fixed-income-17-fixed-income-securitization",
+      "majorConcepts": "Securitization benefits, asset transfer, originator, servicer, SPE and investors; bankruptcy remoteness and funding trade-offs.",
+      "dependencies": [
+        "FI-LM2",
+        "FI-LM3",
+        "FI-LM14"
+      ],
+      "questionTarget": 35,
+      "supplementaryQuestionTarget": 10,
+      "flashcardTarget": 35,
+      "supplementaryFlashcardTarget": 10,
+      "formulaTarget": 0,
+      "exhibitTarget": 3,
+      "workedExampleTarget": 7,
+      "toolTarget": 1,
+      "chapterExamTarget": 12,
+      "officialQuestionAllocation": [
+        18,
+        17
+      ],
+      "calculationQuestionPercentEstimate": 0,
+      "status": "mapping_verified",
+      "contentStatus": "content_pending"
+    },
+    {
+      "officialModuleId": "FI-LM18",
+      "officialModuleNumber": 18,
+      "officialModuleTitle": "Asset-Backed Security (ABS) Instrument and Market Features",
+      "officialPdfStartPage": 475,
+      "officialPdfEndPage": 505,
+      "printedStartPage": 465,
+      "printedEndPage": 495,
+      "learningOutcomeCount": 4,
+      "sections": [
+        {
+          "title": "Introduction",
+          "pdfPage": 475
+        },
+        {
+          "title": "Covered Bonds",
+          "pdfPage": 478
+        },
+        {
+          "title": "ABS Structures to Address Credit Risk",
+          "pdfPage": 482
+        },
+        {
+          "title": "Credit Enhancement",
+          "pdfPage": 482
+        },
+        {
+          "title": "Credit Tranching",
+          "pdfPage": 484
+        },
+        {
+          "title": "Non-Mortgage Asset-Backed Securities",
+          "pdfPage": 489
+        },
+        {
+          "title": "Credit Card Receivable ABS",
+          "pdfPage": 489
+        },
+        {
+          "title": "Solar ABS",
+          "pdfPage": 492
+        },
+        {
+          "title": "Collateralized Debt Obligations",
+          "pdfPage": 495
+        },
+        {
+          "title": "Generic CLO Structure",
+          "pdfPage": 497
+        },
+        {
+          "title": "Practice Problems",
+          "pdfPage": 502
+        },
+        {
+          "title": "Solutions",
+          "pdfPage": 504
+        }
+      ],
+      "practice": {
+        "pdfStart": 502,
+        "solutionsStart": 504,
+        "questionNumbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "anchors": [
+          {
+            "number": 1,
+            "pdfPage": 502
+          },
+          {
+            "number": 2,
+            "pdfPage": 502
+          },
+          {
+            "number": 3,
+            "pdfPage": 502
+          },
+          {
+            "number": 1,
+            "pdfPage": 502
+          },
+          {
+            "number": 2,
+            "pdfPage": 502
+          },
+          {
+            "number": 3,
+            "pdfPage": 502
+          },
+          {
+            "number": 4,
+            "pdfPage": 502
+          },
+          {
+            "number": 5,
+            "pdfPage": 502
+          },
+          {
+            "number": 6,
+            "pdfPage": 502
+          },
+          {
+            "number": 7,
+            "pdfPage": 503
+          },
+          {
+            "number": 8,
+            "pdfPage": 503
+          },
+          {
+            "number": 9,
+            "pdfPage": 503
+          },
+          {
+            "number": 10,
+            "pdfPage": 503
+          },
+          {
+            "number": 11,
+            "pdfPage": 503
+          },
+          {
+            "number": 12,
+            "pdfPage": 503
+          }
+        ]
+      },
+      "futureStudyLessonId": "fixed-income-18-asset-backed-security-abs-instrument-and-market-features",
+      "futureRoute": "/lessons/fixed-income-18-asset-backed-security-abs-instrument-and-market-features",
+      "majorConcepts": "Covered bonds versus ABS, enhancement and credit tranching; card/solar pools and CLO cash flows/risks.",
+      "dependencies": [
+        "FI-LM14",
+        "FI-LM17"
+      ],
+      "questionTarget": 48,
+      "supplementaryQuestionTarget": 12,
+      "flashcardTarget": 48,
+      "supplementaryFlashcardTarget": 12,
+      "formulaTarget": 0,
+      "exhibitTarget": 4,
+      "workedExampleTarget": 10,
+      "toolTarget": 1,
+      "chapterExamTarget": 16,
+      "officialQuestionAllocation": [
+        7,
+        14,
+        14,
+        13
+      ],
+      "calculationQuestionPercentEstimate": 20,
+      "status": "mapping_verified",
+      "contentStatus": "content_pending"
+    },
+    {
+      "officialModuleId": "FI-LM19",
+      "officialModuleNumber": 19,
+      "officialModuleTitle": "Mortgage-Backed Security (MBS) Instrument and Market Features",
+      "officialPdfStartPage": 507,
+      "officialPdfEndPage": 545,
+      "printedStartPage": 497,
+      "printedEndPage": 535,
+      "learningOutcomeCount": 4,
+      "sections": [
+        {
+          "title": "Introduction",
+          "pdfPage": 507
+        },
+        {
+          "title": "Time Tranching",
+          "pdfPage": 512
+        },
+        {
+          "title": "Prepayment Risk",
+          "pdfPage": 512
+        },
+        {
+          "title": "Mortgage Loans and Their Characteristic Features",
+          "pdfPage": 516
+        },
+        {
+          "title": "Agency and Non-Agency RMBS",
+          "pdfPage": 518
+        },
+        {
+          "title": "Mortgage Contingency Features",
+          "pdfPage": 519
+        },
+        {
+          "title": "Residential Mortgage-Backed Securities (RMBS)",
+          "pdfPage": 522
+        },
+        {
+          "title": "Mortgage Pass-Through Securities",
+          "pdfPage": 522
+        },
+        {
+          "title": "Collateralized Mortgage Obligations (CMOs)",
+          "pdfPage": 524
+        },
+        {
+          "title": "Other CMO Structures",
+          "pdfPage": 527
+        },
+        {
+          "title": "Commercial Mortgage-Backed Securities (CMBS)",
+          "pdfPage": 530
+        },
+        {
+          "title": "CMBS Structure",
+          "pdfPage": 531
+        },
+        {
+          "title": "CMBS Risks",
+          "pdfPage": 532
+        },
+        {
+          "title": "Practice Problems",
+          "pdfPage": 537
+        },
+        {
+          "title": "Solutions",
+          "pdfPage": 542
+        }
+      ],
+      "practice": {
+        "pdfStart": 537,
+        "solutionsStart": 542,
+        "questionNumbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "anchors": [
+          {
+            "number": 1,
+            "pdfPage": 538
+          },
+          {
+            "number": 2,
+            "pdfPage": 538
+          },
+          {
+            "number": 3,
+            "pdfPage": 538
+          },
+          {
+            "number": 4,
+            "pdfPage": 539
+          },
+          {
+            "number": 5,
+            "pdfPage": 539
+          },
+          {
+            "number": 6,
+            "pdfPage": 539
+          },
+          {
+            "number": 7,
+            "pdfPage": 539
+          },
+          {
+            "number": 8,
+            "pdfPage": 539
+          },
+          {
+            "number": 9,
+            "pdfPage": 540
+          },
+          {
+            "number": 10,
+            "pdfPage": 540
+          },
+          {
+            "number": 11,
+            "pdfPage": 540
+          },
+          {
+            "number": 12,
+            "pdfPage": 541
+          },
+          {
+            "number": 13,
+            "pdfPage": 541
+          }
+        ]
+      },
+      "futureStudyLessonId": "fixed-income-19-mortgage-backed-security-mbs-instrument-and-market-features",
+      "futureRoute": "/lessons/fixed-income-19-mortgage-backed-security-mbs-instrument-and-market-features",
+      "majorConcepts": "Prepayment and time tranching, residential mortgage features, agency/non-agency pools, CMOs/PAC-support and CMBS risks.",
+      "dependencies": [
+        "FI-LM2",
+        "FI-LM13",
+        "FI-LM17",
+        "FI-LM18"
+      ],
+      "questionTarget": 52,
+      "supplementaryQuestionTarget": 13,
+      "flashcardTarget": 52,
+      "supplementaryFlashcardTarget": 13,
+      "formulaTarget": 5,
+      "exhibitTarget": 4,
+      "workedExampleTarget": 14,
+      "toolTarget": 1,
+      "chapterExamTarget": 16,
+      "officialQuestionAllocation": [
+        12,
+        12,
+        17,
+        11
+      ],
+      "calculationQuestionPercentEstimate": 50,
+      "status": "mapping_verified",
+      "contentStatus": "content_pending"
+    }
+  ],
+  "formulaTargets": [
+    {
+      "id": "fi-02-formula-target-01",
+      "module": "FI-LM2",
+      "name": "Level amortizing payment",
+      "pdfPage": 39,
+      "printedPage": 29,
+      "los": "FI-LM2-LOS1",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-02-formula-target-02",
+      "module": "FI-LM2",
+      "name": "Conversion ratio",
+      "pdfPage": 51,
+      "printedPage": 41,
+      "los": "FI-LM2-LOS1",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-02-formula-target-03",
+      "module": "FI-LM2",
+      "name": "Conversion value",
+      "pdfPage": 51,
+      "printedPage": 41,
+      "los": "FI-LM2-LOS1",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-02-formula-target-04",
+      "module": "FI-LM2",
+      "name": "Floating coupon reset",
+      "pdfPage": 42,
+      "printedPage": 32,
+      "los": "FI-LM2-LOS1",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-04-formula-target-01",
+      "module": "FI-LM4",
+      "name": "Repo initial margin",
+      "pdfPage": 99,
+      "printedPage": 89,
+      "los": "FI-LM4-LOS2",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-04-formula-target-02",
+      "module": "FI-LM4",
+      "name": "Repo haircut",
+      "pdfPage": 100,
+      "printedPage": 90,
+      "los": "FI-LM4-LOS2",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-04-formula-target-03",
+      "module": "FI-LM4",
+      "name": "Repo variation margin",
+      "pdfPage": 100,
+      "printedPage": 90,
+      "los": "FI-LM4-LOS2",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-04-formula-target-04",
+      "module": "FI-LM4",
+      "name": "Repo repurchase amount",
+      "pdfPage": 100,
+      "printedPage": 90,
+      "los": "FI-LM4-LOS2",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-06-formula-target-01",
+      "module": "FI-LM6",
+      "name": "Bond present value and YTM inversion",
+      "pdfPage": 142,
+      "printedPage": 132,
+      "los": "FI-LM6-LOS1",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-06-formula-target-02",
+      "module": "FI-LM6",
+      "name": "Full/flat price bridge",
+      "pdfPage": 146,
+      "printedPage": 136,
+      "los": "FI-LM6-LOS1",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-06-formula-target-03",
+      "module": "FI-LM6",
+      "name": "Accrued interest",
+      "pdfPage": 147,
+      "printedPage": 137,
+      "los": "FI-LM6-LOS1",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-06-formula-target-04",
+      "module": "FI-LM6",
+      "name": "Between-coupon full price",
+      "pdfPage": 148,
+      "printedPage": 138,
+      "los": "FI-LM6-LOS1",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-07-formula-target-01",
+      "module": "FI-LM7",
+      "name": "APR periodicity conversion",
+      "pdfPage": 172,
+      "printedPage": 162,
+      "los": "FI-LM7-LOS1",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-07-formula-target-02",
+      "module": "FI-LM7",
+      "name": "Current yield",
+      "pdfPage": 175,
+      "printedPage": 165,
+      "los": "FI-LM7-LOS2",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-07-formula-target-03",
+      "module": "FI-LM7",
+      "name": "Yield to call",
+      "pdfPage": 179,
+      "printedPage": 169,
+      "los": "FI-LM7-LOS2",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-07-formula-target-04",
+      "module": "FI-LM7",
+      "name": "Yield to worst selection",
+      "pdfPage": 180,
+      "printedPage": 170,
+      "los": "FI-LM7-LOS2",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-07-formula-target-05",
+      "module": "FI-LM7",
+      "name": "G-spread",
+      "pdfPage": 184,
+      "printedPage": 174,
+      "los": "FI-LM7-LOS2",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-07-formula-target-06",
+      "module": "FI-LM7",
+      "name": "I-spread",
+      "pdfPage": 185,
+      "printedPage": 175,
+      "los": "FI-LM7-LOS2",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-07-formula-target-07",
+      "module": "FI-LM7",
+      "name": "Z-spread discounting",
+      "pdfPage": 187,
+      "printedPage": 177,
+      "los": "FI-LM7-LOS2",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-07-formula-target-08",
+      "module": "FI-LM7",
+      "name": "OAS decomposition",
+      "pdfPage": 188,
+      "printedPage": 178,
+      "los": "FI-LM7-LOS2",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-08-formula-target-01",
+      "module": "FI-LM8",
+      "name": "Simplified FRN pricing",
+      "pdfPage": 202,
+      "printedPage": 192,
+      "los": "FI-LM8-LOS1",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-08-formula-target-02",
+      "module": "FI-LM8",
+      "name": "Money market discount quote and inversion",
+      "pdfPage": 207,
+      "printedPage": 197,
+      "los": "FI-LM8-LOS2",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-08-formula-target-03",
+      "module": "FI-LM8",
+      "name": "Money market add-on quote and inversion",
+      "pdfPage": 208,
+      "printedPage": 198,
+      "los": "FI-LM8-LOS2",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-09-formula-target-01",
+      "module": "FI-LM9",
+      "name": "Spot-rate bond price",
+      "pdfPage": 227,
+      "printedPage": 217,
+      "los": "FI-LM9-LOS1",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-09-formula-target-02",
+      "module": "FI-LM9",
+      "name": "Par coupon from spot discounts",
+      "pdfPage": 231,
+      "printedPage": 221,
+      "los": "FI-LM9-LOS2",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-09-formula-target-03",
+      "module": "FI-LM9",
+      "name": "Forward rate from two spots",
+      "pdfPage": 233,
+      "printedPage": 223,
+      "los": "FI-LM9-LOS2",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-09-formula-target-04",
+      "module": "FI-LM9",
+      "name": "Spot/forward accumulation chain",
+      "pdfPage": 235,
+      "printedPage": 225,
+      "los": "FI-LM9-LOS2",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-10-formula-target-01",
+      "module": "FI-LM10",
+      "name": "Reinvested coupon value",
+      "pdfPage": 254,
+      "printedPage": 244,
+      "los": "FI-LM10-LOS1",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-10-formula-target-02",
+      "module": "FI-LM10",
+      "name": "Annualized horizon return",
+      "pdfPage": 255,
+      "printedPage": 245,
+      "los": "FI-LM10-LOS1",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-10-formula-target-03",
+      "module": "FI-LM10",
+      "name": "Macaulay duration",
+      "pdfPage": 266,
+      "printedPage": 256,
+      "los": "FI-LM10-LOS3",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-10-formula-target-04",
+      "module": "FI-LM10",
+      "name": "Duration gap",
+      "pdfPage": 263,
+      "printedPage": 253,
+      "los": "FI-LM10-LOS2",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-11-formula-target-01",
+      "module": "FI-LM11",
+      "name": "Modified duration and annualization",
+      "pdfPage": 282,
+      "printedPage": 272,
+      "los": "FI-LM11-LOS1",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-11-formula-target-02",
+      "module": "FI-LM11",
+      "name": "Duration price-change approximation",
+      "pdfPage": 282,
+      "printedPage": 272,
+      "los": "FI-LM11-LOS1",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-11-formula-target-03",
+      "module": "FI-LM11",
+      "name": "Approximate modified duration",
+      "pdfPage": 285,
+      "printedPage": 275,
+      "los": "FI-LM11-LOS1",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-11-formula-target-04",
+      "module": "FI-LM11",
+      "name": "Money duration and currency change",
+      "pdfPage": 292,
+      "printedPage": 282,
+      "los": "FI-LM11-LOS1",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-11-formula-target-05",
+      "module": "FI-LM11",
+      "name": "PVBP central difference",
+      "pdfPage": 292,
+      "printedPage": 282,
+      "los": "FI-LM11-LOS1",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-11-formula-target-06",
+      "module": "FI-LM11",
+      "name": "Basis point value from money duration",
+      "pdfPage": 292,
+      "printedPage": 282,
+      "los": "FI-LM11-LOS1",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-11-formula-target-07",
+      "module": "FI-LM11",
+      "name": "Perpetuity Macaulay duration",
+      "pdfPage": 293,
+      "printedPage": 283,
+      "los": "FI-LM11-LOS2",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-11-formula-target-08",
+      "module": "FI-LM11",
+      "name": "FRN time-to-reset duration",
+      "pdfPage": 294,
+      "printedPage": 284,
+      "los": "FI-LM11-LOS2",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-12-formula-target-01",
+      "module": "FI-LM12",
+      "name": "Cash-flow convexity and annualization",
+      "pdfPage": 313,
+      "printedPage": 303,
+      "los": "FI-LM12-LOS1",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-12-formula-target-02",
+      "module": "FI-LM12",
+      "name": "Approximate convexity",
+      "pdfPage": 313,
+      "printedPage": 303,
+      "los": "FI-LM12-LOS1",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-12-formula-target-03",
+      "module": "FI-LM12",
+      "name": "Duration-convexity price change",
+      "pdfPage": 312,
+      "printedPage": 302,
+      "los": "FI-LM12-LOS2",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-12-formula-target-04",
+      "module": "FI-LM12",
+      "name": "Money convexity",
+      "pdfPage": 318,
+      "printedPage": 308,
+      "los": "FI-LM12-LOS2",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-12-formula-target-05",
+      "module": "FI-LM12",
+      "name": "Currency duration-convexity change",
+      "pdfPage": 318,
+      "printedPage": 308,
+      "los": "FI-LM12-LOS2",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-12-formula-target-06",
+      "module": "FI-LM12",
+      "name": "Portfolio duration",
+      "pdfPage": 321,
+      "printedPage": 311,
+      "los": "FI-LM12-LOS3",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-12-formula-target-07",
+      "module": "FI-LM12",
+      "name": "Portfolio convexity",
+      "pdfPage": 321,
+      "printedPage": 311,
+      "los": "FI-LM12-LOS3",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-13-formula-target-01",
+      "module": "FI-LM13",
+      "name": "Effective duration",
+      "pdfPage": 337,
+      "printedPage": 327,
+      "los": "FI-LM13-LOS1",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-13-formula-target-02",
+      "module": "FI-LM13",
+      "name": "Effective convexity",
+      "pdfPage": 337,
+      "printedPage": 327,
+      "los": "FI-LM13-LOS1",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-13-formula-target-03",
+      "module": "FI-LM13",
+      "name": "Effective duration-convexity change",
+      "pdfPage": 341,
+      "printedPage": 331,
+      "los": "FI-LM13-LOS2",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-13-formula-target-04",
+      "module": "FI-LM13",
+      "name": "Key rate sensitivity",
+      "pdfPage": 344,
+      "printedPage": 334,
+      "los": "FI-LM13-LOS3",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-13-formula-target-05",
+      "module": "FI-LM13",
+      "name": "Key rate duration sum",
+      "pdfPage": 344,
+      "printedPage": 334,
+      "los": "FI-LM13-LOS3",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-14-formula-target-01",
+      "module": "FI-LM14",
+      "name": "Loss given default",
+      "pdfPage": 364,
+      "printedPage": 354,
+      "los": "FI-LM14-LOS1",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-14-formula-target-02",
+      "module": "FI-LM14",
+      "name": "Expected loss",
+      "pdfPage": 364,
+      "printedPage": 354,
+      "los": "FI-LM14-LOS1",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-14-formula-target-03",
+      "module": "FI-LM14",
+      "name": "Credit spread expected-loss approximation",
+      "pdfPage": 364,
+      "printedPage": 354,
+      "los": "FI-LM14-LOS1",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-16-formula-target-01",
+      "module": "FI-LM16",
+      "name": "Funds from operations",
+      "pdfPage": 432,
+      "printedPage": 422,
+      "los": "FI-LM16-LOS2",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-16-formula-target-02",
+      "module": "FI-LM16",
+      "name": "Retained cash flow",
+      "pdfPage": 432,
+      "printedPage": 422,
+      "los": "FI-LM16-LOS2",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-16-formula-target-03",
+      "module": "FI-LM16",
+      "name": "RCF to net debt",
+      "pdfPage": 432,
+      "printedPage": 422,
+      "los": "FI-LM16-LOS2",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-16-formula-target-04",
+      "module": "FI-LM16",
+      "name": "FFO to debt",
+      "pdfPage": 438,
+      "printedPage": 428,
+      "los": "FI-LM16-LOS2",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-19-formula-target-01",
+      "module": "FI-LM19",
+      "name": "Loan to value",
+      "pdfPage": 516,
+      "printedPage": 506,
+      "los": "FI-LM19-LOS2",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-19-formula-target-02",
+      "module": "FI-LM19",
+      "name": "Debt to income",
+      "pdfPage": 518,
+      "printedPage": 508,
+      "los": "FI-LM19-LOS2",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-19-formula-target-03",
+      "module": "FI-LM19",
+      "name": "Weighted average coupon",
+      "pdfPage": 523,
+      "printedPage": 513,
+      "los": "FI-LM19-LOS3",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-19-formula-target-04",
+      "module": "FI-LM19",
+      "name": "Weighted average maturity",
+      "pdfPage": 524,
+      "printedPage": 514,
+      "los": "FI-LM19-LOS3",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    },
+    {
+      "id": "fi-19-formula-target-05",
+      "module": "FI-LM19",
+      "name": "Debt service coverage",
+      "pdfPage": 533,
+      "printedPage": 523,
+      "los": "FI-LM19-LOS4",
+      "status": "estimate_only",
+      "newRecordCandidate": true
+    }
+  ],
+  "exhibitTargets": [
+    {
+      "id": "fi-01-exhibit-target-01",
+      "module": "FI-LM1",
+      "name": "Instrument feature matrix",
+      "pdfPage": 16,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-01-exhibit-target-02",
+      "module": "FI-LM1",
+      "name": "Seniority and repayment map",
+      "pdfPage": 24,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-01-exhibit-target-03",
+      "module": "FI-LM1",
+      "name": "Affirmative versus negative covenant decision tree",
+      "pdfPage": 26,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-02-exhibit-target-01",
+      "module": "FI-LM2",
+      "name": "Cash flow timelines",
+      "pdfPage": 36,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-02-exhibit-target-02",
+      "module": "FI-LM2",
+      "name": "Amortization schedule",
+      "pdfPage": 39,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-02-exhibit-target-03",
+      "module": "FI-LM2",
+      "name": "Option rights comparison",
+      "pdfPage": 49,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-02-exhibit-target-04",
+      "module": "FI-LM2",
+      "name": "Tax and jurisdiction matrix",
+      "pdfPage": 54,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-03-exhibit-target-01",
+      "module": "FI-LM3",
+      "name": "Issuer-investor segment map",
+      "pdfPage": 67,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-03-exhibit-target-02",
+      "module": "FI-LM3",
+      "name": "Index eligibility matrix",
+      "pdfPage": 76,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-03-exhibit-target-03",
+      "module": "FI-LM3",
+      "name": "Primary/secondary trading flow",
+      "pdfPage": 81,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-04-exhibit-target-01",
+      "module": "FI-LM4",
+      "name": "Funding alternatives matrix",
+      "pdfPage": 92,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-04-exhibit-target-02",
+      "module": "FI-LM4",
+      "name": "Repo transaction timeline",
+      "pdfPage": 98,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-04-exhibit-target-03",
+      "module": "FI-LM4",
+      "name": "Collateral margin dashboard",
+      "pdfPage": 100,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-04-exhibit-target-04",
+      "module": "FI-LM4",
+      "name": "IG/HY covenants comparison",
+      "pdfPage": 108,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-05-exhibit-target-01",
+      "module": "FI-LM5",
+      "name": "Government issuer taxonomy",
+      "pdfPage": 119,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-05-exhibit-target-02",
+      "module": "FI-LM5",
+      "name": "Auction and trading process",
+      "pdfPage": 126,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-06-exhibit-target-01",
+      "module": "FI-LM6",
+      "name": "Price-yield curve",
+      "pdfPage": 153,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-06-exhibit-target-02",
+      "module": "FI-LM6",
+      "name": "Accrued interest sawtooth",
+      "pdfPage": 147,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-06-exhibit-target-03",
+      "module": "FI-LM6",
+      "name": "Coupon/maturity sensitivity grid",
+      "pdfPage": 154,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-06-exhibit-target-04",
+      "module": "FI-LM6",
+      "name": "Matrix pricing interpolation",
+      "pdfPage": 159,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-07-exhibit-target-01",
+      "module": "FI-LM7",
+      "name": "Compounding comparison",
+      "pdfPage": 170,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-07-exhibit-target-02",
+      "module": "FI-LM7",
+      "name": "Call-date yield ladder",
+      "pdfPage": 180,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-07-exhibit-target-03",
+      "module": "FI-LM7",
+      "name": "Benchmark/spread decomposition",
+      "pdfPage": 183,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-07-exhibit-target-04",
+      "module": "FI-LM7",
+      "name": "Spread convention comparison",
+      "pdfPage": 188,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-08-exhibit-target-01",
+      "module": "FI-LM8",
+      "name": "FRN reset and margin timeline",
+      "pdfPage": 200,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-08-exhibit-target-02",
+      "module": "FI-LM8",
+      "name": "Discount versus add-on denominator",
+      "pdfPage": 209,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-08-exhibit-target-03",
+      "module": "FI-LM8",
+      "name": "Common-basis yield comparison",
+      "pdfPage": 211,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-09-exhibit-target-01",
+      "module": "FI-LM9",
+      "name": "Spot discounted cash flow table",
+      "pdfPage": 227,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-09-exhibit-target-02",
+      "module": "FI-LM9",
+      "name": "Forward investment timeline",
+      "pdfPage": 233,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-09-exhibit-target-03",
+      "module": "FI-LM9",
+      "name": "Spot/par/forward curve comparison",
+      "pdfPage": 239,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-10-exhibit-target-01",
+      "module": "FI-LM10",
+      "name": "Return components timeline",
+      "pdfPage": 253,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-10-exhibit-target-02",
+      "module": "FI-LM10",
+      "name": "Horizon/duration risk matrix",
+      "pdfPage": 263,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-10-exhibit-target-03",
+      "module": "FI-LM10",
+      "name": "PV-weighted receipt table",
+      "pdfPage": 266,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-11-exhibit-target-01",
+      "module": "FI-LM11",
+      "name": "Tangent versus price-yield curve",
+      "pdfPage": 285,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-11-exhibit-target-02",
+      "module": "FI-LM11",
+      "name": "Duration sensitivity matrix",
+      "pdfPage": 299,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-11-exhibit-target-03",
+      "module": "FI-LM11",
+      "name": "PVBP and position-size bridge",
+      "pdfPage": 292,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-11-exhibit-target-04",
+      "module": "FI-LM11",
+      "name": "FRN sawtooth duration",
+      "pdfPage": 294,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-12-exhibit-target-01",
+      "module": "FI-LM12",
+      "name": "Actual/tangent/convexity price curves",
+      "pdfPage": 312,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-12-exhibit-target-02",
+      "module": "FI-LM12",
+      "name": "Convexity error comparison",
+      "pdfPage": 318,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-12-exhibit-target-03",
+      "module": "FI-LM12",
+      "name": "Portfolio market-value weights",
+      "pdfPage": 322,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-13-exhibit-target-01",
+      "module": "FI-LM13",
+      "name": "Callable/putable convexity curves",
+      "pdfPage": 335,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-13-exhibit-target-02",
+      "module": "FI-LM13",
+      "name": "Benchmark versus YTM shocks",
+      "pdfPage": 338,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-13-exhibit-target-03",
+      "module": "FI-LM13",
+      "name": "Key rate curve shifts",
+      "pdfPage": 344,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-13-exhibit-target-04",
+      "module": "FI-LM13",
+      "name": "Empirical versus analytical scenarios",
+      "pdfPage": 347,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-14-exhibit-target-01",
+      "module": "FI-LM14",
+      "name": "Default exposure/loss tree",
+      "pdfPage": 364,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-14-exhibit-target-02",
+      "module": "FI-LM14",
+      "name": "Rating limitations matrix",
+      "pdfPage": 372,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-14-exhibit-target-03",
+      "module": "FI-LM14",
+      "name": "Spread drivers map",
+      "pdfPage": 375,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-14-exhibit-target-04",
+      "module": "FI-LM14",
+      "name": "Spread shock comparison",
+      "pdfPage": 384,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-15-exhibit-target-01",
+      "module": "FI-LM15",
+      "name": "Sovereign credit factors matrix",
+      "pdfPage": 397,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-15-exhibit-target-02",
+      "module": "FI-LM15",
+      "name": "Non-sovereign repayment/support tree",
+      "pdfPage": 409,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-15-exhibit-target-03",
+      "module": "FI-LM15",
+      "name": "General obligation versus revenue credit",
+      "pdfPage": 412,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-16-exhibit-target-01",
+      "module": "FI-LM16",
+      "name": "Credit ratio trend dashboard",
+      "pdfPage": 432,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-16-exhibit-target-02",
+      "module": "FI-LM16",
+      "name": "Industry/business risk matrix",
+      "pdfPage": 427,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-16-exhibit-target-03",
+      "module": "FI-LM16",
+      "name": "Priority of claims waterfall",
+      "pdfPage": 440,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-16-exhibit-target-04",
+      "module": "FI-LM16",
+      "name": "Issuer versus issue rating bridge",
+      "pdfPage": 443,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-17-exhibit-target-01",
+      "module": "FI-LM17",
+      "name": "Participants and asset transfer flow",
+      "pdfPage": 463,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-17-exhibit-target-02",
+      "module": "FI-LM17",
+      "name": "Issuer/investor/economy benefits matrix",
+      "pdfPage": 457,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-17-exhibit-target-03",
+      "module": "FI-LM17",
+      "name": "SPE balance sheet map",
+      "pdfPage": 467,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-18-exhibit-target-01",
+      "module": "FI-LM18",
+      "name": "Covered bond/ABS claim comparison",
+      "pdfPage": 480,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-18-exhibit-target-02",
+      "module": "FI-LM18",
+      "name": "Credit loss waterfall",
+      "pdfPage": 485,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-18-exhibit-target-03",
+      "module": "FI-LM18",
+      "name": "Revolving versus amortizing pools",
+      "pdfPage": 489,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-18-exhibit-target-04",
+      "module": "FI-LM18",
+      "name": "CLO cash flow order",
+      "pdfPage": 497,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-19-exhibit-target-01",
+      "module": "FI-LM19",
+      "name": "Prepayment contraction/extension timeline",
+      "pdfPage": 512,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-19-exhibit-target-02",
+      "module": "FI-LM19",
+      "name": "PAC/support principal allocation",
+      "pdfPage": 525,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-19-exhibit-target-03",
+      "module": "FI-LM19",
+      "name": "Mortgage pool weight table",
+      "pdfPage": 523,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    },
+    {
+      "id": "fi-19-exhibit-target-04",
+      "module": "FI-LM19",
+      "name": "CMBS balloon and call protection map",
+      "pdfPage": 532,
+      "status": "original_pedagogical_target",
+      "sourceRelationship": "Original visualization of source concept; do not reproduce source table data or artwork"
+    }
+  ],
+  "tools": [
+    {
+      "module": "FI-LM1",
+      "name": "Instrument and covenant classifier",
+      "inputs": "Issuer, maturity, coupon, seniority, repayment source, covenant action",
+      "outputs": "Feature labels and covenant classification",
+      "mathematicalDependencies": "Rule-based source taxonomy; no numeric model",
+      "edgeCases": "Ambiguous covenant action requires context; missing repayment source",
+      "proposedUnitTests": "Positive/negative covenant cases; callable versus putable rights; unknown inputs",
+      "learningPurpose": "Features, indenture, repayment sources, seniority and covenants; interpret coupon and yield distinctions without new calculation records.",
+      "status": "planned_only"
+    },
+    {
+      "module": "FI-LM2",
+      "name": "Cash flow and contingency explorer",
+      "inputs": "Par, periodic rate, periods, balloon amount, reset rate, conversion price and share price",
+      "outputs": "Payment schedule, balances, conversion ratio/value and option rights",
+      "mathematicalDependencies": "Level-payment annuity; interest=opening balance*rate; principal=payment-interest",
+      "edgeCases": "Zero rate analytic limit; balloon below par; prohibit non-integer periods and zero conversion price",
+      "proposedUnitTests": "Balance conservation; zero-rate limit; final principal; ratio*share price; issuer/investor option classification",
+      "learningPurpose": "Bullet, amortizing, floating, inflation-linked and deferred flows; callable, putable and convertible contingencies; legal and tax treatment.",
+      "status": "planned_only"
+    },
+    {
+      "module": "FI-LM3",
+      "name": "Market segment and trading navigator",
+      "inputs": "Issuer, investor mandate, instrument maturity and market stage",
+      "outputs": "Segment/index eligibility and trading process comparison",
+      "mathematicalDependencies": "Source-defined segment and index criteria",
+      "edgeCases": "Combined investor mandates; hypothetical index exclusions need labels",
+      "proposedUnitTests": "Government/corporate/securitized cases; primary versus secondary; ineligible index constituents",
+      "learningPurpose": "Issuer/investor segments, indexes, issuance processes and liquidity; compare dealer bond markets with equity trading.",
+      "status": "planned_only"
+    },
+    {
+      "module": "FI-LM4",
+      "name": "Repo collateral and funding lab",
+      "inputs": "Collateral value, initial margin, repo rate, days/year basis, current cash liability",
+      "outputs": "Cash advanced, haircut, repurchase amount and variation margin",
+      "mathematicalDependencies": "Equations 1-3 plus simple repo interest",
+      "edgeCases": "Margin vs haircut distinct; zero days; negative rate allowed with positive repurchase; collateral shortfall sign",
+      "proposedUnitTests": "102% margin gives reciprocal cash; margin-to-haircut conversion; 30/360 interest; positive/negative margin calls",
+      "learningPurpose": "Loan and security funding, bank funding, repo collateral/margin and IG versus HY issuance; repo amount and collateral calls.",
+      "status": "planned_only"
+    },
+    {
+      "module": "FI-LM5",
+      "name": "Government issuance navigator",
+      "inputs": "Issuer category, funding need, auction stage and issue seasoning",
+      "outputs": "Funding/auction/trading classification",
+      "mathematicalDependencies": "Government issuer and market-process rules",
+      "edgeCases": "Implicit support does not guarantee debt; on/off-run liquidity not absolute",
+      "proposedUnitTests": "Sovereign/agency/local/supranational cases; on/off-run classification; corporate comparison",
+      "learningPurpose": "Sovereign funding, auctions, on/off-the-run trading; agencies, regional authorities and supranationals.",
+      "status": "planned_only"
+    },
+    {
+      "module": "FI-LM6",
+      "name": "Bond pricing and settlement lab",
+      "inputs": "Par, coupon, yield, frequency, maturity and settlement/day-count choice",
+      "outputs": "Cash flows, PV, YTM, full/flat price and accrued interest",
+      "mathematicalDependencies": "PV sum, bounded monotone YTM root, fractional-period price and AI",
+      "edgeCases": "Zero yield; negative yield > -frequency; coupon-date boundary; 30/360 vs actual/actual rules",
+      "proposedUnitTests": "Par when coupon=yield; monotone price/yield; clean+AI=full; zero coupon; 43/184 versus 42/180 fractions",
+      "learningPurpose": "Discount promised cash flows; solve YTM; clean/full prices and day counts; price-feature relations and matrix interpolation.",
+      "status": "planned_only"
+    },
+    {
+      "module": "FI-LM7",
+      "name": "Yield and spread comparator",
+      "inputs": "APR frequencies, flat/full prices, coupons, call schedule, benchmark curve and supplied option cost",
+      "outputs": "Equivalent yield, current/call/worst yield and G/I/Z/OAS measures",
+      "mathematicalDependencies": "Equivalent accumulation; price root; spot-discount spread root; OAS subtraction",
+      "edgeCases": "No call schedule means no YTC; quote basis and bps explicit; OAS input supplied rather than modeled",
+      "proposedUnitTests": "Equivalent APR accumulation; call-date minimum; benchmark subtraction; Z-spread reproduces price; input units",
+      "learningPurpose": "Periodicity conversions, current/call/worst yields and benchmark, zero-volatility and option-adjusted spreads; do not implement an option valuation model.",
+      "status": "planned_only"
+    },
+    {
+      "module": "FI-LM8",
+      "name": "FRN and money market quote lab",
+      "inputs": "MRR, QM, DM, par, reset periods, price, maturity days, quote and year basis",
+      "outputs": "Reset-date FRN price, inferred margin, DR/AOR and comparable 365-day yield",
+      "mathematicalDependencies": "Simplified FRN PV; discount/add-on inversions",
+      "edgeCases": "Flat MRR and 30/360 assumptions explicit; 360/365 choice; zero days invalid; maturity <= one year",
+      "proposedUnitTests": "QM=DM gives par; rising DM lowers price; DR vs AOR denominator; quote round trip; source-error fixtures recalculated",
+      "learningPurpose": "Quoted versus discount margin in simplified reset-date FRN valuation; discount/add-on quotes and 360/365-day comparisons.",
+      "status": "planned_only"
+    },
+    {
+      "module": "FI-LM9",
+      "name": "Spot/par/forward curve lab",
+      "inputs": "Period spot or forward rates, cash flow schedule and coupon frequency",
+      "outputs": "Discount factors, par coupon, implied forwards and price with tables/curves",
+      "mathematicalDependencies": "Spot PV, no-arbitrage accumulation and par solution",
+      "edgeCases": "Matching period units; negative rates above -1; missing curve point; no extrapolation by default",
+      "proposedUnitTests": "Spot->forward->spot round trip; flat curves coincide; price at par coupon; use 2y/3y rates for 2y1y",
+      "learningPurpose": "Spot discounting, par coupon, forward no-arbitrage and curve relationships; chain forward rates into spot discounts.",
+      "status": "planned_only"
+    },
+    {
+      "module": "FI-LM10",
+      "name": "Investment horizon and duration lab",
+      "inputs": "Coupon, price, maturity, yield/reinvestment shock, holding horizon",
+      "outputs": "Coupon FV, sale value, horizon return, Macaulay duration and gap",
+      "mathematicalDependencies": "PV weights; coupon FV; horizon root; gap=duration-horizon",
+      "edgeCases": "Horizon after maturity prohibited; zero horizon invalid; settlement fractional time; coupon-date treatment",
+      "proposedUnitTests": "PV weights sum one; zero coupon duration=maturity; horizon near duration offsets small shocks; annualization",
+      "learningPurpose": "Coupon, reinvestment and sale-price return; investment horizon versus duration; Macaulay PV weights and duration gap.",
+      "status": "planned_only"
+    },
+    {
+      "module": "FI-LM11",
+      "name": "Duration and basis point risk lab",
+      "inputs": "Cash flows/yield/frequency, full price, shock size and position par",
+      "outputs": "Exact/approximate duration, money duration, PVBP/BPV and sensitivity graph",
+      "mathematicalDependencies": "Macaulay/(1+y/m); symmetric price bumps; position-value scaling",
+      "edgeCases": "Do not mix percent-par price and currency; shock >0; zero-coupon and FRN reset boundaries",
+      "proposedUnitTests": "5bp central difference converges; 1bp PVBP; currency scaling; annual vs periodic; finite perpetuity rate",
+      "learningPurpose": "Modified/approximate/money duration and PVBP; annual versus periodic units; zero, perpetuity and FRN reset properties.",
+      "status": "planned_only"
+    },
+    {
+      "module": "FI-LM12",
+      "name": "Convexity and portfolio lab",
+      "inputs": "Bond cash flows, yields, shocks, market values and per-bond duration/convexity",
+      "outputs": "Exact vs estimated prices, convexity and value-weighted portfolio risk",
+      "mathematicalDependencies": "Second derivative/finite difference; annual convexity scaling; weighted means",
+      "edgeCases": "Use full market values; no negative weights for long-only plan; positive total value; parallel-shift assumption",
+      "proposedUnitTests": "Zero shock no change; error improvement for supported small shocks; 1/m^2 scaling; weights sum one; heterogeneous yield caveat",
+      "learningPurpose": "Convexity and linear approximation errors; money convexity; value-weighted portfolio measures and parallel-shift limitations.",
+      "status": "planned_only"
+    },
+    {
+      "module": "FI-LM13",
+      "name": "Curve risk scenario lab",
+      "inputs": "Supplied PV-/PV0/PV+, curve shock, effective statistics, key rate shocks and empirical scenarios",
+      "outputs": "Effective measures, price changes and key rate contributions",
+      "mathematicalDependencies": "Central differences with benchmark shock; effective price approximation; key rate summation",
+      "edgeCases": "Repriced values supplied; no new option pricing engine; negative effective convexity valid; not every curve shock parallel",
+      "proposedUnitTests": "Supplied price fixtures; negative convexity; key rate sum; YTM vs curve unit distinction; flight-to-quality interpretation",
+      "learningPurpose": "Curve-based effective measures with supplied repriced values; key rate sensitivities and empirical versus analytical duration.",
+      "status": "planned_only"
+    },
+    {
+      "module": "FI-LM14",
+      "name": "Credit loss and spread lab",
+      "inputs": "Default probability, exposure, recovery, yield spread, duration, convexity and spread shock",
+      "outputs": "LGD/EL, compensation comparison and approximate price change",
+      "mathematicalDependencies": "EL=PD*exposure*(1-RR); percentage LGD for spread comparison; reuse duration/convexity",
+      "edgeCases": "Currency loss never compared directly with bps; PD/RR in [0,1]; approximation not a complete pricing model",
+      "proposedUnitTests": "PD=0 and RR=1 yield zero loss; loss currency vs rate; spread units; convexity scale; wider spreads lower price for small shocks",
+      "learningPurpose": "Default probability, exposure, recovery and loss; rating limits and spread drivers; reuse duration/convexity for spread shocks.",
+      "status": "planned_only"
+    },
+    {
+      "module": "FI-LM15",
+      "name": "Government credit evidence navigator",
+      "inputs": "Issuer type, institutional factors, fiscal/external metrics and repayment support",
+      "outputs": "Evidence checklist and ability/willingness assessment",
+      "mathematicalDependencies": "Qualitative factors in official source; no synthetic rating score",
+      "edgeCases": "Missing data flags; local currency does not imply no default; implicit support not guarantee",
+      "proposedUnitTests": "Ability versus willingness cases; local/revenue/agency debt; inconsistent evidence; no invented agency rating",
+      "learningPurpose": "Sovereign ability/willingness to pay; qualitative/quantitative evidence; local, agency, development bank and supranational credit.",
+      "status": "planned_only"
+    },
+    {
+      "module": "FI-LM16",
+      "name": "Corporate credit ratio and seniority lab",
+      "inputs": "Financial statements/cash flows, debt, cash, interest, collateral and ranking",
+      "outputs": "Profitability/coverage/leverage ratios, trend interpretation and claim order",
+      "mathematicalDependencies": "FFO/RCF source conventions; reuse EBIT margin, interest coverage and debt/EBITDA from frozen FSA",
+      "edgeCases": "Zero/negative EBITDA and net debt shown as not meaningful; cash-flow conventions explicit; no automatic credit rating",
+      "proposedUnitTests": "FFO=256 and debt=1280 gives 20%; signed cash flows; zero denominators; ranking; recompute changed credit table",
+      "learningPurpose": "Business and financial risk, coverage/leverage/profitability ratios; secured/unsecured seniority, recovery and issuer/issue ratings.",
+      "status": "planned_only"
+    },
+    {
+      "module": "FI-LM17",
+      "name": "Securitization process navigator",
+      "inputs": "Originator, pool, SPE, servicer, transfer and investor funding",
+      "outputs": "Asset/cash flow path and bankruptcy-remoteness implications",
+      "mathematicalDependencies": "Source-defined securitization stages and legal roles",
+      "edgeCases": "True sale and legal isolation cannot be guaranteed from a label; synthetic case distinctions only if source supported",
+      "proposedUnitTests": "Assets vs liabilities; issuer/investor benefit cases; servicer vs originator; SPE isolation explanation",
+      "learningPurpose": "Securitization benefits, asset transfer, originator, servicer, SPE and investors; bankruptcy remoteness and funding trade-offs.",
+      "status": "planned_only"
+    },
+    {
+      "module": "FI-LM18",
+      "name": "ABS credit waterfall lab",
+      "inputs": "Pool cash/distributions, expenses, tranche principal/rates, losses and enhancement",
+      "outputs": "Coupon/principal allocation, junior-first loss absorption and remaining protection",
+      "mathematicalDependencies": "Conservation and ordered allocation, source-supported credit tranching",
+      "edgeCases": "Losses above total principal; zero available cash; covered-bond dual recourse shown separately; no invented CLO triggers",
+      "proposedUnitTests": "Loss below/at/above junior tranche; cash conservation; reserve/excess-spread treatment; revolving vs amortization classification",
+      "learningPurpose": "Covered bonds versus ABS, enhancement and credit tranching; card/solar pools and CLO cash flows/risks.",
+      "status": "planned_only"
+    },
+    {
+      "module": "FI-LM19",
+      "name": "Mortgage pool and tranche lab",
+      "inputs": "Mortgage balances/rates/months, property values, debt income/service, scheduled and early principal",
+      "outputs": "WAC/WAM, LTV/DTI/DSC and sequential/PAC-support scenarios",
+      "mathematicalDependencies": "Current-balance weighted averages; reused amortization; source-defined time tranching",
+      "edgeCases": "Zero pool balance invalid; monthly/annual income units; PAC ranges supplied; no prediction of prepayment or new PSA model",
+      "proposedUnitTests": "WAC/WAM use current balance; DTI monthly income; zero debt service; sequential conservation; support exhaustion; balloon risk cases",
+      "learningPurpose": "Prepayment and time tranching, residential mortgage features, agency/non-agency pools, CMOs/PAC-support and CMBS risks.",
+      "status": "planned_only"
+    }
+  ]
+}

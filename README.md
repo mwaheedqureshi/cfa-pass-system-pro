@@ -153,3 +153,8 @@ Progress uses the versioned key `cfa-pass-progress`. Safe defaults are restored 
 ## Educational content policy
 
 Write original explanations, examples, and questions. Do not reproduce CFA Institute curriculum text, official questions, provider notes, logos, or visual identity. Published learning outcomes may be referenced as curriculum metadata and must be labeled separately from independent teaching content.
+
+
+## Fixed Income mapping milestone v1.11.0
+
+Official 2027 Fixed Income mapping is verified: 19 modules, 51 LOS, zero public lessons or other learning assets. Planned estimates: 819 official-target + 204 supplementary questions and flashcards, 193 examples, 63 formula candidates, 66 original exhibits and 19 tools. A 114-question comprehensive assessment is designed only. See `docs/FIXED_INCOME_2027_MAPPING.md`, `docs/FIXED_INCOME_2027_TARGET_MANIFEST.md` and `docs/FIXED_INCOME_RELEASE_PLAN.md`. Production and mathematical verification remain pending. Existing frozen subjects and learner progress are preserved. FI-LM1 requires a separately authorized sprint.

@@ -1,0 +1,30 @@
+# Fixed Income production and release plan
+
+v1.11.0 establishes the complete source-backed planning capability after v1.10.13. This follows topic mapping milestones v1.7.0/v1.8.0 and subsequent v1.9/v1.10 topic sequencing; a minor release is appropriate for the new 19-module map, validation gate and full production design. Historical v6.0 remains a topic-completion placeholder, not this mapping version.
+
+- v1.11.1: FI-LM1 — Fixed-Income Instrument Features. Planned, separate authorization required.
+- v1.11.2: FI-LM2 — Fixed-Income Cash Flows and Types. Planned, separate authorization required.
+- v1.11.3: FI-LM3 — Fixed-Income Issuance and Trading. Planned, separate authorization required.
+- v1.11.4: FI-LM4 — Fixed-Income Markets for Corporate Issuers. Planned, separate authorization required.
+- v1.11.5: FI-LM5 — Fixed-Income Markets for Government Issuers. Planned, separate authorization required.
+- v1.11.6: FI-LM6 — Fixed-Income Bond Valuation: Prices and Yields. Planned, separate authorization required.
+- v1.11.7: FI-LM7 — Yield and Yield Spread Measures for Fixed-Rate Bonds. Planned, separate authorization required.
+- v1.11.8: FI-LM8 — Yield and Yield Spread Measures for Floating-Rate Instruments. Planned, separate authorization required.
+- v1.11.9: FI-LM9 — The Term Structure of Interest Rates: Spot, Par, and Forward Curves. Planned, separate authorization required.
+- v1.11.10: FI-LM10 — Interest Rate Risk and Return. Planned, separate authorization required.
+- v1.11.11: FI-LM11 — Yield-Based Bond Duration Measures and Properties. Planned, separate authorization required.
+- v1.11.12: FI-LM12 — Yield-Based Bond Convexity and Portfolio Properties. Planned, separate authorization required.
+- v1.11.13: FI-LM13 — Curve-Based and Empirical Fixed-Income Risk Measures. Planned, separate authorization required.
+- v1.11.14: FI-LM14 — Credit Risk. Planned, separate authorization required.
+- v1.11.15: FI-LM15 — Credit Analysis for Government Issuers. Planned, separate authorization required.
+- v1.11.16: FI-LM16 — Credit Analysis for Corporate Issuers. Planned, separate authorization required.
+- v1.11.17: FI-LM17 — Fixed-Income Securitization. Planned, separate authorization required.
+- v1.11.18: FI-LM18 — Asset-Backed Security (ABS) Instrument and Market Features. Planned, separate authorization required.
+- v1.11.19: FI-LM19 — Mortgage-Backed Security (MBS) Instrument and Market Features. Planned, separate authorization required.
+- v1.11.20: planned aggregate source/mathematical/content/integration verification, comprehensive assessment, then content freeze. Separate authorization required.
+
+Each production sprint: refresh relevant source discovery and errata evidence, read exact private LOS, verify boundaries and calculation conventions, write original lesson/examples/exhibits, independently recompute calculations, resolve source discrepancies, produce classified questions/cards and audited formula records/reuse, test interactive service and UI, integrate search/practice/bookmarks/progress/chapter exam, complete per-module evidence, run `npm run check`, update governance/release notes, and commit the authorized module only. Counts are estimates; deviations require explanations rather than padding.
+
+Aggregate gate: fresh library inventory; all 19 modules and 51 LOS audited; formula/terminology consistency across pricing/risk/credit/securitization; item uniqueness, position balance, independent recalculation and per-LOS coverage; integration/persistence tests; comprehensive assessment; resolve blocking defects before claiming content-frozen. Preserve frozen Quantitative, Economics, Corporate Issuers, FSA and Equity. Ethics and Equity production continue to require official 2027 material only.
+
+Mapping release checklist: governance/worktree read; full source extraction; two-pass recursive discovery; exact LOS/page map; 2026 comparison; target/formula/exhibit/tool/assessment plans; private scaffolds; validator and pipeline; frozen-content/no-production checks; full tests/lint/build; governance/release notes; review and scoped commit; no push. Stop after the mapping commit. FI-LM1 production is not authorized.

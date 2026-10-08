@@ -12,9 +12,9 @@ Build a reliable, premium-quality study system in deliberate, verifiable release
 
 ## Release state
 
-- **Current release:** v1.10.13 — Equity full verification and content freeze
-- **Current status:** Equity Investments is VERIFIED AND CONTENT-FROZEN: 12 of 12 official modules and all 37 official LOS, aggregate-certified. Corporate Issuers remains verified and content-frozen.
-- **Next release:** Requires separate authorization; do not begin any new topic without approval.
+- **Current release:** v1.11.0 — Fixed Income official 2027 mapping and production planning
+- **Current status:** Fixed Income mapping is verified at 19 official modules and 51 LOS; content production is pending. Quantitative Methods, Economics, FSA, Corporate Issuers and Equity remain VERIFIED AND CONTENT-FROZEN.
+- **Next release:** FI-LM1 production requires separate authorization.
 
 ## Current repository statistics
 
@@ -48,7 +48,7 @@ Measured on 2026-08-24 for the v1.10.13 release.
 | Financial Statement Analysis | 12 | VERIFIED AND CONTENT-FROZEN |
 | Corporate Issuers | 7 (CI-LM1–CI-LM7; 22/22 LOS certified) | VERIFIED AND CONTENT-FROZEN |
 | Equity Investments | 12 of 12 (EQ-LM1–LM12; 37/37 LOS certified) | VERIFIED AND CONTENT-FROZEN |
-| Fixed Income | 0 | Planned |
+| Fixed Income | 0 | Mapping verified: 19 modules / 51 LOS; content pending |
 | Derivatives | 0 | Planned |
 | Alternative Investments | 0 | Planned |
 | Portfolio Management | 0 | Planned |
@@ -134,3 +134,8 @@ Use Conventional Commits: `type(scope): concise imperative summary`. Common type
 ## Definition of Done
 
 A release is done only when its authorized scope is implemented without unrelated changes; self-review is complete; content and data links are valid; required tests and validation pass; production build passes; documentation, release notes, master status, curriculum status where relevant, and known issues are current; no private reference artifacts are exposed; remaining limitations are stated honestly; and the recommended commit message is provided.
+
+
+## Fixed Income mapping milestone v1.11.0
+
+Official 2027 Fixed Income mapping is verified: 19 modules, 51 LOS, zero public lessons or other learning assets. Planned estimates: 819 official-target + 204 supplementary questions and flashcards, 193 examples, 63 formula candidates, 66 original exhibits and 19 tools. A 114-question comprehensive assessment is designed only. See `docs/FIXED_INCOME_2027_MAPPING.md`, `docs/FIXED_INCOME_2027_TARGET_MANIFEST.md` and `docs/FIXED_INCOME_RELEASE_PLAN.md`. Production and mathematical verification remain pending. Existing frozen subjects and learner progress are preserved. FI-LM1 requires a separately authorized sprint.

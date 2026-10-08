@@ -60,7 +60,7 @@ Roadmap entries define release boundaries, not permission to implement later wor
 | v3.0 | Financial Statement Analysis | Superseded — FSA is planned to complete across v1.8.0-v1.8.13 rather than as a single v3.0 milestone, mirroring the Economics sequencing; row retained for historical sequencing only |
 | v4.0 | Corporate Issuers | Superseded — Corporate Issuers is being delivered across v1.9.1–v1.9.8; row retained for historical sequencing only |
 | v5.0 | Equity | Complete Equity Investments |
-| v6.0 | Fixed Income | Complete Fixed Income |
+| v6.0 | Fixed Income | Historical topic-completion placeholder; mapping delivered v1.11.0; production proposed v1.11.1–v1.11.19, certification v1.11.20, all separately authorized |
 | v7.0 | Derivatives | Complete Derivatives |
 | v8.0 | Alternative Investments | Complete Alternative Investments |
 | v9.0 | Portfolio Management | Complete Portfolio Management |
@@ -74,3 +74,12 @@ Roadmap entries define release boundaries, not permission to implement later wor
 - A later milestone does not authorize scope expansion in the current sprint.
 - Update this roadmap when sequencing changes; record unscheduled work in `KNOWN_ISSUES.md`.
 - Major topic milestones require verified mapping, original content, complete learning assets, validation, tests, and release documentation.
+
+
+## Fixed Income sequence
+
+- v1.11.0: complete official 2027 mapping and production design (19 modules, 51 LOS); no public production.
+- v1.11.1–v1.11.19: one module per separately authorized sprint, in official order.
+- v1.11.20: separately authorized aggregate verification, comprehensive assessment and content freeze.
+
+See `docs/FIXED_INCOME_RELEASE_PLAN.md`. Mapping-stage targets are estimates, not certification minima.

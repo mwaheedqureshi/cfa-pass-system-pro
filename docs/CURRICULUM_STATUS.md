@@ -127,4 +127,9 @@ Equity Investments is **VERIFIED AND CONTENT-FROZEN** for the official CFA Level
 
 Future Equity changes are limited to verified defects, official curriculum changes, mathematical corrections, accessibility fixes, and security or compatibility fixes.
 
-All other topics remain pending official mapping.
+Fixed Income is mapping-verified at v1.11.0 (19 modules / 51 LOS), with no public production assets. Derivatives, Alternative Investments, Portfolio Management and Ethics remain pending official mapping.
+
+
+## Fixed Income
+
+Mapping verified against the official 2027 `FI 2027.pdf` (553 pages): all 19 module titles and 51 exact LOS, page ranges, source equation/example/exhibit/practice anchors, dependencies and production estimates are recorded. This is not content verification or freeze: 0/19 lessons produced, no questions/cards/formulas/tools shipped. Source-example inconsistencies and scan limitations are disclosed in `FIXED_INCOME_CHANGE_ANALYSIS.md` and `FIXED_INCOME_SOURCE_INVENTORY.md`. See the full map, manifest, interactive and assessment plans. FI-LM1 production is separately authorized only.
