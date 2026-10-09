@@ -256,6 +256,6 @@ Located 5 named EXAMPLE blocks and 8 numbered exhibit labels; these are locator 
 
 End-of-module practice: 13 numbered items, PDF 537-541; solutions PDF 542-545. Opening self-assessment and in-module checks are additional coverage, never counted as new bank items.
 
-## Production status v1.11.2
+## Production status v1.11.3
 
-The source map remains authoritative. FI-LM1 and FI-LM2 are produced and independently verified (2/19 modules, 4/51 LOS); LM3-LM19 retain their original mappings and pending production state. See release notes and the target manifest for actual counts.
+The source map remains authoritative. FI-LM1–LM3 are produced and independently verified (3/19 modules, 7/51 LOS); LM4–LM19 retain their original mappings and pending production state. See release notes and the target manifest for actual counts.

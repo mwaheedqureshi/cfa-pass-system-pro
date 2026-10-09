@@ -10,11 +10,11 @@ import {buildSearchIndex,matchSearch} from '../services/searchService';
 import {defaultProgress,parseProgress} from '../services/progressService';
 const id='fixed-income-01-fixed-income-instrument-features';
 describe('Fixed Income LM1 publication and integration',()=>{
- it('preserves LM1 while publishing LM2 and leaving 17 modules pending',()=>{
-  expect(officialFixedIncomeModules).toHaveLength(19);expect(fixedIncomeLessonIds).toEqual([id,'fixed-income-02-fixed-income-cash-flows-and-types']);
-  expect(officialFixedIncomeModules.slice(2).every(m=>m.status==='pending'&&m.studyLessonId===null)).toBe(true);
-  expect(fixedIncomeProgress.verifiedLosCount).toBe(4);expect(fixedIncomeProgress.status).toBe('partially-verified');
-  expect(lessons.filter(l=>l.topicId==='fixed-income').map(l=>l.id)).toEqual([id,'fixed-income-02-fixed-income-cash-flows-and-types']);
+ it('preserves LM1 while publishing LM2/LM3 and leaving 16 modules pending',()=>{
+  expect(officialFixedIncomeModules).toHaveLength(19);expect(fixedIncomeLessonIds).toEqual([id,'fixed-income-02-fixed-income-cash-flows-and-types','fixed-income-03-fixed-income-issuance-and-trading']);
+  expect(officialFixedIncomeModules.slice(3).every(m=>m.status==='pending'&&m.studyLessonId===null)).toBe(true);
+  expect(fixedIncomeProgress.verifiedLosCount).toBe(7);expect(fixedIncomeProgress.status).toBe('partially-verified');
+  expect(lessons.filter(l=>l.topicId==='fixed-income').map(l=>l.id)).toEqual([id,'fixed-income-02-fixed-income-cash-flows-and-types','fixed-income-03-fixed-income-issuance-and-trading']);
   expect(getTopic('fixed-income')?.status).toBe('available');expect(getLesson(id)?.formulaIds).toEqual([]);
  });
  it('finds lesson, question, card and tool through covenant search',()=>{

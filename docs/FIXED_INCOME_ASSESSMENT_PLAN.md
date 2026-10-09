@@ -1,6 +1,6 @@
 # Fixed Income assessment plan
 
-LM1 chapter exam implemented at v1.11.1: 12 unique official-target questions, six per LOS, 18 minutes timed or untimed, local pause/resume/reload and outcome/confidence review. LM2 adds a 12-question exam drawing nine LOS1 and three LOS2 official items, 18 minutes or untimed, with confidence, pause/resume/reload, corrupt-state rejection and review. LM3+ chapter and comprehensive assessments remain planning-only. Official-target questions are original questions aligned to official LOS, never copied official questions.
+LM1 chapter exam implemented at v1.11.1: 12 unique official-target questions, six per LOS, 18 minutes timed or untimed, local pause/resume/reload and outcome/confidence review. LM2 adds a 12-question exam drawing nine LOS1 and three LOS2 official items, 18 minutes or untimed, with confidence, pause/resume/reload, corrupt-state rejection and review. LM3 adds12official questions,4per LOS,18minutes or untimed, with the same persistence/confidence/review behavior. LM4+ chapter and comprehensive assessments remain planning-only. Official-target questions are original questions aligned to official LOS, never copied official questions.
 
 | Module | Ordered LOS official-question allocation | Calculation estimate | Chapter exam draw | Comprehensive draw |
 |---|---|---:|---:|---:|
@@ -33,3 +33,6 @@ Comprehensive design: 114 official questions, six from each of 19 modules, 171 m
 Reuse `selectBalancedAssessment`, `assessmentScore`, `confidenceBreakdown`, QuestionCard, AnswerExplanation and ConfidenceSelector. Existing selector balances modules but does not guarantee LOS/difficulty/answer quotas; add a separately authorized typed Fixed Income blueprint and tests at aggregate certification. `moduleBreakdown` needs Fixed Income resolution then; do not change its frozen-topic behavior now. Follow Equity persistence shape (IDs, index, answers, remaining seconds, paused) with a separate versioned key `cfa-pass-fixed-income-assessment-v1`; validate IDs and state on reload, preserve selected-answer/confidence state during pause, freeze timer while paused, and reject stale/missing banks without losing unrelated storage.
 
 Required future tests: all 19 modules/51 LOS covered, deterministic seed, no duplicate IDs, official filter, shortage handling, exact blueprint totals, choice/explanation pairing, confidence scoring, pause/resume/reload, corrupt storage and absent IDs, timeout/completion, no cross-topic storage mutation. Progress counts only produced and content-verified modules; mapping alone remains zero completed lessons.
+
+
+LM3 selection/integration regression:16 tests (7 selector, 9 component). No supplementary questions enter chapter draws. Existing LM1 six/six and LM2 nine/three behavior is unchanged. Fixed Income comprehensive assessment remains unimplemented.

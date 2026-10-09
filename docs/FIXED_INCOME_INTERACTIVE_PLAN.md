@@ -1,6 +1,6 @@
 # Fixed Income interactive learning plan
 
-19 tools planned, one per module; LM1 implemented at v1.11.1 and LM2 at v1.11.2; LM3–LM19 remain unimplemented. Each draws only on the corresponding 2027 module and dependencies. Keep numerical services pure, deterministic and separate from React. Use labeled controls, keyboard operation, textual table alternatives, non-color distinctions, responsive charts and explicit assumptions.
+19 tools planned, one per module; LM1 implemented at v1.11.1 LM2 at v1.11.2 and LM3 at v1.11.3; LM4–LM19 remain unimplemented. Each draws only on the corresponding 2027 module and dependencies. Keep numerical services pure, deterministic and separate from React. Use labeled controls, keyboard operation, textual table alternatives, non-color distinctions, responsive charts and explicit assumptions.
 
 ## FI-LM1: Instrument and covenant classifier
 
@@ -174,3 +174,6 @@
 - Proposed tests: WAC/WAM use current balance; DTI monthly income; zero debt service; sequential conservation; support exhaustion; balloon risk cases.
 
 LM2 implemented: CashFlowContingencyExplorer is lazy-loaded with pure fixedIncomeCashFlowService. Explicit equal end periods, bounded integer counts, periodic rate, balloon, annual coupon/frequency, negative unfloored reference, index ratios and fractional conversion assumptions. Invalid inputs hide results; maturity floor is separate; contingencies classified rather than option-priced. 35 calculation/component tests; chapter selection/persistence tested separately. No new dependency.
+
+
+LM3 implemented: labeled hypothetical aggregate, USD EM-sovereign and EUR corporate SRI profiles; inclusive size/maturity/rating screens, separate credit/ESG tests, entry/retention distinction, primary/secondary comparisons.33 tests (29 pure, 4 component); no percentage inputs or rounding model because classification uses rules. Combined investor needs require reading actual mandates; typical roles are not exclusive. Navigator chunk 6.76 kB/2.74 kB gzip.

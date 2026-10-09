@@ -29,15 +29,17 @@ assert.equal((lesson.match(/^### Worked example /gm)??[]).length,6);assert.equal
 for(const heading of ['1. Read the claim','2. Read the indenture','Common mistakes','Exam tips','Quick revision sheet','30-second summary'])assert.ok(lesson.includes(heading));
 assert.ok(lesson.includes('negative pledge')&&lesson.includes('one year or less'));
 assert.equal((await readdir('src/data/formulas')).filter(f=>f.startsWith('fixed-income')).length,1);
-assert.deepEqual(await readdir('public/content/fixed-income'),['01-fixed-income-instrument-features.md','02-fixed-income-cash-flows-and-types.md']);
+assert.deepEqual(await readdir('public/content/fixed-income'),['01-fixed-income-instrument-features.md','02-fixed-income-cash-flows-and-types.md','03-fixed-income-issuance-and-trading.md']);
 for(const [audit,count] of [['lesson',2],['example',6],['question',40],['flashcard',40],['formula',0],['exhibit',3],['tool',1]]){const result=await json(`${evidence}/${audit}-audit.json`);assert.equal(result.auditStatus,'verified');assert.equal(result.items.length,count);assert.ok(result.items.every(x=>x.result==='verified'))}
 const qi=await json(`${evidence}/question-audit.json`);for(const q of questions){const a=qi.items.find(x=>x.id===q.id);assert.equal(a.verifiedAnswer,q.choices[q.correctChoiceIndex]);assert.equal(a.answerIndex,q.correctChoiceIndex)}
 const calculations=await json(`${evidence}/independent-calculations.json`);assert.equal(calculations.allPassed,true);assert.equal(calculations.sourceDiscrepancies.length,4);
 const mock=await json(`${evidence}/mock-coverage.json`);assert.equal(mock.reviewedItems,0);assert.equal(mock.acceptedItems,0);
 const limits=await json(`${evidence}/source-limitations.json`);assert.equal(limits.scannedPdfsUnreviewed,31);
 const manifest=await readFile('src/content/lessonManifest.ts','utf8');assert.ok(manifest.includes(`"id": "${id}"`));
-for(const file of ['src/pages/PracticePage.tsx','src/pages/FlashcardsPage.tsx','src/hooks/useSearch.ts','src/components/lessons/LessonResources.tsx','src/components/lessons/LessonInteractiveTools.tsx','src/pages/TopicPage.tsx','src/pages/FormulaPage.tsx'])assert.ok((await readFile(file,'utf8')).includes(id),`Integration missing: ${file}`);
-assert.equal((await json('package.json')).version,'1.11.2');const lock=await json('package-lock.json');assert.equal(lock.version,'1.11.2');assert.equal(lock.packages[''].version,'1.11.2');
+const bankRegistry=await readFile('src/services/fixedIncomeContentService.ts','utf8');
+assert.ok(bankRegistry.includes(id));
+for(const file of ['src/pages/PracticePage.tsx','src/pages/FlashcardsPage.tsx','src/hooks/useSearch.ts','src/components/lessons/LessonResources.tsx','src/components/lessons/LessonInteractiveTools.tsx','src/pages/TopicPage.tsx','src/pages/FormulaPage.tsx']){const text=await readFile(file,'utf8');const role=file.includes('PracticePage')?'loadFixedIncomeQuestions':file.includes('FlashcardsPage')?'loadFixedIncomeCards':file.includes('FormulaPage')?'loadFixedIncomeFormulas':file.includes('useSearch')?'loadFixedIncomeQuestions,loadFixedIncomeCards,loadFixedIncomeFormulas':null;assert.ok(text.includes(id)||(role&&text.includes(role)&&bankRegistry.includes(id)),`Integration missing: ${file}`)}
+assert.equal((await json('package.json')).version,'1.11.3');const lock=await json('package-lock.json');assert.equal(lock.version,'1.11.3');assert.equal(lock.packages[''].version,'1.11.3');
 // Evidence is pinned to reviewed public outputs, not merely a status label.
 const review=await json(`${evidence}/reviewed-asset-hashes.json`);
 for(const [file,hash] of Object.entries(review.files))assert.equal(createHash('sha256').update(file==='src/content/fixedIncomeCurriculum.ts'?Buffer.from(execFileSync('git',['show','c0032d1:'+file],{encoding:'utf8'}).replaceAll('\n','\r\n')):await readFile(file)).digest('hex'),hash,`Reverification needed: ${file}`);
@@ -45,3 +47,5 @@ for(const mutate of [q=>q[0].supplementary=true,q=>q[0].officialLearningOutcome=
 console.log('FI-LM1 content verified: 2 LOS; questions/cards 32+8; examples 6; exhibits 3; formulas 0; tool 1; independent keys/calculations; strict integration, uniqueness and audit gates; 5 negative checks.');
 
 await import('./validate-fixed-income-lm2.mjs');
+
+await import('./validate-fixed-income-lm3.mjs');

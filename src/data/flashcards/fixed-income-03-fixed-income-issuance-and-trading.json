@@ -1,0 +1,767 @@
+[
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe fixed-income market segments and their issuer and investor participants",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-001",
+    "front": "What are the principal debt-market segmentation axes?",
+    "back": "Issuer sector, credit quality and time to maturity."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe fixed-income market segments and their issuer and investor participants",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-002",
+    "front": "Why can commercial paper suit seasonal working capital?",
+    "back": "Its short tenor can match cash released when seasonal inventory is sold."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe fixed-income market segments and their issuer and investor participants",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-003",
+    "front": "What funding principle connects capital assets and debt tenor?",
+    "back": "Consider aligning long-lived assets with longer-term financing."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe fixed-income market segments and their issuer and investor participants",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-004",
+    "front": "What is the lowest investment-grade rating boundary?",
+    "back": "BBB-minus on S&P/Fitch-style scales and Baa3 on Moody's scale."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe fixed-income market segments and their issuer and investor participants",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-005",
+    "front": "What is a fallen angel?",
+    "back": "Debt downgraded from investment grade into high yield."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe fixed-income market segments and their issuer and investor participants",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-006",
+    "front": "What is a typical money market investor exposure?",
+    "back": "Short-term instruments such as commercial paper, subject to the mandate."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe fixed-income market segments and their issuer and investor participants",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-007",
+    "front": "Why do insurers and pension funds consider bond maturities?",
+    "back": "They can match asset cash flows to future liabilities."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe fixed-income market segments and their issuer and investor participants",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-008",
+    "front": "Who may buy distressed debt as an opportunistic strategy?",
+    "back": "Specialist hedge funds; suitability depends on their mandate and risk tolerance."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe fixed-income market segments and their issuer and investor participants",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-009",
+    "front": "Why can one issuer have many distinct bond instruments?",
+    "back": "Different currencies, maturities and contractual terms produce separate series."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe fixed-income market segments and their issuer and investor participants",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-010",
+    "front": "How should a risk-free sovereign assumption be interpreted?",
+    "back": "As an explicit model assumption, not a guarantee for every government or currency."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe fixed-income market segments and their issuer and investor participants",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-011",
+    "front": "Does a higher long-term yield guarantee a better realized return?",
+    "back": "No. Yield-curve shape and subsequent price changes matter."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe fixed-income market segments and their issuer and investor participants",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-012",
+    "front": "How does available credit differ from a drawn loan balance?",
+    "back": "A commitment is available capacity; the outstanding balance is what has actually been borrowed."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe types of fixed-income indexes",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-013",
+    "front": "What makes a fixed-income benchmark appropriate?",
+    "back": "Its sector, credit, maturity, currency and other rules should fit the strategy being assessed."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe types of fixed-income indexes",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-014",
+    "front": "What does an aggregate bond index represent?",
+    "back": "A broad eligible debt universe spanning multiple sectors."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe types of fixed-income indexes",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-015",
+    "front": "What does a large weight in a debt market-value index mean?",
+    "back": "More eligible debt market value, rather than a guaranteed superior investment."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe types of fixed-income indexes",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-016",
+    "front": "Why can bond-index membership change even without corporate actions?",
+    "back": "Maturity, new issuance and eligibility changes alter constituents."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe types of fixed-income indexes",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-017",
+    "front": "Why use representative sampling for a bond index?",
+    "back": "Many heterogeneous or illiquid issues make full replication difficult in practice."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe types of fixed-income indexes",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-018",
+    "front": "How are inclusive index minimums applied?",
+    "back": "An instrument exactly at a stated minimum qualifies if it meets all other rules."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe types of fixed-income indexes",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-019",
+    "front": "Which maturity measure matters for a remaining-maturity screen?",
+    "back": "Time left to repayment, not the instrument's original tenor."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe types of fixed-income indexes",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-020",
+    "front": "Is an emerging-market external-debt index necessarily high yield only?",
+    "back": "No. Its rating rules may admit some investment-grade sovereign issues."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe types of fixed-income indexes",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-021",
+    "front": "Why distinguish index entry and retention maturity tests?",
+    "back": "A bond may remain eligible under a lower retention threshold after entry."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe types of fixed-income indexes",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-022",
+    "front": "Can an ESG BBB threshold replace a credit BBB-minus threshold?",
+    "back": "No. Test credit quality and ESG criteria separately."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe types of fixed-income indexes",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-023",
+    "front": "Why read an index's cash-reinvestment policy?",
+    "back": "Immediate and rebalance-date reinvestment can produce different return paths."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe types of fixed-income indexes",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-024",
+    "front": "How do currency and issuer geography differ?",
+    "back": "One describes contractual denomination; the other describes the issuer's location or market classification."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "compare primary and secondary fixed-income markets to equity markets",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-025",
+    "front": "What defines a primary bond transaction?",
+    "back": "An issuer sells a new debt claim to raise financing."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "compare primary and secondary fixed-income markets to equity markets",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-026",
+    "front": "Who receives proceeds from a normal secondary bond sale?",
+    "back": "The selling investor, rather than the issuer."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "compare primary and secondary fixed-income markets to equity markets",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-027",
+    "front": "Does a debut bond have the same ownership effect as an equity IPO?",
+    "back": "No. It raises debt financing and may replace existing borrowing."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "compare primary and secondary fixed-income markets to equity markets",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-028",
+    "front": "Why is a repeat bond issue often a new instrument?",
+    "back": "Its issuance date, coupon and maturity can differ from earlier series."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "compare primary and secondary fixed-income markets to equity markets",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-029",
+    "front": "What is a bond reopening?",
+    "back": "Issuing additional principal under an existing bond series, potentially away from par."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "compare primary and secondary fixed-income markets to equity markets",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-030",
+    "front": "What does shelf registration facilitate?",
+    "back": "Future offerings within an updated framework, with actual issuance still requiring a transaction."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "compare primary and secondary fixed-income markets to equity markets",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-031",
+    "front": "How does underwriting differ from best efforts?",
+    "back": "The underwriter commits to placement under agreed terms; a best-efforts agent does not guarantee sale."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "compare primary and secondary fixed-income markets to equity markets",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-032",
+    "front": "What characterizes best-efforts issuance?",
+    "back": "An agent attempts placement for compensation without guaranteeing the entire sale."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "compare primary and secondary fixed-income markets to equity markets",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-033",
+    "front": "What distinguishes private placement from public offering?",
+    "back": "A private placement targets a selected investor or group."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "compare primary and secondary fixed-income markets to equity markets",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-034",
+    "front": "Does electronic bond trading necessarily mean an equity-style exchange?",
+    "back": "No. Electronic platforms can support quote-driven dealer trading."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "compare primary and secondary fixed-income markets to equity markets",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-035",
+    "front": "Which quote applies when a holder sells to a dealer?",
+    "back": "The dealer's bid; the offer applies when buying from the dealer."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "compare primary and secondary fixed-income markets to equity markets",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm3-fc-036",
+    "front": "How does an indicative bond price differ from an executed price?",
+    "back": "It is an estimate or indication, without proof that a trade occurred at that level."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe fixed-income market segments and their issuer and investor participants",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS1",
+      "supplementary"
+    ],
+    "id": "fi-lm3-fc-037",
+    "front": "Can a short-term fund contain some bonds beyond three years?",
+    "back": "Yes. Read its actual maturity allocation and mandate rather than treating its name as a universal cutoff."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe fixed-income market segments and their issuer and investor participants",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS1",
+      "supplementary"
+    ],
+    "id": "fi-lm3-fc-038",
+    "front": "Does an unrated bond automatically become high yield?",
+    "back": "No. Unrated means no stated rating; classification requires other evidence."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe fixed-income market segments and their issuer and investor participants",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS1",
+      "supplementary"
+    ],
+    "id": "fi-lm3-fc-039",
+    "front": "How should limited high-yield market access be described?",
+    "back": "As conditional and often constrained, rather than an absolute prohibition on longer debt."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe types of fixed-income indexes",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS2",
+      "supplementary"
+    ],
+    "id": "fi-lm3-fc-040",
+    "front": "How does issue size influence debt market-value weighting?",
+    "back": "With equal prices per unit, the larger eligible outstanding amount receives greater weight."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe types of fixed-income indexes",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS2",
+      "supplementary"
+    ],
+    "id": "fi-lm3-fc-041",
+    "front": "Can passing most index criteria offset a failed mandatory rule?",
+    "back": "No. Every mandatory eligibility condition must be satisfied."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe types of fixed-income indexes",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS2",
+      "supplementary"
+    ],
+    "id": "fi-lm3-fc-042",
+    "front": "Why distinguish hedged and unhedged bond-index returns?",
+    "back": "Foreign-exchange movements affect unhedged base-currency returns; hedging changes that exposure."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "compare primary and secondary fixed-income markets to equity markets",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS3",
+      "supplementary"
+    ],
+    "id": "fi-lm3-fc-043",
+    "front": "Does a distressed bond's later recovery guarantee other distressed recoveries?",
+    "back": "No. Outcomes depend on restructuring, seniority and recoverable value."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "compare primary and secondary fixed-income markets to equity markets",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS3",
+      "supplementary"
+    ],
+    "id": "fi-lm3-fc-044",
+    "front": "Are rapid investment-grade offering timelines universal guarantees?",
+    "back": "No. They illustrate experienced issuers; diligence and market conditions can lengthen the process."
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "compare primary and secondary fixed-income markets to equity markets",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS3",
+      "supplementary"
+    ],
+    "id": "fi-lm3-fc-045",
+    "front": "Does more distressed-debt activity necessarily imply tight spreads?",
+    "back": "No. Activity can increase while uncertainty and transaction costs remain high."
+  }
+]

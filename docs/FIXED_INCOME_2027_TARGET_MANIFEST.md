@@ -33,3 +33,6 @@ Every future lesson integrates search, practice, flashcards, formula reuse, book
 LM1 actuals v1.11.1: questions 32+8, cards 32+8, examples 6, new formulas 0, exhibits 3, tools 1, chapter draw 12 (6 per LOS). No count deviations. Two of 51 LOS verified. Formula count is zero new records; elementary source relationships remain explained without duplicate records. No topic freeze.
 
 LM2 actuals v1.11.2: questions/cards 40+10 each (official LOS 30/10; supplementary 7/3), 10 examples, 4 exhibits, 1 tool, chapter draw 12 (9/3 LOS; 18 minutes). Four formula candidates become **3 new records + 1 unchanged reused loan-payment-04**; mapping estimate retained. Aggregate 2/19 modules and 4/51 LOS, no freeze; all other targets unchanged.
+
+
+LM3 actuals v1.11.3:36 official-target +  9 supplementary questions/cards each, official LOS 12/12/12, supplementary 3/3/3; 6 examples, 3 exhibits, 0 new formulas, 1 navigator, 12 official chapter items4/4/4,18 minutes or untimed. No target deviations. Aggregate3/19 modules, 7/51 LOS; no freeze. LM4–LM19 estimates unchanged.

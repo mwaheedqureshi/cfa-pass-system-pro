@@ -4,12 +4,13 @@
   "officialYear": 2027,
   "officialModuleCount": 19,
   "officialLearningOutcomeCount": 51,
-  "release": "v1.11.2",
+  "release": "v1.11.3",
   "status": "partially_verified",
   "contentGenerated": true,
   "fullyVerifiedModules": [
     "FI-LM1",
-    "FI-LM2"
+    "FI-LM2",
+    "FI-LM3"
   ],
   "source": "Curriculum 2027/FI 2027.pdf",
   "modules": [
@@ -409,8 +410,26 @@
         12
       ],
       "calculationQuestionPercentEstimate": 0,
-      "status": "mapping_verified",
-      "contentStatus": "content_pending"
+      "status": "content_verified",
+      "contentStatus": "content_verified",
+      "actuals": {
+        "release": "v1.11.3",
+        "questions": 36,
+        "supplementaryQuestions": 9,
+        "flashcards": 36,
+        "supplementaryFlashcards": 9,
+        "workedExamples": 6,
+        "newFormulas": 0,
+        "exhibits": 3,
+        "tools": 1,
+        "chapterExamQuestions": 12,
+        "chapterExamLosAllocation": [
+          4,
+          4,
+          4
+        ],
+        "chapterExamMinutes": 18
+      }
     },
     {
       "officialModuleId": "FI-LM4",

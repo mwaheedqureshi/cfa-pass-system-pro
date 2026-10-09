@@ -12,7 +12,7 @@ const id='fixed-income-02-fixed-income-cash-flows-and-types';
 describe('LM2 source-scoped integration',()=>{
  it('covers the two outcomes with 30/10 official items and 7/3 supplementary items',()=>{
   const outcomes=getLesson(id)!.officialLearningOutcomes!;
-  expect(getTopic('fixed-income')?.lessonCount).toBe(2);
+  expect(getTopic('fixed-income')?.lessonCount).toBe(3);
   for(const [index,outcome] of outcomes.entries()){
    expect(bank.filter(q=>!q.supplementary&&q.officialLearningOutcome===outcome)).toHaveLength(index===0?30:10);
    expect(cards.filter(q=>!q.supplementary&&q.officialLearningOutcome===outcome)).toHaveLength(index===0?30:10);

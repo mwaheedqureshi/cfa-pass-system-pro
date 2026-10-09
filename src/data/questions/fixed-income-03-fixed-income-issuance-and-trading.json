@@ -1,0 +1,1397 @@
+[
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe fixed-income market segments and their issuer and investor participants",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-001",
+    "difficulty": "easy",
+    "estimatedSeconds": 90,
+    "stem": "Which set gives the three principal dimensions of fixed-income market segmentation?",
+    "choices": [
+      "Issuer sector, credit quality and maturity",
+      "Voting rights, dividends and share count",
+      "Coupon frequency, settlement date and broker name"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Sector, credit and maturity organize the main market segments.",
+    "incorrectChoiceExplanations": [
+      "Sector, credit and maturity organize the main market segments.",
+      "Voting and dividends describe equity features rather than the three debt axes.",
+      "These contractual and trading details are not the three main axes."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe fixed-income market segments and their issuer and investor participants",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-002",
+    "difficulty": "easy",
+    "estimatedSeconds": 90,
+    "stem": "A company funds seasonal inventory that will be sold in five months. The closest maturity match is:",
+    "choices": [
+      "a thirty-year bond solely because its coupon is fixed",
+      "short-term commercial paper",
+      "a perpetual preferred share"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Short-term borrowing can match a short working-capital cycle.",
+    "incorrectChoiceExplanations": [
+      "A fixed coupon does not align a thirty-year tenor with seasonal inventory.",
+      "Short-term borrowing can match a short working-capital cycle.",
+      "A perpetual claim has no five-month repayment date."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe fixed-income market segments and their issuer and investor participants",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-003",
+    "difficulty": "easy",
+    "estimatedSeconds": 90,
+    "stem": "A manufacturer buys equipment expected to operate for fifteen years. Compared with repeated short-term borrowing, long-term debt can:",
+    "choices": [
+      "remove every refinancing and default risk",
+      "convert the equipment into cash immediately",
+      "better align financing tenor with the asset's useful life"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Long-term funding can align liability timing with a long-lived investment.",
+    "incorrectChoiceExplanations": [
+      "Maturity alignment does not eliminate default risk or every funding risk.",
+      "Issuing debt does not change equipment into cash.",
+      "Long-term funding can align liability timing with a long-lived investment."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe fixed-income market segments and their issuer and investor participants",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-004",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "An S&P-style rating of BBB-minus is normally classified as:",
+    "choices": [
+      "investment grade",
+      "high yield",
+      "default"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "BBB-minus is the lowest investment-grade boundary on this scale.",
+    "incorrectChoiceExplanations": [
+      "BBB-minus is the lowest investment-grade boundary on this scale.",
+      "High yield starts below that boundary, at BB-plus.",
+      "D denotes default on this scale."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe fixed-income market segments and their issuer and investor participants",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-005",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "An issue falls from BBB-minus to BB-plus. The downgrade makes it a:",
+    "choices": [
+      "defaulted obligation solely because of the downgrade",
+      "fallen angel in the high-yield segment",
+      "rising star that remains investment grade"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "A former investment-grade issue downgraded to high yield is a fallen angel.",
+    "incorrectChoiceExplanations": [
+      "A speculative-grade rating is not itself a default event.",
+      "A former investment-grade issue downgraded to high yield is a fallen angel.",
+      "The direction is downward across the boundary."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe fixed-income market segments and their issuer and investor participants",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-006",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "Which pairing best fits typical investment horizons?",
+    "choices": [
+      "Money market fund and a thirty-year distressed bond",
+      "A pension liability due in thirty years and only overnight debt",
+      "Money market fund and commercial paper"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Short instruments commonly support near-term liquidity mandates.",
+    "incorrectChoiceExplanations": [
+      "Long distressed debt has a different horizon and risk profile.",
+      "Overnight reinvestment does not lock in distant liability cash flows.",
+      "Short instruments commonly support near-term liquidity mandates."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe fixed-income market segments and their issuer and investor participants",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-007",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "An insurer seeks cash flows near dated policy claims. A relevant debt feature is:",
+    "choices": [
+      "coupon and maturity timing aligned with the liabilities",
+      "the issuer's voting share class",
+      "a guarantee that all government bonds are AAA"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Contractual cash-flow timing can help match liabilities.",
+    "incorrectChoiceExplanations": [
+      "Contractual cash-flow timing can help match liabilities.",
+      "Voting shares do not set bond payment dates.",
+      "Government credit quality varies; the label is not a universal AAA guarantee."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe fixed-income market segments and their issuer and investor participants",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-008",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "Which investor is typically associated with opportunistic distressed-debt exposure?",
+    "choices": [
+      "Only central banks implementing reserve policy",
+      "A hedge fund specializing in troubled issuers",
+      "Every money market fund regardless of mandate"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Specialist hedge funds may accept restructuring and recovery risk.",
+    "incorrectChoiceExplanations": [
+      "Central-bank reserve roles are distinct from this typical strategy.",
+      "Specialist hedge funds may accept restructuring and recovery risk.",
+      "Distressed debt does not suit every liquidity mandate."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe fixed-income market segments and their issuer and investor participants",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-009",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "A corporate issuer has several bonds with different tenors and currencies. Compared with one ordinary share class, this tends to:",
+    "choices": [
+      "make every bond interchangeable with its shares",
+      "give all bonds identical maturity dates",
+      "increase the number and heterogeneity of its debt instruments"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Each issue can have different cash-flow and currency terms.",
+    "incorrectChoiceExplanations": [
+      "Debt and ownership claims remain distinct.",
+      "Separate series can have different maturities.",
+      "Each issue can have different cash-flow and currency terms."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe fixed-income market segments and their issuer and investor participants",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-010",
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "A developed-market sovereign is treated as default-risk-free in a teaching comparison. This treatment is:",
+    "choices": [
+      "a modeling assumption for that comparison",
+      "proof that all sovereigns have identical ratings",
+      "a guarantee against currency losses"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Risk-free treatment is a simplifying assumption, not a universal rating statement.",
+    "incorrectChoiceExplanations": [
+      "Risk-free treatment is a simplifying assumption, not a universal rating statement.",
+      "Sovereign ratings and circumstances differ.",
+      "Currency movements are a separate risk channel."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe fixed-income market segments and their issuer and investor participants",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-011",
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "If a yield curve slopes upward, longer maturity generally offers:",
+    "choices": [
+      "less price sensitivity solely because it is longer dated",
+      "a higher quoted yield, with additional interest-rate exposure",
+      "a guaranteed higher realized return in every holding period"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "The stated curve links tenor to quoted yield; longer maturity adds rate exposure.",
+    "incorrectChoiceExplanations": [
+      "Longer cash-flow horizons generally increase interest-rate exposure.",
+      "The stated curve links tenor to quoted yield; longer maturity adds rate exposure.",
+      "Changes in yields can alter realized returns."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe fixed-income market segments and their issuer and investor participants",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-012",
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "A credit facility permits balances to vary as the borrower draws and repays. It differs from a fully drawn term loan because:",
+    "choices": [
+      "its balance must always equal the entire commitment",
+      "its existence proves the borrower is investment grade",
+      "available credit and outstanding borrowing need not be equal"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "A facility provides availability; the drawn amount can fluctuate.",
+    "incorrectChoiceExplanations": [
+      "Commitment and current borrowing are different quantities.",
+      "Facility use does not by itself establish a rating.",
+      "A facility provides availability; the drawn amount can fluctuate."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe types of fixed-income indexes",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-013",
+    "difficulty": "easy",
+    "estimatedSeconds": 90,
+    "stem": "A fixed-income index used to assess a corporate bond manager should primarily:",
+    "choices": [
+      "match the manager's relevant investable universe",
+      "be selected solely because it contains the most securities",
+      "measure only ordinary-share voting participation"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A suitable benchmark reflects the strategy's market and risk scope.",
+    "incorrectChoiceExplanations": [
+      "A suitable benchmark reflects the strategy's market and risk scope.",
+      "Breadth alone does not establish comparability.",
+      "Voting participation does not measure bond portfolio returns."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe types of fixed-income indexes",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-014",
+    "difficulty": "easy",
+    "estimatedSeconds": 90,
+    "stem": "An aggregate bond index is most likely to:",
+    "choices": [
+      "exclude every government issue by definition",
+      "combine multiple eligible issuer sectors",
+      "contain only one issuer's common shares"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Aggregate indexes can span government, corporate and securitized debt.",
+    "incorrectChoiceExplanations": [
+      "Government debt may be an important aggregate component.",
+      "Aggregate indexes can span government, corporate and securitized debt.",
+      "Equity shares are not bond-index constituents."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe types of fixed-income indexes",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-015",
+    "difficulty": "easy",
+    "estimatedSeconds": 90,
+    "stem": "An index weights bonds by market value of debt outstanding. A large sovereign weight primarily reflects:",
+    "choices": [
+      "a committee guarantee of superior future performance",
+      "equal weight for every issuer",
+      "a large eligible outstanding debt market value"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Debt market-value weighting gives larger eligible amounts more weight.",
+    "incorrectChoiceExplanations": [
+      "Weight is not a forecast or guarantee.",
+      "Equal weights would use a different rule.",
+      "Debt market-value weighting gives larger eligible amounts more weight."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe types of fixed-income indexes",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-016",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "Why do bond indexes commonly experience constituent turnover?",
+    "choices": [
+      "Bonds mature and new eligible issues enter",
+      "All bonds have perpetual maturities",
+      "Bond issuers are forbidden to issue new series"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Finite maturities and issuance change the eligible universe.",
+    "incorrectChoiceExplanations": [
+      "Finite maturities and issuance change the eligible universe.",
+      "Most bonds have finite maturities.",
+      "New bond series are common."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe types of fixed-income indexes",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-017",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "To track a broad bond index containing many difficult-to-trade issues, a fund may use:",
+    "choices": [
+      "a promise that its return will always equal the index exactly",
+      "representative sampling",
+      "only the largest equity share in each sector"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Sampling can seek representative exposures without owning every issue.",
+    "incorrectChoiceExplanations": [
+      "Costs and tracking error remain possible.",
+      "Sampling can seek representative exposures without owning every issue.",
+      "Equity holdings do not reproduce the stated bond universe."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe types of fixed-income indexes",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-018",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "A hypothetical aggregate index requires investment grade, USD denomination, at least 300 million outstanding and at least one year remaining. A BBB-minus USD bond with exactly these size and maturity boundaries:",
+    "choices": [
+      "fails because BBB-minus is always high yield",
+      "fails because inclusive minimums require strictly larger values",
+      "meets the stated criteria"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "BBB-minus is investment grade and both stated minimums are inclusive.",
+    "incorrectChoiceExplanations": [
+      "The investment-grade boundary includes BBB-minus.",
+      "At least includes equality.",
+      "BBB-minus is investment grade and both stated minimums are inclusive."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe types of fixed-income indexes",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-019",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "Under the same hypothetical rules, an otherwise eligible bond has 0.99 years remaining. It:",
+    "choices": [
+      "fails the maturity requirement",
+      "passes because original maturity was ten years",
+      "passes because currency overrides maturity"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Eligibility is based on the stated remaining maturity.",
+    "incorrectChoiceExplanations": [
+      "Eligibility is based on the stated remaining maturity.",
+      "Original tenor is not the specified remaining-tenor test.",
+      "All required conditions must hold together."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe types of fixed-income indexes",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-020",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "In the curriculum's illustrative USD emerging-market sovereign index, the BBB-plus/Baa1 upper rating limit means:",
+    "choices": [
+      "all BBB-minus issues must be excluded",
+      "some investment-grade sovereign debt can qualify",
+      "all constituents must be below investment grade"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "BBB-plus and Baa1 are within investment grade.",
+    "incorrectChoiceExplanations": [
+      "BBB-minus is below the stated upper limit and can meet the credit rule.",
+      "BBB-plus and Baa1 are within investment grade.",
+      "The screen is not an exclusively high-yield universe."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe types of fixed-income indexes",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-021",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "A hypothetical index admits new bonds at 2.5 years remaining but retains existing members until remaining maturity falls below one year. A two-year existing member:",
+    "choices": [
+      "must be removed because entry and retention rules are identical",
+      "can enter as a new member solely because it is already issued",
+      "can remain although a new two-year bond cannot enter"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Different entry and retention thresholds can coexist.",
+    "incorrectChoiceExplanations": [
+      "The stated rules deliberately distinguish admission and retention.",
+      "Being issued does not meet the 2.5-year entry requirement.",
+      "Different entry and retention thresholds can coexist."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe types of fixed-income indexes",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-022",
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "In a EUR corporate SRI index, credit BBB-minus and ESG BBB are:",
+    "choices": [
+      "different scales that require separate tests",
+      "the same score applied twice",
+      "proof that every emerging-market issuer is excluded"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Credit and ESG ratings measure different characteristics.",
+    "incorrectChoiceExplanations": [
+      "Credit and ESG ratings measure different characteristics.",
+      "Similar letter labels do not make the scales interchangeable.",
+      "Currency, domicile and ESG rules are separate eligibility dimensions."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe types of fixed-income indexes",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-023",
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "Two indexes have identical bond holdings but one reinvests coupon cash immediately and the other at month-end. Their return series can differ because:",
+    "choices": [
+      "coupon cash cannot contribute to bond-index returns",
+      "cash reinvestment timing differs",
+      "one must contain equity rather than debt"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Different reinvestment timing changes cash exposure during the month.",
+    "incorrectChoiceExplanations": [
+      "Coupons are a component of bond total returns.",
+      "Different reinvestment timing changes cash exposure during the month.",
+      "Timing does not change the asset class."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe types of fixed-income indexes",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-024",
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "A bond is denominated in EUR but issued by an emerging-market company. Which statement follows?",
+    "choices": [
+      "EUR denomination proves developed-market domicile",
+      "EUR denomination automatically gives an AAA credit rating",
+      "Currency alone does not establish issuer geography"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Denomination and issuer domicile are separate facts.",
+    "incorrectChoiceExplanations": [
+      "The currency label does not identify incorporation or economic exposure.",
+      "Currency does not determine credit rating.",
+      "Denomination and issuer domicile are separate facts."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "compare primary and secondary fixed-income markets to equity markets",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-025",
+    "difficulty": "easy",
+    "estimatedSeconds": 90,
+    "stem": "An issuer sells a new bond to raise financing. This transaction occurs in the:",
+    "choices": [
+      "primary market",
+      "secondary market solely because a dealer participates",
+      "equity market solely because investors supply funds"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Primary issuance raises financing for the issuer.",
+    "incorrectChoiceExplanations": [
+      "Primary issuance raises financing for the issuer.",
+      "Dealer participation does not make a new issue secondary.",
+      "Supplying capital does not turn a debt claim into equity."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "compare primary and secondary fixed-income markets to equity markets",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-026",
+    "difficulty": "easy",
+    "estimatedSeconds": 90,
+    "stem": "A holder sells an existing bond to another investor. The proceeds normally go to:",
+    "choices": [
+      "the issuer's shareholders as a mandatory dividend",
+      "the selling holder",
+      "the original issuer as new financing"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Secondary-market proceeds go to the seller.",
+    "incorrectChoiceExplanations": [
+      "A bond resale is not an equity dividend distribution.",
+      "Secondary-market proceeds go to the seller.",
+      "No new issuer funding is raised by this resale."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "compare primary and secondary fixed-income markets to equity markets",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-027",
+    "difficulty": "easy",
+    "estimatedSeconds": 90,
+    "stem": "A company's first public bond replaces bank borrowing. Relative to an equity IPO, this debut bond issue:",
+    "choices": [
+      "necessarily transfers voting ownership to all lenders",
+      "must create a new listed ordinary share class",
+      "creates debt funding without issuing an ownership stake"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "A debut bond is the first bond issuance; it may refinance existing debt.",
+    "incorrectChoiceExplanations": [
+      "Bondholders are creditors, not automatically voting shareholders.",
+      "A new debt series does not require a share issue.",
+      "A debut bond is the first bond issuance; it may refinance existing debt."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "compare primary and secondary fixed-income markets to equity markets",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-028",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "A frequent bond issuer launches a new five-year series with a new coupon. Unlike a follow-on sale of existing ordinary shares, it usually:",
+    "choices": [
+      "creates a distinct debt instrument",
+      "adds only to the identical existing bond series",
+      "has no contractual maturity date"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "New tenor and coupon terms normally define a new bond series.",
+    "incorrectChoiceExplanations": [
+      "New tenor and coupon terms normally define a new bond series.",
+      "Adding to an existing series is a reopening.",
+      "The stated five-year series has a maturity."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "compare primary and secondary fixed-income markets to equity markets",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-029",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "An issuer adds principal to an existing bond series at a price materially different from par. This is a:",
+    "choices": [
+      "mandatory distressed exchange in every case",
+      "reopening",
+      "new equity IPO"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "A reopening increases an existing bond's size.",
+    "incorrectChoiceExplanations": [
+      "A reopening need not be a distress restructuring.",
+      "A reopening increases an existing bond's size.",
+      "The transaction remains debt issuance."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "compare primary and secondary fixed-income markets to equity markets",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-030",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "A regular issuer maintains updated documentation covering a range of future issues. This supports:",
+    "choices": [
+      "automatic sale of every future bond without a transaction",
+      "a guarantee that secondary prices remain at par",
+      "shelf issuance when conditions suit the issuer"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Shelf documentation facilitates future issuance flexibility.",
+    "incorrectChoiceExplanations": [
+      "Registration or documentation is not the sale itself.",
+      "Documentation does not fix future market prices.",
+      "Shelf documentation facilitates future issuance flexibility."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "compare primary and secondary fixed-income markets to equity markets",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-031",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "An intermediary agrees to buy a new issue at a negotiated price and place it with investors. This is closest to:",
+    "choices": [
+      "an underwritten offering",
+      "a best-efforts agency with no placement commitment",
+      "a secondary resale by an unrelated holder"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Underwriting involves the intermediary's agreed placement commitment.",
+    "incorrectChoiceExplanations": [
+      "Underwriting involves the intermediary's agreed placement commitment.",
+      "Best efforts does not provide the same guarantee.",
+      "The stated transaction issues new debt."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "compare primary and secondary fixed-income markets to equity markets",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-032",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "An intermediary earns a commission while trying to sell an issue without guaranteeing full placement. This is:",
+    "choices": [
+      "an exchange rule that every issuer must use",
+      "best efforts",
+      "a guaranteed underwriting commitment"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "The intermediary acts without the stated placement guarantee.",
+    "incorrectChoiceExplanations": [
+      "Issuance methods are not universally mandated by this description.",
+      "The intermediary acts without the stated placement guarantee.",
+      "A firm underwriting commitment has different risk allocation."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "compare primary and secondary fixed-income markets to equity markets",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-033",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "A debut issuer sells bonds only to three selected investors. The placement is:",
+    "choices": [
+      "necessarily a public offering to any investor",
+      "necessarily a shelf issue solely because the issuer is new",
+      "private"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "The selected group characterizes a private placement.",
+    "incorrectChoiceExplanations": [
+      "A public offering opens participation more broadly.",
+      "Debut status does not establish shelf documentation.",
+      "The selected group characterizes a private placement."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "compare primary and secondary fixed-income markets to equity markets",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-034",
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "Most corporate bond secondary trading is characterized as:",
+    "choices": [
+      "dealer quote-driven and over the counter",
+      "identical to centralized equity order-book trading in every case",
+      "primary issuance whenever an electronic screen is used"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Dealers commonly provide quotes in OTC debt markets.",
+    "incorrectChoiceExplanations": [
+      "Dealers commonly provide quotes in OTC debt markets.",
+      "Bond and equity trading structures differ, with exceptions.",
+      "An electronic platform does not change an existing bond resale into issuance."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "compare primary and secondary fixed-income markets to equity markets",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-035",
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "A dealer bids 98.20 and offers 98.50 per 100 of par. A holder selling to the dealer normally receives:",
+    "choices": [
+      "0.30",
+      "98.20",
+      "98.50"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "The bid is the price at which the dealer buys.",
+    "incorrectChoiceExplanations": [
+      "0.30 is the spread in price units, not the bond proceeds per 100.",
+      "The bid is the price at which the dealer buys.",
+      "The offer applies when the dealer sells to a customer."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "compare primary and secondary fixed-income markets to equity markets",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm3-q-036",
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "A rarely traded bond has a matrix-estimated indicative price. This estimate is:",
+    "choices": [
+      "evidence that the exact price was traded today",
+      "a guarantee of immediate unlimited liquidity",
+      "a valuation indication rather than proof of an executed trade"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "An estimated price is not a transaction record.",
+    "incorrectChoiceExplanations": [
+      "An indicative quote does not establish execution.",
+      "Liquidity and executable size remain uncertain.",
+      "An estimated price is not a transaction record."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe fixed-income market segments and their issuer and investor participants",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS1",
+      "supplementary"
+    ],
+    "id": "fi-lm3-q-037",
+    "difficulty": "easy",
+    "estimatedSeconds": 90,
+    "stem": "A short-duration fund holds 38% below one year, 59% at one to three years and 3% at three to five years. Its allocation at or below three years is:",
+    "choices": [
+      "97%",
+      "100%",
+      "38%"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "38 plus 59 equals 97, leaving 3% beyond three years.",
+    "incorrectChoiceExplanations": [
+      "38 plus 59 equals 97, leaving 3% beyond three years.",
+      "The three-to-five-year sleeve prevents a 100% result.",
+      "38 counts only the shortest sleeve."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe fixed-income market segments and their issuer and investor participants",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS1",
+      "supplementary"
+    ],
+    "id": "fi-lm3-q-038",
+    "difficulty": "easy",
+    "estimatedSeconds": 90,
+    "stem": "A portfolio has 52% AAA, 6% AA, 15% A, 20% BBB and 7% unrated holdings. The rated share is:",
+    "choices": [
+      "85%",
+      "93%",
+      "100%"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "52 plus 6 plus 15 plus 20 equals 93.",
+    "incorrectChoiceExplanations": [
+      "85 omits part of the stated rated weights.",
+      "52 plus 6 plus 15 plus 20 equals 93.",
+      "Unrated holdings are not assigned a rating by this table."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe fixed-income market segments and their issuer and investor participants",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS1",
+      "supplementary"
+    ],
+    "id": "fi-lm3-q-039",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "A stressed borrower has a seven-year secured callable bond outstanding. The existence of that bond shows that high-yield borrowers:",
+    "choices": [
+      "can never issue any debt beyond one year",
+      "must have the same market access as every AAA issuer",
+      "can have multi-year debt even when market access is constrained"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Credit constraints do not create an absolute ban on multi-year borrowing.",
+    "incorrectChoiceExplanations": [
+      "The example directly contains a seven-year instrument.",
+      "Ratings, collateral and conditions affect access.",
+      "Credit constraints do not create an absolute ban on multi-year borrowing."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe types of fixed-income indexes",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS2",
+      "supplementary"
+    ],
+    "id": "fi-lm3-q-040",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "A benchmark originally has 200 million of one bond and 800 million of another at the same price per unit. The second bond's market-value weight is:",
+    "choices": [
+      "80%",
+      "50%",
+      "20%"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "800 divided by total 1,000 gives 80%.",
+    "incorrectChoiceExplanations": [
+      "800 divided by total 1,000 gives 80%.",
+      "Equal weights would ignore different eligible amounts.",
+      "20% is the smaller bond's weight."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe types of fixed-income indexes",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS2",
+      "supplementary"
+    ],
+    "id": "fi-lm3-q-041",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "A hypothetical USD aggregate index screens minimum size and remaining maturity. An eligible floating-rate corporate issue fails an additional fixed-rate rule. It:",
+    "choices": [
+      "qualifies because floating and fixed mean the same coupon structure",
+      "is excluded despite passing the other screens",
+      "qualifies because two passed screens override one failed rule"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "All required conditions must be met.",
+    "incorrectChoiceExplanations": [
+      "Floating and fixed coupons differ.",
+      "All required conditions must be met.",
+      "Eligibility is a conjunction rather than a majority vote."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "describe types of fixed-income indexes",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS2",
+      "supplementary"
+    ],
+    "id": "fi-lm3-q-042",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "An unhedged foreign-currency bond index rises in its local currency while that currency falls against the investor's base currency. Its base-currency return:",
+    "choices": [
+      "must equal the local-currency return",
+      "must be guaranteed positive by index membership",
+      "can be reduced by the exchange-rate movement"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Translation into the base currency adds currency exposure.",
+    "incorrectChoiceExplanations": [
+      "Unhedged returns depend on exchange rates as well as bond performance.",
+      "Index eligibility does not guarantee returns.",
+      "Translation into the base currency adds currency exposure."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "compare primary and secondary fixed-income markets to equity markets",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS3",
+      "supplementary"
+    ],
+    "id": "fi-lm3-q-043",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "A bond price falls from 100 to 8 per 100 of par. Its price decline is:",
+    "choices": [
+      "92%",
+      "8%",
+      "12%"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "The loss is 100 minus 8, divided by initial 100: 92%.",
+    "incorrectChoiceExplanations": [
+      "The loss is 100 minus 8, divided by initial 100: 92%.",
+      "8% is the remaining price relative to the starting price.",
+      "12% does not follow from the stated prices."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "compare primary and secondary fixed-income markets to equity markets",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS3",
+      "supplementary"
+    ],
+    "id": "fi-lm3-q-044",
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "A primary issuance book opens at 09:20 and closes at 12:05 on the same day. Bookbuilding lasts:",
+    "choices": [
+      "7 hours",
+      "2 hours 45 minutes",
+      "3 hours 15 minutes"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "The interval from 09:20 to 12:05 is 165 minutes.",
+    "incorrectChoiceExplanations": [
+      "7 hours would describe a different start-to-finish interval.",
+      "The interval from 09:20 to 12:05 is 165 minutes.",
+      "3 hours 15 minutes would end at 12:35."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "studyLessonId": "fixed-income-03-fixed-income-issuance-and-trading",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM3",
+    "officialLearningOutcome": "compare primary and secondary fixed-income markets to equity markets",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM3",
+      "FI-LM3-LOS3",
+      "supplementary"
+    ],
+    "id": "fi-lm3-q-045",
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "Interest in a distressed bond surges after a downgrade. Its bid-offer spread:",
+    "choices": [
+      "must become narrower than an on-the-run sovereign's spread",
+      "must be zero whenever equity stops trading",
+      "may remain wide despite increased trading interest"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Credit uncertainty and dealer risk can keep spreads wide.",
+    "incorrectChoiceExplanations": [
+      "Trading interest alone does not establish sovereign-like liquidity.",
+      "Equity delisting does not force a zero debt spread.",
+      "Credit uncertainty and dealer risk can keep spreads wide."
+    ],
+    "relatedFormulaIds": []
+  }
+]
