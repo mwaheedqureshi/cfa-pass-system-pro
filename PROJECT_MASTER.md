@@ -12,32 +12,32 @@ Build a reliable, premium-quality study system in deliberate, verifiable release
 
 ## Release state
 
-- **Current release:** v1.11.1 — Fixed Income LM1 production and independent verification
-- **Current status:** Fixed Income has 1/19 modules and 2/51 LOS content-verified; LM2–LM19 remain mapping-only. Quantitative Methods, Economics, FSA, Corporate Issuers and Equity remain VERIFIED AND CONTENT-FROZEN.
-- **Next release:** FI-LM2 production requires separate authorization.
+- **Current release:** v1.11.2 — Fixed Income LM2 production and independent verification
+- **Current status:** Fixed Income has 2/19 modules and 4/51 LOS content-verified; LM3–LM19 remain mapping-only. Quantitative Methods, Economics, FSA, Corporate Issuers and Equity remain VERIFIED AND CONTENT-FROZEN.
+- **Next release:** FI-LM3 requires separate authorization; stop after LM2.
 
 ## Current repository statistics
 
-Measured on 2026-10-09 for the v1.11.1 release.
+Measured on 2026-10-09 for the v1.11.2 release.
 
 | Measure | Current value |
 |---|---:|
-| Published lessons | 52 |
+| Published lessons | 53 |
 | Quantitative study lessons | 12 |
 | Economics lessons | 8 |
 | FSA study lessons | 12 (all verified and content-frozen) |
 | Corporate Issuers study lessons | 7 (verified and content-frozen) |
 | Equity Investments study lessons | 12 of 12 verified and content-frozen (100%) |
-| Fixed Income study lessons | 1 of 19; 2 of 51 LOS verified; not frozen |
-| Questions | 2,595 total; Equity LM1–LM12 635 (505 official / 130 supplementary) |
-| Flashcards | 2,595 total; Equity LM1–LM12 635 (505 official / 130 supplementary) |
-| Formulas | 397 total; 165 Quantitative; 42 Economics; 110 FSA; 10 Corporate Issuers; 70 Equity |
-| Registered interactive tools | 88 |
+| Fixed Income study lessons | 2 of 19; 4 of 51 LOS verified; not frozen |
+| Questions | 2,645 total; Equity LM1–LM12 635 (505 official / 130 supplementary) |
+| Flashcards | 2,645 total; Equity LM1–LM12 635 (505 official / 130 supplementary) |
+| Formulas | 400 total; 165 Quantitative; 42 Economics; 110 FSA; 10 Corporate Issuers; 70 Equity; 3 new Fixed Income |
+| Registered interactive tools | 89 |
 | Comprehensive assessments | 3 (Quantitative 90-question; Economics 60-question; Equity 84-question) |
-| Automated tests | 724 |
-| Test files | 117 |
-| Initial JavaScript bundle | 2,252.01 kB |
-| Initial JavaScript gzip | 311.34 kB |
+| Automated tests | 778 |
+| Test files | 122 |
+| Initial JavaScript bundle | 2,339.99 kB |
+| Initial JavaScript gzip | 323.68 kB |
 | Documentation | Foundation set complete; curriculum and verification records remain iterative |
 
 ## Topic completion
@@ -49,7 +49,7 @@ Measured on 2026-10-09 for the v1.11.1 release.
 | Financial Statement Analysis | 12 | VERIFIED AND CONTENT-FROZEN |
 | Corporate Issuers | 7 (CI-LM1–CI-LM7; 22/22 LOS certified) | VERIFIED AND CONTENT-FROZEN |
 | Equity Investments | 12 of 12 (EQ-LM1–LM12; 37/37 LOS certified) | VERIFIED AND CONTENT-FROZEN |
-| Fixed Income | 1 | LM1 content-verified: 1/19 modules, 2/51 LOS; not frozen |
+| Fixed Income | 2 | LM1–LM2 content-verified: 2/19 modules, 4/51 LOS; not frozen |
 | Derivatives | 0 | Planned |
 | Alternative Investments | 0 | Planned |
 | Portfolio Management | 0 | Planned |
@@ -144,3 +144,11 @@ At v1.11.0, official 2027 Fixed Income mapping established 19 modules and 51 LOS
 ## Fixed Income LM1 release v1.11.1
 
 Fixed Income v1.11.1 publishes and independently verifies **FI-LM1 — Fixed-Income Instrument Features**, PDF 13–32 / printed 3–22 of the official 2027 source. **1/19 modules (5.26%) and 2/51 LOS** are verified; the topic is not content-frozen. LM1 contains 32 official-target + 8 supplementary original questions and matching flashcards, 6 worked examples, 3 original exhibits, zero new formula records, one instrument/covenant classifier and a 12-question, 18-minute chapter exam drawing six questions per LOS. Search, practice, flashcards, Formula Explorer’s zero-record explanation, progress, notes and bookmarks are integrated. LM2–LM19 remain mapping-only. No mock questions were reviewed or mapped; 31 PDFs without text remain unreviewed. The 2027 negative pledge correction is incorporated; LM1 source arithmetic, yield-scenario and boundary wording inconsistencies are recorded in `KNOWN_ISSUES.md`. All five previously frozen subjects retain their certification and published assets. See `docs/RELEASE_NOTES_v1.11.1.md`. FI-LM2 requires separate authorization.
+
+## Fixed Income LM2 release v1.11.2
+
+FI-LM2 **Fixed-Income Cash Flows and Types** is independently verified against official 2027 PDF33–63 / printed23–53. Fixed Income now has **2/19 modules (10.53%) and 4/51 LOS** verified; 17 modules remain mapping-only, with no topic freeze. Stable lesson: fixed-income-02-fixed-income-cash-flows-and-types.
+
+LM2 contains 40 official-target + 10 supplementary questions and matching atomic cards; official LOS 30/10, supplementary 7/3; 10 original worked examples; 4 original exhibits; 3 new formula records plus unchanged reused loan-payment-04; one lazy cash-flow/contingency explorer; and a persistent 12-question, 18-minute or untimed chapter exam drawing 9/3 per LOS, with confidence and outcome review. Search, practice, recall, formulas, progress, notes, bookmarks and statistics are integrated; publication never marks a learner complete.
+
+All source numerical examples and original numeric scenarios were recalculated independently. Six source inconsistency groups and IFT's CoCo-trigger conflict are resolved using explicit original terms; see KI-L42. Two-pass revalidation found no changed or added files among 218 sources. No mock items were reviewed/mapped; 31 textless PDFs remain visually unreviewed. Private evidence remains ignored. LM1 and five frozen subjects retain public learning assets unchanged. See docs/RELEASE_NOTES_v1.11.2.md. LM3 requires separate authorization.

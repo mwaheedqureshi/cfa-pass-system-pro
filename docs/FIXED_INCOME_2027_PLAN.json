@@ -4,11 +4,12 @@
   "officialYear": 2027,
   "officialModuleCount": 19,
   "officialLearningOutcomeCount": 51,
-  "release": "v1.11.1",
+  "release": "v1.11.2",
   "status": "partially_verified",
   "contentGenerated": true,
   "fullyVerifiedModules": [
-    "FI-LM1"
+    "FI-LM1",
+    "FI-LM2"
   ],
   "source": "Curriculum 2027/FI 2027.pdf",
   "modules": [
@@ -277,8 +278,38 @@
         10
       ],
       "calculationQuestionPercentEstimate": 50,
-      "status": "mapping_verified",
-      "contentStatus": "content_pending"
+      "status": "content_verified",
+      "contentStatus": "content_verified",
+      "actuals": {
+        "questions": {
+          "official": 40,
+          "supplementary": 10,
+          "officialLos": [
+            30,
+            10
+          ]
+        },
+        "flashcards": {
+          "official": 40,
+          "supplementary": 10
+        },
+        "newFormulas": 3,
+        "reusedFormulas": [
+          "loan-payment-04"
+        ],
+        "workedExamples": 10,
+        "exhibits": 4,
+        "tools": 1,
+        "chapterExam": {
+          "questions": 12,
+          "losAllocation": [
+            9,
+            3
+          ],
+          "minutes": 18
+        },
+        "formulaDeviation": "Four planned candidates fulfilled as three new records plus one unchanged existing record."
+      }
     },
     {
       "officialModuleId": "FI-LM3",

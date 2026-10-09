@@ -1,0 +1,852 @@
+[
+  {
+    "id": "fi-lm2-fc-001",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": false,
+    "front": "What defines bullet principal repayment?",
+    "back": "The outstanding principal is returned at maturity rather than progressively.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-002",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": false,
+    "front": "Why does interest decline on a level-payment amortizing loan?",
+    "back": "The rate applies to a progressively smaller opening balance.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-003",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": false,
+    "front": "How is a level amortizing payment calculated?",
+    "back": "Use the existing loan-payment formula with a rate and number of periods on the same time basis.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-004",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": false,
+    "front": "How do you split an amortizing payment?",
+    "back": "Interest equals opening balance times periodic rate; principal equals total payment minus interest.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-005",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": false,
+    "front": "What is paid at the end of a partially amortizing schedule?",
+    "back": "The final regular payment plus the remaining contractual balloon.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-006",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": false,
+    "front": "What is the zero-rate limit with a balloon?",
+    "back": "Regular payment equals (initial principal minus balloon) divided by period count.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-007",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": false,
+    "front": "What risk tradeoff does amortization create?",
+    "back": "Less principal remains exposed to default, but earlier receipts increase reinvestment needs.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-008",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": false,
+    "front": "What is a sinking fund provision?",
+    "back": "A contractual process to fund and retire principal, potentially using trustee administration and selected bonds.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-009",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": false,
+    "front": "How does a sequential principal waterfall work?",
+    "back": "Pay senior principal first, then move down the specified priority order.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-010",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": false,
+    "front": "How are bps and coupon frequency used for an FRN?",
+    "back": "Convert spread bps to a decimal, add the reference rate, then multiply par and divide by annual frequency.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-011",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": false,
+    "front": "Does a fixed spread prevent an FRN coupon changing?",
+    "back": "No. The reference component can reset while the contractual spread stays fixed.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-012",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": false,
+    "front": "What distinguishes a scheduled step-up coupon?",
+    "back": "Its future rate increases are fixed by the calendar terms.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-013",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": false,
+    "front": "How should credit-linked coupon thresholds be read?",
+    "back": "Follow explicit inclusive and exclusive boundaries; do not invent a resolution for overlapping source bands.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-014",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": false,
+    "front": "What does PIK do to the debt balance?",
+    "back": "It adds the specified interest to principal instead of paying current cash.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-015",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": false,
+    "front": "How does sustainability-linked debt differ from green use-of-proceeds debt?",
+    "back": "The former ties terms to performance targets; the latter designates eligible uses of funds.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-016",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": false,
+    "front": "What is the coupon base for a capital-indexed bond?",
+    "back": "The index-adjusted principal, multiplied by the fixed periodic coupon rate.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-017",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": false,
+    "front": "Does a maturity par floor necessarily protect current indexed coupons?",
+    "back": "No. Current coupons may fall with the index even when redemption principal has a floor.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-018",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": false,
+    "front": "What stays unchanged in an interest-indexed structure?",
+    "back": "Nominal principal; the contract indexes interest cash flows.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-019",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": false,
+    "front": "Which reinvestment risk is absent on a zero-coupon bond?",
+    "back": "There are no interim coupons requiring reinvestment; maturity cash still needs redeployment.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-020",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": false,
+    "front": "Does a deferred coupon automatically create PIK interest?",
+    "back": "No. Deferral and capitalization are separate contractual choices.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-021",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": false,
+    "front": "Who controls a bond call?",
+    "back": "The issuer, within the contractual call dates and redemption prices.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-022",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": false,
+    "front": "Why can an issuer call increase required yield?",
+    "back": "It exposes the investor to early redemption and reinvestment when refinancing benefits the issuer.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-023",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": false,
+    "front": "What does call protection limit?",
+    "back": "Exercise of the specified issuer call during the protected period.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-024",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": false,
+    "front": "How does a make-whole call differ from a fixed-price call?",
+    "back": "Its contract computes redemption from a benchmark-based value rather than merely a fixed call price.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-025",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": false,
+    "front": "Who controls a putable bond redemption?",
+    "back": "The holder, subject to the contract’s exercise dates and prices.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-026",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": false,
+    "front": "What is the usual price effect of a valuable holder put?",
+    "back": "It raises the otherwise comparable bond’s value, supporting a lower required yield.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-027",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": false,
+    "front": "What units does conversion ratio have?",
+    "back": "Shares per bond: par currency per bond divided by currency per share.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-028",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": false,
+    "front": "Is conversion value a complete convertible bond price?",
+    "back": "No. It is the value of the conversion shares; debt and option features also affect the bond price.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-029",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": false,
+    "front": "What distinguishes a bond-attached warrant from an embedded option?",
+    "back": "A warrant is a separate equity purchase instrument, potentially detachable and tradable.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-030",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": false,
+    "front": "What governs CoCo conversion or write-down?",
+    "back": "The specified contractual trigger, often a regulatory capital event, rather than stock decline alone.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-031",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe how legal, regulatory, and tax considerations affect the issuance and trading of fixed-income securities",
+    "supplementary": false,
+    "front": "What identifies a domestic bond?",
+    "back": "An issuer raises debt in its own domestic market under the relevant local framework.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS2",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-032",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe how legal, regulatory, and tax considerations affect the issuance and trading of fixed-income securities",
+    "supplementary": false,
+    "front": "What identifies a foreign bond?",
+    "back": "A nonresident issuer sells in the host domestic market, normally in the host currency.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS2",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-033",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe how legal, regulatory, and tax considerations affect the issuance and trading of fixed-income securities",
+    "supplementary": false,
+    "front": "Does Eurobond mean euro currency?",
+    "back": "No. International Eurobond issues may use many currencies.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS2",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-034",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe how legal, regulatory, and tax considerations affect the issuance and trading of fixed-income securities",
+    "supplementary": false,
+    "front": "What distinguishes a global bond issue?",
+    "back": "Simultaneous issuance in an international Eurobond market and a domestic market.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS2",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-035",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe how legal, regulatory, and tax considerations affect the issuance and trading of fixed-income securities",
+    "supplementary": false,
+    "front": "How does registered ownership differ from bearer form?",
+    "back": "Registered claims identify the owner in records; traditional bearer form relies on possession.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS2",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-036",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe how legal, regulatory, and tax considerations affect the issuance and trading of fixed-income securities",
+    "supplementary": false,
+    "front": "What cash-flow idea underlies a lease-based sukuk?",
+    "back": "Investors have claims tied to leased assets and rental receipts under the specified structure.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS2",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-037",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe how legal, regulatory, and tax considerations affect the issuance and trading of fixed-income securities",
+    "supplementary": false,
+    "front": "How do you compute after-tax coupon under a stated flat rate?",
+    "back": "Multiply taxable coupon by one minus the stated tax rate, allowing for any expressly stated exemption.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS2",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-038",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe how legal, regulatory, and tax considerations affect the issuance and trading of fixed-income securities",
+    "supplementary": false,
+    "front": "Why can original issue discount create a tax cash-flow mismatch?",
+    "back": "Annual taxable accrual can occur before any maturity cash is received.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS2",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-039",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe how legal, regulatory, and tax considerations affect the issuance and trading of fixed-income securities",
+    "supplementary": false,
+    "front": "Is premium amortization always tax deductible?",
+    "back": "No. The governing tax regime determines whether and how it is deductible.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS2",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-040",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe how legal, regulatory, and tax considerations affect the issuance and trading of fixed-income securities",
+    "supplementary": false,
+    "front": "Why compare currency and credit risk across issuance markets?",
+    "back": "Those factors shape required yields more directly than a venue label alone.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS2",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-041",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": true,
+    "front": "How do you identify the final bullet cash receipt?",
+    "back": "Add the last periodic coupon to the outstanding principal due at maturity.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "supplementary"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-042",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": true,
+    "front": "How does a one-period PIK charge change principal?",
+    "back": "Add opening principal times the stated periodic PIK rate to the opening balance.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "supplementary"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-043",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": true,
+    "front": "How is a per-100 call quote scaled?",
+    "back": "Multiply the position’s par by the quoted call price divided by 100.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "supplementary"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-044",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": true,
+    "front": "When should a conversion ratio be rounded?",
+    "back": "Retain precision through valuation; round the final currency answer unless the contract specifies share rounding.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "supplementary"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-045",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": true,
+    "front": "What happens to a capital-indexed coupon under deflation?",
+    "back": "It falls with adjusted principal unless an explicit coupon floor changes the terms.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "supplementary"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-046",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": true,
+    "front": "How do you total explicitly deferred cash flows?",
+    "back": "Add only the coupons actually specified and the final principal; do not invent capitalization.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "supplementary"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-047",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "supplementary": true,
+    "front": "Why does a holder put not eliminate default risk?",
+    "back": "Redemption still depends on the obligor’s ability to honor the contract.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS1",
+      "supplementary"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-048",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe how legal, regulatory, and tax considerations affect the issuance and trading of fixed-income securities",
+    "supplementary": true,
+    "front": "Can a Eurobond be denominated in US dollars?",
+    "back": "Yes. Currency choice is distinct from the international Eurobond market label.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS2",
+      "supplementary"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-049",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe how legal, regulatory, and tax considerations affect the issuance and trading of fixed-income securities",
+    "supplementary": true,
+    "front": "Why separate coupon income from realized capital gains for tax?",
+    "back": "The applicable regime may use different rates and timing for these distinct income categories.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS2",
+      "supplementary"
+    ]
+  },
+  {
+    "id": "fi-lm2-fc-050",
+    "lessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM2",
+    "officialLearningOutcome": "describe how legal, regulatory, and tax considerations affect the issuance and trading of fixed-income securities",
+    "supplementary": true,
+    "front": "How is total original issue discount measured?",
+    "back": "Subtract issue price from contractual redemption principal, then apply the stated regime’s timing rules.",
+    "tags": [
+      "fixed-income",
+      "FI-LM2",
+      "FI-LM2-LOS2",
+      "supplementary"
+    ]
+  }
+]

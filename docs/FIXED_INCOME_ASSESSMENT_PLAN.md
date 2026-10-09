@@ -1,6 +1,6 @@
 # Fixed Income assessment plan
 
-LM1 chapter exam implemented at v1.11.1: 12 unique official-target questions, six per LOS, 18 minutes timed or untimed, local pause/resume/reload and outcome/confidence review. All later chapter and comprehensive assessments remain planning-only. Official-target questions are original questions aligned to official LOS, never copied official questions.
+LM1 chapter exam implemented at v1.11.1: 12 unique official-target questions, six per LOS, 18 minutes timed or untimed, local pause/resume/reload and outcome/confidence review. LM2 adds a 12-question exam drawing nine LOS1 and three LOS2 official items, 18 minutes or untimed, with confidence, pause/resume/reload, corrupt-state rejection and review. LM3+ chapter and comprehensive assessments remain planning-only. Official-target questions are original questions aligned to official LOS, never copied official questions.
 
 | Module | Ordered LOS official-question allocation | Calculation estimate | Chapter exam draw | Comprehensive draw |
 |---|---|---:|---:|---:|

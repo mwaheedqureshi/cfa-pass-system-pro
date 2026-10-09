@@ -81,7 +81,8 @@ Roadmap entries define release boundaries, not permission to implement later wor
 
 - v1.11.0: complete official 2027 mapping and production design (19 modules, 51 LOS); no public production.
 - v1.11.1: LM1 complete and independently verified; 1/19 modules and 2/51 LOS.
-- v1.11.2–v1.11.19: remaining modules require separate authorization, in official order.
+- v1.11.2: LM2 complete and independently verified; 2/19 modules and 4/51 LOS. Stop after scoped commit; no push.
+- v1.11.3–v1.11.19: remaining modules require separate authorization, in official order.
 - v1.11.20: separately authorized aggregate verification, comprehensive assessment and content freeze.
 
 See `docs/FIXED_INCOME_RELEASE_PLAN.md`. Mapping-stage targets are estimates, not certification minima.

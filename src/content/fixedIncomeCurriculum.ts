@@ -11,8 +11,8 @@ export const officialFixedIncomeModules:OfficialFixedIncomeModule[]=[
     "id": "FI-LM2",
     "order": 2,
     "title": "Fixed-Income Cash Flows and Types",
-    "studyLessonId": null,
-    "status": "pending"
+    "studyLessonId": "fixed-income-02-fixed-income-cash-flows-and-types",
+    "status": "verified"
   },
   {
     "id": "FI-LM3",
@@ -135,4 +135,4 @@ export const officialFixedIncomeModules:OfficialFixedIncomeModule[]=[
   }
 ];
 export const fixedIncomeLessonIds=officialFixedIncomeModules.flatMap(m=>m.studyLessonId?[m.studyLessonId]:[]);
-export const fixedIncomeProgress={version:"1.11.1",status:"partially-verified" as const,officialModuleCount:19,verifiedModuleCount:1,officialLosCount:51,verifiedLosCount:2,completionPercent:100/19};
+export const fixedIncomeProgress={version:"1.11.2",status:"partially-verified" as const,officialModuleCount:19,verifiedModuleCount:2,officialLosCount:51,verifiedLosCount:4,completionPercent:200/19};

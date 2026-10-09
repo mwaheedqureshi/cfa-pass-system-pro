@@ -72,3 +72,5 @@
 | fi-19-exhibit-target-04 | CMBS balloon and call protection map | 532 |
 
 Production record: type (table/chart/timeline/flow), LOS, original data, axes and units where applicable, interpretation objective, text alternative, keyboard behavior if interactive, page citation and numerical verification. Curves must label benchmark vs yield, price basis, shock direction and any negative convexity. Waterfalls must distinguish payment priority from reverse loss absorption. No original CFA/provider artwork or table dataset ships.
+
+LM2 v1.11.2: four original exhibits cover the independently recalculated amortizing schedule, coupon mechanisms, contingency control/tradeoffs, and market/tax distinctions (PDF38–46,49–53,54–60). No source artwork reproduced; later-module plans unchanged.

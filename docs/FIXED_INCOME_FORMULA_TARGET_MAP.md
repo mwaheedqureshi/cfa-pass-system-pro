@@ -69,3 +69,5 @@
 | fi-19-formula-target-05 | Debt service coverage | 533 | FI-LM19-LOS4 |
 
 Conventions to verify: annual versus periodic yield and duration, convexity divided by frequency squared, decimal versus bps shocks, money versus percent-par measures, full price for risk statistics, benchmark curve versus YTM bumps, current mortgage balance weights and monthly income for DTI. Each record needs variables, meaning, intuition, original worked example, common mistake, classification and verified lesson/LOS relationship. Source-inconsistent arithmetic is recorded in the change analysis; never copy an example result without recalculation.
+
+LM2 v1.11.2: target01 reuses unchanged Quantitative loan-payment-04 (PDF39); target02 adds conversion-ratio-fi-02 and target03 conversion-value-fi-02 (PDF51); target04 adds floating-coupon-fi-02 (PDF42–43). Three new records and one reused, rather than four new. Period/frequency, decimal/bps, currency/share units and final-only rounding verified. Partial amortization uses existing PV/annuity concepts; indexation taught without padding formula counts.

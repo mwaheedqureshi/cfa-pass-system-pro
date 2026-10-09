@@ -3,7 +3,7 @@
 v1.11.0 establishes the complete source-backed planning capability after v1.10.13. This follows topic mapping milestones v1.7.0/v1.8.0 and subsequent v1.9/v1.10 topic sequencing; a minor release is appropriate for the new 19-module map, validation gate and full production design. Historical v6.0 remains a topic-completion placeholder, not this mapping version.
 
 - v1.11.1: FI-LM1 — Fixed-Income Instrument Features. Complete and independently verified: 1/19 modules, 2/51 LOS; not content-frozen.
-- v1.11.2: FI-LM2 — Fixed-Income Cash Flows and Types. Planned, separate authorization required.
+- v1.11.2: FI-LM2 — Fixed-Income Cash Flows and Types. Complete and independently verified: 2/19 modules, 4/51 LOS; not frozen. LM3 requires separate authorization.
 - v1.11.3: FI-LM3 — Fixed-Income Issuance and Trading. Planned, separate authorization required.
 - v1.11.4: FI-LM4 — Fixed-Income Markets for Corporate Issuers. Planned, separate authorization required.
 - v1.11.5: FI-LM5 — Fixed-Income Markets for Government Issuers. Planned, separate authorization required.
@@ -28,3 +28,5 @@ Each production sprint: refresh relevant source discovery and errata evidence, r
 Aggregate gate: fresh library inventory; all 19 modules and 51 LOS audited; formula/terminology consistency across pricing/risk/credit/securitization; item uniqueness, position balance, independent recalculation and per-LOS coverage; integration/persistence tests; comprehensive assessment; resolve blocking defects before claiming content-frozen. Preserve frozen Quantitative, Economics, Corporate Issuers, FSA and Equity. Ethics and Equity production continue to require official 2027 material only.
 
 Mapping release checklist: governance/worktree read; full source extraction; two-pass recursive discovery; exact LOS/page map; 2026 comparison; target/formula/exhibit/tool/assessment plans; private scaffolds; validator and pipeline; frozen-content/no-production checks; full tests/lint/build; governance/release notes; review and scoped commit; no push. Stop after the mapping commit. FI-LM1 production is not authorized.
+
+LM2 scope: 40+10 questions/cards, 10 examples, 4 exhibits, 3 new formulas plus reused loan-payment-04, one explorer, 12-question/18-minute exam (9/3 LOS). Source arithmetic checked independently; no scanned-source verification claimed. Validation/bundle: docs/RELEASE_NOTES_v1.11.2.md. Automatic scoped commit authorized after checks, no push. Stop before LM3.

@@ -1,6 +1,6 @@
 # Fixed Income 2027 target manifest
 
-Mapping estimates only, never certification minima. One planned study lesson and stable `/lessons/<id>` route per official module. LM1 targets were met and independently verified at v1.11.1; LM2–LM19 remain estimates only. Formula record counts exclude equivalent rearrangements and reused relationships; revise estimates honestly during each authorized production sprint.
+Mapping estimates only, never certification minima. One planned study lesson and stable `/lessons/<id>` route per official module. LM1 targets were met at v1.11.1 and LM2 reconciled at v1.11.2; LM3–LM19 remain estimates only. Formula record counts exclude equivalent rearrangements and reused relationships; revise estimates honestly during each authorized production sprint.
 
 | Module | Stable lesson ID | Questions official+supp | Cards official+supp | Examples | Formulas | Exhibits | Tools | Chapter exam draw |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
@@ -31,3 +31,5 @@ Justification: descriptive modules 1/3/5/15/17 use smaller original question ban
 Every future lesson integrates search, practice, flashcards, formula reuse, bookmarks, local progress and its chapter exam. Add assets and registry entries together only in its authorized sprint. Existing progress IDs and frozen-topic content remain unchanged. The machine-readable planning manifest is `FIXED_INCOME_2027_PLAN.json`; exact LOS and source evidence remain private.
 
 LM1 actuals v1.11.1: questions 32+8, cards 32+8, examples 6, new formulas 0, exhibits 3, tools 1, chapter draw 12 (6 per LOS). No count deviations. Two of 51 LOS verified. Formula count is zero new records; elementary source relationships remain explained without duplicate records. No topic freeze.
+
+LM2 actuals v1.11.2: questions/cards 40+10 each (official LOS 30/10; supplementary 7/3), 10 examples, 4 exhibits, 1 tool, chapter draw 12 (9/3 LOS; 18 minutes). Four formula candidates become **3 new records + 1 unchanged reused loan-payment-04**; mapping estimate retained. Aggregate 2/19 modules and 4/51 LOS, no freeze; all other targets unchanged.

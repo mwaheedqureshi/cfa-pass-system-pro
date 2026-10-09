@@ -14,3 +14,6 @@ Inventory performed 2026-10-08 (Europe/Berlin) under the authorized local CFA li
 Historical new/changed-file comparison is unavailable: the surviving earlier inventory was reconstructed after the evidence deletion documented in KI-L35 and contains no records. Treat this as an explicit unknown, not a zero delta. This release establishes a complete private size/timestamp/hash baseline for future comparison. Existing evidence was preserved.
 
 Private evidence: `inventory-pass1.json`, `inventory-pass2.json`, `inventory-comparison.json`, `provider-coverage-map.json`, `mock-coverage-map.json`, complete source pages and per-module scaffolds under `.local-research/fixed-income-verification/`. No source PDF, extracted prose or private evidence belongs in Git.
+
+
+LM2 v1.11.2 two-pass revalidation freshly enumerated and rehashed all 218 files: zero added/content-changed; unchanged cached extracts reused. Official PDF33-63 was freshly re-extracted and compared with retained evidence. IFT 2025 LM2 text pages1-13 were reviewed for verification only; its CoCo stock-price conflict and unsupported scope additions were rejected. No provider mock items or textless scans were reviewed. Prior historical-inventory uncertainty remains unchanged; private evidence: FI-LM2/inventory-revalidation.json and secondary-source-review.json.
