@@ -127,9 +127,9 @@ Equity Investments is **VERIFIED AND CONTENT-FROZEN** for the official CFA Level
 
 Future Equity changes are limited to verified defects, official curriculum changes, mathematical corrections, accessibility fixes, and security or compatibility fixes.
 
-Fixed Income is mapping-verified at v1.11.0 (19 modules / 51 LOS), with no public production assets. Derivatives, Alternative Investments, Portfolio Management and Ethics remain pending official mapping.
+Fixed Income is mapping-verified at v1.11.0 (19 modules / 51 LOS), with LM1 content-verified at v1.11.1 (1/19 modules; 2/51 LOS). Derivatives, Alternative Investments, Portfolio Management and Ethics remain pending official mapping.
 
 
 ## Fixed Income
 
-Mapping verified against the official 2027 `FI 2027.pdf` (553 pages): all 19 module titles and 51 exact LOS, page ranges, source equation/example/exhibit/practice anchors, dependencies and production estimates are recorded. This is not content verification or freeze: 0/19 lessons produced, no questions/cards/formulas/tools shipped. Source-example inconsistencies and scan limitations are disclosed in `FIXED_INCOME_CHANGE_ANALYSIS.md` and `FIXED_INCOME_SOURCE_INVENTORY.md`. See the full map, manifest, interactive and assessment plans. FI-LM1 production is separately authorized only.
+Fixed Income v1.11.1 publishes and independently verifies **FI-LM1 — Fixed-Income Instrument Features**, PDF 13–32 / printed 3–22 of the official 2027 source. **1/19 modules (5.26%) and 2/51 LOS** are verified; the topic is not content-frozen. LM1 contains 32 official-target + 8 supplementary original questions and matching flashcards, 6 worked examples, 3 original exhibits, zero new formula records, one instrument/covenant classifier and a 12-question, 18-minute chapter exam drawing six questions per LOS. Search, practice, flashcards, Formula Explorer’s zero-record explanation, progress, notes and bookmarks are integrated. LM2–LM19 remain mapping-only. No mock questions were reviewed or mapped; 31 PDFs without text remain unreviewed. The 2027 negative pledge correction is incorporated; LM1 source arithmetic, yield-scenario and boundary wording inconsistencies are recorded in `KNOWN_ISSUES.md`. All five previously frozen subjects retain their certification and published assets. See `docs/RELEASE_NOTES_v1.11.1.md`. FI-LM2 requires separate authorization.

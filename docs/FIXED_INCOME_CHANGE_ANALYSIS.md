@@ -39,3 +39,7 @@ These are apparent internal discrepancies in the supplied 2027 volume, not chang
 - LM19 PDF 544 / 534: WAC's last 18-million tranche term uses a 23-million denominator rather than the 83-million total, while the reported 3.47% matches normalized 83-million weights. PDF 533 / 523 has a duplicated “million” unit in NOI prose. Preserve the weighted-average definition and use original independently calculated examples.
 
 Production gates must check updated official errata when that separately authorized sprint starts. Mapping counts/titles/LOS are verified; these discrepancies prevent blanket mathematical certification of source examples and remain explicit issues. Older editions never override the 2027 LOS or scope. Equity and Ethics retain their official-2027-only production rule.
+
+## LM1 production verification v1.11.1
+
+Negative pledge clarification (PDF28/printed18) is incorporated throughout original content. Fresh extraction and visual review confirmed a factor-of-ten quarterly coupon error on PDF14/printed4; PDF21–22 switch the same illustrated five-year issue from a calculated 2.98% YTM to a supplied 3.2% curve point without explaining the scenario change; PDF23 describes money market maturity as less than one year whereas PDF18 includes one year. Independent arithmetic and the inclusive main definition govern original examples. The curve subtraction itself is valid for its supplied yields; no unstated source correction is invented. See KI-L41 and private LM1 calculation evidence.

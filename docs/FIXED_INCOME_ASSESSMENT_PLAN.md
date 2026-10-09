@@ -1,6 +1,6 @@
 # Fixed Income assessment plan
 
-Planning only; no engine or assessment implementation. Official-target questions are original questions aligned to official LOS, never copied official questions.
+LM1 chapter exam implemented at v1.11.1: 12 unique official-target questions, six per LOS, 18 minutes timed or untimed, local pause/resume/reload and outcome/confidence review. All later chapter and comprehensive assessments remain planning-only. Official-target questions are original questions aligned to official LOS, never copied official questions.
 
 | Module | Ordered LOS official-question allocation | Calculation estimate | Chapter exam draw | Comprehensive draw |
 |---|---|---:|---:|---:|

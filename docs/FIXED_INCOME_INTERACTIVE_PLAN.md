@@ -1,6 +1,6 @@
 # Fixed Income interactive learning plan
 
-19 planned tools, one per module; none implemented. Each draws only on the corresponding 2027 module and dependencies. Keep numerical services pure, deterministic and separate from React. Use labeled controls, keyboard operation, textual table alternatives, non-color distinctions, responsive charts and explicit assumptions.
+19 tools planned, one per module; LM1 implemented and verified at v1.11.1, LM2–LM19 remain unimplemented. Each draws only on the corresponding 2027 module and dependencies. Keep numerical services pure, deterministic and separate from React. Use labeled controls, keyboard operation, textual table alternatives, non-color distinctions, responsive charts and explicit assumptions.
 
 ## FI-LM1: Instrument and covenant classifier
 

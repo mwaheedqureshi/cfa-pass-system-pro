@@ -60,6 +60,7 @@ Roadmap entries define release boundaries, not permission to implement later wor
 | v3.0 | Financial Statement Analysis | Superseded — FSA is planned to complete across v1.8.0-v1.8.13 rather than as a single v3.0 milestone, mirroring the Economics sequencing; row retained for historical sequencing only |
 | v4.0 | Corporate Issuers | Superseded — Corporate Issuers is being delivered across v1.9.1–v1.9.8; row retained for historical sequencing only |
 | v5.0 | Equity | Complete Equity Investments |
+| v1.11.1 | Fixed Income Module Production Sprint 1 | Complete: LM1 independently verified; 1/19 modules, 2/51 LOS; 32+8 questions/cards, 6 examples, 3 exhibits, 0 formulas, 1 tool, 12-question chapter exam; stop before LM2 |
 | v6.0 | Fixed Income | Historical topic-completion placeholder; mapping delivered v1.11.0; production proposed v1.11.1–v1.11.19, certification v1.11.20, all separately authorized |
 | v7.0 | Derivatives | Complete Derivatives |
 | v8.0 | Alternative Investments | Complete Alternative Investments |
@@ -79,7 +80,8 @@ Roadmap entries define release boundaries, not permission to implement later wor
 ## Fixed Income sequence
 
 - v1.11.0: complete official 2027 mapping and production design (19 modules, 51 LOS); no public production.
-- v1.11.1–v1.11.19: one module per separately authorized sprint, in official order.
+- v1.11.1: LM1 complete and independently verified; 1/19 modules and 2/51 LOS.
+- v1.11.2–v1.11.19: remaining modules require separate authorization, in official order.
 - v1.11.20: separately authorized aggregate verification, comprehensive assessment and content freeze.
 
 See `docs/FIXED_INCOME_RELEASE_PLAN.md`. Mapping-stage targets are estimates, not certification minima.

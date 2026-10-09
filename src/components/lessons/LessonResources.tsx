@@ -1,7 +1,7 @@
 import {Link} from 'react-router-dom';
 import type {Lesson} from '../../data/types';
 
-const chapterExamLessons=new Set([
+const chapterExamLessons=new Set(['fixed-income-01-fixed-income-instrument-features',
  'economics-firm-market-01','economics-02-understanding-business-cycles','economics-03-fiscal-policy','economics-04-monetary-policy','economics-05-introduction-to-geopolitics','economics-06-international-trade','economics-07-capital-flows-and-the-fx-market','economics-08-exchange-rate-calculations',
  'fsa-01-introduction-to-financial-statement-analysis','fsa-02-analyzing-income-statements','fsa-03-analyzing-balance-sheets','fsa-04-analyzing-statements-of-cash-flows-i','fsa-05-analyzing-statements-of-cash-flows-ii','fsa-06-analysis-of-inventories','fsa-07-analysis-of-long-term-assets','fsa-08-topics-in-long-term-liabilities-and-equity','fsa-09-analysis-of-income-taxes','fsa-10-financial-reporting-quality','fsa-11-financial-analysis-techniques','fsa-12-introduction-to-financial-statement-modeling',
  'corporate-issuers-01-organizational-forms-corporate-issuer-features-and-ownership','corporate-issuers-02-investors-and-other-stakeholders','corporate-issuers-03-corporate-governance-conflicts-mechanisms-risks-and-benefits','corporate-issuers-04-working-capital-and-liquidity','corporate-issuers-05-capital-investments-and-capital-allocation','corporate-issuers-06-capital-structure','corporate-issuers-07-business-models',

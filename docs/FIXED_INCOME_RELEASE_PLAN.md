@@ -2,7 +2,7 @@
 
 v1.11.0 establishes the complete source-backed planning capability after v1.10.13. This follows topic mapping milestones v1.7.0/v1.8.0 and subsequent v1.9/v1.10 topic sequencing; a minor release is appropriate for the new 19-module map, validation gate and full production design. Historical v6.0 remains a topic-completion placeholder, not this mapping version.
 
-- v1.11.1: FI-LM1 — Fixed-Income Instrument Features. Planned, separate authorization required.
+- v1.11.1: FI-LM1 — Fixed-Income Instrument Features. Complete and independently verified: 1/19 modules, 2/51 LOS; not content-frozen.
 - v1.11.2: FI-LM2 — Fixed-Income Cash Flows and Types. Planned, separate authorization required.
 - v1.11.3: FI-LM3 — Fixed-Income Issuance and Trading. Planned, separate authorization required.
 - v1.11.4: FI-LM4 — Fixed-Income Markets for Corporate Issuers. Planned, separate authorization required.

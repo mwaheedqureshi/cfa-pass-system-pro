@@ -1,8 +1,8 @@
 # Fixed Income 2027 target manifest
 
-Mapping estimates only, never certification minima. One planned study lesson and stable `/lessons/<id>` route per official module. Zero public production in this release. Formula record counts exclude equivalent rearrangements and reused relationships; revise estimates honestly during each authorized production sprint.
+Mapping estimates only, never certification minima. One planned study lesson and stable `/lessons/<id>` route per official module. LM1 targets were met and independently verified at v1.11.1; LM2–LM19 remain estimates only. Formula record counts exclude equivalent rearrangements and reused relationships; revise estimates honestly during each authorized production sprint.
 
-| Module | Future lesson ID | Questions official+supp | Cards official+supp | Examples | Formulas | Exhibits | Tools | Chapter exam draw |
+| Module | Stable lesson ID | Questions official+supp | Cards official+supp | Examples | Formulas | Exhibits | Tools | Chapter exam draw |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | FI-LM1 | `fixed-income-01-fixed-income-instrument-features` | 32+8 | 32+8 | 6 | 0 | 3 | 1 | 12 |
 | FI-LM2 | `fixed-income-02-fixed-income-cash-flows-and-types` | 40+10 | 40+10 | 10 | 4 | 4 | 1 | 12 |
@@ -29,3 +29,5 @@ Totals: questionTarget: 819, supplementaryQuestionTarget: 204, flashcardTarget: 
 Justification: descriptive modules 1/3/5/15/17 use smaller original question banks; valuation/yield/curve/risk modules require multiple convention and calculation cases; module 19 has the broadest mortgage and tranche integration. Example targets range from 5 to 14 according to these distinct applications. Exhibits are individually named in the exhibit map, with original data and artwork. Supplementary questions/cards are original extensions explicitly labeled, not imported source questions. Flashcard counts independently estimate atomic definitions, relationships and traps; they are not question-stem duplicates.
 
 Every future lesson integrates search, practice, flashcards, formula reuse, bookmarks, local progress and its chapter exam. Add assets and registry entries together only in its authorized sprint. Existing progress IDs and frozen-topic content remain unchanged. The machine-readable planning manifest is `FIXED_INCOME_2027_PLAN.json`; exact LOS and source evidence remain private.
+
+LM1 actuals v1.11.1: questions 32+8, cards 32+8, examples 6, new formulas 0, exhibits 3, tools 1, chapter draw 12 (6 per LOS). No count deviations. Two of 51 LOS verified. Formula count is zero new records; elementary source relationships remain explained without duplicate records. No topic freeze.

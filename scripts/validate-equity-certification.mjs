@@ -116,7 +116,7 @@ if(ciQuestions.filter(q=>!q.supplementary).length!==285||ciQuestions.filter(q=>q
 
 // --- version consistency ---
 const pkg=await json('package.json');
-if(!['1.10.13','1.11.0'].includes(pkg.version))fail(`package.json version must be 1.10.13 or 1.11.0, found ${pkg.version}`);
+if(!['1.10.13','1.11.0','1.11.1'].includes(pkg.version))fail(`package.json version must be 1.10.13 or 1.11.0, found ${pkg.version}`);
 
 if(failures.length){console.error(failures.join('\n'));process.exit(1)}
 console.log(`Equity certification valid: 12/12 modules, 37/37 LOS, 635 questions (505/130), 635 flashcards (505/130), 70 formulas, 12 tools, 12 chapter exams, 84-question comprehensive assessment balanced across all 12 modules. Quantitative/Economics/FSA/Corporate Issuers baselines unchanged. Equity is VERIFIED AND CONTENT-FROZEN since v1.10.13 (validated in v${pkg.version}).`);

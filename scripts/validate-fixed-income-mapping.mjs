@@ -13,9 +13,10 @@ function validatePlan(plan) {
   assert.equal(plan.officialYear, 2027);
   assert.equal(plan.officialModuleCount, 19);
   assert.equal(plan.officialLearningOutcomeCount, 51);
-  assert.equal(plan.status, 'mapping_verified');
-  assert.equal(plan.contentGenerated, false);
-  assert.deepEqual(plan.fullyVerifiedModules, []);
+  assert.equal(plan.status, 'partially_verified');
+  assert.equal(plan.contentGenerated, true);
+  assert.deepEqual(plan.fullyVerifiedModules, ['FI-LM1']);
+  assert.equal(plan.release, 'v1.11.1');
   assert.equal(plan.modules.length, 19);
   assert.equal(new Set(plan.modules.map(m => m.futureStudyLessonId)).size, 19);
   assert.equal(plan.modules.reduce((n, m) => n + m.learningOutcomeCount, 0), 51);
@@ -27,8 +28,8 @@ function validatePlan(plan) {
     assert.ok(m.officialModuleTitle && m.majorConcepts);
     assert.ok(m.futureStudyLessonId.startsWith(`fixed-income-${String(i + 1).padStart(2, '0')}-`));
     assert.equal(m.futureRoute, `/lessons/${m.futureStudyLessonId}`);
-    assert.equal(m.status, 'mapping_verified');
-    assert.equal(m.contentStatus, 'content_pending');
+    assert.equal(m.status, i === 0 ? 'content_verified' : 'mapping_verified');
+    assert.equal(m.contentStatus, i === 0 ? 'content_verified' : 'content_pending');
     assert.ok(m.officialPdfStartPage > previousEnd && m.officialPdfEndPage >= m.officialPdfStartPage);
     assert.ok(m.officialPdfEndPage <= 545);
     assert.equal(m.printedStartPage, m.officialPdfStartPage - 10);
@@ -62,8 +63,11 @@ function validatePlan(plan) {
 
 const plan = await json('docs/FIXED_INCOME_2027_PLAN.json');
 validatePlan(plan);
+const originalPlan = JSON.parse(execFileSync('git', ['show', '4f99192:docs/FIXED_INCOME_2027_PLAN.json'], { encoding: 'utf8' }));
+assert.deepEqual(plan.modules.slice(1), originalPlan.modules.slice(1), 'LM2–LM19 planning records changed');
+for (const key of ['formulaTargets', 'exhibitTargets', 'tools']) assert.deepEqual(plan[key], originalPlan[key], `Mapping targets changed: ${key}`);
 // Negative checks ensure the new gate rejects broken plans, not just the current fixture.
-const mutations = [p => p.modules.pop(), p => p.officialYear = 2026, p => p.contentGenerated = true, p => p.modules[0].printedEndPage++, p => p.modules[0].officialQuestionAllocation[0]++, p => p.modules[1].dependencies.push('FI-LM19'), p => p.formulaTargets[0].los = 'FI-LM2-LOS99', p => p.formulaTargets[0].pdfPage = 1, p => p.tools[0].edgeCases = '', p => p.modules[0].futureStudyLessonId = p.modules[1].futureStudyLessonId];
+const mutations = [p => p.modules.pop(), p => p.officialYear = 2026, p => p.contentGenerated = false, p => p.modules[0].printedEndPage++, p => p.modules[0].officialQuestionAllocation[0]++, p => p.modules[1].dependencies.push('FI-LM19'), p => p.formulaTargets[0].los = 'FI-LM2-LOS99', p => p.formulaTargets[0].pdfPage = 1, p => p.tools[0].edgeCases = '', p => p.modules[0].futureStudyLessonId = p.modules[1].futureStudyLessonId, p => p.modules[1].contentStatus = 'content_verified', p => p.fullyVerifiedModules.push('FI-LM2')];
 for (const mutate of mutations) { const broken = structuredClone(plan); mutate(broken); assert.throws(() => validatePlan(broken)); }
 
 const map = await json(`${root}/official-module-map.json`);
@@ -86,13 +90,15 @@ for (const m of plan.modules) {
   assert.deepEqual(matrix.outcomes.map(x => x.exactOutcome), source.officialLearningOutcomes);
   for (const audit of ['lesson', 'example', 'question', 'flashcard', 'formula', 'exhibit', 'tool']) {
     const a = await json(`${root}/${m.officialModuleId}/${audit}-audit.json`);
-    assert.equal(a.auditStatus, 'not_started'); assert.equal(a.contentStatus, 'content_pending'); assert.deepEqual(a.items, []);
+    assert.equal(a.auditStatus, m.officialModuleId === 'FI-LM1' ? 'verified' : 'not_started');
+    assert.equal(a.contentStatus, m.officialModuleId === 'FI-LM1' ? 'content_verified' : 'content_pending');
+    if (m.officialModuleId !== 'FI-LM1') assert.deepEqual(a.items, []);
   }
   for (const file of ['source-map.json', 'mock-coverage.json', 'verification-report.md', 'MODULE_VERIFICATION_SUMMARY.md']) await readFile(`${root}/${m.officialModuleId}/${file}`);
 }
 const status = await json(`${root}/verification-status.json`);
-assert.equal(status.status, 'mapping_verified'); assert.equal(status.contentGenerated, false); assert.deepEqual(status.fullyVerifiedModules, []);
-assert.deepEqual(status.moduleStatuses, Object.fromEntries(plan.modules.map(m => [m.officialModuleId, 'mapping_verified'])));
+assert.equal(status.status, 'partially_verified'); assert.equal(status.contentGenerated, true); assert.deepEqual(status.fullyVerifiedModules, ['FI-LM1']);
+assert.deepEqual(status.moduleStatuses, Object.fromEntries(plan.modules.map((m, i) => [m.officialModuleId, i === 0 ? 'content_verified' : 'mapping_verified'])));
 const first = await json(`${root}/inventory-pass1.json`), second = await json(`${root}/inventory-pass2.json`);
 assert.equal(first.fileCount, first.records.length);
 assert.equal(first.folderCount, first.folders.length);
@@ -103,13 +109,16 @@ for (const suffix of requiredDocs) {
   const file = suffix === 'PLAN.json' ? 'docs/FIXED_INCOME_2027_PLAN.json' : `docs/FIXED_INCOME_${['MAPPING', 'TARGET_MANIFEST'].includes(suffix) ? '2027_' : ''}${suffix}.md`;
   await readFile(file);
 }
-// All application assets, including frozen subjects and unpublished topics, stay byte-identical to the starting commit.
+// Keep the original baseline. Permit only enumerated LM1 assets and necessary shared integration.
 const baseline = await json(`${root}/public-content-baseline.json`);
-const tracked = execFileSync('git', ['ls-files', 'src', 'public'], { encoding: 'utf8' }).trim().split(/\r?\n/).filter(Boolean);
-assert.deepEqual(tracked.sort(), Object.keys(baseline.files).sort());
-for (const [file, hash] of Object.entries(baseline.files)) assert.equal(digest(await readFile(file)), hash, `Frozen application asset changed: ${file}`);
+const shared = new Set(['src/content/lessonManifest.ts', 'src/content/lessonManifest.test.ts', 'src/content/curriculum.ts', 'src/pages/PracticePage.tsx', 'src/pages/FlashcardsPage.tsx', 'src/pages/FormulaPage.tsx', 'src/pages/TopicPage.tsx', 'src/hooks/useSearch.ts', 'src/hooks/useContentStats.ts', 'src/components/lessons/LessonResources.tsx', 'src/components/lessons/LessonInteractiveTools.tsx', 'src/components/practice/ChapterExam.tsx', 'src/services/searchService.ts']);
+const additions = ['public/content/fixed-income/01-fixed-income-instrument-features.md', 'src/content/fixedIncomeCurriculum.ts', 'src/content/fixedIncomeCurriculum.test.ts', 'src/data/questions/fixed-income-01-fixed-income-instrument-features.json', 'src/data/flashcards/fixed-income-01-fixed-income-instrument-features.json', 'src/services/fixedIncomeInstrumentService.ts', 'src/services/fixedIncomeInstrumentService.test.ts', 'src/services/fixedIncomeChapterService.ts', 'src/services/fixedIncomeChapterService.test.ts', 'src/components/lessons/InstrumentCovenantClassifier.tsx', 'src/components/lessons/InstrumentCovenantClassifier.test.tsx', 'src/components/practice/FixedIncomeChapterExam.test.tsx'];
+for (const [file, hash] of Object.entries(baseline.files)) if (!shared.has(file)) assert.equal(digest(await readFile(file)), hash, `Frozen application asset changed: ${file}`);
+const manifestBefore = execFileSync('git', ['show', '4f99192:src/content/lessonManifest.ts'], { encoding: 'utf8' }).replaceAll('\r\n', '\n');
+const manifestAfter = (await readFile('src/content/lessonManifest.ts', 'utf8')).replaceAll('\r\n', '\n').replace(/^\{"id": "fixed-income-01-fixed-income-instrument-features"[^\n]*\n/m, '');
+assert.equal(manifestAfter, manifestBefore, 'Existing lesson records/overrides were changed');
 async function walk(dir) { const result = []; for (const e of await readdir(dir, { withFileTypes: true })) { const f = path.join(dir, e.name).replaceAll('\\', '/'); if (e.isDirectory()) result.push(...await walk(f)); else result.push(f); } return result; }
 const assetFiles = (await Promise.all(['src', 'public'].map(walk))).flat();
-assert.deepEqual(assetFiles.sort(), tracked.sort(), 'Unexpected public/app asset introduced');
+assert.deepEqual(assetFiles.sort(), [...Object.keys(baseline.files), ...additions].sort(), 'Unexpected public/app asset introduced (LM2–LM19 forbidden)');
 assert.equal(execFileSync('git', ['ls-files', '.local-research'], { encoding: 'utf8' }).trim(), '', 'Private evidence is tracked');
-console.log('Fixed Income mapping valid: 19 modules, 51 LOS; 63 formula and 66 exhibit estimates; 19 planned tools; 10 negative validator checks; zero public production; application/frozen assets unchanged.');
+console.log('Fixed Income mapping valid: 19 modules, 51 LOS; only LM1 content-verified; LM2–LM19 mapping-only; 12 negative checks; original frozen asset hashes preserved.');

@@ -255,3 +255,7 @@ Formula families: Loan to value (PDF 516, FI-LM19-LOS2); Debt to income (PDF 518
 Located 5 named EXAMPLE blocks and 8 numbered exhibit labels; these are locator counts, not all inline worked calculations, knowledge checks or continued-table panels. Section and page coverage: Introduction (PDF 507); Time Tranching (PDF 512); Prepayment Risk (PDF 512); Mortgage Loans and Their Characteristic Features (PDF 516); Agency and Non-Agency RMBS (PDF 518); Mortgage Contingency Features (PDF 519); Residential Mortgage-Backed Securities (RMBS) (PDF 522); Mortgage Pass-Through Securities (PDF 522); Collateralized Mortgage Obligations (CMOs) (PDF 524); Other CMO Structures (PDF 527); Commercial Mortgage-Backed Securities (CMBS) (PDF 530); CMBS Structure (PDF 531); CMBS Risks (PDF 532); Practice Problems (PDF 537); Solutions (PDF 542).
 
 End-of-module practice: 13 numbered items, PDF 537-541; solutions PDF 542-545. Opening self-assessment and in-module checks are additional coverage, never counted as new bank items.
+
+## Production status v1.11.1
+
+The source map remains authoritative. Only FI-LM1 is now produced and independently verified (1/19 modules, 2/51 LOS); all later mappings retain pending production state. See release notes and the target manifest for actual counts.

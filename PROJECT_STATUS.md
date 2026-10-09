@@ -3,7 +3,7 @@
 
 ## Current Version
 
-**v1.11.0**
+**v1.11.1**
 
 ## Calculated Content Inventory
 
@@ -14,9 +14,10 @@
 | Economics lessons | 8 of 8 verified and frozen |
 | Financial Statement Analysis lessons | 12 of 12 verified and frozen |
 | Corporate Issuers lessons | 7 of 7 verified and frozen; 22 of 22 LOS certified |
+| Fixed Income lessons | 1 of 19 verified; 2 of 51 LOS; not frozen |
 | Equity Investments lessons | 12 of 12 verified and frozen; 37 of 37 LOS certified |
-| Original questions | 2,555 |
-| Flashcards | 2,555 |
+| Original questions | 2,595 |
+| Flashcards | 2,595 |
 | Formula and metric cards | 397 |
 
 Quantitative Methods, Economics, Financial Statement Analysis, Corporate Issuers, and Equity Investments are all verified and content-frozen. Corporate Issuers is aggregate-certified at 7 of 7 modules and 22 of 22 LOS (100%).
@@ -37,7 +38,7 @@ The v1.6.0 suite contains **89 passing tests across 18 test files**, covering ca
 
 The production build retains local route, dataset, and tool chunks. Initial JavaScript is **274.91 kB** (86.32 kB gzip), and no bundle-size warning is introduced.
 
-Current development verification contains **604 passing tests across 100 test files**. The current production build's initial JavaScript is **954.43 kB** (172.18 kB gzip).
+Current v1.11.1 verification contains **724 passing tests across 117 test files**. The production build's initial JavaScript is **2,252.01 kB** (311.34 kB gzip). Full `npm run check` passed; lint has 0 errors and 122 existing warnings. The LM1 classifier is lazy-loaded (6.87 kB / 2.71 kB gzip).
 
 ## Release History
 
@@ -64,4 +65,8 @@ Current development verification contains **604 passing tests across 100 test fi
 
 ## Fixed Income mapping milestone v1.11.0
 
-Official 2027 Fixed Income mapping is verified: 19 modules, 51 LOS, zero public lessons or other learning assets. Planned estimates: 819 official-target + 204 supplementary questions and flashcards, 193 examples, 63 formula candidates, 66 original exhibits and 19 tools. A 114-question comprehensive assessment is designed only. See `docs/FIXED_INCOME_2027_MAPPING.md`, `docs/FIXED_INCOME_2027_TARGET_MANIFEST.md` and `docs/FIXED_INCOME_RELEASE_PLAN.md`. Production and mathematical verification remain pending. Existing frozen subjects and learner progress are preserved. FI-LM1 requires a separately authorized sprint.
+At v1.11.0, official 2027 Fixed Income mapping established 19 modules and 51 LOS with no production assets. The estimates remain 819 official-target + 204 supplementary questions/cards, 193 examples, 63 formula candidates, 66 exhibits and 19 tools. The 114-question comprehensive assessment remains planned for separate aggregate authorization.
+
+## Fixed Income LM1 release v1.11.1
+
+Fixed Income v1.11.1 publishes and independently verifies **FI-LM1 — Fixed-Income Instrument Features**, PDF 13–32 / printed 3–22 of the official 2027 source. **1/19 modules (5.26%) and 2/51 LOS** are verified; the topic is not content-frozen. LM1 contains 32 official-target + 8 supplementary original questions and matching flashcards, 6 worked examples, 3 original exhibits, zero new formula records, one instrument/covenant classifier and a 12-question, 18-minute chapter exam drawing six questions per LOS. Search, practice, flashcards, Formula Explorer’s zero-record explanation, progress, notes and bookmarks are integrated. LM2–LM19 remain mapping-only. No mock questions were reviewed or mapped; 31 PDFs without text remain unreviewed. The 2027 negative pledge correction is incorporated; LM1 source arithmetic, yield-scenario and boundary wording inconsistencies are recorded in `KNOWN_ISSUES.md`. All five previously frozen subjects retain their certification and published assets. See `docs/RELEASE_NOTES_v1.11.1.md`. FI-LM2 requires separate authorization.

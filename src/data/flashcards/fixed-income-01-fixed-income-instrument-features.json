@@ -1,0 +1,682 @@
+[
+  {
+    "id": "fi-lm1-fc-001",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the features of a fixed-income security",
+    "supplementary": false,
+    "front": "What makes a loan or bond a creditor claim?",
+    "back": "The borrower contracts to pay interest and repay principal; the lender is not an ordinary equity owner.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-002",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the features of a fixed-income security",
+    "supplementary": false,
+    "front": "How does bond standardization affect transferability?",
+    "back": "Standardized issue terms generally make bonds easier to trade than typical private bank loans.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-003",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the features of a fixed-income security",
+    "supplementary": false,
+    "front": "What is the original-tenor boundary for money market instruments?",
+    "back": "One year or less at issuance, including exactly one year. Longer original tenors are capital market instruments.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-004",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the features of a fixed-income security",
+    "supplementary": false,
+    "front": "How does tenor differ from maturity date?",
+    "back": "Tenor is the remaining time; maturity is the final contractual payment date.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-005",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the features of a fixed-income security",
+    "supplementary": false,
+    "front": "Why can a perpetual instrument still be debt?",
+    "back": "It can have contractual payments and priority over equity despite no stated final maturity.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-006",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the features of a fixed-income security",
+    "supplementary": false,
+    "front": "What amount sets a fixed bond’s coupon cash flow?",
+    "back": "Contractual par value multiplied by the annual coupon rate, divided by frequency for regular equal periods.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-007",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the features of a fixed-income security",
+    "supplementary": false,
+    "front": "Which part of a typical FRN resets?",
+    "back": "The market reference rate resets; the issuer spread is usually fixed by the contract at issuance.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-008",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the features of a fixed-income security",
+    "supplementary": false,
+    "front": "Does a changed market spread rewrite an FRN coupon spread?",
+    "back": "No. A newly required market spread is distinct from the contractual spread.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-009",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the features of a fixed-income security",
+    "supplementary": false,
+    "front": "How does a conventional discount zero-coupon bond deliver interest?",
+    "back": "Without periodic coupons: the redemption value exceeds the purchase price under a positive-yield discount issue.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-010",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the features of a fixed-income security",
+    "supplementary": false,
+    "front": "What does subordination change?",
+    "back": "It gives junior debt lower payment priority than senior debt in liquidation.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-011",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the features of a fixed-income security",
+    "supplementary": false,
+    "front": "Who holds the early-redemption decision in a callable bond?",
+    "back": "The issuer, subject to contractual dates and prices.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-012",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the features of a fixed-income security",
+    "supplementary": false,
+    "front": "Who holds the early-redemption decision in a putable bond?",
+    "back": "The investor, subject to the specified terms.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-013",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the features of a fixed-income security",
+    "supplementary": false,
+    "front": "What is the price response to higher required yield for unchanged promised payments?",
+    "back": "Price falls because the payments are discounted at a higher required return.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-014",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the features of a fixed-income security",
+    "supplementary": false,
+    "front": "What return component does current yield leave out?",
+    "back": "The gain or loss between purchase price and redemption value, as well as reinvestment effects.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-015",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the features of a fixed-income security",
+    "supplementary": false,
+    "front": "What three assumptions support realization of purchase YTM?",
+    "back": "Every promised payment is received, the bond is held to maturity, and coupons are reinvested at YTM.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-016",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the features of a fixed-income security",
+    "supplementary": false,
+    "front": "What does a downward yield curve mean?",
+    "back": "Comparable longer-maturity bonds have lower YTMs than shorter-maturity bonds.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 1",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-017",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the contents of a bond indenture and contrast affirmative and negative covenants",
+    "supplementary": false,
+    "front": "What does the indenture establish?",
+    "back": "Legal issuer obligations and holder rights, including features, repayment resources, protection and covenants.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 2",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-018",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the contents of a bond indenture and contrast affirmative and negative covenants",
+    "supplementary": false,
+    "front": "What supports a local project revenue bond?",
+    "back": "Fees or revenue from the specified infrastructure project, as identified in the terms.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 2",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-019",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the contents of a bond indenture and contrast affirmative and negative covenants",
+    "supplementary": false,
+    "front": "What are primary and secondary sources for secured corporate debt?",
+    "back": "Operating cash flows normally pay the debt; designated collateral supplies a secondary recovery source.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 2",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-020",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the contents of a bond indenture and contrast affirmative and negative covenants",
+    "supplementary": false,
+    "front": "Why does pledging a corporate factory not itself create an ABS?",
+    "back": "ABS involve pool cash flows owned by a special purpose issuer, rather than merely collateral for a corporate obligation.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 2",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-021",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the contents of a bond indenture and contrast affirmative and negative covenants",
+    "supplementary": false,
+    "front": "What funds the payments on an ABS?",
+    "back": "Collections from loans or receivables owned by its special purpose issuer.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 2",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-022",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the contents of a bond indenture and contrast affirmative and negative covenants",
+    "supplementary": false,
+    "front": "Why is timely financial reporting an affirmative covenant?",
+    "back": "It requires the issuer to perform an administrative action.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 2",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-023",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the contents of a bond indenture and contrast affirmative and negative covenants",
+    "supplementary": false,
+    "front": "Why is a conditional prohibition on repurchases negative?",
+    "back": "It restricts an issuer distribution action unless stated conditions are met.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 2",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-024",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the contents of a bond indenture and contrast affirmative and negative covenants",
+    "supplementary": false,
+    "front": "What is the relevant comparison class for pari passu?",
+    "back": "Other debt obligations with similar seniority, not every liability or equity claim.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 2",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-025",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the contents of a bond indenture and contrast affirmative and negative covenants",
+    "supplementary": false,
+    "front": "What is the effect of cross-default?",
+    "back": "A default on a covered other obligation can trigger default under this contract.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 2",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-026",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the contents of a bond indenture and contrast affirmative and negative covenants",
+    "supplementary": false,
+    "front": "How does LM1 classify pari passu and cross-default?",
+    "back": "As affirmative covenants under the official module’s taxonomy.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 2",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-027",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the contents of a bond indenture and contrast affirmative and negative covenants",
+    "supplementary": false,
+    "front": "What is the precise purpose of a negative pledge?",
+    "back": "To limit asset pledges securing new debt that would subordinate existing creditors.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 2",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-028",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the contents of a bond indenture and contrast affirmative and negative covenants",
+    "supplementary": false,
+    "front": "Does a negative pledge create a lien for existing unsecured lenders?",
+    "back": "No. It restricts future pledges; it does not itself grant collateral or guarantee recovery.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 2",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-029",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the contents of a bond indenture and contrast affirmative and negative covenants",
+    "supplementary": false,
+    "front": "When is an incurrence test relevant?",
+    "back": "When specified financial conditions determine permission for an action such as new borrowing or a dividend.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 2",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-030",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the contents of a bond indenture and contrast affirmative and negative covenants",
+    "supplementary": false,
+    "front": "Why can an interest-coverage minimum be a negative covenant?",
+    "back": "It can limit leverage or additional borrowing; classify its substantive restriction rather than the word minimum.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 2",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-031",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the contents of a bond indenture and contrast affirmative and negative covenants",
+    "supplementary": false,
+    "front": "What remedies can covenant breach allow?",
+    "back": "Depending on the contract: revised financial terms, acceleration of debt or termination.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 2",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-032",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the contents of a bond indenture and contrast affirmative and negative covenants",
+    "supplementary": false,
+    "front": "What is the risk of excessive covenant tightness?",
+    "back": "It may prevent financing needed to avoid default, reducing rather than improving creditor outcomes.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 2",
+      "official-target"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-033",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the features of a fixed-income security",
+    "supplementary": true,
+    "front": "What must be matched when comparing corporate and sovereign yields?",
+    "back": "Yield measures, maturity and other relevant features; a coupon-to-YTM comparison is not like for like.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 1",
+      "supplementary"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-034",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the features of a fixed-income security",
+    "supplementary": true,
+    "front": "How does current yield differ from coupon rate?",
+    "back": "Current yield uses market price as denominator; coupon rate uses par. Neither is automatically YTM.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 1",
+      "supplementary"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-035",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the features of a fixed-income security",
+    "supplementary": true,
+    "front": "Does absence of final maturity create shareholder voting rights?",
+    "back": "No. Perpetual debt remains a contractual creditor claim rather than ordinary equity.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 1",
+      "supplementary"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-036",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the features of a fixed-income security",
+    "supplementary": true,
+    "front": "Can one issuer’s debt instruments have different payment patterns?",
+    "back": "Yes. Issues can differ in coupon mechanism, frequency, currency, maturity, ranking and contingencies.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 1",
+      "supplementary"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-037",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the contents of a bond indenture and contrast affirmative and negative covenants",
+    "supplementary": true,
+    "front": "How is a redemption commitment after acquisition classified here?",
+    "back": "Affirmative, following the official module’s explicit taxonomy.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 2",
+      "supplementary"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-038",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the contents of a bond indenture and contrast affirmative and negative covenants",
+    "supplementary": true,
+    "front": "How does weaker credit quality affect negotiated covenants?",
+    "back": "Creditors often seek more extensive protections against deterioration and claim dilution.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 2",
+      "supplementary"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-039",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the contents of a bond indenture and contrast affirmative and negative covenants",
+    "supplementary": true,
+    "front": "What rights survive when a bond has no designated collateral?",
+    "back": "Contractual creditor rights to promised payments and the applicable unsecured ranking.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 2",
+      "supplementary"
+    ]
+  },
+  {
+    "id": "fi-lm1-fc-040",
+    "lessonId": "fixed-income-01-fixed-income-instrument-features",
+    "studyLessonId": "fixed-income-01-fixed-income-instrument-features",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM1",
+    "officialLearningOutcome": "describe the contents of a bond indenture and contrast affirmative and negative covenants",
+    "supplementary": true,
+    "front": "Does permission under one covenant satisfy all indenture restrictions?",
+    "back": "No. Separate clauses still apply to their respective actions.",
+    "tags": [
+      "fixed income",
+      "LM1",
+      "LOS 2",
+      "supplementary"
+    ]
+  }
+]

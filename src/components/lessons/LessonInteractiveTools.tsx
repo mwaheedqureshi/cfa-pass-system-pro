@@ -16,8 +16,10 @@ const IndustryAnalysisLab=load('IndustryAnalysisLab');
 const CompanyAnalysisLab=load('CompanyAnalysisLab');
 const AnalystResearchLab=load('AnalystResearchLab');
 const CostOfEquityFactorLab=load('CostOfEquityFactorLab');
+const InstrumentCovenantClassifier=load('InstrumentCovenantClassifier');
 function toolsFor(lessonId:string):ReactNode{
  switch(lessonId){
+  case'fixed-income-01-fixed-income-instrument-features':return <InstrumentCovenantClassifier/>;
   case'equity-01-equity-instrument-features':return <EquityInstrumentFeatureComparator/>;
   case'equity-02-equity-jurisdictions-classes-and-the-voting-process':return <JurisdictionClassVotingExplorer/>;
   case'equity-03-equity-issuance-and-trading':return <EquityIssuanceVenueLiquidityLab/>;
