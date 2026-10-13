@@ -1,0 +1,1590 @@
+[
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "compare short-term funding alternatives available to corporations and financial institutions",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-001",
+    "difficulty": "easy",
+    "estimatedSeconds": 90,
+    "stem": "A firm prioritizes reliable bank availability over the next several years. Otherwise comparable facilities rank most favorably as:",
+    "choices": [
+      "a multiyear revolver ahead of shorter committed and uncommitted lines",
+      "an uncommitted line ahead of a revolver because it has no upfront fee",
+      "a shorter committed line ahead of every revolver because its term is shorter"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "The curriculum comparison favors the longer commitment horizon of a revolver.",
+    "incorrectChoiceExplanations": [
+      "The curriculum comparison favors the longer commitment horizon of a revolver.",
+      "A low fee does not create a commitment to honor a draw.",
+      "A shorter renewal horizon is not automatically more reliable."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "compare short-term funding alternatives available to corporations and financial institutions",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-002",
+    "difficulty": "easy",
+    "estimatedSeconds": 90,
+    "stem": "An uncommitted line offers a low borrowing rate without an upfront commitment fee. Its central drawback is that:",
+    "choices": [
+      "it is necessarily secured by every corporate asset",
+      "the bank can refuse a requested draw",
+      "the entire commitment must always be borrowed"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Uncommitted availability is not a promise to honor each request.",
+    "incorrectChoiceExplanations": [
+      "Security depends on the actual agreement.",
+      "Uncommitted availability is not a promise to honor each request.",
+      "Available capacity and outstanding borrowing are different amounts."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "compare short-term funding alternatives available to corporations and financial institutions",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-003",
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "A one-year line commits 5,000,000 with 3,000,000 constantly drawn. A 0.40% annual fee applies only to the unused amount. The fee is:",
+    "choices": [
+      "20,000",
+      "12,000",
+      "8,000"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Unused capacity is 2,000,000; multiplying by 0.004 gives 8,000.",
+    "incorrectChoiceExplanations": [
+      "20,000 applies the rate to the entire commitment.",
+      "12,000 applies it to the drawn balance instead.",
+      "Unused capacity is 2,000,000; multiplying by 0.004 gives 8,000."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "compare short-term funding alternatives available to corporations and financial institutions",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-004",
+    "difficulty": "easy",
+    "estimatedSeconds": 90,
+    "stem": "Under a receivables assignment, rather than the stated factoring arrangement, the company typically:",
+    "choices": [
+      "borrows against receivables and retains collection responsibility",
+      "sells receivables and transfers collection to the factor",
+      "turns receivables into an unsecured commercial paper issue"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Assignment pledges receivables for a loan while collection remains with the company.",
+    "incorrectChoiceExplanations": [
+      "Assignment pledges receivables for a loan while collection remains with the company.",
+      "That describes the curriculum factoring arrangement.",
+      "Pledging receivables is not issuing unsecured paper."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "compare short-term funding alternatives available to corporations and financial institutions",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-005",
+    "difficulty": "easy",
+    "estimatedSeconds": 90,
+    "stem": "A commercial paper issuer cannot sell replacement paper as old notes mature. The most direct prearranged liquidity support is:",
+    "choices": [
+      "an assertion that shorter original maturity eliminates renewal needs",
+      "a committed backup line available under its terms",
+      "a credit rating alone"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "A usable committed backup can provide funds to repay maturing paper.",
+    "incorrectChoiceExplanations": [
+      "Short issuance can still require repeated refinancing.",
+      "A usable committed backup can provide funds to repay maturing paper.",
+      "A rating is information, not a cash commitment."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "compare short-term funding alternatives available to corporations and financial institutions",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-006",
+    "difficulty": "easy",
+    "estimatedSeconds": 90,
+    "stem": "A holder of a negotiable bank CD needs cash before maturity. It can normally obtain cash by:",
+    "choices": [
+      "requiring the bank to cancel the maturity date without penalty",
+      "pledging the CD's existence as proof of an uncommitted draw guarantee",
+      "selling the CD to another investor"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Negotiability permits a secondary sale before maturity.",
+    "incorrectChoiceExplanations": [
+      "A sale does not automatically require early redemption by the bank.",
+      "Owning a CD does not make another facility committed.",
+      "Negotiability permits a secondary sale before maturity."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "compare short-term funding alternatives available to corporations and financial institutions",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-007",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "Operational customer deposits can provide relatively stable bank funding even though customers may withdraw them because:",
+    "choices": [
+      "routine customer activities can create persistent aggregate balances",
+      "the deposit contract universally prohibits withdrawal",
+      "their stability makes reserve and liquidity considerations irrelevant"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Normal clearing and cash-management activity can sustain balances.",
+    "incorrectChoiceExplanations": [
+      "Normal clearing and cash-management activity can sustain balances.",
+      "Demand deposits can be withdrawable on demand.",
+      "Behavioral stability does not eliminate liquidity planning."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "compare short-term funding alternatives available to corporations and financial institutions",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-008",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "Which characterization of the interbank market is most accurate in this module?",
+    "choices": [
+      "It consists only of direct central-bank loans to distressed borrowers",
+      "It includes secured and unsecured lending with counterparty considerations",
+      "It is exclusively unsecured and unaffected by borrower credit"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Both secured and unsecured interbank funding exist.",
+    "incorrectChoiceExplanations": [
+      "Direct central-bank lending is distinct from borrowing between banks.",
+      "Both secured and unsecured interbank funding exist.",
+      "Credit risk and counterparty limits matter, particularly for unsecured loans."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "compare short-term funding alternatives available to corporations and financial institutions",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-009",
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "In an ABCP structure, a bank transfers loans to an SPE and supplies backup liquidity. The best description is:",
+    "choices": [
+      "the SPE's debt is automatically absent from its own balance sheet",
+      "the bank receives ABCP from investors instead of transfer proceeds",
+      "the SPE issues notes supported by the pool, while sponsor recognition depends on the structure"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "The issuer and sponsor are different entities; accounting conclusions need the structure and applicable rules.",
+    "incorrectChoiceExplanations": [
+      "Issuing debt does not automatically remove that issuer's own liability.",
+      "The financing transfer supplies cash; investors acquire notes.",
+      "The issuer and sponsor are different entities; accounting conclusions need the structure and applicable rules."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "compare short-term funding alternatives available to corporations and financial institutions",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-010",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "An SPE finances longer-term assets with repeatedly renewed short-term ABCP. Its principal timing vulnerability is:",
+    "choices": [
+      "rollover risk despite collateral support",
+      "the impossibility of any credit loss because assets are pledged",
+      "automatic maturity matching because the notes are asset backed"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Short notes may mature before the asset pool produces cash.",
+    "incorrectChoiceExplanations": [
+      "Short notes may mature before the asset pool produces cash.",
+      "Collateral cannot prevent every credit or liquidity loss.",
+      "Asset backing and matched maturities are separate features."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-011",
+    "difficulty": "easy",
+    "estimatedSeconds": 90,
+    "stem": "At repo inception, the party that delivers securities and receives cash is the:",
+    "choices": [
+      "triparty custodian solely because it holds securities",
+      "cash borrower and security seller",
+      "cash lender and security buyer"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "The initial seller receives secured financing.",
+    "incorrectChoiceExplanations": [
+      "An agent administers a transaction rather than becoming either principal automatically.",
+      "The initial seller receives secured financing.",
+      "The lender advances cash and receives securities."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-012",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "Collateral worth 1,050,000 is financed with initial margin of 105%. The cash advance is:",
+    "choices": [
+      "1,102,500",
+      "997,500",
+      "1,000,000"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "105% means 1.05; divide collateral value by that ratio.",
+    "incorrectChoiceExplanations": [
+      "Multiplying by the margin reverses the required relationship.",
+      "997,500 subtracts 5% of collateral and confuses margin with haircut.",
+      "105% means 1.05; divide collateral value by that ratio."
+    ],
+    "relatedFormulaIds": [
+      "repo-initial-margin-fi-04"
+    ]
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-013",
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "A repo has initial margin of 110%. Its haircut is closest to:",
+    "choices": [
+      "9.0909%",
+      "10.0000%",
+      "90.9091%"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Haircut is 1 minus 1/1.10, or 9.090909%.",
+    "incorrectChoiceExplanations": [
+      "Haircut is 1 minus 1/1.10, or 9.090909%.",
+      "The 10% excess is measured relative to cash, not collateral.",
+      "90.9091% is cash advanced as a share of collateral."
+    ],
+    "relatedFormulaIds": [
+      "repo-haircut-fi-04"
+    ]
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-014",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "Initial collateral is 960,000 and the cash advanced is 800,000. Initial margin is:",
+    "choices": [
+      "20%",
+      "120%",
+      "83.3333%"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "960,000 divided by 800,000 gives the 1.20 margin ratio.",
+    "incorrectChoiceExplanations": [
+      "20% is collateral excess relative to cash, not the complete margin ratio.",
+      "960,000 divided by 800,000 gives the 1.20 margin ratio.",
+      "83.3333% reverses the numerator and denominator."
+    ],
+    "relatedFormulaIds": [
+      "repo-initial-margin-fi-04"
+    ]
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-015",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "An 800,000 repo cash advance carries a 0.45% annual simple rate for 20 days on a 360-day basis. Repurchase cash is:",
+    "choices": [
+      "803,600",
+      "800,300",
+      "800,200"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Interest is 800,000 times 0.0045 times 20/360, or 200.",
+    "incorrectChoiceExplanations": [
+      "803,600 charges a full year's interest.",
+      "800,300 uses 30 days instead of 20.",
+      "Interest is 800,000 times 0.0045 times 20/360, or 200."
+    ],
+    "relatedFormulaIds": [
+      "repo-repurchase-fi-04"
+    ]
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-016",
+    "difficulty": "easy",
+    "estimatedSeconds": 90,
+    "stem": "For an unchanged 240,000 repo cash advance at a zero repo rate, excluding fees, repurchase cash is:",
+    "choices": [
+      "240,000",
+      "zero",
+      "the collateral's market value regardless of the margin"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "A zero rate adds no interest to the cash advance.",
+    "incorrectChoiceExplanations": [
+      "A zero rate adds no interest to the cash advance.",
+      "The financing principal is still repaid.",
+      "Collateral value and cash principal need not match."
+    ],
+    "relatedFormulaIds": [
+      "repo-repurchase-fi-04"
+    ]
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-017",
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "A 365,000 cash advance has a 1% annual simple repo rate for 30 days on an explicitly stated 365-day basis. Interest is:",
+    "choices": [
+      "3,650",
+      "300",
+      "304.17"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "365,000 times 0.01 times 30/365 equals 300.",
+    "incorrectChoiceExplanations": [
+      "3,650 is a full year's interest.",
+      "365,000 times 0.01 times 30/365 equals 300.",
+      "304.17 instead uses a 360-day denominator."
+    ],
+    "relatedFormulaIds": [
+      "repo-repurchase-fi-04"
+    ]
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-018",
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "At review, cash liability is 500,200, initial margin is 104%, and collateral is worth 515,000. Signed variation margin is:",
+    "choices": [
+      "negative 5,208",
+      "positive 14,800",
+      "positive 5,208"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Required collateral is 1.04 times 500,200, or 520,208; subtract 515,000.",
+    "incorrectChoiceExplanations": [
+      "The sign would reverse required minus actual collateral.",
+      "14,800 compares liability with collateral without applying margin.",
+      "Required collateral is 1.04 times 500,200, or 520,208; subtract 515,000."
+    ],
+    "relatedFormulaIds": [
+      "repo-variation-margin-fi-04"
+    ]
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-019",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "With margin 108%, current cash liability 750,100 and collateral 815,000, signed variation margin is:",
+    "choices": [
+      "negative 4,892",
+      "positive 4,892",
+      "negative 64,900"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Required value is 810,108; subtracting 815,000 gives negative 4,892.",
+    "incorrectChoiceExplanations": [
+      "Required value is 810,108; subtracting 815,000 gives negative 4,892.",
+      "Positive would indicate a shortfall rather than excess.",
+      "64,900 ignores the initial margin requirement."
+    ],
+    "relatedFormulaIds": [
+      "repo-variation-margin-fi-04"
+    ]
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-020",
+    "difficulty": "easy",
+    "estimatedSeconds": 90,
+    "stem": "A correctly calculated repo variation margin is positive 500. Which party supplies the additional collateral to which party?",
+    "choices": [
+      "The security seller supplies it to itself",
+      "The cash borrower supplies it to the cash lender",
+      "The cash lender supplies it to the cash borrower"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Positive variation margin restores the lender's collateral protection.",
+    "incorrectChoiceExplanations": [
+      "The seller and borrower are the same party; the recipient is the lender.",
+      "Positive variation margin restores the lender's collateral protection.",
+      "That direction applies to releasing excess collateral, not a shortfall."
+    ],
+    "relatedFormulaIds": [
+      "repo-variation-margin-fi-04"
+    ]
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-021",
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "A collateral release has market value 5,400. The bond trades at 108 per 100 of face. The face amount released is:",
+    "choices": [
+      "5,400",
+      "5,832",
+      "5,000"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Market value equals face times 1.08; divide 5,400 by 1.08.",
+    "incorrectChoiceExplanations": [
+      "Value and face coincide only at a par quote.",
+      "5,832 multiplies where conversion from value to face requires division.",
+      "Market value equals face times 1.08; divide 5,400 by 1.08."
+    ],
+    "relatedFormulaIds": [
+      "repo-variation-margin-fi-04"
+    ]
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-022",
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "Ignoring margin, coupons and fees, a reverse-repo short loses 200 on the security but earns 300 repo interest. Total cash profit is:",
+    "choices": [
+      "100",
+      "negative 500",
+      "negative 200"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "The cash lender adds signed repo interest to its short-position gain or loss.",
+    "incorrectChoiceExplanations": [
+      "The cash lender adds signed repo interest to its short-position gain or loss.",
+      "Subtracting positive interest reverses the lender's cash-flow sign.",
+      "The short loss alone omits the repo interest received."
+    ],
+    "relatedFormulaIds": [
+      "repo-repurchase-fi-04"
+    ]
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-023",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "A 1,000,000 cash advance has a negative 0.60% annual simple repo rate for 30/360. Repurchase cash is:",
+    "choices": [
+      "994,000",
+      "999,500",
+      "1,000,500"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Interest is negative 500, so settlement cash is lower than the advance.",
+    "incorrectChoiceExplanations": [
+      "994,000 charges a full year's negative interest.",
+      "Interest is negative 500, so settlement cash is lower than the advance.",
+      "That uses the opposite interest sign."
+    ],
+    "relatedFormulaIds": [
+      "repo-repurchase-fi-04"
+    ]
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-024",
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "A reverse-repo short gains 700 from the security price move but pays 500 in negative-rate repo interest. Ignoring other costs, its cash profit is:",
+    "choices": [
+      "1,200",
+      "negative 1,200",
+      "200"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Signed interest is negative 500; 700 plus negative 500 equals 200.",
+    "incorrectChoiceExplanations": [
+      "1,200 incorrectly treats the paid interest as income.",
+      "The two stated components do not sum to negative 1,200.",
+      "Signed interest is negative 500; 700 plus negative 500 equals 200."
+    ],
+    "relatedFormulaIds": [
+      "repo-repurchase-fi-04"
+    ]
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-025",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "In the zero-day limit of a simple repo model with positive cash advanced, rate 4% and no fees, interest is:",
+    "choices": [
+      "zero",
+      "4% of the advance",
+      "equal to the full repurchase cash amount"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "The stated day fraction is zero.",
+    "incorrectChoiceExplanations": [
+      "The stated day fraction is zero.",
+      "That assumes a full year rather than no elapsed time.",
+      "Repurchase principal remains distinct from interest."
+    ],
+    "relatedFormulaIds": [
+      "repo-repurchase-fi-04"
+    ]
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-026",
+    "difficulty": "easy",
+    "estimatedSeconds": 90,
+    "stem": "A triparty repo agent values and safeguards collateral. Relative to bilateral repo, this arrangement:",
+    "choices": [
+      "removes every variation-margin requirement because the agent values collateral",
+      "adds operational administration while preserving principal counterparty credit risk",
+      "guarantees both parties' payments merely because an agent is involved"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "The agent supports custody and valuation but is not automatically a default guarantor.",
+    "incorrectChoiceExplanations": [
+      "Valuation supports margining; an agent does not by itself remove required transfers.",
+      "The agent supports custody and valuation but is not automatically a default guarantor.",
+      "Administration does not establish a guarantee."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-027",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "Collateral loses value when the repo borrower becomes less creditworthy. This correlation:",
+    "choices": [
+      "improves diversification of the lender's credit exposure",
+      "makes collateral valuation unnecessary",
+      "weakens collateral protection in the default scenario"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "The asset may be least valuable when recovery protection is needed.",
+    "incorrectChoiceExplanations": [
+      "Adverse correlation concentrates rather than diversifies exposure.",
+      "Valuation becomes more important under stress.",
+      "The asset may be least valuable when recovery protection is needed."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-028",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "A dealer finances an asset portfolio mainly through overnight repos. Even with collateral, it remains exposed to:",
+    "choices": [
+      "lenders declining to renew the funding",
+      "a guarantee that funding lasts until every asset matures",
+      "the elimination of margin calls by short maturity"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Overnight commitments can end before the financed assets do.",
+    "incorrectChoiceExplanations": [
+      "Overnight commitments can end before the financed assets do.",
+      "Collateral does not promise renewal over the asset's life.",
+      "Short terms do not prevent collateral value changes and calls."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-029",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "Demand to borrow a particular bond becomes unusually strong. Relative to otherwise similar general collateral, its special repo rate may:",
+    "choices": [
+      "equal the bond's coupon rate by definition",
+      "fall below the general-collateral rate and become negative",
+      "rise automatically because greater demand means higher cash-lending income"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Borrowers of scarce securities may accept lower or negative cash-lending returns.",
+    "incorrectChoiceExplanations": [
+      "Collateral coupon and repo financing rate are separate.",
+      "Borrowers of scarce securities may accept lower or negative cash-lending returns.",
+      "Demand for the security has a different rate effect from demand for ordinary cash."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-030",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "During a default, a party cannot offset its obligations or obtain the cash and collateral due. This primarily illustrates:",
+    "choices": [
+      "collateral valuation risk from an incorrect market price",
+      "rollover risk from inability to renew a new trade",
+      "netting and settlement risk"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "The failure concerns offsetting claims and completing transfers.",
+    "incorrectChoiceExplanations": [
+      "No valuation error is stated; the failure concerns offsetting and settling existing obligations.",
+      "Renewing new funding is a different exposure from settling the existing trade.",
+      "The failure concerns offsetting claims and completing transfers."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "contrast the long-term funding of investment-grade versus high-yield corporate issuers",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-031",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "Two otherwise comparable corporate yields are 3% and 6%, each against a 2% government benchmark. The latter has:",
+    "choices": [
+      "a larger share of YTM attributable to credit spread",
+      "the same credit-spread proportion because the benchmark is identical",
+      "a smaller credit spread solely because its YTM is higher"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Spreads are 1% and 4%; relative shares are one-third and two-thirds.",
+    "incorrectChoiceExplanations": [
+      "Spreads are 1% and 4%; relative shares are one-third and two-thirds.",
+      "Equal benchmarks do not make different credit spreads equal.",
+      "The larger corporate yield here produces a larger spread."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "contrast the long-term funding of investment-grade versus high-yield corporate issuers",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-032",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "Compared with otherwise similar investment-grade debt, newly issued high-yield debt more commonly includes:",
+    "choices": [
+      "fewer debt and distribution restrictions solely because the yield is higher",
+      "collateral or financial restrictions that protect recovery claims",
+      "a contractual guarantee that default is impossible"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Greater expected distress encourages stronger creditor protections.",
+    "incorrectChoiceExplanations": [
+      "A high yield does not give the borrower greater automatic freedom.",
+      "Greater expected distress encourages stronger creditor protections.",
+      "Protections reduce risk without removing default possibility."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "contrast the long-term funding of investment-grade versus high-yield corporate issuers",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-033",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "An issuer distributes debt maturities across several dates instead of one large maturity. The principal benefit is:",
+    "choices": [
+      "eliminating every future refinancing decision",
+      "requiring every bond to carry the same coupon",
+      "reducing concentration of refinancing needs"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "A maturity ladder spreads renewal needs over time.",
+    "incorrectChoiceExplanations": [
+      "Some borrowing may still need replacement.",
+      "Different series can have different coupons.",
+      "A maturity ladder spreads renewal needs over time."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "contrast the long-term funding of investment-grade versus high-yield corporate issuers",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-034",
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "A debt-incurrence test requires EBIT interest coverage of at least 3.0. Pro forma EBIT is 6,000,000 and annual interest is 2,500,000. Proposed debt under this test:",
+    "choices": [
+      "fails because coverage is 2.4",
+      "passes because coverage is the reciprocal 0.4167",
+      "passes because the test guarantees refinancing regardless of ratios"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "6,000,000 divided by 2,500,000 is 2.4, below the required minimum.",
+    "incorrectChoiceExplanations": [
+      "6,000,000 divided by 2,500,000 is 2.4, below the required minimum.",
+      "The coverage formula places EBIT in the numerator.",
+      "A stated incurrence test constrains the proposed borrowing."
+    ],
+    "relatedFormulaIds": [
+      "ebit-interest-coverage-fsa-11"
+    ]
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "contrast the long-term funding of investment-grade versus high-yield corporate issuers",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-035",
+    "difficulty": "easy",
+    "estimatedSeconds": 90,
+    "stem": "At an eligible call date, a bond with 2,000 par is callable at 103.25% of par. Redemption cash is:",
+    "choices": [
+      "1,935",
+      "2,065",
+      "65"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "2,000 times 1.0325 equals 2,065.",
+    "incorrectChoiceExplanations": [
+      "1,935 subtracts the premium instead of adding it.",
+      "2,000 times 1.0325 equals 2,065.",
+      "65 is only the premium rather than total redemption."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "contrast the long-term funding of investment-grade versus high-yield corporate issuers",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-036",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "An available call has a 65 premium and refinancing savings with present value 80. Other costs are excluded. The stated net benefit of calling is:",
+    "choices": [
+      "145",
+      "negative 15",
+      "15"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "Comparable present-value savings minus the premium give 15.",
+    "incorrectChoiceExplanations": [
+      "Adding the premium treats a cost as a benefit.",
+      "The savings exceed rather than fall below the premium.",
+      "Comparable present-value savings minus the premium give 15."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "contrast the long-term funding of investment-grade versus high-yield corporate issuers",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-037",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "A firm funds a five-year project with two-year bonds and plans to continue the project. Its timing tradeoff is:",
+    "choices": [
+      "refinancing risk when the shorter debt matures",
+      "guaranteed asset cash maturity after two years",
+      "no financing risk because the bond rate is fixed"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Funding expires before the project horizon.",
+    "incorrectChoiceExplanations": [
+      "Funding expires before the project horizon.",
+      "The debt maturity does not accelerate the project's cash flows.",
+      "A fixed coupon does not guarantee replacement financing."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "contrast the long-term funding of investment-grade versus high-yield corporate issuers",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-038",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "A formerly investment-grade issuer is downgraded to high yield. Its outstanding long-dated non-callable bonds normally:",
+    "choices": [
+      "automatically add every covenant found in new HY issues",
+      "retain their existing contractual terms unless separately changed",
+      "automatically become shorter callable debt"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "A rating change does not itself rewrite the indenture.",
+    "incorrectChoiceExplanations": [
+      "New restrictions need an actual contractual change.",
+      "A rating change does not itself rewrite the indenture.",
+      "Maturity and call rights come from the contract."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "contrast the long-term funding of investment-grade versus high-yield corporate issuers",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-039",
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "A bond cannot be called until year three. Before that date, a future call price:",
+    "choices": [
+      "requires immediate redemption whenever market price reaches that number",
+      "gives the holder the issuer's call right",
+      "does not create an immediately exercisable call or universal current price ceiling"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "The schedule determines when exercise is allowed; present price reflects timing and cash flows.",
+    "incorrectChoiceExplanations": [
+      "A quoted future call price does not activate a prohibited early call.",
+      "A call belongs to the issuer, not the holder.",
+      "The schedule determines when exercise is allowed; present price reflects timing and cash flows."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "contrast the long-term funding of investment-grade versus high-yield corporate issuers",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm4-q-040",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "Which analytical comparison best describes IG and HY credit work?",
+    "choices": [
+      "HY places greater relative emphasis on default probability, loss severity and recovery protections",
+      "default probability is irrelevant to IG debt by definition",
+      "HY analysis never considers financial ratios"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Relative emphasis differs without excluding useful credit measures from either category.",
+    "incorrectChoiceExplanations": [
+      "Relative emphasis differs without excluding useful credit measures from either category.",
+      "IG debt can still default.",
+      "Financial condition matters for HY issuers too."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "compare short-term funding alternatives available to corporations and financial institutions",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS1",
+      "supplementary"
+    ],
+    "id": "fi-lm4-q-041",
+    "difficulty": "easy",
+    "estimatedSeconds": 90,
+    "stem": "A constant one-year commitment is 10,000,000 with 6,000,000 drawn. At a 0.25% annual fee, charging the full rather than unused commitment increases the fee by:",
+    "choices": [
+      "15,000",
+      "10,000",
+      "25,000"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Full-base fee is 25,000; unused-base fee is 10,000; the difference is 15,000.",
+    "incorrectChoiceExplanations": [
+      "Full-base fee is 25,000; unused-base fee is 10,000; the difference is 15,000.",
+      "10,000 is the unused-base fee itself.",
+      "25,000 is the full-base fee rather than the difference."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "compare short-term funding alternatives available to corporations and financial institutions",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS1",
+      "supplementary"
+    ],
+    "id": "fi-lm4-q-042",
+    "difficulty": "easy",
+    "estimatedSeconds": 90,
+    "stem": "A factor buys receivables with face 90,000 for 87,300 under the stated collection arrangement. The face-value discount is:",
+    "choices": [
+      "92,700",
+      "2,700",
+      "87,300"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "Subtract cash proceeds from face: 90,000 minus 87,300 equals 2,700.",
+    "incorrectChoiceExplanations": [
+      "92,700 adds the discount to face rather than measuring it.",
+      "Subtract cash proceeds from face: 90,000 minus 87,300 equals 2,700.",
+      "87,300 is the cash received."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "compare short-term funding alternatives available to corporations and financial institutions",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS1",
+      "supplementary"
+    ],
+    "id": "fi-lm4-q-043",
+    "difficulty": "easy",
+    "estimatedSeconds": 90,
+    "stem": "An unsecured bank loan quotes annual MRR of 2.10% plus a 70 bp borrower spread. The quoted annual rate is:",
+    "choices": [
+      "72.10%",
+      "2.17%",
+      "2.80%"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "70 basis points is 0.70 percentage point; adding it gives 2.80%.",
+    "incorrectChoiceExplanations": [
+      "72.10% treats basis points as percentage points.",
+      "2.17% converts 70 bp to only 0.07 percentage point.",
+      "70 basis points is 0.70 percentage point; adding it gives 2.80%."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "supplementary"
+    ],
+    "id": "fi-lm4-q-044",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "A collateral call is computed as m times current liability minus current collateral value. After that signed amount is transferred under the model, collateral value equals:",
+    "choices": [
+      "m times current cash liability",
+      "the cash liability divided by m",
+      "the original collateral value regardless of the current loan"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Adding the signed margin adjustment restores the required value.",
+    "incorrectChoiceExplanations": [
+      "Adding the signed margin adjustment restores the required value.",
+      "Division would apply to deriving an advance from collateral, not required collateral.",
+      "Accrual and market movements can change the requirement."
+    ],
+    "relatedFormulaIds": [
+      "repo-variation-margin-fi-04"
+    ]
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "supplementary"
+    ],
+    "id": "fi-lm4-q-045",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "The cash liability has been fully repaid to zero under an explicit review override, and collateral still has positive value. The signed margin equation permits:",
+    "choices": [
+      "retention of a positive collateral requirement solely from the old margin ratio",
+      "release of all remaining collateral value",
+      "an additional call equal to the initial advance"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "With no current liability, required collateral is zero.",
+    "incorrectChoiceExplanations": [
+      "A positive ratio times zero remains zero.",
+      "With no current liability, required collateral is zero.",
+      "A past advance is not a current outstanding liability."
+    ],
+    "relatedFormulaIds": [
+      "repo-variation-margin-fi-04"
+    ]
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "supplementary"
+    ],
+    "id": "fi-lm4-q-046",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "A reverse-repo short has an unchanged security price and pays negative-rate repo interest. Ignoring other flows, the cash outcome is:",
+    "choices": [
+      "a profit because every secured loan earns positive interest",
+      "zero because the security price was unchanged",
+      "a loss equal to the paid repo interest"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "With no price gain, negative interest is a net cost.",
+    "incorrectChoiceExplanations": [
+      "Special repo rates can be negative for the cash lender.",
+      "The interest cash flow remains even with a flat price.",
+      "With no price gain, negative interest is a net cost."
+    ],
+    "relatedFormulaIds": [
+      "repo-repurchase-fi-04"
+    ]
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "supplementary"
+    ],
+    "id": "fi-lm4-q-047",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "A repo's current collateral meets its required value exactly. With the same cash liability, an adverse collateral-price move causes:",
+    "choices": [
+      "a positive collateral call without changing the original advance",
+      "a reduction of the margin ratio by definition",
+      "automatic forgiveness of the financing principal"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "The contractual ratio still applies to a now-insufficient market value.",
+    "incorrectChoiceExplanations": [
+      "The contractual ratio still applies to a now-insufficient market value.",
+      "Margin changes require different terms, not an automatic price response.",
+      "Collateral depreciation does not cancel the debt."
+    ],
+    "relatedFormulaIds": [
+      "repo-variation-margin-fi-04"
+    ]
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "contrast the long-term funding of investment-grade versus high-yield corporate issuers",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS3",
+      "supplementary"
+    ],
+    "id": "fi-lm4-q-048",
+    "difficulty": "medium",
+    "estimatedSeconds": 90,
+    "stem": "A company splits 90 million of refinancing across three equal maturities in different years instead of one year. Its largest scheduled single-year amount becomes:",
+    "choices": [
+      "zero",
+      "30 million",
+      "90 million"
+    ],
+    "correctChoiceIndex": 1,
+    "explanation": "90 divided equally among three dates gives 30 at each.",
+    "incorrectChoiceExplanations": [
+      "Spreading dates does not eliminate principal repayment.",
+      "90 divided equally among three dates gives 30 at each.",
+      "90 was the concentrated amount before staggering."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "contrast the long-term funding of investment-grade versus high-yield corporate issuers",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS3",
+      "supplementary"
+    ],
+    "id": "fi-lm4-q-049",
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "At an eligible date, callable par of 4,000 has redemption price 102.50% of par. The premium above par is:",
+    "choices": [
+      "4,100",
+      "2.50",
+      "100"
+    ],
+    "correctChoiceIndex": 2,
+    "explanation": "The 2.50% premium on 4,000 equals 100.",
+    "incorrectChoiceExplanations": [
+      "4,100 is total redemption cash.",
+      "2.50 is the premium percentage, not currency.",
+      "The 2.50% premium on 4,000 equals 100."
+    ],
+    "relatedFormulaIds": []
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "contrast the long-term funding of investment-grade versus high-yield corporate issuers",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS3",
+      "supplementary"
+    ],
+    "id": "fi-lm4-q-050",
+    "difficulty": "hard",
+    "estimatedSeconds": 90,
+    "stem": "An investor plans to sell a nine-year bond after four years. The contractual maturity remaining at that sale date is:",
+    "choices": [
+      "five years",
+      "thirteen years",
+      "zero because the investor's horizon fixes maturity"
+    ],
+    "correctChoiceIndex": 0,
+    "explanation": "Nine minus four leaves five years of contractual life.",
+    "incorrectChoiceExplanations": [
+      "Nine minus four leaves five years of contractual life.",
+      "Adding horizon and original tenor gives the wrong remaining term.",
+      "A personal holding horizon does not rewrite the bond's maturity."
+    ],
+    "relatedFormulaIds": []
+  }
+]

@@ -1,0 +1,852 @@
+[
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "compare short-term funding alternatives available to corporations and financial institutions",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-001",
+    "front": "Why can a revolver provide more dependable availability than a short credit line?",
+    "back": "It provides a multiyear commitment, subject to its terms and covenants."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "compare short-term funding alternatives available to corporations and financial institutions",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-002",
+    "front": "What risk remains when an uncommitted line looks inexpensive?",
+    "back": "The bank may decline to lend when funds are most needed."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "compare short-term funding alternatives available to corporations and financial institutions",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-003",
+    "front": "Which balance determines an unused-commitment fee?",
+    "back": "The stated undrawn balance, rather than automatically the total line or drawn borrowing."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "compare short-term funding alternatives available to corporations and financial institutions",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-004",
+    "front": "How does assignment of receivables differ from factoring?",
+    "back": "Assignment supports a loan; factoring sells receivables under the specified collection and recourse terms."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "compare short-term funding alternatives available to corporations and financial institutions",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-005",
+    "front": "What does backup liquidity address for commercial paper?",
+    "back": "The need to repay old paper when issuing replacement paper is not possible."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "compare short-term funding alternatives available to corporations and financial institutions",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-006",
+    "front": "Does selling a negotiable CD require its bank issuer to redeem it early?",
+    "back": "No. The secondary buyer supplies cash and becomes the holder."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "compare short-term funding alternatives available to corporations and financial institutions",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-007",
+    "front": "How can withdrawable deposits still behave as stable funding?",
+    "back": "Diversified and operational customer activity can maintain balances in normal conditions, without guaranteeing them."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "compare short-term funding alternatives available to corporations and financial institutions",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-008",
+    "front": "What should be distinguished within interbank funding?",
+    "back": "Secured versus unsecured exposures and their counterparty and collateral terms."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "compare short-term funding alternatives available to corporations and financial institutions",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-009",
+    "front": "Who issues ABCP in the illustrated sponsor-bank structure?",
+    "back": "The SPE issues the notes; the bank transfers assets and may provide backup liquidity."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "compare short-term funding alternatives available to corporations and financial institutions",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-010",
+    "front": "Why can collateralized ABCP still face a funding mismatch?",
+    "back": "Short-term notes may need renewal while underlying assets remain outstanding."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-011",
+    "front": "Which initial repo party borrows cash?",
+    "back": "The security seller, who delivers collateral and receives the cash advance."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-012",
+    "front": "How is repo cash advanced obtained from initial collateral and margin?",
+    "back": "Divide collateral market value by the initial margin ratio."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-013",
+    "front": "How does the haircut relate to the initial margin ratio?",
+    "back": "Haircut equals one minus the reciprocal of the margin ratio."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-014",
+    "front": "What denominator does repo initial margin use?",
+    "back": "The initial cash advance, rather than collateral value."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-015",
+    "front": "Which amount earns the simple repo financing rate?",
+    "back": "The cash advanced, over the stated term and annual day basis."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-016",
+    "front": "Does a zero repo rate eliminate repayment of principal?",
+    "back": "No. Repurchase cash still includes the original cash advance."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-017",
+    "front": "Why must a repo calculation preserve its stated day basis?",
+    "back": "Changing 360 to 365 or the reverse changes the period interest."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-018",
+    "front": "What does positive repo variation margin indicate?",
+    "back": "The current collateral falls short of the required market value under the margin rule."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-019",
+    "front": "What does negative variation margin permit under the stated agreement?",
+    "back": "Release of excess collateral value to the cash borrower."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-020",
+    "front": "Who receives additional collateral after a repo collateral shortfall?",
+    "back": "The cash lender, initially the security buyer."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-021",
+    "front": "How is released collateral value converted to face amount?",
+    "back": "Divide its market value by the price expressed as a fraction of par."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-022",
+    "front": "What is the cash-profit identity for a simple reverse-repo short?",
+    "back": "Short-sale gain plus signed repo interest, with excluded costs and cash flows stated explicitly."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-023",
+    "front": "Who pays interest when the repo rate is negative?",
+    "back": "The cash lender pays the cash borrower through reduced settlement cash in the simple model."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-024",
+    "front": "When must a short gain overcome negative special-repo interest?",
+    "back": "When the lender pays repo interest; that cost reduces the short-strategy profit."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-025",
+    "front": "What is the zero-time limit of simple repo accrual?",
+    "back": "Interest is zero and repayment cash equals the advance; this is a mathematical boundary, not an overnight quote."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-026",
+    "front": "What does triparty administration change?",
+    "back": "Custody, valuation and transfer management, rather than automatically replacing counterparty credit exposure."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-027",
+    "front": "Why prefer collateral with little correlation to borrower credit risk?",
+    "back": "Its protective value is less likely to deteriorate precisely when the borrower defaults."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-028",
+    "front": "Why can cheap secured repo funding still create liquidity stress?",
+    "back": "Repeated renewal and collateral calls can fail when confidence or market liquidity declines."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-029",
+    "front": "How can collateral scarcity affect a special repo rate?",
+    "back": "High demand for a specific security can lower its repo rate below general collateral, potentially below zero."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-030",
+    "front": "What do repo netting and settlement risks concern?",
+    "back": "Enforceable offsetting of claims and obtaining the cash or collateral needed to settle obligations."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "contrast the long-term funding of investment-grade versus high-yield corporate issuers",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-031",
+    "front": "How does yield composition commonly differ between IG and HY debt?",
+    "back": "HY commonly has a greater relative credit-spread component, subject to the stated benchmark comparison."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "contrast the long-term funding of investment-grade versus high-yield corporate issuers",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-032",
+    "front": "Why do HY lenders often seek stronger covenants or collateral?",
+    "back": "Greater expected distress makes monitoring and recovery protection more important."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "contrast the long-term funding of investment-grade versus high-yield corporate issuers",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-033",
+    "front": "What does maturity staggering address?",
+    "back": "Concentrated rollover requirements, without guaranteeing future market access."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "contrast the long-term funding of investment-grade versus high-yield corporate issuers",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-034",
+    "front": "What does an EBIT interest-coverage incurrence test compare?",
+    "back": "Pro forma EBIT divided by interest with the contractual threshold for new debt."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "contrast the long-term funding of investment-grade versus high-yield corporate issuers",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-035",
+    "front": "How is a call premium distinguished from total redemption cash?",
+    "back": "The premium is the amount above par; redemption includes par plus that premium."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "contrast the long-term funding of investment-grade versus high-yield corporate issuers",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-036",
+    "front": "How should refinancing savings be compared with a call premium?",
+    "back": "Compare them on a consistent present-value basis after eligibility and stated costs."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "contrast the long-term funding of investment-grade versus high-yield corporate issuers",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-037",
+    "front": "What happens when debt maturity is shorter than the funded project's horizon?",
+    "back": "The issuer may need replacement funding before the project ends."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "contrast the long-term funding of investment-grade versus high-yield corporate issuers",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-038",
+    "front": "Why can fallen-angel debt differ from newly issued HY debt?",
+    "back": "It retains the terms negotiated when the issuer was investment grade."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "contrast the long-term funding of investment-grade versus high-yield corporate issuers",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-039",
+    "front": "Why must a call schedule accompany a quoted call price?",
+    "back": "Exercise dates and contractual conditions determine when that price can be used."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "contrast the long-term funding of investment-grade versus high-yield corporate issuers",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS3",
+      "official-target"
+    ],
+    "id": "fi-lm4-fc-040",
+    "front": "Are default probability and loss severity relevant only to HY issuers?",
+    "back": "No. HY often emphasizes them more, while IG analysis also considers changing credit risk."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "compare short-term funding alternatives available to corporations and financial institutions",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS1",
+      "supplementary"
+    ],
+    "id": "fi-lm4-fc-041",
+    "front": "Why specify whether a fee applies to full or unused capacity?",
+    "back": "The fee base can materially change financing charges for the same line."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "compare short-term funding alternatives available to corporations and financial institutions",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS1",
+      "supplementary"
+    ],
+    "id": "fi-lm4-fc-042",
+    "front": "What does a factoring face-value discount measure?",
+    "back": "Face amount less purchase proceeds; it is not automatically an annualized loan interest rate."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "compare short-term funding alternatives available to corporations and financial institutions",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS1",
+      "supplementary"
+    ],
+    "id": "fi-lm4-fc-043",
+    "front": "How are basis points added to an annual reference rate?",
+    "back": "100 basis points equals one percentage point; convert the spread before adding."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "supplementary"
+    ],
+    "id": "fi-lm4-fc-044",
+    "front": "What invariant should a completed model margin transfer satisfy?",
+    "back": "Adjusted collateral equals the original margin ratio times the current cash liability."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "supplementary"
+    ],
+    "id": "fi-lm4-fc-045",
+    "front": "What does the collateral equation imply when current liability is zero?",
+    "back": "Required value is zero, so remaining collateral can be released under the model."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "supplementary"
+    ],
+    "id": "fi-lm4-fc-046",
+    "front": "Can a flat security price still produce a reverse-repo short loss?",
+    "back": "Yes. Negative repo interest and other stated costs can create a loss."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "supplementary"
+    ],
+    "id": "fi-lm4-fc-047",
+    "front": "Does a price-triggered collateral call itself change initial loan principal?",
+    "back": "Not in the stated margin model; it adjusts collateral supporting the current liability."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "contrast the long-term funding of investment-grade versus high-yield corporate issuers",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS3",
+      "supplementary"
+    ],
+    "id": "fi-lm4-fc-048",
+    "front": "How can a maturity ladder reduce a single-year financing peak?",
+    "back": "Distribute debt across dates, while checking that future refinancing remains feasible."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "contrast the long-term funding of investment-grade versus high-yield corporate issuers",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS3",
+      "supplementary"
+    ],
+    "id": "fi-lm4-fc-049",
+    "front": "Why keep call premium units separate from redemption price percentages?",
+    "back": "A percentage of par must be converted to currency before comparing with monetary savings."
+  },
+  {
+    "lessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM4",
+    "officialLearningOutcome": "contrast the long-term funding of investment-grade versus high-yield corporate issuers",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS3",
+      "supplementary"
+    ],
+    "id": "fi-lm4-fc-050",
+    "front": "Does an investor's planned holding horizon change contractual maturity?",
+    "back": "No. Selling early leaves a bond with its remaining maturity and associated price exposure."
+  }
+]

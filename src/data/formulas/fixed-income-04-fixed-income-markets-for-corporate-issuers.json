@@ -1,0 +1,106 @@
+[
+  {
+    "id": "repo-initial-margin-fi-04",
+    "name": "Repo initial margin",
+    "expression": "m = C_0 / L_0; L_0 = C_0 / m",
+    "meaning": "Initial collateral value divided by cash advanced, or the cash advance implied by a specified ratio.",
+    "variables": {
+      "m": "initial margin as a ratio, e.g. 1.05 for 105%",
+      "C_0": "initial collateral market value in currency",
+      "L_0": "cash advanced in the same currency"
+    },
+    "intuition": "Excess collateral can protect the cash lender while leaving an own-funding gap for the borrower.",
+    "workedExample": "1,050,000 / 1.05 = 1,000,000 cash advanced; the funding gap is 50,000.",
+    "commonMistake": "Multiplying by the margin, entering 105 instead of 1.05, or using face rather than market value.",
+    "relatedLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "officialModuleId": "FI-LM4",
+    "relatedLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ]
+  },
+  {
+    "id": "repo-haircut-fi-04",
+    "name": "Repo haircut",
+    "expression": "h = (C_0 - L_0) / C_0 = 1 - 1/m",
+    "meaning": "Reduction of the cash advance relative to the initial collateral market value.",
+    "variables": {
+      "h": "haircut as a decimal share of collateral value",
+      "C_0": "initial collateral market value in currency",
+      "L_0": "cash advanced in currency",
+      "m": "initial margin ratio"
+    },
+    "intuition": "Margin and haircut use different denominators; the percentage excess over cash is not the haircut.",
+    "workedExample": "A 105% margin gives 1 - 1/1.05 = 0.0476190476, or 4.7619% haircut.",
+    "commonMistake": "Calling a 105% margin a 5% haircut or interpreting a below-100% ratio as excess collateral.",
+    "relatedLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "officialModuleId": "FI-LM4",
+    "relatedLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ]
+  },
+  {
+    "id": "repo-variation-margin-fi-04",
+    "name": "Repo variation margin",
+    "expression": "VM = m * L_t - C_t",
+    "meaning": "Signed collateral market-value adjustment needed to restore the original margin ratio at review.",
+    "variables": {
+      "VM": "currency value: positive add, negative release",
+      "m": "initial margin ratio",
+      "L_t": "current cash liability in currency, including stated accrual if applicable",
+      "C_t": "current collateral market value in the same currency"
+    },
+    "intuition": "Compare required collateral with what is currently pledged, then interpret the sign from the cash lender perspective.",
+    "workedExample": "1.05 * 1,000,100 - 1,030,000 = +20,105 additional collateral value.",
+    "commonMistake": "Reversing the transfer direction, omitting liability accrual or treating market value as a face amount.",
+    "relatedLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "officialModuleId": "FI-LM4",
+    "relatedLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ]
+  },
+  {
+    "id": "repo-repurchase-fi-04",
+    "name": "Repo repurchase amount",
+    "expression": "R = L_0 * (1 + r * D / B)",
+    "meaning": "Cash payable to settle the repo under an explicitly stated annual simple rate and day basis.",
+    "variables": {
+      "R": "repurchase cash in currency",
+      "L_0": "initial cash advance in currency",
+      "r": "annual repo rate as a decimal, including a negative special rate",
+      "D": "repo term in days",
+      "B": "stated days per year, such as 360 or 365"
+    },
+    "intuition": "Interest attaches to cash lent; negative repo interest reduces the settlement cash received by the lender.",
+    "workedExample": "1,000,000 * (1 + 0.0036 * 30/360) = 1,000,300.",
+    "commonMistake": "Applying interest to collateral face value, treating 0.36% as 0.36, changing the basis or compounding a simple quote.",
+    "relatedLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "studyLessonId": "fixed-income-04-fixed-income-markets-for-corporate-issuers",
+    "officialModuleId": "FI-LM4",
+    "relatedLearningOutcome": "describe repurchase agreements (repos), their uses, and their benefits and risks",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM4",
+      "FI-LM4-LOS2",
+      "official-target"
+    ]
+  }
+]

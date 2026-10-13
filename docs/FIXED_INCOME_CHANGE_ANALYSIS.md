@@ -43,3 +43,8 @@ Production gates must check updated official errata when that separately authori
 ## LM1 production verification v1.11.1
 
 Negative pledge clarification (PDF28/printed18) is incorporated throughout original content. Fresh extraction and visual review confirmed a factor-of-ten quarterly coupon error on PDF14/printed4; PDF21–22 switch the same illustrated five-year issue from a calculated 2.98% YTM to a supplied 3.2% curve point without explaining the scenario change; PDF23 describes money market maturity as less than one year whereas PDF18 includes one year. Independent arithmetic and the inclusive main definition govern original examples. The curve subtraction itself is valid for its supplied yields; no unstated source correction is invented. See KI-L41 and private LM1 calculation evidence.
+
+
+## LM4 production verification v1.11.4
+
+Fresh comparison confirms reference changes on PDF102 (Equation4 to Exhibit2),109 and110 (covenant references incorrectly changed from9/10 to1). PDF90 has only a page-ending hyphen layout difference. No new formula family. Current official October2026 errata, correction published28July2026, supersedes printed93/PDF103 short-strategy profit wording. Separate cash-flow checks give short gain plus signed repo interest. Main equations and original explicit terms resolve fee, own-funding/party, recipient, ABCP wording and rounding conflicts; see KI-L45 and private per-item audits. No later module was researched or produced in this sprint.

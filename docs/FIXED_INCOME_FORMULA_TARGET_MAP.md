@@ -73,3 +73,6 @@ Conventions to verify: annual versus periodic yield and duration, convexity divi
 LM2 v1.11.2: target01 reuses unchanged Quantitative loan-payment-04 (PDF39); target02 adds conversion-ratio-fi-02 and target03 conversion-value-fi-02 (PDF51); target04 adds floating-coupon-fi-02 (PDF42–43). Three new records and one reused, rather than four new. Period/frequency, decimal/bps, currency/share units and final-only rounding verified. Partial amortization uses existing PV/annuity concepts; indexation taught without padding formula counts.
 
 LM3 v1.11.3: zero explicit source equations and zero new formula records, matching the approved target. Percentage weights and elapsed-time illustrations are independently recalculated without adding duplicate elementary arithmetic records. Aggregate formula inventory remains 400.
+
+
+LM4 v1.11.4: four new records implement initial margin (PDF99 Eq1), haircut (PDF100 Eq2), variation margin (PDF100 Eq3), and the unnumbered simple repurchase relation (PDF99–100). Algebraic inversions stay within their family. Existing ebit-interest-coverage-fsa-11 is reused unchanged for the covenant example (PDF110), never duplicated. Percent/decimal, day basis, sign, current liability and collateral-value/face distinctions are independently verified. Aggregate formula inventory 404.

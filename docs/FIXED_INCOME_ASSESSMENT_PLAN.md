@@ -1,6 +1,6 @@
 # Fixed Income assessment plan
 
-LM1 chapter exam implemented at v1.11.1: 12 unique official-target questions, six per LOS, 18 minutes timed or untimed, local pause/resume/reload and outcome/confidence review. LM2 adds a 12-question exam drawing nine LOS1 and three LOS2 official items, 18 minutes or untimed, with confidence, pause/resume/reload, corrupt-state rejection and review. LM3 adds12official questions,4per LOS,18minutes or untimed, with the same persistence/confidence/review behavior. LM4+ chapter and comprehensive assessments remain planning-only. Official-target questions are original questions aligned to official LOS, never copied official questions.
+LM1 chapter exam implemented at v1.11.1: 12 unique official-target questions, six per LOS, 18 minutes timed or untimed, local pause/resume/reload and outcome/confidence review. LM2 adds a 12-question exam drawing nine LOS1 and three LOS2 official items, 18 minutes or untimed, with confidence, pause/resume/reload, corrupt-state rejection and review. LM3 adds12official questions,4per LOS,18minutes or untimed, with the same persistence/confidence/review behavior. LM4 adds 12 official questions, LOS 3/6/3, 18 minutes or untimed, retaining persistence, scoring, explanations, confidence and review. LM5+ chapter and comprehensive assessments remain planning-only. Official-target questions are original questions aligned to official LOS, never copied official questions.
 
 | Module | Ordered LOS official-question allocation | Calculation estimate | Chapter exam draw | Comprehensive draw |
 |---|---|---:|---:|---:|
@@ -36,3 +36,6 @@ Required future tests: all 19 modules/51 LOS covered, deterministic seed, no dup
 
 
 LM3 selection/integration regression:16 tests (7 selector, 9 component). No supplementary questions enter chapter draws. Existing LM1 six/six and LM2 nine/three behavior is unchanged. Fixed Income comprehensive assessment remains unimplemented.
+
+
+LM4 selection/integration: eight selector tests and nine chapter component tests; no supplementary items in draws, full saved draws enforce 3/6/3, timer and paused selections persist, corrupt state is rejected without clearing other storage. All previous chapter behavior remains unchanged. Bank difficulty 10/20/10 official, 3/5/2 supplementary; separately balanced A/B/C positions. Fixed Income comprehensive assessment remains unimplemented.

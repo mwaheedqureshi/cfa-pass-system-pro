@@ -4,13 +4,14 @@
   "officialYear": 2027,
   "officialModuleCount": 19,
   "officialLearningOutcomeCount": 51,
-  "release": "v1.11.3",
+  "release": "v1.11.4",
   "status": "partially_verified",
   "contentGenerated": true,
   "fullyVerifiedModules": [
     "FI-LM1",
     "FI-LM2",
-    "FI-LM3"
+    "FI-LM3",
+    "FI-LM4"
   ],
   "source": "Curriculum 2027/FI 2027.pdf",
   "modules": [
@@ -555,8 +556,39 @@
         10
       ],
       "calculationQuestionPercentEstimate": 35,
-      "status": "mapping_verified",
-      "contentStatus": "content_pending"
+      "status": "content_verified",
+      "contentStatus": "content_verified",
+      "actuals": {
+        "release": "v1.11.4",
+        "questions": 40,
+        "supplementaryQuestions": 10,
+        "flashcards": 40,
+        "supplementaryFlashcards": 10,
+        "officialQuestionAllocation": [
+          10,
+          20,
+          10
+        ],
+        "supplementaryAllocation": [
+          3,
+          4,
+          3
+        ],
+        "workedExamples": 9,
+        "newFormulas": 4,
+        "reusedFormulaIds": [
+          "ebit-interest-coverage-fsa-11"
+        ],
+        "exhibits": 4,
+        "tools": 1,
+        "chapterExamQuestions": 12,
+        "chapterExamLosAllocation": [
+          3,
+          6,
+          3
+        ],
+        "chapterExamMinutes": 18
+      }
     },
     {
       "officialModuleId": "FI-LM5",

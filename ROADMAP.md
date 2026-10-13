@@ -83,7 +83,8 @@ Roadmap entries define release boundaries, not permission to implement later wor
 - v1.11.1: LM1 complete and independently verified; 1/19 modules and 2/51 LOS.
 - v1.11.2: LM2 complete and independently verified; 2/19 modules and 4/51 LOS. Stop after scoped commit; no push.
 - v1.11.3: LM3 complete and independently verified; 3/19 modules and 7/51 LOS; Fixed Income dynamic loading removes its mixed-import notices. Stop after scoped commit; no push.
-- v1.11.4–v1.11.19: remaining modules require separate authorization, in official order.
+- v1.11.4: LM4 independently verified; 4/19 modules, 10/51 LOS; repo lab and 3/6/3 chapter draw. Preserve dynamic loading, commit after all checks, no push; stop before LM5.
+- v1.11.5–v1.11.19: remaining modules require separate authorization, in official order.
 - v1.11.20: separately authorized aggregate verification, comprehensive assessment and content freeze.
 
 See `docs/FIXED_INCOME_RELEASE_PLAN.md`. Mapping-stage targets are estimates, not certification minima.

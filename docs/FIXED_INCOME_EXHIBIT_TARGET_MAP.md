@@ -76,3 +76,6 @@ Production record: type (table/chart/timeline/flow), LOS, original data, axes an
 LM2 v1.11.2: four original exhibits cover the independently recalculated amortizing schedule, coupon mechanisms, contingency control/tradeoffs, and market/tax distinctions (PDF38–46,49–53,54–60). No source artwork reproduced; later-module plans unchanged.
 
 LM3 v1.11.3: three original tables cover issuer/investor segmentation, index eligibility distinctions and primary/secondary debt-versus-equity processes (PDF67–75,76–79,80–84). Public numerical portfolio examples use original datasets; source chart values remain private. Later-module targets are unchanged.
+
+
+LM4 v1.11.4: four original exhibits implement the funding alternatives matrix, repo cash/collateral timeline, independently calculated collateral dashboard and IG/HY financing comparison. Source concepts: PDF92–97,98–103,100–101,108–111. Public data and wording are original; source artwork and datasets stay private. Later-module targets unchanged.

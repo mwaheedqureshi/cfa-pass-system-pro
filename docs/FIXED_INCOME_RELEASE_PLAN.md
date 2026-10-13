@@ -5,7 +5,7 @@ v1.11.0 establishes the complete source-backed planning capability after v1.10.1
 - v1.11.1: FI-LM1 — Fixed-Income Instrument Features. Complete and independently verified: 1/19 modules, 2/51 LOS; not content-frozen.
 - v1.11.2: FI-LM2 — Fixed-Income Cash Flows and Types. Complete and independently verified: 2/19 modules, 4/51 LOS; not frozen. Historical LM2 milestone.
 - v1.11.3: FI-LM3 — Fixed-Income Issuance and Trading. Complete and independently verified: 3/19 modules,7/51 LOS; not frozen. No push; stop before LM4.
-- v1.11.4: FI-LM4 — Fixed-Income Markets for Corporate Issuers. Planned, separate authorization required.
+- v1.11.4: FI-LM4 — Fixed-Income Markets for Corporate Issuers. Independently verified: 4/19 modules, 10/51 LOS; no freeze. Commit after final checks, no push; stop before LM5.
 - v1.11.5: FI-LM5 — Fixed-Income Markets for Government Issuers. Planned, separate authorization required.
 - v1.11.6: FI-LM6 — Fixed-Income Bond Valuation: Prices and Yields. Planned, separate authorization required.
 - v1.11.7: FI-LM7 — Yield and Yield Spread Measures for Fixed-Rate Bonds. Planned, separate authorization required.
@@ -33,3 +33,6 @@ LM2 scope: 40+10 questions/cards, 10 examples, 4 exhibits, 3 new formulas plus r
 
 
 LM3 actuals:36 +  9 questions/cards, official 12/12/12 and supplementary 3/3/3; 6 examples; 3 exhibits; 0 new formulas; 1 navigator; 12 official chapter items4/4/4,18 minutes or untimed. Narrow Fixed Income dynamic loading only. Full verification and performance details: docs/RELEASE_NOTES_v1.11.3.md.
+
+
+LM4 actuals: 40+10 questions/cards, official LOS 10/20/10 and supplementary 3/4/3; nine examples, four exhibits, four new repo formulas plus unchanged EBIT interest-coverage reuse, one lazy lab, 12 official chapter items (3/6/3), 18 minutes or untimed. Latest official reverse-repo erratum applied; six source discrepancy groups resolved. Preserve prior banks and lazy imports. Full results: docs/RELEASE_NOTES_v1.11.4.md.

@@ -1,6 +1,6 @@
 # Fixed Income 2027 target manifest
 
-Mapping estimates only, never certification minima. One planned study lesson and stable `/lessons/<id>` route per official module. LM1 targets were met at v1.11.1 and LM2 reconciled at v1.11.2; LM3–LM19 remain estimates only. Formula record counts exclude equivalent rearrangements and reused relationships; revise estimates honestly during each authorized production sprint.
+Mapping estimates only, never certification minima. One planned study lesson and stable `/lessons/<id>` route per official module. LM1–LM4 have production actuals at v1.11.1–v1.11.4; LM5–LM19 remain estimates only. Formula record counts exclude equivalent rearrangements and reused relationships; revise estimates honestly during each authorized production sprint.
 
 | Module | Stable lesson ID | Questions official+supp | Cards official+supp | Examples | Formulas | Exhibits | Tools | Chapter exam draw |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
@@ -36,3 +36,6 @@ LM2 actuals v1.11.2: questions/cards 40+10 each (official LOS 30/10; supplementa
 
 
 LM3 actuals v1.11.3:36 official-target +  9 supplementary questions/cards each, official LOS 12/12/12, supplementary 3/3/3; 6 examples, 3 exhibits, 0 new formulas, 1 navigator, 12 official chapter items4/4/4,18 minutes or untimed. No target deviations. Aggregate3/19 modules, 7/51 LOS; no freeze. LM4–LM19 estimates unchanged.
+
+
+LM4 actuals v1.11.4: 40 official +10 supplementary questions/cards each, official LOS 10/20/10, supplementary 3/4/3; nine examples, four exhibits, four new formulas plus one unchanged reused formula, one repo lab, 12 official chapter questions (3/6/3), 18 minutes or untimed. Counts meet all targets. Supplementary allocation supports three fee/receivable/rate cases, four repo-state extensions and three long-term financing cases. Aggregate 4/19 modules and 10/51 LOS; no freeze. Later-module estimates unchanged.

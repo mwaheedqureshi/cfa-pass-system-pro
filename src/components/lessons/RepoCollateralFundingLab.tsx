@@ -1,0 +1,24 @@
+import {useState} from 'react';
+import {calculateRepoScenario,initialRepoScenario,type RepoScenario} from '../../services/repoFundingService';
+const money=(value:number)=>new Intl.NumberFormat('en',{minimumFractionDigits:2,maximumFractionDigits:2}).format(value);
+const number=(text:string)=>text.trim()===''?NaN:Number(text);
+export function RepoCollateralFundingLab(){
+ const[values,setValues]=useState({collateral:'1050000',margin:'105',rate:'.36',days:'30',reviewDay:'10',currentCollateral:'1030000',currentLiability:'',coverCost:''});
+ const[basis,setBasis]=useState<360|365>(360);
+ const input:RepoScenario={...initialRepoScenario,collateralValue:number(values.collateral),initialMarginPercent:number(values.margin),annualRepoRatePercent:number(values.rate),days:number(values.days),elapsedDays:number(values.reviewDay),currentCollateralValue:number(values.currentCollateral),dayBasis:basis,...(values.currentLiability.trim()!==''?{currentCashLiability:number(values.currentLiability)}:{}),...(values.coverCost.trim()!==''?{shortCoverCost:number(values.coverCost)}:{})};
+ let result:ReturnType<typeof calculateRepoScenario>|undefined,error='';try{result=calculateRepoScenario(input)}catch(e){error=e instanceof Error?e.message:'Invalid input.'}
+ const field=(key:keyof typeof values,label:string,min?:number,step='any')=><label className="label" htmlFor={'repo-'+key}>{label}<input id={'repo-'+key} className="w-full rounded border p-2 dark:bg-slate-800" type="number" min={min} step={step} value={values[key]} onChange={e=>setValues(v=>({...v,[key]:e.target.value}))}/></label>;
+ return <section className="card"><h2>Repo collateral and funding lab</h2><p className="muted mt-2">All values use the same currency. Rates and initial margin are entered as percentages: 105% is a ratio of 1.05. Simple interest uses the stated days/year basis. No transaction costs or collateral coupons are modeled.</p><div className="mt-4 grid gap-3 sm:grid-cols-2">
+ {field('collateral','Initial collateral market value',0)}{field('margin','Initial margin (%)',0)}{field('rate','Annual repo rate (%)')}{field('days','Repo term (days)',0,'1')}
+ <label className="label" htmlFor="repo-basis">Days per year<select id="repo-basis" className="w-full rounded border p-2 dark:bg-slate-800" value={basis} onChange={e=>setBasis(Number(e.target.value) as 360|365)}><option value={360}>360</option><option value={365}>365</option></select></label>
+ {field('reviewDay','Review day since inception',0,'1')}{field('currentCollateral','Collateral market value at review',0)}{field('currentLiability','Cash liability at review (optional override)',0)}
+ {field('coverCost','Short-cover cost at maturity (optional)',0)}
+ </div><p className="muted mt-3 text-sm">Leave the liability override blank to accrue the original cash advance to the review day. An override changes the margin review only; scheduled repurchase cash still uses the original advance and term. Positive variation margin requests more collateral from the cash borrower for the cash lender; negative means collateral release. A zero-day term illustrates a mathematical limit.</p>
+ {error?<p role="alert" className="mt-4">{error}</p>:result&&<div aria-live="polite" className="mt-5">
+ {result.haircut<0&&<p className="text-amber-700 dark:text-amber-300">Margin below 100% creates an undercollateralized scenario; the negative mathematical haircut is not excess-collateral protection.</p>}
+ <dl className="grid gap-3 sm:grid-cols-2">{[['Cash advanced',money(result.cashAdvanced)],['Haircut',(100*result.haircut).toFixed(4)+'%'],['Own funding gap at inception',money(result.ownFunding)],['Repo interest to maturity',money(result.interest)],['Repurchase amount',money(result.repurchaseAmount)],['Cash liability at review',money(result.currentCashLiability)],['Required collateral at review',money(result.requiredCollateral)],['Signed variation margin',money(result.variationMargin)]].map(([label,value])=><div key={label}><dt className="font-semibold">{label}</dt><dd>{value}</dd></div>)}</dl>
+ <p className="mt-4"><strong>Collateral direction:</strong> {result.direction}.</p>
+ <p className="muted mt-2">Initial margin uses collateral divided by cash; haircut uses the funding gap divided by collateral. A 105% margin therefore gives a 4.7619% haircut. Display rounds currency to two decimals; calculations retain precision.</p>
+ {result.short&&<div className="mt-4"><h3>Reverse-repo short-strategy cash profit: {money(result.short.profit)}</h3><p>Assume the initial collateral is sold at its initial market value, then bought back at the entered maturity cover cost. Total cash profit equals short-sale gain plus repo interest. Margin-transfer cash flows, coupons and fees are excluded. At 100% initial margin, inception cash can net to zero; this output reports cash P&amp;L rather than an investment-return percentage.</p></div>}
+ </div>}</section>;
+}

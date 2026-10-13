@@ -1,6 +1,6 @@
 # Fixed Income interactive learning plan
 
-19 tools planned, one per module; LM1 implemented at v1.11.1 LM2 at v1.11.2 and LM3 at v1.11.3; LM4–LM19 remain unimplemented. Each draws only on the corresponding 2027 module and dependencies. Keep numerical services pure, deterministic and separate from React. Use labeled controls, keyboard operation, textual table alternatives, non-color distinctions, responsive charts and explicit assumptions.
+19 tools planned, one per module; LM1 implemented at v1.11.1 LM2 at v1.11.2, LM3 at v1.11.3 and LM4 at v1.11.4; LM5–LM19 remain unimplemented. Each draws only on the corresponding 2027 module and dependencies. Keep numerical services pure, deterministic and separate from React. Use labeled controls, keyboard operation, textual table alternatives, non-color distinctions, responsive charts and explicit assumptions.
 
 ## FI-LM1: Instrument and covenant classifier
 
@@ -177,3 +177,6 @@ LM2 implemented: CashFlowContingencyExplorer is lazy-loaded with pure fixedIncom
 
 
 LM3 implemented: labeled hypothetical aggregate, USD EM-sovereign and EUR corporate SRI profiles; inclusive size/maturity/rating screens, separate credit/ESG tests, entry/retention distinction, primary/secondary comparisons.33 tests (29 pure, 4 component); no percentage inputs or rounding model because classification uses rules. Combined investor needs require reading actual mandates; typical roles are not exclusive. Navigator chunk 6.76 kB/2.74 kB gzip.
+
+
+LM4 implemented: RepoCollateralFundingLab with pure repoFundingService, 49 tests (42 service and seven component). Margin and rate inputs are percentages; currency values share one unit; day basis is explicit. Outputs distinguish cash advance, haircut, own-funding gap, scheduled repurchase cash and current signed collateral transfer. Optional liability override affects review only. Reverse-short cash profit adds signed interest and states excluded flows. Zero-day/rate and zero current liability/collateral limits, negative-rate positive-settlement domain, invalids, invariants, final display rounding and native focus interactions are covered. Responsive grid and narrow-viewport DOM checks; no visual-browser sign-off claimed. No new dependency or Fixed Income mixed-import notice.
