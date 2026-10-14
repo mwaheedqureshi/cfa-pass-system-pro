@@ -16,12 +16,14 @@ const IndustryAnalysisLab=load('IndustryAnalysisLab');
 const CompanyAnalysisLab=load('CompanyAnalysisLab');
 const AnalystResearchLab=load('AnalystResearchLab');
 const CostOfEquityFactorLab=load('CostOfEquityFactorLab');
+const GovernmentIssuanceNavigator=load('GovernmentIssuanceNavigator');
 const RepoCollateralFundingLab=load('RepoCollateralFundingLab');
 const MarketSegmentTradingNavigator=load('MarketSegmentTradingNavigator');
 const CashFlowContingencyExplorer=load('CashFlowContingencyExplorer');
 const InstrumentCovenantClassifier=load('InstrumentCovenantClassifier');
 function toolsFor(lessonId:string):ReactNode{
  switch(lessonId){
+  case'fixed-income-05-fixed-income-markets-for-government-issuers':return <GovernmentIssuanceNavigator/>;
   case'fixed-income-04-fixed-income-markets-for-corporate-issuers':return <RepoCollateralFundingLab/>;
   case'fixed-income-03-fixed-income-issuance-and-trading':return <MarketSegmentTradingNavigator/>;
   case'fixed-income-02-fixed-income-cash-flows-and-types':return <CashFlowContingencyExplorer/>;

@@ -167,3 +167,12 @@ During LM4 release checks, Vite/Rolldown emitted a plugin-timing diagnostic for 
 
 This is a measured build-time observation, not a browser performance benchmark. Both builds succeed. Keep it available for later profiling; no threshold or check was disabled and no unrelated CSS refactor was performed. Existing 49 mixed-import notices still belong to frozen-subject imports; Fixed Income remains 0.
 The final successful build emitted no plugin-timing notice; this observation is intermittent and reproduced by the prior release, with no threshold change.
+
+
+## KI-L47 — Fixed Income LM5 source discrepancies and qualified teaching
+
+Official 2027 PDF 117–136 / printed 107–126 has four discrepancy groups. PDF 123 narrative reports85% long-term 2021 debt while the visually inspected PDF 124 chart reports88% (with 12% short-term). Original teaching uses the stock/flow distinction without copying the inconsistent historical share. PDF 123 moves from Ricardian maturity irrelevance to a shortest-maturity cost prescription; the latter needs a term-premium/curve assumption and does not follow universally from equivalence. PDF 121 emphasizes foreign-currency external debt while PDF 125 correctly allows domestic-currency external debt; define external by foreign creditor residence, separately from denomination.
+
+PDF 131 and136 conflate Ginnie Mae's guarantor role with issuance of callable operating debt. [Ginnie Mae's own training overview](https://www.ginniemae.gov/issuers/issuer_training/Documents/ginniemae_foundations_overview_transcript.pdf) identifies approved lenders as MBS issuers and Ginnie Mae as guarantor. Preserve the official agency-funding scope using original infrastructure-agency examples, explicitly distinguishing issuer and guarantor. No mortgage module is produced.
+
+Seven qualifications cover relative default-risk-free benchmarks; compliant non-competitive bids; conditional auction benefits; institution-specific supranational credit; support versus guarantee and liquidity; economic denomination versus settlement currency; and historical rather than current country/reserve/auction observations. No LM5 entry appears in the reviewed October 2026 official2027 errata notice. Fresh2026 full-range comparison is unchanged. Independent Decimal fixtures caught and corrected an original auction example before publication: fixed-bid discriminatory proceeds8.976 million versus uniform8.919 million. No unresolved correctness issue remains in public LM5 content. KI-L40's31 unreviewed textless PDFs and zero claimed mock coverage persist.

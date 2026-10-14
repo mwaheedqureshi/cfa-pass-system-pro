@@ -1,0 +1,648 @@
+[
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "describe funding choices by sovereign and non-sovereign governments, quasi-government entities, and supranational agencies",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm5-fc-001",
+    "front": "What distinguishes sovereign repayment capacity from corporate operating cash flow?",
+    "back": "The sovereign's legal authority to tax economic activity within its jurisdiction, supplemented by fees, tariffs and public-enterprise receipts."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "describe funding choices by sovereign and non-sovereign governments, quasi-government entities, and supranational agencies",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm5-fc-002",
+    "front": "How do fiscal policy and debt management differ?",
+    "back": "Fiscal policy influences the level of borrowing; debt management selects its maturity, currency and instrument composition."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "describe funding choices by sovereign and non-sovereign governments, quasi-government entities, and supranational agencies",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm5-fc-003",
+    "front": "What is the typical cash-flow structure and maturity of a Treasury bill?",
+    "back": "Usually a zero-coupon security sold below par with a maturity of one to twelve months."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "describe funding choices by sovereign and non-sovereign governments, quasi-government entities, and supranational agencies",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm5-fc-004",
+    "front": "Why might a treasury accept a term premium rather than fund everything with bills?",
+    "back": "To reduce rollover exposure and variability in future budget financing costs while supporting benchmarks across maturities."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "describe funding choices by sovereign and non-sovereign governments, quasi-government entities, and supranational agencies",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm5-fc-005",
+    "front": "Which assumptions underlie the module's Ricardian equivalence discussion?",
+    "back": "Consumption smoothing, rational expectations about future taxes, frictionless borrowing and lending, and intergenerational altruism."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "describe funding choices by sovereign and non-sovereign governments, quasi-government entities, and supranational agencies",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm5-fc-006",
+    "front": "How can emerging-market conditions restrict sovereign market access?",
+    "back": "A concentrated or volatile economy and restricted currency convertibility can weaken demand and limit longer-term local-currency funding."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "describe funding choices by sovereign and non-sovereign governments, quasi-government entities, and supranational agencies",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm5-fc-007",
+    "front": "Does external sovereign debt necessarily mean foreign-currency debt?",
+    "back": "No. External describes the foreign creditor relationship; some external bonds are denominated in the issuer's domestic currency."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "describe funding choices by sovereign and non-sovereign governments, quasi-government entities, and supranational agencies",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm5-fc-008",
+    "front": "How can a same-currency foreign sovereign bond expose an investor indirectly to FX movements?",
+    "back": "FX changes can weaken the issuer's capacity to obtain the foreign currency needed for debt service even when the investor receives its own currency."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "describe funding choices by sovereign and non-sovereign governments, quasi-government entities, and supranational agencies",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm5-fc-009",
+    "front": "Can a green use-of-proceeds bond still be a general obligation bond?",
+    "back": "Yes. Classification depends on the repayment promise; tax-backed debt can earmark proceeds for green projects."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "describe funding choices by sovereign and non-sovereign governments, quasi-government entities, and supranational agencies",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm5-fc-010",
+    "front": "What separates a local revenue bond from a local GO bond?",
+    "back": "Revenue bonds rely on specified project receipts; GO bonds rely on the local authority's general tax cash flows."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "describe funding choices by sovereign and non-sovereign governments, quasi-government entities, and supranational agencies",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm5-fc-011",
+    "front": "How should an agency choose debt maturities?",
+    "back": "Match financing structures to its underlying activities, using short-term working-capital and longer-term investment funding where appropriate."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "describe funding choices by sovereign and non-sovereign governments, quasi-government entities, and supranational agencies",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm5-fc-012",
+    "front": "What are an infrastructure agency's primary and possible secondary repayment sources?",
+    "back": "Primary: receipts from its activities. Secondary: government backing where supported by the relevant terms."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "describe funding choices by sovereign and non-sovereign governments, quasi-government entities, and supranational agencies",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm5-fc-013",
+    "front": "Why must implicit support be separated from an explicit guarantee?",
+    "back": "An expectation of support or public ownership is not itself a contractual sovereign promise covering a particular debt obligation."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "describe funding choices by sovereign and non-sovereign governments, quasi-government entities, and supranational agencies",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm5-fc-014",
+    "front": "What identifies a supranational organization?",
+    "back": "Several sovereign member states create and support it for shared objectives, typically sharing governance and financial support."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "describe funding choices by sovereign and non-sovereign governments, quasi-government entities, and supranational agencies",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS1",
+      "official-target"
+    ],
+    "id": "fi-lm5-fc-015",
+    "front": "Can dollar settlement coexist with local-currency exposure?",
+    "back": "Yes. If cash flows are fixed in local currency and converted at future spot rates, the dollar payment varies with FX."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "contrast the issuance and trading of government and corporate fixed-income instruments",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm5-fc-016",
+    "front": "How does typical sovereign primary issuance differ from corporate primary issuance?",
+    "back": "Sovereigns commonly use scheduled public auctions led by the treasury; corporations commonly use investment-bank underwriting and opportunistic timing."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "contrast the issuance and trading of government and corporate fixed-income instruments",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm5-fc-017",
+    "front": "What belongs in a government bond auction announcement?",
+    "back": "The offering's type, size, bidding timetable, auction date, issue or settlement date, and maturity date."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "contrast the issuance and trading of government and corporate fixed-income instruments",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm5-fc-018",
+    "front": "What does a competitive auction bidder specify?",
+    "back": "A requested quantity and an acceptable price or yield; allocation depends on the bid meeting the auction's clearing condition."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "contrast the issuance and trading of government and corporate fixed-income instruments",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm5-fc-019",
+    "front": "What is the central trade-off in a non-competitive bid?",
+    "back": "Within the auction's eligibility and quantity rules, the bidder accepts the determined price rather than competing on price or yield."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "contrast the issuance and trading of government and corporate fixed-income instruments",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm5-fc-020",
+    "front": "What allocation ranking is common to single- and multiple-price auctions?",
+    "back": "Accept highest-price or lowest-yield competitive bids first until the offering is filled."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "contrast the issuance and trading of government and corporate fixed-income instruments",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm5-fc-021",
+    "front": "How are winning bids priced in a single-price auction?",
+    "back": "All accepted bidders pay the common clearing price, corresponding to the stop yield."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "contrast the issuance and trading of government and corporate fixed-income instruments",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm5-fc-022",
+    "front": "Does multiple-price allocation give different coupon rates on the same bond?",
+    "back": "No. Winning bidders pay their own accepted prices; the bond's contractual coupon is common."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "contrast the issuance and trading of government and corporate fixed-income instruments",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm5-fc-023",
+    "front": "What is the stop yield in a yield-ranked auction?",
+    "back": "The highest accepted yield needed to fill supply; bids at higher yields are rejected, subject to the stated allocation rules."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "contrast the issuance and trading of government and corporate fixed-income instruments",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm5-fc-024",
+    "front": "What completes the single-price auction's four-stage process?",
+    "back": "Delivery of securities to successful competitive and eligible non-competitive bidders in exchange for payment."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "contrast the issuance and trading of government and corporate fixed-income instruments",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm5-fc-025",
+    "front": "What roles can primary dealers perform beyond auction participation?",
+    "back": "Act as central-bank counterparties and facilitate government bond purchases or sales for foreign central banks and other indirect bidders."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "contrast the issuance and trading of government and corporate fixed-income instruments",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm5-fc-026",
+    "front": "Is OTC secondary trading unique to corporate bonds?",
+    "back": "No. Sovereign and corporate bonds commonly trade through OTC brokers or dealers; some markets use exchanges or electronic venues."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "contrast the issuance and trading of government and corporate fixed-income instruments",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm5-fc-027",
+    "front": "What distinguishes on-the-run from off-the-run sovereign issues?",
+    "back": "On-the-run is the most recent comparable issue used for benchmark analysis; older issues are off-the-run."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "contrast the issuance and trading of government and corporate fixed-income instruments",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm5-fc-028",
+    "front": "How should the usual on-the-run liquidity advantage be stated?",
+    "back": "A typical relative advantage rather than an absolute rule; issue size, investor holdings and market conditions still matter."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "contrast the issuance and trading of government and corporate fixed-income instruments",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm5-fc-029",
+    "front": "Which policy or institutional objectives can support sovereign bond demand?",
+    "back": "Monetary policy, reserve management, legal investment limits and prudential incentives can create demand beyond return optimization alone."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "contrast the issuance and trading of government and corporate fixed-income instruments",
+    "supplementary": false,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS2",
+      "official-target"
+    ],
+    "id": "fi-lm5-fc-030",
+    "front": "Why might single-price auctions encourage broader participation?",
+    "back": "A common clearing price can support participation and potentially reduce funding costs; neither effect is certain in every auction."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "describe funding choices by sovereign and non-sovereign governments, quasi-government entities, and supranational agencies",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS1",
+      "supplementary"
+    ],
+    "id": "fi-lm5-fc-031",
+    "front": "Why supplement a government's cash-based accounts with an economic balance sheet?",
+    "back": "To consider expected future taxes and expenditure obligations, including burdens not captured by current cash reporting."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "describe funding choices by sovereign and non-sovereign governments, quasi-government entities, and supranational agencies",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS1",
+      "supplementary"
+    ],
+    "id": "fi-lm5-fc-032",
+    "front": "Does a budget surplus necessarily eliminate gross debt issuance?",
+    "back": "No. Refinancing and timing needs may remain even when the surplus reduces the net fiscal borrowing requirement."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "describe funding choices by sovereign and non-sovereign governments, quasi-government entities, and supranational agencies",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS1",
+      "supplementary"
+    ],
+    "id": "fi-lm5-fc-033",
+    "front": "Does sovereign backing automatically confer the sovereign benchmark's liquidity premium?",
+    "back": "No. Credit support can narrow credit differences while issue-specific liquidity remains distinct."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "describe funding choices by sovereign and non-sovereign governments, quasi-government entities, and supranational agencies",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS1",
+      "supplementary"
+    ],
+    "id": "fi-lm5-fc-034",
+    "front": "What external flows help service foreign-currency sovereign obligations?",
+    "back": "Export proceeds and international capital or service flows can supply foreign currency; deterioration can impair repayment capacity."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "contrast the issuance and trading of government and corporate fixed-income instruments",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS2",
+      "supplementary"
+    ],
+    "id": "fi-lm5-fc-035",
+    "front": "How does a higher accepted bid affect payment in a uniform-price auction?",
+    "back": "It improves ranking but does not replace the common clearing price with the bidder's own higher price."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "contrast the issuance and trading of government and corporate fixed-income instruments",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS2",
+      "supplementary"
+    ],
+    "id": "fi-lm5-fc-036",
+    "front": "Does uniform pricing guarantee auction success?",
+    "back": "No. Acceptable demand and the auction's rules still determine whether the full offering is allocated."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "contrast the issuance and trading of government and corporate fixed-income instruments",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS2",
+      "supplementary"
+    ],
+    "id": "fi-lm5-fc-037",
+    "front": "What must be specified to calculate awards for bids tied at the cutoff?",
+    "back": "The auction's marginal allocation rule, such as stated proration; the general yield-ranking rule alone is insufficient."
+  },
+  {
+    "lessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "studyLessonId": "fixed-income-05-fixed-income-markets-for-government-issuers",
+    "topicId": "fixed-income",
+    "officialModuleId": "FI-LM5",
+    "officialLearningOutcome": "contrast the issuance and trading of government and corporate fixed-income instruments",
+    "supplementary": true,
+    "tags": [
+      "fixed-income",
+      "FI-LM5",
+      "FI-LM5-LOS2",
+      "supplementary"
+    ],
+    "id": "fi-lm5-fc-038",
+    "front": "Why is a common bond coupon consistent with different purchase yields?",
+    "back": "Coupon specifies contractual cash flows; each investor's purchase price determines its yield."
+  }
+]

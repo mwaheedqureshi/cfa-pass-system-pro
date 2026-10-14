@@ -6,7 +6,7 @@ v1.11.0 establishes the complete source-backed planning capability after v1.10.1
 - v1.11.2: FI-LM2 — Fixed-Income Cash Flows and Types. Complete and independently verified: 2/19 modules, 4/51 LOS; not frozen. Historical LM2 milestone.
 - v1.11.3: FI-LM3 — Fixed-Income Issuance and Trading. Complete and independently verified: 3/19 modules,7/51 LOS; not frozen. No push; stop before LM4.
 - v1.11.4: FI-LM4 — Fixed-Income Markets for Corporate Issuers. Independently verified: 4/19 modules, 10/51 LOS; no freeze. Commit after final checks, no push; stop before LM5.
-- v1.11.5: FI-LM5 — Fixed-Income Markets for Government Issuers. Planned, separate authorization required.
+- v1.11.5: FI-LM5 — Fixed-Income Markets for Government Issuers. Independently verified:5/19modules,12/51LOS;30+8questions/cards,5examples,2exhibits,0formula records,1navigator,12question6/6chapter. Commit after all checks; no push; stop beforeLM6.
 - v1.11.6: FI-LM6 — Fixed-Income Bond Valuation: Prices and Yields. Planned, separate authorization required.
 - v1.11.7: FI-LM7 — Yield and Yield Spread Measures for Fixed-Rate Bonds. Planned, separate authorization required.
 - v1.11.8: FI-LM8 — Yield and Yield Spread Measures for Floating-Rate Instruments. Planned, separate authorization required.

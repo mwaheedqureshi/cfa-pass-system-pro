@@ -3,6 +3,7 @@ import type {Flashcard,Formula,Question} from '../data/types';
 // Existing item IDs and ordering are retained; the new bank is prepended.
 export async function loadFixedIncomeQuestions():Promise<Question[]>{
  const modules=await Promise.all([
+  import('../data/questions/fixed-income-05-fixed-income-markets-for-government-issuers.json'),
   import('../data/questions/fixed-income-04-fixed-income-markets-for-corporate-issuers.json'),
   import('../data/questions/fixed-income-03-fixed-income-issuance-and-trading.json'),
   import('../data/questions/fixed-income-02-fixed-income-cash-flows-and-types.json'),
@@ -11,6 +12,7 @@ export async function loadFixedIncomeQuestions():Promise<Question[]>{
 }
 export async function loadFixedIncomeCards():Promise<Flashcard[]>{
  const modules=await Promise.all([
+  import('../data/flashcards/fixed-income-05-fixed-income-markets-for-government-issuers.json'),
   import('../data/flashcards/fixed-income-04-fixed-income-markets-for-corporate-issuers.json'),
   import('../data/flashcards/fixed-income-03-fixed-income-issuance-and-trading.json'),
   import('../data/flashcards/fixed-income-02-fixed-income-cash-flows-and-types.json'),

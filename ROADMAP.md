@@ -88,3 +88,17 @@ Roadmap entries define release boundaries, not permission to implement later wor
 - v1.11.20: separately authorized aggregate verification, comprehensive assessment and content freeze.
 
 See `docs/FIXED_INCOME_RELEASE_PLAN.md`. Mapping-stage targets are estimates, not certification minima.
+
+- v1.11.5: LM5 government issuer production and independent verification;5/19modules,12/51LOS. Thirty official-target plus eight supplementary questions/cards, five examples, two exhibits, zero formulas and one lazy navigator; chapter12/6+6/18minutes. Preserve frozen subjects and prior Fixed Income assets. Stop beforeLM6; no push. See docs/RELEASE_NOTES_v1.11.5.md.
+
+## Fixed Income LM5 release v1.11.5
+
+FI-LM5 **Fixed-Income Markets for Government Issuers**, official 2027 PDF 117–136 / printed 107–126, is independently verified across two exact LOS. Stable lesson: fixed-income-05-fixed-income-markets-for-government-issuers. Fixed Income has **5/19 modules (26.32%) and 12/51 LOS** verified; LM6–LM19 remain mapping-only. No content freeze or automatic learner completion.
+
+LM5 delivers 30 official-target + 8 supplementary original questions and matching cards, five examples, two exhibits, zero new or reused formulas, and one lazy government issuance navigator with 36 tests (29 service, seven component). Its chapter draws 12 unique official items, six per LOS, in 18-minute timed or untimed mode with scoring, confidence, explanations, pause/resume and reload. Practice, search, recall, topic, formula explanation, notes, bookmarks and progress are integrated.
+
+All 20 official pages and seven relevant IFT 2025 pages were read; four official pages visually inspected. Separate semantic fixtures audit all 38 answer keys; 50-digit Decimal checks every original example and eight source numeric illustrations. This is independent-method verification by the same agent, not a second reviewer claim. No LM5 correction in the October 2026 errata; four source discrepancy groups resolved and seven qualifications recorded in KI-L47. Fresh 2026 comparison is unchanged. Library revalidation hashes all 218 files with zero additions/content changes; 31 textless PDFs and all mocks remain unreviewed, with zero claimed coverage.
+
+LM1–LM4 learning assets and five frozen subjects are unchanged. Dynamic banks and lazy tool preserve performance: initial JavaScript 2,198.78 kB (+2.27 kB, +0.10%); Vite gzip 303.81 kB (+0.37 kB, +0.12%); 49 mixed-import notices, zero Fixed Income. No new dependency. Existing large-chunk warning and intermittent baseline CSS timing diagnostic remain. Full npm run check passes: 971 tests across 140 files, lint 0 errors/122 existing warnings, TypeScript and build.
+
+Package/lock 1.11.5; 56 lessons, 2,778 questions, 2,778 cards, 404 formulas and 92 tools. Fixed Income totals 223 questions/cards (178 official/45 supplementary), seven new formula records and five tools. See docs/RELEASE_NOTES_v1.11.5.md. Commit after final checks; no push; stop before LM6.

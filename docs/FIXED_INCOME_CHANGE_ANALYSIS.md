@@ -48,3 +48,7 @@ Negative pledge clarification (PDF28/printed18) is incorporated throughout origi
 ## LM4 production verification v1.11.4
 
 Fresh comparison confirms reference changes on PDF102 (Equation4 to Exhibit2),109 and110 (covenant references incorrectly changed from9/10 to1). PDF90 has only a page-ending hyphen layout difference. No new formula family. Current official October2026 errata, correction published28July2026, supersedes printed93/PDF103 short-strategy profit wording. Separate cash-flow checks give short gain plus signed repo interest. Main equations and original explicit terms resolve fee, own-funding/party, recipient, ABCP wording and rounding conflicts; see KI-L45 and private per-item audits. No later module was researched or produced in this sprint.
+
+## LM5 production verification v1.11.5
+
+Fresh full-module 2026–2027 comparison confirms unchanged normalized text, including numbers and punctuation. No LM5 correction appears in the reviewed October 2026 official notice. Four existing source discrepancy groups and seven qualifications are resolved in original teaching; see KI-L47. No new formula family, unsupported valuation or later-module production.
