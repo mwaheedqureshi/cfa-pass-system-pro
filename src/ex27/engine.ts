@@ -33,6 +33,13 @@ export type Item = {
   provenance?: string;
   exhibit?: string;
   solution?: string;
+  mode?: 'text' | 'image' | 'hybrid';
+  exhibits?: string[];
+  solutions?: string[];
+  publisherKey?: number | null;
+  correction?: string;
+  pages?: number[];
+  answerPages?: number[];
   status: 'Verified';
   confidence?: number;
   group?: string;
@@ -105,11 +112,29 @@ export function validate(data: { version: number; questions: Item[] }) {
         q.explanation,
         q.provenance,
       ].some((x) => x !== undefined && !filled(x)) ||
-      [q.exhibit, q.solution].some(
+      (q.mode !== undefined && !['text', 'image', 'hybrid'].includes(q.mode)) ||
+      [q.exhibits, q.solutions].some(
+        (a) => a !== undefined && (!Array.isArray(a) || !a.every(filled)),
+      ) ||
+      [q.pages, q.answerPages].some(
+        (a) => a !== undefined && (!Array.isArray(a) || !a.every(positive)),
+      ) ||
+      (q.mode === 'image' &&
+        ((!q.exhibit && !q.exhibits?.length) || !filled(q.group))) ||
+      (q.correction !== undefined && !filled(q.correction)) ||
+      (q.publisherKey != null &&
+        (![0, 1, 2].includes(q.publisherKey) ||
+          (q.key !== q.publisherKey && !q.correction))) ||
+      [
+        q.exhibit,
+        q.solution,
+        ...(q.exhibits || []),
+        ...(q.solutions || []),
+      ].some(
         (x) =>
           x !== undefined &&
           (!filled(x) ||
-            !/^data:image\/(png|jpeg);base64,[A-Za-z0-9+/=]+$/.test(x)),
+            !/^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/=]+$/.test(x)),
       ) ||
       (q.answerPage !== undefined && !positive(q.answerPage)) ||
       (q.confidence !== undefined &&
@@ -129,9 +154,12 @@ export function lookup(bank: Item[]) {
 export function unique(items: Item[]) {
   const seen = new Set<string>();
   return items.filter((q) => {
-    const hash = JSON.stringify([q.stem, ...[...q.options].sort()])
-      .toLowerCase()
-      .replace(/\s/g, '');
+    const hash =
+      q.mode === 'image'
+        ? q.group!
+        : JSON.stringify([q.stem, ...[...q.options].sort()])
+            .toLowerCase()
+            .replace(/\s/g, '');
     if (seen.has(hash) || (q.group && seen.has(q.group))) return false;
     seen.add(hash);
     if (q.group) seen.add(q.group);
@@ -145,6 +173,66 @@ export function shuffle(items: Item[]) {
     [copy[i], copy[j]] = [copy[j], copy[i]];
   }
   return copy;
+}
+// CFA Institute Level I, 2027 weights in topics order, split after Corporate Finance.
+export const weights = [
+  [10, 15],
+  [11, 14],
+  [6, 9],
+  [11, 14],
+  [6, 9],
+  [11, 14],
+  [11, 14],
+  [6, 9],
+  [6, 9],
+  [8, 12],
+];
+export function simulation(pool: Item[]) {
+  const distinct = unique(pool);
+  const buckets = topics.map((topic) =>
+    distinct.filter((q) => q.topic === topic),
+  );
+  const counts = weights.map(([low]) => Math.ceil((low * 180) / 100));
+  const limits = weights.map(([, high], i) =>
+    Math.min(buckets[i].length, Math.floor((high * 180) / 100)),
+  );
+  const deficits = topics.flatMap((name, i) =>
+    counts[i] > limits[i]
+      ? [name + ' needs ' + counts[i] + ' (available ' + limits[i] + ')']
+      : [],
+  );
+  const sessions = [
+    [0, 1, 2, 3, 4],
+    [5, 6, 7, 8, 9],
+  ];
+  for (const [index, session] of sessions.entries()) {
+    const capacity = session.reduce((sum, i) => sum + limits[i], 0);
+    if (capacity < 90)
+      deficits.push(
+        'Session ' +
+          (index + 1) +
+          ' can supply only ' +
+          capacity +
+          ' of 90 within topic limits',
+      );
+  }
+  return {
+    deficits,
+    generate() {
+      if (deficits.length) throw Error(deficits.join('. '));
+      const allocation = counts.slice();
+      return sessions.flatMap((session) => {
+        let left = 90 - session.reduce((sum, i) => sum + allocation[i], 0);
+        while (left-- > 0) {
+          const eligible = session.filter((i) => allocation[i] < limits[i]);
+          allocation[eligible[Math.floor(Math.random() * eligible.length)]]++;
+        }
+        return shuffle(
+          session.flatMap((i) => shuffle(buckets[i]).slice(0, allocation[i])),
+        );
+      });
+    },
+  };
 }
 export function start(
   items: Item[],

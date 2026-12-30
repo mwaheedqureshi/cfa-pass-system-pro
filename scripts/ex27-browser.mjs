@@ -1,6 +1,8 @@
 import { createRequire } from 'node:module';
 import assert from 'node:assert';
-const { chromium } = createRequire(import.meta.url)(process.env.PLAYWRIGHT_PATH || 'playwright');
+const { chromium } = createRequire(import.meta.url)(
+  process.env.PLAYWRIGHT_PATH || 'playwright',
+);
 (async () => {
   const b = await chromium.launch({
     executablePath: process.env.CHROME_PATH,
@@ -71,23 +73,97 @@ const { chromium } = createRequire(import.meta.url)(process.env.PLAYWRIGHT_PATH 
     await button('Remove library').click();
     await p.getByText('Library removed.').waitFor();
     if (!process.env.EXAM_BANK) return;
+    p.setDefaultTimeout(60000);
+    if (process.env.EXAM_BASELINE) {
+      await file().setInputFiles(process.env.EXAM_BASELINE);
+      await p.getByText(/Imported \d+ questions/).waitFor();
+      await p.locator('input[type=number]').fill('2');
+      await button('Start custom exam').click();
+      await button('Bookmark').click();
+      await button('Flag for review').click();
+      await p.getByLabel('Confidence').selectOption('High');
+      await p.locator('button.block').first().click();
+      await button('Pause').click();
+    }
+    const begin = Date.now();
     await file().setInputFiles(process.env.EXAM_BANK);
     await p.getByText(/Imported \d+ questions/).waitFor();
+    console.log('Import ms', Date.now() - begin);
+    if (process.env.EXAM_BASELINE) {
+      await p.reload();
+      await button('Resume examination').click();
+      await p.locator('button.block[aria-pressed=true]').waitFor();
+      await p
+        .locator('img[alt^=Original]')
+        .first()
+        .evaluate((img) => img.decode());
+      await button('Submit attempt').click();
+      await button('Back to centre').click();
+      await file().setInputFiles(process.env.EXAM_BANK);
+      await p.getByText(/Imported \d+ questions/).waitFor();
+      await p.reload();
+      await button('Study matches').waitFor();
+      console.log(
+        await p.evaluate(async () => {
+          const db = await new Promise((resolve) => {
+            const r = indexedDB.open('exam-questions-2027');
+            r.onsuccess = () => resolve(r.result);
+          });
+          const query = (store, key) =>
+            new Promise((resolve) => {
+              const t = db.transaction(store).objectStore(store);
+              const r = key ? t.get(key) : t.count();
+              r.onsuccess = () => resolve(r.result);
+            });
+          const progress = await query('progress', 'local');
+          if (
+            !progress.marks.length ||
+            !progress.runs.length ||
+            !progress.runs[0].entries[0].flag ||
+            progress.runs[0].entries[0].rating !== 'High'
+          )
+            throw Error('Progress lost');
+          return [
+            await query('items'),
+            await query('images'),
+            await navigator.storage.estimate(),
+          ];
+        }),
+      );
+      const saved = p.waitForEvent('download');
+      await button('Export progress').click();
+      await p
+        .getByLabel('Restore progress')
+        .setInputFiles(await (await saved).path());
+      await p.getByText('Restored examination progress.').waitFor();
+    }
     console.log(
       await p.locator('[role=status]').innerText(),
       await p.evaluate(() => globalThis.document.documentElement.scrollWidth),
     );
+    const generate = Date.now();
     await p.getByRole('button', { name: /Simulation/ }).click();
+    await button('Submit session').waitFor();
+    console.log('Generation ms', Date.now() - generate);
     await button('Submit session').click();
     await button('Resume examination').click();
     await button('Submit attempt').click();
     await p.getByText('0/180 · 0.0%', { exact: true }).waitFor();
     await button('Back to centre').click();
+    if (process.env.EXAM_BASELINE)
+      await p.getByLabel('Search questions').fill('image');
     await button('Study matches').click();
-    await p.locator('img[alt^=Original]').waitFor();
+    await p.locator('img[alt^=Original]').first().waitFor();
+    await button('Enlarge scan').first().click();
+    await button('Fit scan').first().click();
+    await p.setViewportSize({ width: 1440, height: 900 });
+    await p
+      .locator('img[alt^=Original]')
+      .first()
+      .evaluate((img) => img.decode());
     await p.locator('button.block').first().click();
     await button('Submit answer').click();
-    await p.locator('img[alt^="Original answer"]').waitFor();
+    await p.locator('img[alt^="Original answer"]').first().waitFor();
     console.log('passed');
   } finally {
     await b.close();

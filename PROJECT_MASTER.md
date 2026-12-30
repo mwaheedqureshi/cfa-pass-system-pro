@@ -12,7 +12,7 @@ Build a reliable, premium-quality study system in deliberate, verifiable release
 
 ## Release state
 
-- **Current release:** v1.12.0 (Exam Questions 2027)
+- **Current release:** v1.12.1 (Exam Questions 2027)
 - **Curriculum baseline:** v1.11.5 — Fixed Income LM5 production and independent verification
 - **Current status:** Fixed Income has 5/19 modules and 12/51 LOS content-verified; LM6–LM19 remain mapping-only. Quantitative Methods, Economics, FSA, Corporate Issuers and Equity remain VERIFIED AND CONTENT-FROZEN.
 - **Next release:** FI-LM6 requires separate authorization; stop after LM5.
@@ -193,6 +193,6 @@ LM1–LM4 learning assets and five frozen subjects are unchanged. Dynamic banks 
 Package/lock 1.11.5; 56 lessons, 2,778 questions, 2,778 cards, 404 formulas and 92 tools. Fixed Income totals 223 questions/cards (178 official/45 supplementary), seven new formula records and five tools. See docs/RELEASE_NOTES_v1.11.5.md. Commit after final checks; no push; stop before LM6.
 
 
-## Exam Questions 2027 (v1.12.0)
+## Exam Questions 2027 (v1.12.1)
 
-The private exam centre uses a separate IndexedDB database and does not change curriculum certification. See [release notes](docs/RELEASE_NOTES_v1.12.0.md).
+All 1,008 positions have a disposition. The private library has 1,003 verified items and separate learner storage. See [release notes](docs/RELEASE_NOTES_v1.12.1.md).

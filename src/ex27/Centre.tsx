@@ -5,6 +5,7 @@ import {
   lookup,
   restore,
   shuffle,
+  simulation,
   start,
   stats,
   submit,
@@ -87,13 +88,53 @@ function Scan({ id, reveal }: { id: string; reveal: boolean }) {
   }, [id]);
   return (
     <>
-      {images.exhibit && (
-        <img src={images.exhibit} alt="Original question and exhibits" />
+      {[images.exhibit, ...(images.exhibits || [])].map(
+        (src, i) =>
+          src && (
+            <Zoom
+              key={'q' + i}
+              src={src}
+              alt="Original question and exhibits"
+            />
+          ),
       )}
-      {reveal && images.solution && (
-        <img src={images.solution} alt="Original answer and explanation" />
-      )}
+      {reveal &&
+        [images.solution, ...(images.solutions || [])].map(
+          (src, i) =>
+            src && (
+              <Zoom
+                key={'a' + i}
+                src={src}
+                alt="Original answer and explanation"
+              />
+            ),
+        )}
     </>
+  );
+}
+function Zoom({ src, alt }: { src: string; alt: string }) {
+  const [large, resize] = useState(false);
+  return (
+    <div className="overflow-auto rounded-lg bg-white">
+      <button
+        type="button"
+        aria-label={large ? 'Fit scan' : 'Enlarge scan'}
+        onClick={() => resize(!large)}
+        style={{
+          display: 'block',
+          margin: 0,
+          padding: 0,
+          cursor: large ? 'zoom-out' : 'zoom-in',
+          width: large ? 'max-content' : '100%',
+        }}
+      >
+        <img
+          src={src}
+          alt={alt}
+          style={{ width: large ? 'auto' : '100%', maxWidth: 'none' }}
+        />
+      </button>
+    </div>
   );
 }
 function download(p: RecordBook) {
@@ -257,6 +298,18 @@ export default function Centre() {
       return (
         <section className="ex27 card">
           <h1>{r.name} · Paused</h1>
+          <label>
+            Merge additional questions
+            <input
+              type="file"
+              accept=".json"
+              onChange={(ev) => {
+                const f = ev.target.files?.[0];
+                if (f) void upload(f, false);
+                ev.target.value = '';
+              }}
+            />
+          </label>
           {notice}
           <button
             onClick={() => {
@@ -310,9 +363,14 @@ export default function Centre() {
             {rows.filter((x) => x.pick !== undefined).length} answered
           </p>
           <p>
-            {q.topic} · {q.module} · {q.document} p. {q.page} · #{q.number}
+            {q.topic} · {q.module} · {q.document} p.{' '}
+            {q.pages?.join(', ') || q.page} · #{q.number}
           </p>
-          <p className="whitespace-pre-line text-lg font-semibold">{q.stem}</p>
+          <p className="whitespace-pre-line text-lg font-semibold">
+            {q.mode === 'image'
+              ? 'Image question · Search by metadata only. Select a scan to enlarge.'
+              : q.stem}
+          </p>
           <Scan key={q.id} id={q.id} reveal={reveal} />
           {q.options.map((x, i) => (
             <button
@@ -322,7 +380,7 @@ export default function Centre() {
               disabled={reveal}
               onClick={() => change({ pick: i })}
             >
-              {'ABC'[i]}. {x}
+              {'ABC'[i]}. {q.mode === 'image' ? '' : x}
               {reveal && q.key === i ? ' ✓ Correct' : ''}
               {e.pick === i ? ' · Selected' : ''}
             </button>
@@ -376,8 +434,18 @@ export default function Centre() {
               </h3>
               <p>
                 {q.answerDocument || q.provenance || q.provider}{' '}
-                {q.answerPage && 'p. ' + q.answerPage}
+                {q.answerPage &&
+                  'p. ' + (q.answerPages?.join(', ') || q.answerPage)}
               </p>
+              {q.correction && (
+                <p>
+                  Independent review · Printed answer{' '}
+                  {q.publisherKey == null
+                    ? 'unavailable'
+                    : 'ABC'[q.publisherKey]}
+                  . {q.correction}
+                </p>
+              )}
               <p className="whitespace-pre-line">
                 {q.explanation || 'No text explanation available.'}
               </p>
@@ -465,6 +533,8 @@ export default function Centre() {
   const exams = p.runs.filter((x) => !x.study);
   const scores = exams.map((x) => stats(x.entries).score);
   const fields = {
+    document: [],
+    mode: [],
     topic: topics,
     module: [],
     provider: [],
@@ -498,13 +568,23 @@ export default function Centre() {
               : q[key as keyof Item] === x,
           ),
       ) &&
-      [q.stem, ...q.options, q.module, q.document]
+      [
+        q.stem,
+        ...q.options,
+        q.module,
+        q.document,
+        q.topic,
+        q.provider,
+        q.mode,
+        q.number,
+      ]
         .join(' ')
         .toLowerCase()
         .includes(search.toLowerCase())
     );
   });
   const pool = unique(matching);
+  const plan = simulation(pool);
   const summary = {
     Imported: items.length,
     Verified: items.length,
@@ -676,11 +756,11 @@ export default function Centre() {
             </p>
           )}
           <button
-            disabled={pool.length < 180}
+            disabled={!!plan.deficits.length}
             onClick={() =>
               begin(
-                shuffle(pool).slice(0, 180),
-                'Level I simulation',
+                plan.generate(),
+                'Application-generated Level I simulation',
                 false,
                 true,
               )
@@ -688,6 +768,10 @@ export default function Centre() {
           >
             Simulation · 2 × 90 questions · 135 min each when timed
           </button>
+          <p>
+            Generated from filtered questions using 2027 topic weights.{' '}
+            {plan.deficits.join('. ')}
+          </p>
         </div>
         <details>
           <summary>Browse matches</summary>

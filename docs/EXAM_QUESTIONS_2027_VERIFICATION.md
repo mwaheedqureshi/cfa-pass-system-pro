@@ -2,9 +2,9 @@
 
 Five scanned topic volumes contained 1,054 image pages. The local index maps 101 module sections by physical PDF page, including a pagination offset. No original full exams or sessions were identified.
 
-The pipeline matched 1,008 numbered positions. Review admitted 185 distinct questions to the first bank. The remaining 823 are excluded, comprising 666 pending visual review, 154 incomplete extractions and 3 suspected answer conflicts. OCR did not resolve 14 keys and 11 explanation bodies. Missing OCR does not establish missing source material. Three similar pairs were flagged for comparison. No exact duplicate was confirmed. Comparisons are heuristic and incomplete choices can escape detection.
+The pipeline matched 1,008 numbered positions. Review admitted 185 distinct questions to the first bank. The first pass held back 823, comprising 666 pending visual review, 154 incomplete extractions and 3 suspected answer conflicts. OCR did not resolve 14 keys and 11 explanation bodies. Missing OCR does not establish missing source material. Three similar pairs were flagged for comparison. No exact duplicate was confirmed. Comparisons are heuristic and incomplete choices can escape detection.
 
-For each admission compare the question and solution scans, check all numerical inputs, symbols and option order, match number and key to the explanation, and recalculate where applicable. A source scan is authoritative for layout. Approved entries retain the original solution image. Only the private approval manifest promotes rows. No curriculum completion, LOS coverage or official mock status follows from admission.
+For each admission compare the question and solution scans, check all numerical inputs, symbols and option order, match number and key to the explanation, and recalculate where applicable. A source scan is authoritative for layout. Approved entries retain the original solution image. The recovery pass pairs source regions across pages and requires a separate private decision for each remaining position. The final ledger contains 1,003 admissions and five quarantines. See [recovery notes](RELEASE_NOTES_v1.12.1.md). No curriculum completion, LOS coverage or official mock status follows from admission.
 
 ## Checks
 

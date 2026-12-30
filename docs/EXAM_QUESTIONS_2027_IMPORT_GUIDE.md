@@ -1,5 +1,13 @@
 # Private import guide
 
+For an existing bank, export progress first. Open Exam Questions 2027 in the same browser profile and choose **Import question bank** or **Merge additional questions** while paused. Select the local bank.json and confirm the additions and existing IDs. Wait for completion before resuming. A second import updates the same IDs.
+
+## Recovery rebuild
+
+The legacy importer below builds the baseline only. Keep the versioned backup and all private review files. Use Python with Pillow 13, PyMuPDF and Tesseract. Run `python -B scripts/ex27_recover.py` for paired regions and `python -B scripts/ex27_finalize.py` after review. Cached crops and OCR are reused. Start a separate workspace for changed sources or geometry. The finalizer reads backup-v1.12.0, paired/regions, paired/references, reviews and decisions. Review batches follow pending inventory order in groups of twelve with a final partial group. Each stores choices or a question mark plus notes. Supply reasons for exclusions and evidence for independent answers. Keep layout fixes and every review input private.
+
+## Legacy initial extraction
+
 Run from the repository root with Python 3.10+, PyMuPDF and Tesseract with English data. On Windows the scanner uses the standard Program Files installation. Set the TESSERACT environment variable to override it. The input directory is `../CFA/2027`. The scripts never modify source books.
 
 ```powershell

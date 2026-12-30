@@ -178,6 +178,6 @@ PDF 131 and136 conflate Ginnie Mae's guarantor role with issuance of callable op
 Seven qualifications cover relative default-risk-free benchmarks; compliant non-competitive bids; conditional auction benefits; institution-specific supranational credit; support versus guarantee and liquidity; economic denomination versus settlement currency; and historical rather than current country/reserve/auction observations. No LM5 entry appears in the reviewed October 2026 official2027 errata notice. Fresh2026 full-range comparison is unchanged. Independent Decimal fixtures caught and corrected an original auction example before publication: fixed-bid discriminatory proceeds8.976 million versus uniform8.919 million. No unresolved correctness issue remains in public LM5 content. KI-L40's31 unreviewed textless PDFs and zero claimed mock coverage persist.
 
 
-## Exam Questions 2027 (v1.12.0)
+## Exam Questions 2027 (v1.12.1)
 
-Scanned tables, shared cases and unclear answer keys need further review. The verified bank supports a full simulation with a limited topic distribution. Browser data is origin-specific. Export progress before clearing storage. See [release notes](docs/RELEASE_NOTES_v1.12.0.md).
+Four prompts are missing and one valuation assumption is unresolved. Image-only search uses metadata. Export progress before clearing browser storage. See [release notes](docs/RELEASE_NOTES_v1.12.1.md).

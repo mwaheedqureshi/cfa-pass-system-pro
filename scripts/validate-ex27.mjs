@@ -16,7 +16,16 @@ assert.equal(read('dist/404.html'), read('dist/index.html'));
 const privateFile = '.local-research/ex27/bank.json';
 const samples = existsSync(privateFile)
   ? JSON.parse(read(privateFile))
-      .questions.flatMap((q) => [q.id, q.stem, q.solution?.slice(1000, 1200)])
+      .questions.flatMap((q) => [
+        q.id,
+        q.stem,
+        ...[
+          q.exhibit,
+          q.solution,
+          ...(q.exhibits || []),
+          ...(q.solutions || []),
+        ].map((src) => src?.slice(500, 700)),
+      ])
       .filter((x) => x?.length >= 20)
   : [];
 const files = readdirSync('dist', {

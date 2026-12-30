@@ -37,11 +37,14 @@ export async function save(
       tx.objectStore('items').clear();
       tx.objectStore('images').clear();
     }
-    for (const [order, { exhibit, solution, ...q }] of (
+    for (const [order, { exhibit, solution, exhibits, solutions, ...q }] of (
       items || []
     ).entries()) {
       tx.objectStore('items').put({ ...q, order }, q.id);
-      tx.objectStore('images').put({ exhibit, solution }, q.id);
+      tx.objectStore('images').put(
+        { exhibit, solution, exhibits, solutions },
+        q.id,
+      );
     }
     tx.objectStore('progress').put(progress, 'local');
   });

@@ -5,6 +5,8 @@ import {
   lookup,
   restore,
   shuffle,
+  simulation,
+  weights,
   start,
   stats,
   submit,
@@ -29,6 +31,66 @@ export const fixture = (n: number): Item => ({
   explanation: 'Synthetic rationale',
 });
 describe('local exam bank', () => {
+  it('respects session groups, unique IDs and integer weight bounds', () => {
+    const list = validate({
+      version: 1,
+      questions: Array.from({ length: 1100 }, (_, i) => fixture(i + 1)),
+    });
+    const plan = simulation([...list, ...list]);
+    for (let i = 0; i < 5; i++) {
+      const exam = plan.generate();
+      expect(new Set(exam.map((q) => q.id)).size).toBe(180);
+      topics.forEach((topic, j) => {
+        const n = exam.filter((q) => q.topic === topic).length;
+        expect((n * 100) / 180).toBeGreaterThanOrEqual(weights[j][0]);
+        expect((n * 100) / 180).toBeLessThanOrEqual(weights[j][1]);
+        expect(
+          exam
+            .slice(j < 5 ? 90 : 0, j < 5 ? 180 : 90)
+            .some((q) => q.topic === topic),
+        ).toBe(false);
+      });
+    }
+    expect(() =>
+      simulation(list.filter((q) => q.topic !== topics[1])).generate(),
+    ).toThrow(topics[1]);
+  });
+  it('requires source images and explicit corrections and groups repeated scans', () => {
+    const url = 'data:image/webp;base64,AAAA';
+    const q: Item = {
+      ...fixture(5),
+      mode: 'image',
+      group: 'same',
+      exhibits: [url, url],
+      solutions: [url],
+      publisherKey: null,
+      explanation: undefined,
+    };
+    expect(
+      unique(validate({ version: 1, questions: [q, { ...q, id: 'second' }] })),
+    ).toHaveLength(1);
+    for (const patch of [
+      { exhibits: [] },
+      { solutions: ['invalid'] },
+      { publisherKey: 2 },
+    ])
+      expect(() =>
+        validate({ version: 1, questions: [{ ...q, ...patch }] }),
+      ).toThrow();
+    expect(
+      validate({
+        version: 1,
+        questions: [
+          {
+            ...q,
+            mode: 'hybrid',
+            publisherKey: 2,
+            correction: 'Independent review',
+          },
+        ],
+      }),
+    ).toHaveLength(1);
+  });
   const items = [fixture(1), fixture(2)];
   const bank = lookup(items);
   it('validates every supported topic', () =>

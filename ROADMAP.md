@@ -104,6 +104,6 @@ LM1–LM4 learning assets and five frozen subjects are unchanged. Dynamic banks 
 Package/lock 1.11.5; 56 lessons, 2,778 questions, 2,778 cards, 404 formulas and 92 tools. Fixed Income totals 223 questions/cards (178 official/45 supplementary), seven new formula records and five tools. See docs/RELEASE_NOTES_v1.11.5.md. Commit after final checks; no push; stop before LM6.
 
 
-## Exam Questions 2027 (v1.12.0)
+## Exam Questions 2027 (v1.12.1)
 
-Delivered the private question bank, study and examination modes, local progress backup and topic analysis. Remaining source verification is tracked separately from lesson publication. See [release notes](docs/RELEASE_NOTES_v1.12.0.md).
+Recovery review is complete. Revisit the five quarantines if more source evidence becomes available. Curriculum publication remains separate. See [release notes](docs/RELEASE_NOTES_v1.12.1.md).
