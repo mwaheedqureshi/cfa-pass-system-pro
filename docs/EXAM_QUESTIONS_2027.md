@@ -1,0 +1,15 @@
+# Exam Questions 2027
+
+Open the dashboard card or sidebar entry at `/exam-questions-2027`. The library starts empty on each browser origin. Import your [private bank](EXAM_QUESTIONS_2027_IMPORT_GUIDE.md) and check the number of additions and updates before confirming.
+
+- Search and select filters. Multiple choices within one filter are alternatives. Filters across fields combine. History reflects the latest submitted answer.
+- **Study matches** shows immediate feedback after Submit answer. Use Bookmark for later study, Flag content for suspected problems and Flag for review within an attempt.
+- **Start custom exam** draws distinct questions from the filtered pool. Clear filters or lower the count if needed. The default time allowance is 90 seconds per item.
+- **Simulation** samples 180 distinct questions. Submit the first session and resume to start the second. Both have 90 questions and 135 minutes when timed, following the [Level I format](https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-i-exam). Sampling does not reproduce an official topic distribution.
+- A book with named exams offers complete exams and individual sessions. Topic-only imports leave this section empty.
+- Pause before leaving to stop the clock. Refreshing or closing a running test preserves its deadline. One active attempt is available at a time. Submit to return to the library.
+- Results include omissions in the denominator. Dashboard accuracy counts answered items. Review previous attempts or retry misses. Scores are practice results without a pass threshold.
+
+IndexedDB stores the library and progress separately from lesson completion. Images load for the current item. Export progress before clearing browser data or removing a library. To transfer devices, reimport the matching private bank and then restore progress. A backup includes personal selections and attempt names. Keep it private.
+
+See the [schema](EXAM_QUESTIONS_2027_DATA_SCHEMA.md) and [verification procedure](EXAM_QUESTIONS_2027_VERIFICATION.md).

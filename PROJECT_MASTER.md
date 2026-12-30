@@ -12,7 +12,8 @@ Build a reliable, premium-quality study system in deliberate, verifiable release
 
 ## Release state
 
-- **Current release:** v1.11.5 — Fixed Income LM5 production and independent verification
+- **Current release:** v1.12.0 (Exam Questions 2027)
+- **Curriculum baseline:** v1.11.5 — Fixed Income LM5 production and independent verification
 - **Current status:** Fixed Income has 5/19 modules and 12/51 LOS content-verified; LM6–LM19 remain mapping-only. Quantitative Methods, Economics, FSA, Corporate Issuers and Equity remain VERIFIED AND CONTENT-FROZEN.
 - **Next release:** FI-LM6 requires separate authorization; stop after LM5.
 
@@ -190,3 +191,8 @@ All 20 official pages and seven relevant IFT 2025 pages were read; four official
 LM1–LM4 learning assets and five frozen subjects are unchanged. Dynamic banks and lazy tool preserve performance: initial JavaScript 2,198.78 kB (+2.27 kB, +0.10%); Vite gzip 303.81 kB (+0.37 kB, +0.12%); 49 mixed-import notices, zero Fixed Income. No new dependency. Existing large-chunk warning and intermittent baseline CSS timing diagnostic remain. Full npm run check passes: 971 tests across 140 files, lint 0 errors/122 existing warnings, TypeScript and build.
 
 Package/lock 1.11.5; 56 lessons, 2,778 questions, 2,778 cards, 404 formulas and 92 tools. Fixed Income totals 223 questions/cards (178 official/45 supplementary), seven new formula records and five tools. See docs/RELEASE_NOTES_v1.11.5.md. Commit after final checks; no push; stop before LM6.
+
+
+## Exam Questions 2027 (v1.12.0)
+
+The private exam centre uses a separate IndexedDB database and does not change curriculum certification. See [release notes](docs/RELEASE_NOTES_v1.12.0.md).

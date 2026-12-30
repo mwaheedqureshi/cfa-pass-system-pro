@@ -3,7 +3,7 @@
 
 ## Current Version
 
-**v1.11.5**
+**v1.12.0**
 
 ## Calculated Content Inventory
 
@@ -38,7 +38,7 @@ The v1.6.0 suite contains **89 passing tests across 18 test files**, covering ca
 
 The production build retains local route, dataset, and tool chunks. Initial JavaScript is **274.91 kB** (86.32 kB gzip), and no bundle-size warning is introduced.
 
-Current v1.11.5 validation: npm run check passed (exit 0); 971 tests across 140 files; lint 0 errors and 122 existing warnings; TypeScript/build pass. Initial JavaScript 2,198.78 kB /303.81 kB gzip;49 mixed-import notices, zero Fixed Income. CSS timing diagnostic also reproduces unchanged LM3. See docs/RELEASE_NOTES_v1.11.5.md.
+Previous v1.11.5 validation: npm run check passed (exit 0); 971 tests across 140 files; lint 0 errors and 122 existing warnings; TypeScript/build pass. Initial JavaScript 2,198.78 kB /303.81 kB gzip;49 mixed-import notices, zero Fixed Income. CSS timing diagnostic also reproduces unchanged LM3. See docs/RELEASE_NOTES_v1.11.5.md.
 
 ## Release History
 
@@ -116,3 +116,8 @@ All 20 official pages and seven relevant IFT 2025 pages were read; four official
 LM1–LM4 learning assets and five frozen subjects are unchanged. Dynamic banks and lazy tool preserve performance: initial JavaScript 2,198.78 kB (+2.27 kB, +0.10%); Vite gzip 303.81 kB (+0.37 kB, +0.12%); 49 mixed-import notices, zero Fixed Income. No new dependency. Existing large-chunk warning and intermittent baseline CSS timing diagnostic remain. Full npm run check passes: 971 tests across 140 files, lint 0 errors/122 existing warnings, TypeScript and build.
 
 Package/lock 1.11.5; 56 lessons, 2,778 questions, 2,778 cards, 404 formulas and 92 tools. Fixed Income totals 223 questions/cards (178 official/45 supplementary), seven new formula records and five tools. See docs/RELEASE_NOTES_v1.11.5.md. Commit after final checks; no push; stop before LM6.
+
+
+## Exam Questions 2027 (v1.12.0)
+
+The exam centre supports all ten topics. Local verification admitted 185 items and quarantined 823. No original full mocks were found. See [release notes](docs/RELEASE_NOTES_v1.12.0.md).

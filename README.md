@@ -208,3 +208,8 @@ All 20 official pages and seven relevant IFT 2025 pages were read; four official
 LM1–LM4 learning assets and five frozen subjects are unchanged. Dynamic banks and lazy tool preserve performance: initial JavaScript 2,198.78 kB (+2.27 kB, +0.10%); Vite gzip 303.81 kB (+0.37 kB, +0.12%); 49 mixed-import notices, zero Fixed Income. No new dependency. Existing large-chunk warning and intermittent baseline CSS timing diagnostic remain. Full npm run check passes: 971 tests across 140 files, lint 0 errors/122 existing warnings, TypeScript and build.
 
 Package/lock 1.11.5; 56 lessons, 2,778 questions, 2,778 cards, 404 formulas and 92 tools. Fixed Income totals 223 questions/cards (178 official/45 supplementary), seven new formula records and five tools. See docs/RELEASE_NOTES_v1.11.5.md. Commit after final checks; no push; stop before LM6.
+
+
+## Exam Questions 2027 (v1.12.0)
+
+Open Exam Questions 2027 from the dashboard and import a private JSON file. See the [import guide](docs/EXAM_QUESTIONS_2027_IMPORT_GUIDE.md). No publisher bank ships with the app. See [release notes](docs/RELEASE_NOTES_v1.12.0.md).

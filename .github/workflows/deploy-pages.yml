@@ -20,7 +20,8 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: npm run check
+      # Full curriculum certification requires private, local evidence.
+      - run: npm run check:public
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

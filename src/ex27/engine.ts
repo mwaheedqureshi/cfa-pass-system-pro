@@ -1,0 +1,263 @@
+export const topics = [
+  'Ethical and Professional Standards',
+  'Quantitative Methods',
+  'Economics',
+  'Financial Statement Analysis',
+  'Corporate Issuers',
+  'Equity Investments',
+  'Fixed Income',
+  'Derivatives',
+  'Alternative Investments',
+  'Portfolio Management',
+];
+export type Item = {
+  id: string;
+  document: string;
+  provider: string;
+  year: number;
+  exam?: string;
+  session?: string;
+  minutes?: number;
+  topic: string;
+  module?: string;
+  los?: string;
+  difficulty?: string;
+  number: number;
+  page: number;
+  answerPage?: number;
+  answerDocument?: string;
+  stem: string;
+  options: string[];
+  key: number;
+  explanation?: string;
+  provenance?: string;
+  exhibit?: string;
+  solution?: string;
+  status: 'Verified';
+  confidence?: number;
+  group?: string;
+  discrepancy?: boolean;
+};
+export type Entry = {
+  id: string;
+  pick?: number;
+  rating?: string;
+  ms: number;
+  checked?: boolean;
+  correct?: boolean;
+  flag?: boolean;
+};
+export type Run = {
+  name: string;
+  study: boolean;
+  entries: Entry[];
+  index: number;
+  left?: number;
+  since: number;
+  end?: number;
+  split?: boolean;
+};
+export type RecordBook = {
+  version: 1;
+  marks: string[];
+  flags: string[];
+  runs: Run[];
+  active?: Run;
+};
+export const blank = (): RecordBook => ({
+  version: 1,
+  marks: [],
+  flags: [],
+  runs: [],
+});
+const filled = (v: unknown) => typeof v === 'string' && v.trim().length > 0;
+const positive = (v: number) => Number.isInteger(v) && v > 0;
+export function validate(data: { version: number; questions: Item[] }) {
+  if (
+    data?.version !== 1 ||
+    !Array.isArray(data.questions) ||
+    !data.questions.length
+  )
+    throw Error('Expected a non-empty v1 question bank');
+  const seen = new Set<string>();
+  for (const q of data.questions) {
+    if (
+      !q ||
+      ![q.id, q.document, q.provider, q.stem].every(filled) ||
+      seen.has(q.id) ||
+      !topics.includes(q.topic) ||
+      q.status !== 'Verified' ||
+      q.discrepancy ||
+      ![q.number, q.page, q.year].every(positive) ||
+      !Array.isArray(q.options) ||
+      q.options.length !== 3 ||
+      !q.options.every(filled) ||
+      new Set(q.options.map((x) => x.trim())).size !== 3 ||
+      ![0, 1, 2].includes(q.key) ||
+      [
+        q.answerDocument,
+        q.module,
+        q.session,
+        q.exam,
+        q.los,
+        q.difficulty,
+        q.group,
+        q.explanation,
+        q.provenance,
+      ].some((x) => x !== undefined && !filled(x)) ||
+      [q.exhibit, q.solution].some(
+        (x) =>
+          x !== undefined &&
+          (!filled(x) ||
+            !/^data:image\/(png|jpeg);base64,[A-Za-z0-9+/=]+$/.test(x)),
+      ) ||
+      (q.answerPage !== undefined && !positive(q.answerPage)) ||
+      (q.confidence !== undefined &&
+        (!Number.isFinite(q.confidence) ||
+          q.confidence < 0 ||
+          q.confidence > 1)) ||
+      (q.minutes !== undefined && !positive(q.minutes))
+    )
+      throw Error('Invalid, duplicate or unverified question ' + q?.id);
+    seen.add(q.id);
+  }
+  return data.questions;
+}
+export function lookup(bank: Item[]) {
+  return new Map(bank.map((q) => [q.id, q]));
+}
+export function unique(items: Item[]) {
+  const seen = new Set<string>();
+  return items.filter((q) => {
+    const hash = JSON.stringify([q.stem, ...[...q.options].sort()])
+      .toLowerCase()
+      .replace(/\s/g, '');
+    if (seen.has(hash) || (q.group && seen.has(q.group))) return false;
+    seen.add(hash);
+    if (q.group) seen.add(q.group);
+    return true;
+  });
+}
+export function shuffle(items: Item[]) {
+  const copy = items.slice();
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+export function start(
+  items: Item[],
+  name: string,
+  study: boolean,
+  timed: boolean,
+  now: number,
+  split = false,
+): Run {
+  const minutes = new Map<string, number>();
+  for (const q of items) minutes.set(q.session || '', q.minutes || 0);
+  const duration = split
+    ? 135
+    : [...minutes.values()].reduce((a, b) => a + b, 0) || items.length * 1.5;
+  return {
+    name,
+    study,
+    index: 0,
+    since: now,
+    entries: items.map((q) => ({ id: q.id, ms: 0 })),
+    left: timed ? duration * 60000 : undefined,
+    split,
+  };
+}
+export function tick(r: Run, now: number): Run {
+  const delta = r.since
+    ? Math.max(0, Math.min(now - r.since, r.left ?? Infinity))
+    : 0;
+  const entries = r.entries.slice();
+  entries[r.index] = { ...entries[r.index], ms: entries[r.index].ms + delta };
+  return {
+    ...r,
+    entries,
+    since: r.since ? now : 0,
+    left: r.left === undefined ? undefined : r.left - delta,
+  };
+}
+export function submit(run: Run, bank: Map<string, Item>, now: number): Run {
+  const r = tick(run, now);
+  const next = r.split && r.index < 90;
+  const entries = r.entries.map((e, i) =>
+    next && i >= 90
+      ? e
+      : {
+          ...e,
+          checked: true,
+          correct: e.pick !== undefined && e.pick === bank.get(e.id)?.key,
+        },
+  );
+  return next
+    ? {
+        ...r,
+        entries,
+        index: 90,
+        since: 0,
+        left: r.left === undefined ? undefined : 8100000,
+      }
+    : { ...r, entries, end: now, since: 0 };
+}
+export function stats(entries: Entry[]) {
+  const total = entries.length,
+    correct = entries.filter((e) => e.correct).length,
+    missing = entries.filter((e) => e.pick === undefined).length;
+  return {
+    total,
+    correct,
+    missing,
+    wrong: total - correct - missing,
+    score: total ? (100 * correct) / total : 0,
+    ms: entries.reduce((a, e) => a + e.ms, 0),
+  };
+}
+export function groups(entries: Entry[], key: (e: Entry) => string) {
+  const map = new Map<string, Entry[]>();
+  for (const e of entries) {
+    const k = key(e);
+    if (!map.has(k)) map.set(k, []);
+    map.get(k)!.push(e);
+  }
+  return Array.from(map, ([label, rows]) => ({ label, ...stats(rows) })).sort(
+    (a, b) => a.score - b.score,
+  );
+}
+export function restore(p: RecordBook, bank: Map<string, Item>) {
+  const ids = (a: string[]) =>
+    Array.isArray(a) && a.every((id) => bank.has(id));
+  if (
+    p?.version !== 1 ||
+    !ids(p.marks) ||
+    !ids(p.flags) ||
+    !Array.isArray(p.runs) ||
+    [...p.runs, ...(p.active ? [p.active] : [])].some(
+      (r) =>
+        !filled(r.name) ||
+        !Array.isArray(r.entries) ||
+        !Number.isInteger(r.index) ||
+        !r.entries[r.index] ||
+        typeof r.study !== 'boolean' ||
+        (r.split && r.entries.length !== 180) ||
+        (r.left !== undefined && (!Number.isFinite(r.left) || r.left < 0)) ||
+        (r.end !== undefined && !positive(r.end)) ||
+        !Number.isFinite(r.since) ||
+        r.entries.some(
+          (e) =>
+            !bank.has(e.id) ||
+            !Number.isFinite(e.ms) ||
+            (e.pick !== undefined && ![0, 1, 2].includes(e.pick)) ||
+            (e.rating !== undefined && !filled(e.rating)),
+        ),
+    )
+  )
+    throw Error(
+      'Invalid progress or missing bank. Import matching questions first.',
+    );
+  return p;
+}
