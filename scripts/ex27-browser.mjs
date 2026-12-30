@@ -106,7 +106,7 @@ const { chromium } = createRequire(import.meta.url)(
       console.log(
         await p.evaluate(async () => {
           const db = await new Promise((resolve) => {
-            const r = indexedDB.open('exam-questions-2027');
+            const r = globalThis.indexedDB.open('exam-questions-2027');
             r.onsuccess = () => resolve(r.result);
           });
           const query = (store, key) =>
@@ -126,7 +126,7 @@ const { chromium } = createRequire(import.meta.url)(
           return [
             await query('items'),
             await query('images'),
-            await navigator.storage.estimate(),
+            await globalThis.navigator.storage.estimate(),
           ];
         }),
       );
