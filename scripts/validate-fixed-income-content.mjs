@@ -39,7 +39,7 @@ const manifest=await readFile('src/content/lessonManifest.ts','utf8');assert.ok(
 const bankRegistry=await readFile('src/services/fixedIncomeContentService.ts','utf8');
 assert.ok(bankRegistry.includes(id));
 for(const file of ['src/pages/PracticePage.tsx','src/pages/FlashcardsPage.tsx','src/hooks/useSearch.ts','src/components/lessons/LessonResources.tsx','src/components/lessons/LessonInteractiveTools.tsx','src/pages/TopicPage.tsx','src/pages/FormulaPage.tsx']){const text=await readFile(file,'utf8');const role=file.includes('PracticePage')?'loadFixedIncomeQuestions':file.includes('FlashcardsPage')?'loadFixedIncomeCards':file.includes('FormulaPage')?'loadFixedIncomeFormulas':file.includes('useSearch')?'loadFixedIncomeQuestions,loadFixedIncomeCards,loadFixedIncomeFormulas':null;assert.ok(text.includes(id)||(role&&text.includes(role)&&bankRegistry.includes(id)),`Integration missing: ${file}`)}
-assert.equal((await json('package.json')).version,'1.12.1');const lock=await json('package-lock.json');assert.equal(lock.version,'1.12.1');assert.equal(lock.packages[''].version,'1.12.1');
+assert.equal((await json('package.json')).version,'1.12.2');const lock=await json('package-lock.json');assert.equal(lock.version,'1.12.2');assert.equal(lock.packages[''].version,'1.12.2');
 // Evidence is pinned to reviewed public outputs, not merely a status label.
 const review=await json(`${evidence}/reviewed-asset-hashes.json`);
 for(const [file,hash] of Object.entries(review.files))assert.equal(createHash('sha256').update(file==='src/content/fixedIncomeCurriculum.ts'?Buffer.from(execFileSync('git',['show','c0032d1:'+file],{encoding:'utf8'}).replaceAll('\n','\r\n')):await readFile(file)).digest('hex'),hash,`Reverification needed: ${file}`);

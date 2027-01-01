@@ -19,12 +19,56 @@ const { chromium } = createRequire(import.meta.url)(
         ? r.continue()
         : r.abort(),
     );
+    let downloads = 0;
+    p.on('response', (r) => {
+      if (r.url().endsWith('/__exam_local') && r.request().method() === 'GET')
+        downloads++;
+    });
     await p.goto(
       'http://127.0.0.1:' + (process.argv[2] || 5173) + '/cfa-pass-system-pro/',
     );
     await p.locator('a.card[href*="exam-questions"]').click();
     const button = (name) => p.getByRole('button', { name, exact: true });
     const file = () => p.locator('input[type=file]').first();
+    await button('Settings').waitFor();
+    assert.equal(await file().count(), 0);
+    if (process.env.EXAM_AUTO) {
+      assert.equal(downloads, 1);
+      const base = new URL(p.url());
+      assert.equal(
+        (await p.request.head(base.origin + '/__exam_local')).status(),
+        403,
+      );
+      assert.equal(
+        (
+          await p.request.head(
+            base.origin + '/cfa-pass-system-pro/.local-research/ex27/bank.json',
+          )
+        ).status(),
+        403,
+      );
+      const income = p
+        .locator('article')
+        .filter({
+          has: p.getByRole('heading', { name: 'Fixed Income', exact: true }),
+        });
+      await income.getByText('Start Practice', { exact: true }).click();
+      await p.locator('button.block').first().click();
+      await button('Submit answer').click();
+      await button('Submit attempt').click();
+      await button('Back to centre').click();
+      await p.reload();
+      await income.getByText(/1 attempted/).waitFor();
+      assert.equal(downloads, 1);
+      await p.route('**/__exam_local', (r) => r.abort());
+      await p.reload();
+      await p.getByText(/Offline with cached data/).waitFor();
+      await income.getByText(/1 attempted/).waitFor();
+      console.log(
+        'Discovery, access controls, topic practice and offline cache passed',
+      );
+      return;
+    }
     const fixture = {
       name: 'test.json',
       mimeType: 'application/json',
@@ -48,6 +92,7 @@ const { chromium } = createRequire(import.meta.url)(
         }),
       ),
     };
+    await button('Settings').click();
     await file().setInputFiles(fixture);
     await p.getByText('Imported 2 questions on this device.').waitFor();
     await p.locator('input[type=number]').fill('2');
@@ -68,9 +113,10 @@ const { chromium } = createRequire(import.meta.url)(
     await p.getByText('Test solution').waitFor();
     await button('Submit attempt').click();
     await button('Back to centre').click();
+    await button('Settings').click();
     await file().setInputFiles(fixture);
     await p.getByText('Imported 2 questions on this device.').waitFor();
-    await button('Remove library').click();
+    await button('Remove question bank').click();
     await p.getByText('Library removed.').waitFor();
     if (!process.env.EXAM_BANK) return;
     p.setDefaultTimeout(60000);
@@ -99,6 +145,7 @@ const { chromium } = createRequire(import.meta.url)(
         .evaluate((img) => img.decode());
       await button('Submit attempt').click();
       await button('Back to centre').click();
+      await button('Settings').click();
       await file().setInputFiles(process.env.EXAM_BANK);
       await p.getByText(/Imported \d+ questions/).waitFor();
       await p.reload();
@@ -130,6 +177,7 @@ const { chromium } = createRequire(import.meta.url)(
           ];
         }),
       );
+      await button('Settings').click();
       const saved = p.waitForEvent('download');
       await button('Export progress').click();
       await p

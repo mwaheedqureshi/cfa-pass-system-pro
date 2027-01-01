@@ -48,6 +48,7 @@ for (const f of files) {
   const data = read(path);
   assert(
     !data.includes('C:\\Users\\') &&
+      !data.includes('/__exam_local') &&
       !samples.some((sample) => data.includes(sample)),
     'Private content detected in ' + path,
   );

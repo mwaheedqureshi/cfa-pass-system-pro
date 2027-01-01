@@ -1,6 +1,6 @@
 # Private import guide
 
-For an existing bank, export progress first. Open Exam Questions 2027 in the same browser profile and choose **Import question bank** or **Merge additional questions** while paused. Select the local bank.json and confirm the additions and existing IDs. Wait for completion before resuming. A second import updates the same IDs.
+For an existing bank, export progress first. Open Exam Questions 2027 in the same browser profile and choose Settings, then **Import question bank** or **Merge additional questions** while paused. Select the local bank.json and confirm the additions and existing IDs. Wait for completion before resuming. A second import updates the same IDs.
 
 ## Recovery rebuild
 
@@ -22,6 +22,6 @@ Everything below is relative to the ignored `.local-research/ex27/` directory. B
 2. Keep the existing books.json and approved.json for a rebuild. For new books, add a books.json entry keyed by relative path. Supply provider, year, level, category and sections in original order. Each section needs topic, module, q and a. The latter two are one-based PDF divider pages immediately before the question and answer ranges. The next divider ends the answers. Optional questionEnd and answerEnd are exclusive. Use answerDocument for a separate answer book and include its checksum as answerSha in approvals. Use exam, session and minutes only where supported by the book.
 3. Run the importer. Review candidates.json, evidence.json and duplicates.json against the original pages. Unsupported layouts require manual transcription or a parser extension. Keep shared cases and ambiguous tables out until the full context is available.
 4. After verification, add an approved.json entry keyed by candidate ID. Supply sha, fields containing checked stem, options, key, page, answerPage and explanation, plus optional exhibit and solution arrays containing PDF page, top and bottom in points. The regenerated source crops preserve typography and tables. A checksum change requires renewed review.
-5. Rerun the importer and choose **Import question bank** in the centre. Select bank.json, review the merge count and confirm. Existing IDs update in place. Removed IDs remain in browser storage until explicit library removal. For a replacement, export progress first and retain the prior bank for old attempts.
+5. Rerun the importer and choose **Import question bank** in the centre. Select bank.json, review the merge count and confirm. Unversioned imports retain existing IDs. See [provider setup](EXAM_QUESTIONS_2027_PROVIDERS.md) for automatic upgrades. Removed IDs remain in browser storage until explicit library removal. For a replacement, export progress first and retain the prior bank for old attempts.
 
 Never place any of these files under public, src or a release attachment. Import only trusted files. IndexedDB is local browser storage and can be cleared or evicted.

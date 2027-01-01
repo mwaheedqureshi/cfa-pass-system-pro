@@ -16,3 +16,20 @@
   accent-color: #2563eb;
   height: 6px;
 }
+.ex27 .exam-actions article {
+  @apply flex flex-col items-start gap-3 text-sm;
+}
+.ex27 .exam-actions article > svg {
+  @apply rounded-xl bg-slate-100 p-2 dark:bg-slate-800;
+  width: 42px;
+  height: 42px;
+}
+.ex27 .exam-actions h2 {
+  @apply text-lg font-bold;
+}
+.ex27 .exam-actions article > button {
+  @apply ml-0 mt-auto;
+}
+.ex27 summary {
+  @apply cursor-pointer;
+}

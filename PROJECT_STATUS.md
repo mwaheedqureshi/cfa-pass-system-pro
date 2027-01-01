@@ -3,7 +3,7 @@
 
 ## Current Version
 
-**v1.12.1**
+**v1.12.2**
 
 ## Calculated Content Inventory
 
@@ -118,6 +118,6 @@ LM1–LM4 learning assets and five frozen subjects are unchanged. Dynamic banks 
 Package/lock 1.11.5; 56 lessons, 2,778 questions, 2,778 cards, 404 formulas and 92 tools. Fixed Income totals 223 questions/cards (178 official/45 supplementary), seven new formula records and five tools. See docs/RELEASE_NOTES_v1.11.5.md. Commit after final checks; no push; stop before LM6.
 
 
-## Exam Questions 2027 (v1.12.1)
+## Exam Questions 2027 (v1.12.2)
 
-All ten topics support generated simulations. Review recovered 818 additional questions. Five remain quarantined. See [release notes](docs/RELEASE_NOTES_v1.12.1.md).
+The recovered 1,003-question bank loads locally. The public application offers original starter practice and opens existing browser libraries automatically. See [provider setup](docs/EXAM_QUESTIONS_2027_PROVIDERS.md) and [release notes](docs/RELEASE_NOTES_v1.12.2.md).

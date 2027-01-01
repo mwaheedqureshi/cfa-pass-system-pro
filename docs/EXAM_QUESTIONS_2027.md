@@ -1,6 +1,6 @@
 # Exam Questions 2027
 
-Open the dashboard card or sidebar entry at `/exam-questions-2027`. The library starts empty on each browser origin. Import your [private bank](EXAM_QUESTIONS_2027_IMPORT_GUIDE.md) and check the number of additions and updates before confirming.
+Open Exam Questions 2027 from the dashboard or sidebar. Choose Start Practice or Start Topic Exam on any populated topic. Review Mistakes uses the latest answered result for each question. Settings contains private import, backup, synchronization and storage controls. See [automatic loading](EXAM_QUESTIONS_2027_PROVIDERS.md) and [manual setup](EXAM_QUESTIONS_2027_IMPORT_GUIDE.md).
 
 - Search and select filters. Multiple choices within one filter are alternatives. Filters across fields combine. History reflects the latest submitted answer.
 - **Study matches** shows immediate feedback after Submit answer. Use Bookmark for later study, Flag content for suspected problems and Flag for review within an attempt.

@@ -20,6 +20,26 @@ import {
 } from './engine';
 import { load, read, save } from './db';
 import './centre.css';
+import {
+  Settings,
+  BookOpen,
+  Timer,
+  SlidersHorizontal,
+  RotateCcw,
+  Scale,
+  Calculator,
+  Globe,
+  ClipboardList,
+  Building2,
+  ChartLine,
+  Landmark,
+  GitBranch,
+  Layers,
+  Briefcase,
+} from 'lucide-react';
+import { useLibrary, showStarter } from './library';
+import { local, source, mergeable } from './provider';
+import { starter } from './starter';
 
 const timestamp = () => Date.now();
 const clock = (ms: number) =>
@@ -79,13 +99,16 @@ function Scan({ id, reveal }: { id: string; reveal: boolean }) {
   const [images, set] = useState<Partial<Item>>({});
   useEffect(() => {
     let current = true;
-    read<Item>('images', id).then((x) => {
-      if (current) set(x || {});
+    Promise.all([
+      read<Item>('images', id),
+      reveal ? read<Item>('images', ['answer', id]) : undefined,
+    ]).then(([x, a]) => {
+      if (current) set({ ...x, ...a });
     });
     return () => {
       current = false;
     };
-  }, [id]);
+  }, [id, reveal]);
   return (
     <>
       {[images.exhibit, ...(images.exhibits || [])].map(
@@ -147,7 +170,8 @@ function download(p: RecordBook) {
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 }
 export default function Centre() {
-  const [state, set] = useState<{ items: Item[]; p: RecordBook }>();
+  const { state, set, phase, usage, synchronize } = useLibrary();
+  const [settings, configure] = useState(false);
   const [message, tell] = useState('');
   const [review, show] = useState<Run>();
   const [position, go] = useState(0);
@@ -159,11 +183,7 @@ export default function Centre() {
   const [page, turn] = useState(0);
   const [historyLimit, more] = useState(20);
   const [now, update] = useState(Date.now);
-  useEffect(() => {
-    load()
-      .then(set)
-      .catch((e) => tell(String(e)));
-  }, []);
+
   const active = state?.p.active;
   useEffect(() => {
     if (!active?.since) return;
@@ -195,33 +215,55 @@ export default function Centre() {
         })
         .catch((e) => tell(String(e)));
     }
-  }, [active, state, now]);
-  if (!state) return <p>{message || 'Opening private library…'}</p>;
-  const { items, p } = state;
+  }, [active, state, now, set]);
+  if (!state)
+    return (
+      <section className="card space-y-4">
+        <p role="status">{phase}</p>
+        {phase.includes('Error') ? (
+          <button onClick={synchronize}>Retry storage</button>
+        ) : (
+          <div className="h-28 animate-pulse rounded-xl bg-slate-200" />
+        )}
+      </section>
+    );
+  const { p } = state;
+  const items =
+    state.items.length && !showStarter(p)
+      ? state.items
+      : [
+          ...state.items,
+          ...starter.filter((q) => !state.items.some((x) => x.id === q.id)),
+        ];
   const bank = lookup(items);
   async function upload(file: File, progress: boolean) {
     try {
       const data = JSON.parse(await file.text());
       if (progress) {
-        const next = restore(data, bank);
+        const next = restore(data, lookup([...starter, ...items]));
         if (!confirm('Replace examination progress with this backup?')) return;
         await save(next);
         tell('Restored examination progress.');
       } else {
         const questions = validate(data);
-        const added = questions.filter((q) => !bank.has(q.id)).length;
+        const additions = mergeable(
+          questions,
+          state?.items.map((q) => q.id) || [],
+          false,
+        );
+        const added = additions.length;
         if (
           !confirm(
             questions.length +
               ' verified questions validated. Add ' +
               added +
-              ' and merge ' +
+              ' and retain ' +
               (questions.length - added) +
               ' existing IDs?',
           )
         )
           return;
-        await save(p, questions);
+        await save(undefined, additions);
         tell('Imported ' + questions.length + ' questions on this device.');
       }
       set(await load());
@@ -249,7 +291,7 @@ export default function Centre() {
     });
   }
   const r = review || active;
-  const notice = <p role="status">{message}</p>;
+  const notice = message ? <p role="status">{message}</p> : null;
   if (r) {
     const index = review ? position : r.index;
     const e = r.entries[index],
@@ -585,10 +627,13 @@ export default function Centre() {
   });
   const pool = unique(matching);
   const plan = simulation(pool);
+  const full = simulation(items);
+  const mistakes = items.filter((q) => last.get(q.id)?.correct === false);
+  const mocks = new Set(items.filter((q) => q.exam).map(title)).size;
   const summary = {
-    Imported: items.length,
+    Available: items.length,
     Verified: items.length,
-    Mocks: new Set(items.filter((q) => q.exam).map(title)).size,
+    Completed: exams.length,
     Attempted: last.size,
     Remaining: items.length - last.size,
     Accuracy: answered.length ? pct(stats(answered).score) : '—',
@@ -603,57 +648,271 @@ export default function Centre() {
   return (
     <div className="ex27 space-y-5">
       <header className="hero">
-        <p className="eyebrow">Level I · Private library</p>
-        <h1>Exam Questions 2027</h1>
-        <p>
-          Study by topic or sit a timed exam. Your files stay in this browser.
-        </p>
-      </header>
-      <section className="card space-y-3">
-        {notice}
-        <div className="grid gap-3 md:grid-cols-2">
-          {['Import question bank', 'Restore progress'].map((name, i) => (
-            <label key={name}>
-              {name}
-              <input
-                type="file"
-                accept=".json"
-                onChange={(e) => {
-                  const f = e.target.files?.[0];
-                  if (f) void upload(f, !!i);
-                  e.target.value = '';
-                }}
-              />
-            </label>
-          ))}
-        </div>
-        <button onClick={() => download(p)}>Export progress</button>
-        <button
-          disabled={!items.length}
-          onClick={async () => {
-            if (
-              confirm(
-                'Remove all imported questions and exam progress? Export progress first to keep a backup.',
-              )
-            ) {
-              await save(blank(), [], true);
-              set(await load());
-              tell('Library removed.');
-            }
-          }}
-        >
-          Remove library
-        </button>
-      </section>
-      <div className="grid grid-cols-2 gap-3 lg:grid-cols-5">
-        {Object.entries(summary).map(([k, v]) => (
-          <div className="card" key={k}>
-            <p className="text-sm">{k}</p>
-            <strong className="text-lg">{v}</strong>
+        <div className="flex flex-wrap justify-between gap-3">
+          <div>
+            <p className="eyebrow">LEVEL I · EXAM PREPARATION</p>
+            <h1>Exam Questions 2027</h1>
+            <p>Practice, test and prepare for your CFA Level I examination.</p>
           </div>
-        ))}
+          <button
+            className="self-start flex gap-2 items-center"
+            aria-expanded={settings}
+            onClick={() => configure(!settings)}
+          >
+            <Settings size={16} />
+            Settings
+          </button>
+        </div>
+      </header>
+      {notice}
+      {(!state.items.length || phase.includes('Error')) && (
+        <div className="card" role="note">
+          {!state.items.length && (
+            <strong>
+              Original starter practice · {starter.length} questions across ten
+              topics.{' '}
+            </strong>
+          )}
+          {phase}{' '}
+          {!state.items.length && (
+            <>
+              {' '}
+              <button onClick={() => configure(true)}>
+                Set up private bank
+              </button>
+            </>
+          )}
+        </div>
+      )}
+      {settings && (
+        <section className="card space-y-3">
+          <h2>Examination settings</h2>
+          <p>
+            {source
+              ? local
+                ? 'Local provider'
+                : 'Private HTTPS provider'
+              : 'Browser storage'}{' '}
+            ·{' '}
+            {state.items.length
+              ? phase.replace(
+                  'Private examination bank is not connected.',
+                  'Local import',
+                )
+              : phase}
+          </p>
+          <p>
+            Bank format v1 · Revision {state.sync?.revision || 'unversioned'} ·
+            Last sync{' '}
+            {state.sync ? new Date(state.sync.time).toLocaleString() : 'Never'}{' '}
+            · Site storage{' '}
+            {usage === undefined
+              ? 'unavailable'
+              : (usage / 1048576).toFixed(1) + ' MiB'}
+          </p>
+          <button
+            onClick={() => {
+              tell('');
+              synchronize();
+            }}
+          >
+            Synchronize question bank
+          </button>
+          <div className="grid gap-3 md:grid-cols-2">
+            {['Import question bank', 'Restore progress'].map((name, i) => (
+              <label key={name}>
+                {name}
+                <input
+                  type="file"
+                  accept=".json"
+                  onChange={(e) => {
+                    const f = e.target.files?.[0];
+                    if (f) void upload(f, !!i);
+                    e.target.value = '';
+                  }}
+                />
+              </label>
+            ))}
+          </div>
+          <button onClick={() => download(p)}>Export progress</button>
+          <button
+            disabled={!state.items.length && !p.runs.length}
+            onClick={async () => {
+              if (
+                confirm(
+                  'Remove all imported questions and exam progress? Export progress first to keep a backup.',
+                )
+              ) {
+                await save(blank(), [], true);
+                set(await load());
+                filter({});
+                find('');
+                turn(0);
+                tell('Library removed.');
+              }
+            }}
+          >
+            Remove question bank
+          </button>
+        </section>
+      )}
+      <div className="card flex flex-wrap gap-x-8 gap-y-3">
+        {Object.entries(summary)
+          .filter(
+            ([k]) =>
+              p.runs.length ||
+              ['Available', 'Verified', 'Attempted', 'Remaining'].includes(k),
+          )
+          .map(([k, v]) => (
+            <div key={k}>
+              <p className="text-sm opacity-80">{k}</p>
+              <strong className="text-lg">{v}</strong>
+            </div>
+          ))}
       </div>
-      <section className="card space-y-4">
+      <div className="exam-actions grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
+        <article className="card">
+          <BookOpen className="text-blue-500" />
+          <h2>Question Bank</h2>
+          <p>{items.length} verified · Browse by topic, source or progress.</p>
+          <button
+            className="primary"
+            onClick={() => begin(unique(items), 'Question bank', true)}
+          >
+            Start practice
+          </button>
+          <a className="block underline" href="#exam-builder">
+            Browse & filter
+          </a>
+        </article>
+        <article className="card">
+          <Timer className="text-teal-500" />
+          <h2>Full Mock Exam</h2>
+          <p>
+            Generated simulation · 2 × 90 questions · 135 min each when timed
+          </p>
+          <button
+            className="primary"
+            disabled={!!full.deficits.length}
+            onClick={() =>
+              begin(
+                full.generate(),
+                'Application-generated Level I simulation',
+                false,
+                true,
+              )
+            }
+          >
+            Start full mock
+          </button>
+          {full.deficits.length > 0 && (
+            <details>
+              <summary>More questions required</summary>
+              {full.deficits.join('. ')}
+            </details>
+          )}
+        </article>
+        <article className="card">
+          <SlidersHorizontal className="text-violet-500" />
+          <h2>Custom Exam</h2>
+          <p>Choose topics, length and question history.</p>
+          <a href="#exam-builder" className="block underline my-3">
+            Build an exam →
+          </a>
+          <label>
+            <input
+              type="checkbox"
+              checked={timed}
+              onChange={() => time(!timed)}
+            />{' '}
+            Time all exams
+          </label>
+        </article>
+        <article className="card">
+          <RotateCcw className="text-amber-500" />
+          <h2>Review Mistakes</h2>
+          <p>
+            {mistakes.length} incorrect ·{' '}
+            {answered.length
+              ? pct(stats(answered).score) + ' overall accuracy'
+              : 'No attempts yet'}
+          </p>
+          <p className="text-sm">
+            {[...new Set(mistakes.map((q) => q.topic))].join(', ')}
+          </p>
+          <button
+            disabled={!mistakes.length}
+            onClick={() => begin(mistakes, 'Review mistakes', true)}
+          >
+            Start review
+          </button>
+        </article>
+      </div>
+      <h2>Practice by Topic</h2>
+      <div className="grid gap-4 md:grid-cols-2">
+        {topics.map((topic, i) => {
+          const list = items.filter((q) => q.topic === topic);
+          const done = list.flatMap((q) => last.get(q.id) || []);
+          const Icon = [
+            Scale,
+            Calculator,
+            Globe,
+            ClipboardList,
+            Building2,
+            ChartLine,
+            Landmark,
+            GitBranch,
+            Layers,
+            Briefcase,
+          ][i];
+          return (
+            <article className="card space-y-3" key={topic}>
+              <h3 className="flex items-center gap-3 font-semibold">
+                <Icon
+                  size={22}
+                  style={{
+                    color: [
+                      '#0d9488',
+                      '#2563eb',
+                      '#9333ea',
+                      '#d97706',
+                      '#0891b2',
+                    ][i % 5],
+                  }}
+                />
+                {topic}
+              </h3>
+              <p className="text-sm">
+                {list.length} verified · {done.length} attempted ·{' '}
+                {list.length - done.length} remaining ·{' '}
+                {done.length ? pct(stats(done).score) : '—'} accuracy
+              </p>
+              <progress
+                className="w-full"
+                aria-label={topic + ' completion'}
+                value={done.length}
+                max={list.length || 1}
+              />
+              <div>
+                <button
+                  className="primary"
+                  disabled={!list.length}
+                  onClick={() => begin(list, topic, true)}
+                >
+                  Start Practice
+                </button>
+                <button
+                  disabled={!list.length}
+                  onClick={() => begin(shuffle(unique(list)), topic + ' exam')}
+                >
+                  Start Topic Exam
+                </button>
+              </div>
+            </article>
+          );
+        })}
+      </div>
+      <section id="exam-builder" className="card space-y-4 scroll-mt-20">
         <h2>Question bank & custom exam</h2>
         <input
           aria-label="Search questions"
@@ -797,7 +1056,7 @@ export default function Centre() {
       </section>
       <section className="card">
         <h2>Mock examination library</h2>
-        {!summary.Mocks && (
+        {!mocks && (
           <p>
             No full mocks imported. Topic books are available in the question
             bank.
