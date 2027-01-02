@@ -24,3 +24,11 @@ The lazy centre loads ten static topic files and caches them by revision. Preser
 ## Publication boundary
 
 None of the 1,003 verified publisher questions has established public redistribution permission. They remain private. Five of 1,008 positions remain quarantined. No source books, scans or private datasets ship with the public edition.
+
+## Production preview verification
+
+A fresh mobile browser loaded all ten topic counts automatically, reached Economics question 412, resumed after pausing and restored its answer on refresh with topic downloads blocked. Both 90-question sessions completed. A separate local profile retained history, flags, confidence ratings and bookmarks through a private bank upgrade and progress restore.
+
+The initial JavaScript entry stayed at 2,199,408 bytes. Local gzip measurements changed from 302,651 to 302,650 bytes. The local suite passed 1,001 application tests and five Python tests.
+
+The first hosted run exposed an intermittent frozen LM4 test selector. A search for 200 also matches 1,200. The nine LM4 integration tests passed on local rerun. The frozen tests and curriculum remain unchanged.
