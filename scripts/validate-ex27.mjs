@@ -2,6 +2,30 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 const read = (path) => readFileSync(path, 'utf8');
+const catalog = JSON.parse(read('dist/exam-data/index.json'));
+assert.equal(catalog.parts.length, 10);
+const ids = new Set();
+const expected = [30, 555, 410, 595, 360, 635, 223, 24, 24, 24];
+for (const [i, { file, count }] of catalog.parts.entries()) {
+  const data = read('dist/exam-data/' + file);
+  assert(
+    file.endsWith(
+      createHash('sha256').update(data).digest('hex').slice(0, 16) + '.json',
+    ),
+  );
+  const records = JSON.parse(data);
+  assert.equal(count, expected[i]);
+  assert.equal(records.length, count);
+  for (const row of records) {
+    assert(row.id.startsWith('public-') && !ids.has(row.id));
+    ids.add(row.id);
+    assert(
+      row.provider.startsWith('CFA Pass System') && row.stem && row.explanation,
+    );
+    assert.equal(new Set(row.options.map((x) => x.trim())).size, 3);
+    assert([0, 1, 2].includes(row.key));
+  }
+}
 for (const page of [
   'app/router',
   'pages/DashboardPage',
@@ -13,7 +37,10 @@ assert(
   read('src/app/router.tsx').includes("lazy(()=>import('../ex27/Centre'))"),
 );
 assert.equal(read('dist/404.html'), read('dist/index.html'));
-assert.equal(read('dist/exam-questions-2027/index.html'), read('dist/index.html'));
+assert.equal(
+  read('dist/exam-questions-2027/index.html'),
+  read('dist/index.html'),
+);
 const privateFile = '.local-research/ex27/bank.json';
 const samples = existsSync(privateFile)
   ? JSON.parse(read(privateFile))

@@ -1,5 +1,7 @@
 # Exam question sources
 
+GitHub Pages serves a versioned exam-data index and ten topic files. The centre checks the revision on entry and reuses the saved public edition in IndexedDB. Public practice requires no private provider.
+
 Open Exam Questions 2027 from the dashboard. The centre checks this origin's IndexedDB database before contacting a provider. The same browser profile and origin are needed to reuse progress. After a successful load, a provider outage leaves cached practice available as long as the application itself can open. There is no offline installer.
 
 ## Local development
@@ -22,4 +24,4 @@ Implement the following contract on a server you control.
 
 Same-source updates can refresh existing IDs when the snapshot covers the cached library. Unversioned file imports, partial snapshots and source switches preserve existing IDs and add new ones. Never reuse an ID for a different question. No sync removes progress. Settings shows the source, revision, approximate origin-wide storage and last successful transfer. Synchronize checks again. Removing a library also clears exam progress after confirmation. A connected provider can repopulate it on the next visit.
 
-With no stored bank, 20 original starter drills are available in the lazy exam module. They are labeled separately from partner material and remain accessible in saved attempts when referenced by learner history. They are excluded from connected library counts. The starter set alone cannot supply a full simulation. Use Settings for a one-time private import or progress backup. Progress exports omit question data.
+The 20 introductory drills retain their original IDs. If downloads fail, the centre identifies the saved edition or warns when only limited practice is available. Progress exports omit question data.

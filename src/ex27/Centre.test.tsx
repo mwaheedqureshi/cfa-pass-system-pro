@@ -235,3 +235,23 @@ it('saves an exam separately while finishing study and restarting', async () => 
   expect(record.runs[0].study).toBe(true);
   expect(record.abandoned?.[0].status).toBe('abandoned');
 });
+it('loads the full public Economics collection on first visit', async () => {
+  vi.mocked(load).mockResolvedValueOnce({
+    items: [],
+    catalog: {
+      revision: 'test',
+      rows: sample(80).map((q, i) => ({
+        ...q,
+        id: 'public-exam-test-' + i,
+        provider: 'CFA Pass System · Exam',
+      })),
+    },
+    p: blank(),
+    sync: undefined,
+  });
+  render(<Centre />);
+  await screen.findByText('Practice All (82)');
+  click('Practice All (82)');
+  click('Last question');
+  expect(screen.getByText(/Question 82 of 82/)).toBeVisible();
+});

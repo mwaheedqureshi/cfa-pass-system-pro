@@ -32,6 +32,43 @@ const { chromium } = createRequire(import.meta.url)(
     const file = () => p.locator('input[type=file]').first();
     await button('Settings').waitFor();
     assert.equal(await file().count(), 0);
+    if (process.env.EXAM_PUBLIC) {
+      assert.equal(downloads, 0);
+      assert.equal(await p.locator('input[type=password]').count(), 0);
+      const cards = p.locator('article').filter({ has: p.locator('h3') });
+      const totals = [32, 557, 412, 597, 362, 637, 225, 26, 26, 26];
+      assert.equal(await cards.count(), totals.length);
+      for (const [i, n] of totals.entries())
+        await cards
+          .nth(i)
+          .getByText('Practice All (' + n + ')', { exact: true })
+          .waitFor();
+      await button('Practice All (412)').click();
+      await button('Last question').click();
+      await p.getByText(/Question 412 of 412/).waitFor();
+      await p.locator('button.block').first().click();
+      await button('Bookmark').click();
+      await button('Pause and Exit').click();
+      await button('Resume Session').click();
+      await p.getByText(/Question 412 of 412/).waitFor();
+      await p.route('**/exam-data/**', (r) => r.abort());
+      await p.reload();
+      await p.getByText(/Question 412 of 412/).waitFor();
+      await p.locator('button.block[aria-pressed=true]').waitFor();
+      await button('Check Answer').click();
+      await button('Finish Study Session').click();
+      await button('← Back to Exam Questions 2027').click();
+      await button('Start full mock').click();
+      await button('Submit Session 1').click();
+      await button('Resume Session').click();
+      await button('Submit Exam').click();
+      await p.getByText('0/180 · 0.0%', { exact: true }).waitFor();
+      console.log(
+        'Fresh public bank, cached study, full simulation passed',
+        totals,
+      );
+      return;
+    }
     if (process.env.EXAM_AUTO) {
       assert.equal(downloads, 1);
       const base = new URL(p.url());
@@ -93,6 +130,7 @@ const { chromium } = createRequire(import.meta.url)(
     await button('Settings').click();
     await file().setInputFiles(fixture);
     await p.getByText('Imported 2 questions on this device.').waitFor();
+    await p.getByLabel('Search questions').fill('Fixture');
     await p.locator('#exam-builder input[type=number]').fill('2');
     await button('Start custom exam').click();
     await button('A. Alpha').click();
@@ -121,6 +159,7 @@ const { chromium } = createRequire(import.meta.url)(
     if (process.env.EXAM_BASELINE) {
       await file().setInputFiles(process.env.EXAM_BASELINE);
       await p.getByText(/Imported \d+ questions/).waitFor();
+      await p.getByLabel('Search questions').fill('Premium Practice Pack');
       await p.locator('#exam-builder input[type=number]').fill('2');
       await button('Start custom exam').click();
       await button('Bookmark').click();
@@ -176,7 +215,10 @@ const { chromium } = createRequire(import.meta.url)(
           ];
         }),
       );
-      assert.equal(await button('Settings').getAttribute('aria-expanded'), 'true');
+      assert.equal(
+        await button('Settings').getAttribute('aria-expanded'),
+        'true',
+      );
       const saved = p.waitForEvent('download');
       await button('Export progress').click();
       await p
@@ -198,7 +240,9 @@ const { chromium } = createRequire(import.meta.url)(
     await p.getByText('0/180 · 0.0%', { exact: true }).waitFor();
     await button('← Back to Exam Questions 2027').click();
     if (process.env.EXAM_BASELINE)
-      await p.getByLabel('Search questions').fill('image');
+      await p
+        .getByLabel('Search questions')
+        .fill('Premium Practice Pack image');
     await button('Study matches').click();
     await p.locator('img[alt^=Original]').first().waitFor();
     await button('Enlarge scan').first().click();

@@ -3,7 +3,7 @@
 
 ## Current Version
 
-**v1.12.3**
+**v1.12.4**
 
 ## Calculated Content Inventory
 
@@ -118,6 +118,6 @@ LM1–LM4 learning assets and five frozen subjects are unchanged. Dynamic banks 
 Package/lock 1.11.5; 56 lessons, 2,778 questions, 2,778 cards, 404 formulas and 92 tools. Fixed Income totals 223 questions/cards (178 official/45 supplementary), seven new formula records and five tools. See docs/RELEASE_NOTES_v1.11.5.md. Commit after final checks; no push; stop before LM6.
 
 
-## Exam Questions 2027 (v1.12.3)
+## Exam Questions 2027 (v1.12.4)
 
-All ten local topic counts reconcile with Practice All. There are 76 private Economics items. Public starter-only browsers have two. See [provider setup](docs/EXAM_QUESTIONS_2027_PROVIDERS.md) and [release notes](docs/RELEASE_NOTES_v1.12.3.md).
+Economics includes 412 public items. Adding the 76 verified private items gives 488. The full public pool supports 180-question simulations. See [provider setup](docs/EXAM_QUESTIONS_2027_PROVIDERS.md) and [release notes](docs/RELEASE_NOTES_v1.12.4.md).

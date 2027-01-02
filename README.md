@@ -210,6 +210,6 @@ LM1–LM4 learning assets and five frozen subjects are unchanged. Dynamic banks 
 Package/lock 1.11.5; 56 lessons, 2,778 questions, 2,778 cards, 404 formulas and 92 tools. Fixed Income totals 223 questions/cards (178 official/45 supplementary), seven new formula records and five tools. See docs/RELEASE_NOTES_v1.11.5.md. Commit after final checks; no push; stop before LM6.
 
 
-## Exam Questions 2027 (v1.12.3)
+## Exam Questions 2027 (v1.12.4)
 
-Use Practice All for the full connected topic. Starter-only browsers show two original drills per topic. Settings includes private setup and diagnostics. See [provider setup](docs/EXAM_QUESTIONS_2027_PROVIDERS.md) and [release notes](docs/RELEASE_NOTES_v1.12.3.md).
+Open Exam Questions 2027 and select Practice All. All ten topics load automatically without an account or import. See [provider setup](docs/EXAM_QUESTIONS_2027_PROVIDERS.md) and [release notes](docs/RELEASE_NOTES_v1.12.4.md).

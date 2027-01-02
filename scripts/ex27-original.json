@@ -1,0 +1,724 @@
+{
+  "0": [
+    [
+      "A firm asks a research analyst to describe a backtest as a live record. Which response best protects prospective clients?",
+      "Label it simulated and explain assumptions",
+      "Publish it with a higher fee deduction",
+      "Omit the test period but retain the returns",
+      "A fee adjustment cannot turn hypothetical results into a record of actual trading."
+    ],
+    [
+      "A portfolio manager learns in a confidential plant visit that a listed company has lost its only operating permit. What should the manager do first?",
+      "Restrict trading and alert compliance",
+      "Sell only for discretionary accounts",
+      "Tell the largest client before trading",
+      "A permit loss of this scale could affect the price. Neither trading nor tipping is appropriate before public dissemination."
+    ],
+    [
+      "A candidate is asked to help a colleague by reconstructing a live exam item. What is permissible?",
+      "Suggest public learning resources",
+      "Provide the item with changed figures",
+      "List the tested subtopics from memory",
+      "Confidential exam material stays protected even if names or numbers change."
+    ],
+    [
+      "A firm offers premium subscribers longer consultations after sending research to all entitled clients together. Which feature most supports fair dealing?",
+      "The extra service is disclosed and available on stated terms",
+      "Subscribers receive rating changes a day early",
+      "Orders from basic clients wait until subscribers trade",
+      "Service levels may differ when transparent and fair access to recommendations is preserved."
+    ],
+    [
+      "A trader wants to buy shares for her own account before executing an approved block for clients. What is the appropriate sequence?",
+      "Give client transactions priority",
+      "Execute the personal order first if small",
+      "Alternate personal and client trades equally",
+      "Personal transactions must not disadvantage clients or the employer."
+    ],
+    [
+      "A manager discovers that a local law forbids a personal trade permitted by firm policy. Which rule controls?",
+      "The stricter applicable law",
+      "The more recent firm policy",
+      "The rule used at headquarters alone",
+      "The stricter applicable obligation governs the conduct."
+    ],
+    [
+      "A consultant receives a payment from a custodian for each introduction. What should the consultant disclose to prospective clients?",
+      "The arrangement and estimated benefit before engagement",
+      "The custodian name alone after engagement",
+      "Only payments exceeding the consulting fee",
+      "A referral incentive can affect objectivity regardless of its size."
+    ],
+    [
+      "A supervisor finds evidence that a trader repeatedly exceeded client limits. What is the best immediate action?",
+      "Investigate and limit further breaches while facts are checked",
+      "Accept an informal promise and close the matter",
+      "Wait for the annual compliance meeting",
+      "Effective supervision requires a prompt response to suspected violations."
+    ],
+    [
+      "A manager markets a composite that omits portfolios closed after large losses. What is the main concern?",
+      "Survivorship bias overstates historical performance",
+      "The composite has too many observation dates",
+      "Closing accounts creates a currency mismatch",
+      "Excluding poor performers because they closed distorts the record."
+    ],
+    [
+      "A client asks an adviser to recommend a single stock without discussing her circumstances. What should the adviser establish before making a personalized recommendation?",
+      "Objectives, financial position and constraints",
+      "The last month of stock returns alone",
+      "Whether the adviser already holds the stock",
+      "Suitability depends on the client and the portfolio as a whole."
+    ],
+    [
+      "A departing employee wants to take a proprietary valuation database to a new employer. Which course is appropriate?",
+      "Obtain authorization before copying it",
+      "Copy only rows created during overtime",
+      "Remove the old firm logo before transfer",
+      "Employer records remain protected even when the employee helped create them."
+    ],
+    [
+      "A broker offers to pay for a holiday if a manager directs client orders to its desk. Which response protects independence?",
+      "Reject the offer and report it internally",
+      "Accept if clients break even",
+      "Accept after obtaining a better hotel rate",
+      "A personal incentive linked to order routing compromises objective execution decisions."
+    ],
+    [
+      "An analyst uses a competitor’s original sector classification in a report. What is the soundest practice?",
+      "Credit the source and verify permission where needed",
+      "Change the colors and omit attribution",
+      "Credit only the data vendor that supplied prices",
+      "The intellectual contribution is the classification itself."
+    ],
+    [
+      "A senior employee suggests using two controlled accounts to generate trading volume before a placement. How should the trader respond?",
+      "Refuse to create artificial activity",
+      "Proceed if both accounts have equal balances",
+      "Proceed only near the market close",
+      "Trades intended to mislead observers about demand constitute manipulation."
+    ],
+    [
+      "An external manager communicates results to a pension trustee. Whose interests should guide management of the assets?",
+      "The pension beneficiaries",
+      "The executives of the sponsoring company",
+      "The manager’s largest shareholder",
+      "The duty follows the ultimate beneficiaries of the assets."
+    ],
+    [
+      "A former client’s relative requests account details without authorization. What is the appropriate response absent a legal exception?",
+      "Keep the information confidential",
+      "Provide holdings but omit transaction dates",
+      "Disclose only trades made before termination",
+      "Confidentiality continues after a client relationship ends."
+    ],
+    [
+      "A manager is offered a personal performance bonus by a client that could conflict with employer interests. What is needed before accepting?",
+      "Written consent from all parties involved",
+      "Oral notice to a colleague",
+      "Disclosure after receiving the payment",
+      "Conflicting additional compensation requires prior written agreement."
+    ],
+    [
+      "A research team uses a third-party credit model. What best supports a reasonable basis for relying on it?",
+      "Review inputs, assumptions, limitations and validation",
+      "Rely solely on the vendor’s market share",
+      "Use the model only when it agrees with the analyst",
+      "A credible process tests whether the model fits the intended application."
+    ],
+    [
+      "An analyst disagrees with a committee’s growth estimate but finds the research process sound. What may the analyst do?",
+      "Remain associated with the group recommendation",
+      "Demand withdrawal solely because of disagreement",
+      "Publish the internal minutes to all clients",
+      "Reasonable professionals may reach different conclusions from adequate research."
+    ],
+    [
+      "A manager describes a forecast of next year’s cash flow in a newsletter. How should it be presented?",
+      "As an estimate with its key assumptions",
+      "As a contractual payment",
+      "As a historical observation",
+      "Clients need to distinguish projections and opinions from facts."
+    ],
+    [
+      "A portfolio manager realizes a report includes a material calculation error. What is the best response?",
+      "Notify affected recipients promptly and correct it",
+      "Correct only the archive copy",
+      "Wait until a client requests clarification",
+      "Timely correction helps prevent recipients from relying on inaccurate information."
+    ],
+    [
+      "A charity’s portfolio mandate bans leverage. A manager expects a leveraged strategy to outperform. What should the manager do?",
+      "Respect the restriction unless properly amended",
+      "Use leverage if the exposure is short term",
+      "Use leverage only when the expected return is positive",
+      "Expected gains do not override the agreed mandate."
+    ],
+    [
+      "A firm claims compliance with GIPS for only its top-performing composite. What is the problem?",
+      "Compliance is claimed at the firm level",
+      "Only individuals may claim compliance",
+      "The claim must be limited to a single account",
+      "Selecting a successful subset does not establish firm-wide compliance."
+    ],
+    [
+      "A client asks whether independent verification guarantees future returns. Which response is accurate?",
+      "Verification does not guarantee investment outcomes",
+      "It guarantees positive risk-adjusted returns",
+      "It eliminates the need for client due diligence",
+      "Review of compliance processes provides no assurance about future markets."
+    ],
+    [
+      "An adviser recommends frequent switches between similar funds primarily to earn commissions. Which duty is most directly compromised?",
+      "Loyalty to the client",
+      "Protection of examination information",
+      "Maintenance of professional membership",
+      "Needless turnover transfers value from the client to the adviser."
+    ],
+    [
+      "A manager plans a change from domestic government bonds to global high yield. What should clients receive before implementation?",
+      "Clear communication of the material strategy and risk changes",
+      "Only the revised portfolio ticker",
+      "A list of the manager’s previous employers",
+      "A major change in approach or exposure affects the client’s original decision."
+    ],
+    [
+      "A lawyer confirms a court order lawfully requires specific client records. How should the adviser respond?",
+      "Provide the required records through the authorized process",
+      "Ignore the order for confidentiality reasons",
+      "Publish all client files to ensure transparency",
+      "Legally required disclosure is an exception and should stay within scope."
+    ],
+    [
+      "An analyst is asked to cover an unfamiliar structured product. What is the best way to maintain competence?",
+      "Develop the necessary expertise or obtain qualified assistance before issuing conclusions",
+      "Use last year’s rating without review",
+      "Rely on the product name to classify risk",
+      "Professional responsibilities require sufficient knowledge for the assigned task."
+    ],
+    [
+      "An investment firm wins an allocation smaller than the aggregate eligible orders. Which method best supports fair treatment?",
+      "Use a documented equitable allocation policy",
+      "Give all shares to accounts with the highest fees",
+      "Reserve shares for prospective clients first",
+      "A consistent fair allocation process reduces favoritism in scarce offerings."
+    ],
+    [
+      "A manager has passed two CFA exams and is registered for the third. Which description is appropriate?",
+      "Level III candidate in the CFA Program",
+      "Partial CFA charterholder",
+      "CFA Level II charterholder",
+      "Candidacy can be stated accurately. Passing individual levels confers no partial designation."
+    ]
+  ],
+  "7": [
+    [
+      "A bakery commits to buy wheat in six months at 245 per tonne. The settlement price is 258. What is the long forward payoff per tonne?",
+      "13",
+      "−13",
+      "245",
+      "The long receives market value less the contracted payment, or 258 − 245."
+    ],
+    [
+      "A call buyer pays 4 for a strike of 75. At expiry the stock is 77. What is the net profit per share ignoring financing?",
+      "−2",
+      "2",
+      "−4",
+      "Exercise produces 2 and the premium cost was 4."
+    ],
+    [
+      "A put buyer pays 3 for a strike of 52. What expiry price breaks even before transaction costs?",
+      "49",
+      "52",
+      "55",
+      "The put must pay 3, so the underlying must finish 3 below the strike."
+    ],
+    [
+      "A stock trades at 68. A put with strike 72 trades at 6. How much of the premium is time value?",
+      "2",
+      "4",
+      "6",
+      "Intrinsic value is 72 − 68 = 4. The residual is 2."
+    ],
+    [
+      "An exporter will receive euros and wants a fixed dollar receipt. Which transaction directly hedges the exposure?",
+      "Sell euros forward for dollars",
+      "Buy euros forward with dollars",
+      "Buy an additional euro receivable",
+      "The forward sale offsets uncertainty about the dollar value of the future euro inflow."
+    ],
+    [
+      "A borrower pays a floating benchmark plus 80 bp. A swap receives that benchmark and pays 3.2%. What is the combined annual rate?",
+      "4.0%",
+      "2.4%",
+      "3.2%",
+      "The floating amounts cancel, leaving 3.2% plus 0.8%."
+    ],
+    [
+      "A swap pays fixed at 4% and receives floating at 5.2% on 2 million. What is the net receipt for a quarter using a 0.25 accrual factor?",
+      "6,000",
+      "24,000",
+      "−6,000",
+      "Multiply the 1.2% annual difference by 2 million and one quarter."
+    ],
+    [
+      "A non-income-producing asset costs 250. Borrowing and lending are available at 4% effective annually. What is its fair one-year forward price without costs?",
+      "260",
+      "250",
+      "240",
+      "Buying now and financing for a year costs 250 × 1.04 at maturity."
+    ],
+    [
+      "A futures account opens at 9,000 with a maintenance level of 7,000. After losses it holds 6,400. How much restores initial margin?",
+      "2,600",
+      "600",
+      "2,000",
+      "The call restores the initial balance, so the required deposit is 9,000 − 6,400."
+    ],
+    [
+      "A trader is short three futures contracts with a multiplier of 50. The quoted price falls from 112 to 108. What is the daily gain?",
+      "600",
+      "200",
+      "−600",
+      "A short gains on the four-point fall across 150 units."
+    ],
+    [
+      "Which instrument gives a manufacturer the right to buy copper above a specified price while allowing it to benefit from falling prices?",
+      "Purchased call",
+      "Written put",
+      "Long forward",
+      "A call caps the purchase price before premium while leaving exercise optional."
+    ],
+    [
+      "A shareholder buys a put on each share held. What is the main effect at expiry?",
+      "A floor on the combined value before premium",
+      "A ceiling on stock appreciation",
+      "Removal of all time value at inception",
+      "Below the strike the put offsets further stock losses."
+    ],
+    [
+      "A covered call position combines a long stock with which derivative position?",
+      "Short call on the same stock",
+      "Long put on the same stock",
+      "Long call on an unrelated stock",
+      "The stock holding can be delivered if the written call is exercised."
+    ],
+    [
+      "A European call and put share strike and maturity on a non-dividend stock. Spot is 91, present value of strike is 88 and call price is 8. What is the put price?",
+      "5",
+      "11",
+      "3",
+      "Call minus put equals spot minus discounted strike, so 8 − 3 = 5."
+    ],
+    [
+      "A share will be worth either 125 or 85 next period. A call has strike 105. What stock holding replicates its change in payoff per option?",
+      "0.50 shares",
+      "0.25 shares",
+      "2 shares",
+      "The option payoff changes by 20 while the stock changes by 40."
+    ],
+    [
+      "A one-period asset can rise by 20% or fall by 10%. The risk-free return is 5%. What is the risk-neutral up probability?",
+      "50%",
+      "25%",
+      "75%",
+      "Solve 1.05 = 1.20p + 0.90(1 − p)."
+    ],
+    [
+      "An option has delta −0.40. For a small increase of 0.50 in the underlying, what is the approximate option price change?",
+      "−0.20",
+      "0.20",
+      "−0.80",
+      "Multiply delta by the price change, holding other inputs fixed."
+    ],
+    [
+      "Which sensitivity estimates the price effect of a change in implied volatility?",
+      "Vega",
+      "Theta",
+      "Rho",
+      "Vega measures option value sensitivity to volatility."
+    ],
+    [
+      "Which feature distinguishes an American option from an otherwise identical European option?",
+      "Exercise can occur before expiry",
+      "The holder must take physical delivery",
+      "The strike always resets daily",
+      "American exercise rights extend through the period before expiration."
+    ],
+    [
+      "An airline hedges jet fuel using crude oil futures. What risk arises because the two prices may move differently?",
+      "Basis risk",
+      "Equity dilution risk",
+      "Bond call risk",
+      "The hedge instrument and exposure need not change by matching amounts."
+    ],
+    [
+      "A clearinghouse interposes itself between futures counterparties. Which exposure is most directly reduced?",
+      "Bilateral counterparty credit exposure",
+      "Exposure to the commodity price",
+      "Exposure to changes in volatility",
+      "Central clearing replaces the original bilateral relationship and uses risk controls such as margin."
+    ],
+    [
+      "A warehouse owner earns a greater benefit from immediate access to inventory. Other inputs unchanged, what happens to the fair commodity forward price?",
+      "It falls",
+      "It rises",
+      "It becomes equal to storage cost",
+      "A higher convenience yield reduces net carrying cost."
+    ],
+    [
+      "A pension fund buys credit protection on a bond issuer. What does it typically pay to the protection seller?",
+      "A periodic premium",
+      "The entire bond principal each period",
+      "The bond’s coupon plus its par value",
+      "The protection buyer pays a spread for coverage against defined credit events."
+    ],
+    [
+      "A futures position has exposure of 120,000 supported by 8,000 of deposited margin. What is the exposure-to-margin ratio?",
+      "15×",
+      "6.67×",
+      "1.5×",
+      "Divide exposure by posted margin. This is leverage, not the maximum possible loss."
+    ]
+  ],
+  "8": [
+    [
+      "An investor commits 8 million to a private fund. The manager has drawn 3 million and no capital is recallable. How much commitment remains unfunded?",
+      "5 million",
+      "3 million",
+      "8 million",
+      "Undrawn commitment equals committed capital less capital called."
+    ],
+    [
+      "A fund has returned 36 million on 60 million paid in. What is its distributions-to-paid-in ratio?",
+      "0.60×",
+      "1.67×",
+      "0.40×",
+      "DPI measures cumulative cash distributions divided by contributed capital."
+    ],
+    [
+      "A partnership reports TVPI of 1.65 and DPI of 0.90. What is residual value to paid-in capital?",
+      "0.75×",
+      "2.55×",
+      "1.83×",
+      "TVPI combines distributed and residual value multiples."
+    ],
+    [
+      "A venture investor contributes 2 million and receives 8 million exactly four years later with no other flows. What is the annual IRR closest to?",
+      "41.4%",
+      "75.0%",
+      "100.0%",
+      "The fourth root of four minus one is about 0.414."
+    ],
+    [
+      "A fund charges 1.5% annually on committed capital of 200 million during its investment period. It has invested 80 million. What is the annual management fee?",
+      "3 million",
+      "1.2 million",
+      "1.8 million",
+      "The contract specifies commitments as the fee base, giving 0.015 × 200 million."
+    ],
+    [
+      "A fund earns 12% before incentive fees on opening assets of 100 million. Its incentive fee is 20% of profit above an 8% hard hurdle with no catch-up. What fee is due?",
+      "0.8 million",
+      "2.4 million",
+      "1.6 million",
+      "Only 4 million exceeds the hurdle. The manager receives one fifth of that excess."
+    ],
+    [
+      "A fund unit has a high-water mark of 115. Its pre-incentive value rises from 100 to 112. With no reset, what incentive fee is earned under the high-water rule?",
+      "Zero",
+      "A fee on 12 of gain",
+      "A fee on 3 of gain",
+      "The fund must exceed the earlier high-water mark before charging on new gains."
+    ],
+    [
+      "A private equity partnership reports negative net cash flows early and significant distributions late in its life. Which pattern is this consistent with?",
+      "J-curve",
+      "Constant payout policy",
+      "Daily liquidity matching",
+      "Fees and capital calls usually precede realizations."
+    ],
+    [
+      "A founder wants expansion capital while retaining control of a profitable business. Which strategy best matches this objective?",
+      "Minority growth equity",
+      "Control buyout",
+      "Liquidation financing",
+      "Growth investors can supply capital without acquiring a controlling stake."
+    ],
+    [
+      "A buyout sponsor finances more of a purchase with debt. With positive operating performance above borrowing costs, what is the likely effect on equity returns and risk?",
+      "Both rise",
+      "Both fall",
+      "Returns rise and risk falls",
+      "Leverage magnifies gains for residual owners while increasing financial exposure."
+    ],
+    [
+      "A property earns potential rent of 500,000, loses 25,000 to vacancy and has 155,000 of operating expenses. What is NOI before financing?",
+      "320,000",
+      "345,000",
+      "475,000",
+      "Subtract vacancy and operating costs from potential rent."
+    ],
+    [
+      "A rental property’s NOI is unchanged and its market cap rate rises from 5% to 6%. How does the implied property value change?",
+      "Falls about 16.7%",
+      "Rises 20%",
+      "Falls 1%",
+      "The value ratio is 5 / 6 because value varies inversely with the cap rate."
+    ],
+    [
+      "A real estate company owns buildings worth 840 million and has 300 million of liabilities. With 30 million shares and no other assets, what is NAV per share?",
+      "18",
+      "28",
+      "10",
+      "Net asset value is 540 million divided by 30 million shares."
+    ],
+    [
+      "Which ownership route generally provides the most frequent observable market pricing for a commercial property investor?",
+      "Exchange-listed REIT shares",
+      "A directly held office building",
+      "An interest in a closed private property partnership",
+      "Listed shares trade on an exchange while private property values often rely on periodic appraisals."
+    ],
+    [
+      "A property index relies on infrequent appraisals. How can this affect measured volatility relative to current transaction values?",
+      "It can understate volatility",
+      "It guarantees higher volatility",
+      "It eliminates valuation uncertainty",
+      "Appraisals can smooth changes by incorporating market information gradually."
+    ],
+    [
+      "A contracted solar plant is already operational. Relative to a similar project still awaiting construction permits, which exposure is generally lower?",
+      "Development risk",
+      "Risk that the sun does not shine",
+      "Exposure to the operating site’s weather",
+      "An operating facility has passed the permitting and construction stages."
+    ],
+    [
+      "A toll road’s revenue depends on actual vehicle counts with no minimum revenue guarantee. Which risk does the owner bear directly?",
+      "Traffic demand risk",
+      "Only accounting translation risk",
+      "No volume risk",
+      "A decline in traffic reduces user-fee revenue."
+    ],
+    [
+      "A commodity investor sells an expiring contract at 72 and buys a later contract at 75. If the upward curve persists and spot is unchanged, what is the expected sign of roll yield?",
+      "Negative",
+      "Positive",
+      "Exactly zero",
+      "The higher-priced contract tends to lose value as it converges to the unchanged spot price."
+    ],
+    [
+      "A fully collateralized commodity futures strategy earns 3% spot return, −2% roll return and 4% collateral return. Using additive attribution, what is total return?",
+      "5%",
+      "9%",
+      "1%",
+      "Add the three contributions with their signs."
+    ],
+    [
+      "A portfolio has 125% long exposure and 85% short exposure relative to NAV. What is its gross exposure?",
+      "210%",
+      "40%",
+      "125%",
+      "Gross exposure adds the absolute sizes of longs and shorts."
+    ],
+    [
+      "A hedge fund limits aggregate withdrawals to 10% of NAV each quarter. What is this provision called?",
+      "Redemption gate",
+      "Performance hurdle",
+      "Management fee cap",
+      "A gate limits redemptions during a specified interval."
+    ],
+    [
+      "An investor purchases an existing limited partner’s interest in a mature buyout fund. Which market is used?",
+      "Private fund secondary market",
+      "Primary issuance of public stock",
+      "Commodity spot market",
+      "Ownership transfers from an existing investor rather than through an initial fund commitment."
+    ],
+    [
+      "A pension fund studies a private fund’s independent administrator, cash controls and valuation procedures. Which review is it performing?",
+      "Operational due diligence",
+      "Technical price analysis",
+      "Macroeconomic forecasting",
+      "The review tests infrastructure and controls supporting the investment process."
+    ],
+    [
+      "An investor holds tokens directly and permanently loses the only signing key with no recovery mechanism. Which risk has materialized?",
+      "Custody risk",
+      "Term structure risk",
+      "Prepayment risk",
+      "Loss of access to the key can prevent the holder from transferring the assets."
+    ]
+  ],
+  "9": [
+    [
+      "A portfolio starts with 30 invested in bonds and 70 in stocks. Stocks rise 10% and bonds are unchanged. What is the new stock weight closest to?",
+      "72%",
+      "77%",
+      "70%",
+      "The new stock value is 77 and total value is 107. Their ratio is about 72%."
+    ],
+    [
+      "Two equally weighted assets each have volatility of 12% and zero correlation. What is portfolio volatility closest to?",
+      "8.49%",
+      "6%",
+      "12%",
+      "The variance is twice 0.25 × 0.12 squared. Take the square root."
+    ],
+    [
+      "Two assets have standard deviations of 10% and 15% with correlation 0.4. What is covariance in decimal return units?",
+      "0.006",
+      "0.060",
+      "0.015",
+      "Multiply 0.10 by 0.15 and 0.4."
+    ],
+    [
+      "A two-asset portfolio holds 40% at beta 0.5 and 60% at beta 1.5. What is portfolio beta?",
+      "1.1",
+      "1.0",
+      "0.9",
+      "The weighted contributions are 0.2 and 0.9."
+    ],
+    [
+      "The risk-free rate is 3%, expected market return is 9% and an asset has beta 1.25. What is its CAPM expected return?",
+      "10.5%",
+      "11.25%",
+      "14.25%",
+      "Add 1.25 times the 6% market premium to 3%."
+    ],
+    [
+      "A stock has forecast return 9% and required return 11% under the analyst’s model. What is its forecast alpha?",
+      "−2 percentage points",
+      "2 percentage points",
+      "20 percentage points",
+      "Alpha is forecast return minus required return."
+    ],
+    [
+      "A fund returned 13% with annual volatility 20%. The risk-free rate was 3%. What is the Sharpe ratio?",
+      "0.50",
+      "0.65",
+      "0.80",
+      "Divide excess return of 10% by total volatility of 20%."
+    ],
+    [
+      "A portfolio earns 12%, the risk-free rate is 4% and beta is 0.8. What is the Treynor measure?",
+      "10%",
+      "6.4%",
+      "15%",
+      "Divide excess return of eight percentage points by 0.8."
+    ],
+    [
+      "A mandate earns 2% annual active return with tracking error of 4%. What is the information ratio?",
+      "0.50",
+      "2.00",
+      "0.08",
+      "Active return per unit of tracking error equals 2 / 4."
+    ],
+    [
+      "A portfolio earns 7% and its benchmark earns 8.5%. What is active return?",
+      "−1.5 percentage points",
+      "1.5 percentage points",
+      "7 percentage points",
+      "Subtract the benchmark return from portfolio return."
+    ],
+    [
+      "A treasury bill yields 2%. A risky portfolio has expected return 10% and volatility 16%. What is the expected return with 75% invested in the risky portfolio and the balance in bills?",
+      "8%",
+      "7.5%",
+      "9.5%",
+      "Multiply each return by its weight and add 7.5% and 0.5%."
+    ],
+    [
+      "A risky portfolio has volatility of 18%. An investor places two thirds in it and one third in a risk-free asset. What is total volatility?",
+      "12%",
+      "6%",
+      "18%",
+      "A risk-free position contributes no variance or covariance, leaving two thirds of 18%."
+    ],
+    [
+      "An investor evaluates utility as expected return minus half of risk aversion times variance. With expected return 0.09, volatility 0.20 and risk aversion 3, what is utility?",
+      "0.03",
+      "0.06",
+      "−0.21",
+      "The risk penalty is 0.5 × 3 × 0.04 = 0.06."
+    ],
+    [
+      "Which risk is most readily reduced by spreading investments across unrelated firms?",
+      "Loss of a single company’s largest customer",
+      "A nationwide recession",
+      "A broad rise in discount rates",
+      "Firm-specific shocks can offset each other across holdings."
+    ],
+    [
+      "Portfolio A has the same expected return as B but lower variance. What would a strictly risk-averse mean–variance investor prefer?",
+      "A",
+      "B",
+      "Always indifferent",
+      "A offers the same expected reward for less risk."
+    ],
+    [
+      "An endowment must pay a fixed grant next month. Which investment policy constraint is most directly affected?",
+      "Liquidity needs",
+      "Tax status",
+      "Legal domicile",
+      "The near-term obligation requires readily available funds."
+    ],
+    [
+      "A client is comfortable with volatility but must use nearly all savings for tuition in three months. What most limits appropriate risk taking?",
+      "Low financial capacity to absorb losses",
+      "Low stated willingness to accept volatility",
+      "A long investment horizon",
+      "An unavoidable near-term withdrawal limits the ability to recover from losses."
+    ],
+    [
+      "An investor’s equity weight rises above the maximum policy band after a rally. What action restores the target exposure?",
+      "Sell some equity and buy underweight assets",
+      "Buy additional equity",
+      "Increase the policy target solely to avoid trading",
+      "Rebalancing reverses drift relative to an existing policy."
+    ],
+    [
+      "A manager temporarily increases small-cap exposure based on a six-month forecast while retaining long-term policy weights. What decision is this?",
+      "Tactical allocation",
+      "A permanent change in strategic objectives",
+      "Passive index replication",
+      "A short-lived departure from policy seeks to exploit a forecast."
+    ],
+    [
+      "A saver refuses to sell a deteriorating investment solely because selling would make the loss feel final. Which tendency is most evident?",
+      "Loss aversion",
+      "Overconfidence in statistical precision",
+      "Availability of recent news",
+      "The pain of realizing a loss can delay a rational sale."
+    ],
+    [
+      "An investor judges a stock’s fair value by yesterday’s arbitrary opening quote despite new evidence. Which bias best fits?",
+      "Anchoring",
+      "Mental accounting",
+      "Self-attribution",
+      "An initial reference point can exert undue influence on later estimates."
+    ],
+    [
+      "A client assigns a high return target to a bonus account while keeping identical inherited funds entirely in cash, despite identical goals. What bias is illustrated?",
+      "Mental accounting",
+      "Hindsight bias",
+      "Survivorship bias",
+      "The source label changes the decision even though the resources are economically interchangeable."
+    ],
+    [
+      "Which graph relates required return to systematic risk measured by beta for individual securities under CAPM?",
+      "Security market line",
+      "Capital market line",
+      "Minimum-variance frontier in volatility space",
+      "The security market line uses beta on its horizontal axis."
+    ],
+    [
+      "An investor reduces a single stock holding from 40% to 5% of a diversified fund. Which exposure is most directly reduced?",
+      "Concentration in that issuer",
+      "The risk-free rate",
+      "The market’s aggregate volatility",
+      "Reducing the position lowers dependence on one issuer’s outcome."
+    ]
+  ]
+}

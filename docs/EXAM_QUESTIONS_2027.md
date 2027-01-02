@@ -1,5 +1,7 @@
 # Exam Questions 2027
 
+The public edition automatically loads 2,900 application-authored questions. Practice All combines public and available private items. Use the source filters to practice separately.
+
 Open Exam Questions 2027 from the dashboard or sidebar. Choose Practice All or Timed Topic Exam on any populated topic. Review Mistakes uses the latest answered result for each question. Settings contains private import, backup, synchronization and storage controls. See [automatic loading](EXAM_QUESTIONS_2027_PROVIDERS.md) and [manual setup](EXAM_QUESTIONS_2027_IMPORT_GUIDE.md).
 
 - Search and select filters. Multiple choices within one filter are alternatives. Filters across fields combine. History reflects the latest submitted answer.

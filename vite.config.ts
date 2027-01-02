@@ -3,6 +3,105 @@ import react from '@vitejs/plugin-react';
 import type { Plugin } from 'vite';
 import { readFile, stat, lstat } from 'node:fs/promises';
 import path from 'node:path';
+import { createHash } from 'node:crypto';
+import { readdirSync, readFileSync } from 'node:fs';
+
+// The public catalog is built exclusively from the app's published practice files and original drills.
+function publicCatalog() {
+  const slugs = [
+    'ethics',
+    'quantitative-methods',
+    'economics',
+    'financial-statement-analysis',
+    'corporate-issuers',
+    'equity-investments',
+    'fixed-income',
+    'derivatives',
+    'alternatives',
+    'portfolio',
+  ];
+  const sets = slugs.map(() => [] as object[]);
+  const root = 'src/data/questions';
+  for (const file of readdirSync(root)
+    .filter((n) => n.endsWith('.json'))
+    .sort()) {
+    const rows = JSON.parse(readFileSync(path.join(root, file), 'utf8'));
+    for (const [index, q] of rows.entries()) {
+      const topic = slugs.indexOf(q.topicId);
+      if (topic < 0) throw Error('Unknown practice topic');
+      const options = [...q.choices];
+      // These two frozen regression exercises repeat a distractor. Keep the key and replace only the extra copy.
+      if (q.id === 'q10-36' && options[1] === '3') options[1] = '6';
+      if (q.id === 'q10-40' && options[2] === '3') options[2] = '10';
+      sets[topic].push({
+        id: 'public-' + q.id,
+        document: q.lessonId,
+        number: index + 1,
+        provider: 'CFA Pass System · Curriculum',
+        module: q.officialModuleId,
+        difficulty: q.difficulty,
+        stem: q.stem,
+        options,
+        key: q.correctChoiceIndex,
+        explanation: q.explanation,
+      });
+    }
+  }
+  const extra: Record<string, string[][]> = JSON.parse(
+    readFileSync('scripts/ex27-original.json', 'utf8'),
+  );
+  for (const [t, drills] of Object.entries(extra)) {
+    for (const [i, [stem, answer, b, c, explanation]] of drills.entries()) {
+      const id = 'public-exam-' + slugs[+t] + '-' + (i + 1);
+      const key = createHash('sha256').update(id).digest()[0] % 3;
+      const options = [b, c];
+      options.splice(key, 0, answer);
+      sets[+t].push({
+        id,
+        document: 'Level I exam practice',
+        provider: 'CFA Pass System · Exam',
+        number: i + 1,
+        stem,
+        options,
+        key,
+        explanation,
+      });
+    }
+  }
+  const files = new Map<string, string>();
+  const parts = sets.map((rows, i) => {
+    const data = JSON.stringify(rows);
+    const hash = createHash('sha256').update(data).digest('hex').slice(0, 16);
+    const file = slugs[i] + '-' + hash + '.json';
+    files.set(file, data);
+    return { file, count: rows.length };
+  });
+  const revision = createHash('sha256')
+    .update(JSON.stringify(parts))
+    .digest('hex')
+    .slice(0, 16);
+  files.set('index.json', JSON.stringify({ revision, parts }));
+  return files;
+}
+const publicExam: Plugin = {
+  name: 'public-exam-catalog',
+  generateBundle() {
+    for (const [file, source] of publicCatalog())
+      this.emitFile({ type: 'asset', fileName: 'exam-data/' + file, source });
+  },
+  configureServer(server) {
+    const files = publicCatalog();
+    server.middlewares.use(
+      server.config.base + 'exam-data',
+      (req, res, next) => {
+        const data = files.get(req.url?.slice(1).split('?')[0] || '');
+        if (!data) return next();
+        res.setHeader('Content-Type', 'application/json; charset=utf-8');
+        res.end(data);
+      },
+    );
+  },
+};
 const privateMocksDevPlugin = {
   name: 'private-mocks-dev-only',
   configureServer(server: {
@@ -107,7 +206,7 @@ export default defineConfig({
     },
   },
   base: process.env.VITE_BASE_PATH ?? '/cfa-pass-system-pro/',
-  plugins: [react(), localExam, privateMocksDevPlugin],
+  plugins: [react(), publicExam, localExam, privateMocksDevPlugin],
   build: { chunkSizeWarningLimit: 700 },
   test: {
     environment: 'jsdom',

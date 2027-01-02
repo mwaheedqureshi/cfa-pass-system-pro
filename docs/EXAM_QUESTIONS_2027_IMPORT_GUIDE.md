@@ -1,5 +1,7 @@
 # Private import guide
 
+Import is optional. Public practice works immediately without a file.
+
 For an existing bank, export progress first. Open Exam Questions 2027 in the same browser profile and choose Settings, then **Import question bank** or **Merge additional questions** while paused. Select the local bank.json and confirm the additions and existing IDs. Wait for completion before resuming. A second import updates the same IDs.
 
 ## Recovery rebuild

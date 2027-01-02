@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useState, useMemo } from 'react';
 import {
   blank,
   groups,
@@ -38,9 +38,12 @@ import {
   Briefcase,
 } from 'lucide-react';
 import { useLibrary, eligible, premium } from './library';
-import { local, source, mergeable } from './provider';
+import { source, mergeable } from './provider';
 import { starter } from './starter';
 
+function isPublic(q: Item) {
+  return q.id.startsWith('public-') || q.id.startsWith('open-drill-');
+}
 const timestamp = () => Date.now();
 const clock = (ms: number) =>
   [
@@ -229,6 +232,14 @@ export default function Centre() {
     window.addEventListener('popstate', pop);
     return () => window.removeEventListener('popstate', pop);
   }, [state, set]);
+  const stored = state?.items,
+    edition = state?.catalog;
+  const items = useMemo(() => {
+    if (!stored) return [];
+    if (!edition?.rows.length) return eligible(stored);
+    return [...edition.rows, ...starter, ...stored.filter((q) => !isPublic(q))];
+  }, [stored, edition]);
+  const bank = useMemo(() => lookup([...starter, ...items]), [items]);
   const active = state?.p.active;
   useEffect(() => {
     if (!active?.since) return;
@@ -246,7 +257,7 @@ export default function Centre() {
       active.left !== undefined &&
       now >= active.since + active.left
     ) {
-      const result = submit(active, lookup([...starter, ...state.items]), now);
+      const result = submit(active, bank, now);
       const p = result.end
         ? { ...state.p, active: undefined, runs: [result, ...state.p.runs] }
         : { ...state.p, active: result };
@@ -261,7 +272,7 @@ export default function Centre() {
         })
         .catch((e) => tell(String(e)));
     }
-  }, [active, state, now, set]);
+  }, [active, state, now, set, bank]);
   if (!state)
     return (
       <section className="card space-y-4">
@@ -279,14 +290,9 @@ export default function Centre() {
     (!active?.since && !pending && location.hash.startsWith('#results-')
       ? p.runs.find((x) => '#results-' + x.id === location.hash)
       : undefined);
-  const items = eligible(state.items);
   const starterOnly = items === starter;
-  const statusText = !source
-    ? starterOnly
-      ? 'No private provider configured'
-      : 'Browser cache · No remote provider configured'
-    : phase;
-  const bank = lookup([...starter, ...state.items]);
+  const statusText = source ? phase : 'Static public catalog · Browser storage';
+  const publicCount = items.filter(isPublic).length;
   async function upload(file: File, progress: boolean) {
     try {
       const data = JSON.parse(await file.text());
@@ -297,6 +303,10 @@ export default function Centre() {
         tell('Restored examination progress.');
       } else {
         const questions = validate(data);
+        if (questions.some(isPublic))
+          throw Error(
+            'Public IDs are reserved. These items load automatically.',
+          );
         const additions = mergeable(
           questions,
           state?.items.map((q) => q.id) || [],
@@ -322,10 +332,17 @@ export default function Centre() {
       tell(String(e));
     }
   }
-  const revision = String(
-    state.sync?.revision ??
-      (state.items.length ? 'v1 local import' : 'Starter v1'),
-  );
+  const revision =
+    (state.catalog?.revision || '') +
+    ' / ' +
+    String(
+      state.sync?.revision ??
+        (state.items.length
+          ? 'v1 local import'
+          : edition?.rows.length
+            ? 'Public v1'
+            : 'Starter v1'),
+    );
   const paused = [
     ...(active && !active.since ? [active] : []),
     ...(p.saved || []),
@@ -566,8 +583,9 @@ export default function Centre() {
             {rows.filter((x) => x.pick !== undefined).length} answered
           </p>
           <p>
-            {q.provider} · {q.topic} · {q.module} · {q.document} p.{' '}
-            {q.pages?.join(', ') || q.page} · #{q.number}
+            {q.provider} · {q.topic} · {q.module} · {q.document}{' '}
+            {!isPublic(q) && 'p.'}{' '}
+            {!isPublic(q) && (q.pages?.join(', ') || q.page)} · #{q.number}
           </p>
           <p className="whitespace-pre-line text-lg font-semibold">
             {q.mode === 'image'
@@ -884,30 +902,17 @@ export default function Centre() {
         <strong>
           {starterOnly
             ? 'Starter only · ' + items.length + ' starter questions'
-            : items.filter(premium).length +
-              ' Premium Practice Pack · ' +
-              items.filter((x) => !premium(x)).length +
-              ' other authorized questions'}
+            : publicCount +
+              ' public questions · ' +
+              (items.length - publicCount) +
+              ' from local libraries'}
         </strong>
-        {!items.some(premium) && (
-          <>
-            {' '}
-            <p>
-              Private examination bank is not connected.{' '}
-              {source
-                ? 'Check your source or import your verified bank.'
-                : 'This browser needs a one-time import to access your private questions.'}
-            </p>
-            <button
-              onClick={() => {
-                configure(true);
-                navigate('settings');
-              }}
-            >
-              Set up private bank
-            </button>
-          </>
-        )}
+        <p>
+          {starterOnly
+            ? 'Public library unavailable. Open Settings to retry.'
+            : 'CFA Pass System authors the public questions. Use the source filters below to focus your practice.'}
+        </p>
+        {state.catalog?.warning && <p>{state.catalog.warning}</p>}
         {phase.includes('Error') && <p>{phase}</p>}
       </div>
       {settings && (
@@ -916,15 +921,7 @@ export default function Centre() {
           <details>
             <summary>Diagnostics</summary>
             <p>
-              Source ·{' '}
-              {starterOnly
-                ? 'Starter drills'
-                : source
-                  ? local
-                    ? 'Local provider'
-                    : 'HTTPS provider'
-                  : 'IndexedDB'}{' '}
-              · {statusText}
+              Source · {publicCount} public questions · {statusText}
             </p>
             <p>
               Private bank · {items.some(premium) ? 'Available' : 'Unavailable'}{' '}
@@ -933,8 +930,8 @@ export default function Centre() {
             <p>
               Loaded {items.length} · Verified {items.length} · Premium{' '}
               {items.filter(premium).length} · Starter{' '}
-              {starterOnly ? items.length : 0} · IndexedDB {state.items.length}{' '}
-              · Quarantined{' '}
+              {items.filter((q) => q.id.startsWith('open-drill-')).length} ·
+              Local records {state.items.length} · Quarantined{' '}
               {state.sync?.quarantined ?? 'unknown (no matching metadata)'}
             </p>
             <p>
@@ -962,19 +959,8 @@ export default function Centre() {
             </p>
           </details>
           <p>
-            {source
-              ? local
-                ? 'Local provider'
-                : 'Private HTTPS provider'
-              : 'Browser storage'}{' '}
-            ·{' '}
-            {state.items.length
-              ? phase.replace(
-                  'Private examination bank is not connected.',
-                  'Local import',
-                )
-              : phase}
-          </p>
+            Public edition {state.catalog?.revision} · {statusText}
+          </p>{' '}
           <p>
             Bank format v1 · Revision {state.sync?.revision || 'unversioned'} ·
             Last sync{' '}
@@ -1165,15 +1151,10 @@ export default function Centre() {
                 {done.length ? pct(stats(done).score) : '—'} accuracy
               </p>
               <p className="text-sm">
-                {list.filter(premium).length} Premium ·{' '}
-                {
-                  list.filter(
-                    (x) => !premium(x) && !x.id.startsWith('open-drill-'),
-                  ).length
-                }{' '}
-                other ·{' '}
-                {list.filter((x) => x.id.startsWith('open-drill-')).length}{' '}
-                starter
+                {list.filter(isPublic).length} public ·{' '}
+                {list.filter(premium).length} Premium Practice Pack ·{' '}
+                {list.filter((q) => !premium(q) && !isPublic(q)).length} other
+                local{' '}
               </p>
               <p className="text-sm">
                 {wrong.length} incorrect · {marked.length} bookmarked
@@ -1260,6 +1241,7 @@ export default function Centre() {
                   Unattempted: list.filter((q) => !last.has(q.id)),
                   Incorrect: wrong,
                   Bookmarked: marked,
+                  Public: list.filter(isPublic),
                   Premium: list.filter(premium),
                 }).map(([label, subset]) => (
                   <button
