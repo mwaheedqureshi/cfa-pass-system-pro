@@ -2,15 +2,15 @@ import { useEffect, useState } from 'react';
 import { load } from './db';
 import { local, source } from './provider';
 import { starter } from './starter';
-import type { RecordBook } from './engine';
-export function showStarter(p: RecordBook) {
-  const ids = new Set([
-    ...p.marks,
-    ...p.flags,
-    ...p.runs.flatMap((r) => r.entries.map((e) => e.id)),
-    ...(p.active?.entries.map((e) => e.id) || []),
-  ]);
-  return starter.some((q) => ids.has(q.id));
+
+export function premium(q: { provider: string; id: string }) {
+  return (
+    q.provider === 'Premium Practice Pack' && !q.id.startsWith('open-drill-')
+  );
+}
+export function eligible(items: typeof starter) {
+  const real = items.filter((q) => !q.id.startsWith('open-drill-'));
+  return real.length ? real : starter;
 }
 export function useLibrary() {
   const [state, set] = useState<Awaited<ReturnType<typeof load>>>();

@@ -55,6 +55,18 @@ export type Entry = {
   flag?: boolean;
 };
 export type Run = {
+  id?: string;
+  started?: number;
+  updated?: number;
+  topics?: string[];
+  revision?: string;
+  status?:
+    | 'active'
+    | 'paused'
+    | 'resumed'
+    | 'completed'
+    | 'expired'
+    | 'abandoned';
   name: string;
   study: boolean;
   entries: Entry[];
@@ -70,6 +82,8 @@ export type RecordBook = {
   flags: string[];
   runs: Run[];
   active?: Run;
+  saved?: Run[];
+  abandoned?: Run[];
 };
 export const blank = (): RecordBook => ({
   version: 1,
@@ -249,6 +263,11 @@ export function start(
     : [...minutes.values()].reduce((a, b) => a + b, 0) || items.length * 1.5;
   return {
     name,
+    id: crypto.randomUUID(),
+    started: now,
+    updated: now,
+    status: 'active',
+    topics: [...new Set(items.map((q) => q.topic))],
     study,
     index: 0,
     since: now,
@@ -267,6 +286,7 @@ export function tick(r: Run, now: number): Run {
     ...r,
     entries,
     since: r.since ? now : 0,
+    updated: now,
     left: r.left === undefined ? undefined : r.left - delta,
   };
 }
@@ -287,10 +307,17 @@ export function submit(run: Run, bank: Map<string, Item>, now: number): Run {
         ...r,
         entries,
         index: 90,
+        status: 'paused',
         since: 0,
         left: r.left === undefined ? undefined : 8100000,
       }
-    : { ...r, entries, end: now, since: 0 };
+    : {
+        ...r,
+        entries,
+        end: now,
+        since: 0,
+        status: r.left === 0 ? 'expired' : 'completed',
+      };
 }
 export function stats(entries: Entry[]) {
   const total = entries.length,
@@ -324,7 +351,14 @@ export function restore(p: RecordBook, bank: Map<string, Item>) {
     !ids(p.marks) ||
     !ids(p.flags) ||
     !Array.isArray(p.runs) ||
-    [...p.runs, ...(p.active ? [p.active] : [])].some(
+    !Array.isArray(p.saved ?? []) ||
+    !Array.isArray(p.abandoned ?? []) ||
+    [
+      ...p.runs,
+      ...(p.saved ?? []),
+      ...(p.abandoned ?? []),
+      ...(p.active ? [p.active] : []),
+    ].some(
       (r) =>
         !filled(r.name) ||
         !Array.isArray(r.entries) ||

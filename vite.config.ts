@@ -71,6 +71,19 @@ const localExam: Plugin = {
         if (!(await lstat(file)).isFile()) throw Error();
         const info = await stat(file);
         res.setHeader('X-Bank-Revision', String(Math.floor(info.mtimeMs)));
+        const summary = await readFile(
+          path.resolve('.local-research/ex27/verification-summary.json'),
+          'utf8',
+        )
+          .then((text) => JSON.parse(text))
+          .catch(() => undefined);
+        if (
+          Number.isSafeInteger(summary?.verified) &&
+          Number.isSafeInteger(summary?.quarantined)
+        ) {
+          res.setHeader('X-Bank-Verified', String(summary.verified));
+          res.setHeader('X-Bank-Quarantined', String(summary.quarantined));
+        }
         res.setHeader('Content-Type', 'application/json');
         res.end(req.method === 'HEAD' ? undefined : await readFile(file));
       } catch {

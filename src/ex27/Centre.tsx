@@ -37,7 +37,7 @@ import {
   Layers,
   Briefcase,
 } from 'lucide-react';
-import { useLibrary, showStarter } from './library';
+import { useLibrary, eligible, premium } from './library';
 import { local, source, mergeable } from './provider';
 import { starter } from './starter';
 
@@ -171,9 +171,9 @@ function download(p: RecordBook) {
 }
 export default function Centre() {
   const { state, set, phase, usage, synchronize } = useLibrary();
-  const [settings, configure] = useState(false);
+  const [settings, configure] = useState(location.hash === '#settings');
   const [message, tell] = useState('');
-  const [review, show] = useState<Run>();
+  const [selected, show] = useState<Run>();
   const [position, go] = useState(0);
   const [filters, filter] = useState<Record<string, string[]>>({});
   const [search, find] = useState('');
@@ -184,6 +184,51 @@ export default function Centre() {
   const [historyLimit, more] = useState(20);
   const [now, update] = useState(Date.now);
 
+  const [pending, request] = useState<Run>();
+  const [custom, amount] = useState<Record<string, number>>({});
+  function navigate(view: string, replace = false) {
+    window.history[replace ? 'replaceState' : 'pushState'](
+      window.history.state,
+      '',
+      '#' + view,
+    );
+    document.documentElement.scrollTop = 0;
+  }
+  useEffect(() => {
+    if (!state) return;
+    const { p } = state;
+    function pop() {
+      const view = location.hash.slice(1);
+      const current = p.active;
+      const target = [current, ...(p.saved || [])].find(
+        (x) => x && view === 'session-' + x.id,
+      );
+      configure(view === 'settings');
+      request(undefined);
+      go(0);
+      show(p.runs.find((x) => x.id && view === 'results-' + x.id));
+      if (target === current && current?.since) return;
+      if (current?.since || target) {
+        const now = timestamp();
+        const remaining = [...(current ? [current] : []), ...(p.saved || [])]
+          .filter((x) => x !== target)
+          .map((x) =>
+            x.since
+              ? { ...tick(x, now), since: 0, status: 'paused' as const }
+              : x,
+          );
+        const active = target
+          ? { ...target, since: now, status: 'resumed' as const }
+          : remaining.shift();
+        const next = { ...p, active, saved: remaining };
+        set((old) => old && { ...old, p: next });
+        void save(next).catch(() => tell('Unable to save navigation.'));
+        update(now);
+      }
+    }
+    window.addEventListener('popstate', pop);
+    return () => window.removeEventListener('popstate', pop);
+  }, [state, set]);
   const active = state?.p.active;
   useEffect(() => {
     if (!active?.since) return;
@@ -201,7 +246,7 @@ export default function Centre() {
       active.left !== undefined &&
       now >= active.since + active.left
     ) {
-      const result = submit(active, lookup(state.items), now);
+      const result = submit(active, lookup([...starter, ...state.items]), now);
       const p = result.end
         ? { ...state.p, active: undefined, runs: [result, ...state.p.runs] }
         : { ...state.p, active: result };
@@ -211,6 +256,7 @@ export default function Centre() {
           if (result.end) {
             go(0);
             show(result);
+            navigate('results-' + result.id, true);
           }
         })
         .catch((e) => tell(String(e)));
@@ -228,14 +274,19 @@ export default function Centre() {
       </section>
     );
   const { p } = state;
-  const items =
-    state.items.length && !showStarter(p)
-      ? state.items
-      : [
-          ...state.items,
-          ...starter.filter((q) => !state.items.some((x) => x.id === q.id)),
-        ];
-  const bank = lookup(items);
+  const review =
+    selected ||
+    (!active?.since && !pending && location.hash.startsWith('#results-')
+      ? p.runs.find((x) => '#results-' + x.id === location.hash)
+      : undefined);
+  const items = eligible(state.items);
+  const starterOnly = items === starter;
+  const statusText = !source
+    ? starterOnly
+      ? 'No private provider configured'
+      : 'Browser cache · No remote provider configured'
+    : phase;
+  const bank = lookup([...starter, ...state.items]);
   async function upload(file: File, progress: boolean) {
     try {
       const data = JSON.parse(await file.text());
@@ -271,26 +322,108 @@ export default function Centre() {
       tell(String(e));
     }
   }
-  function begin(list: Item[], name: string, study = false, split = false) {
-    if (!list.length) return;
-    show(undefined);
-    tell('');
-    update(timestamp());
+  const revision = String(
+    state.sync?.revision ??
+      (state.items.length ? 'v1 local import' : 'Starter v1'),
+  );
+  const paused = [
+    ...(active && !active.since ? [active] : []),
+    ...(p.saved || []),
+  ];
+  function launch(next: Run, abandon = false) {
+    const now = timestamp();
+    const saved = paused.filter(
+      (x) => x !== next && (!abandon || x !== paused[0]),
+    );
     persist({
       ...p,
-      active: start(
+      saved,
+      abandoned: abandon
+        ? [
+            { ...paused[0], status: 'abandoned', updated: now },
+            ...(p.abandoned || []),
+          ]
+        : p.abandoned,
+      active: {
+        ...next,
+        id: next.id || crypto.randomUUID(),
+        since: now,
+        updated: now,
+        status: next.since ? 'active' : 'resumed',
+      },
+    });
+    show(undefined);
+    tell('');
+    update(now);
+    request(undefined);
+    configure(false);
+    navigate('session-' + next.id);
+  }
+  function begin(
+    list: Item[],
+    name: string,
+    study = false,
+    split = false,
+    forceTimed = false,
+  ) {
+    if (!list.length) return;
+    const next = {
+      ...start(
         name === 'Custom exam'
           ? list.map((q) => ({ ...q, minutes: undefined }))
           : list,
         name,
         study,
-        !study && timed,
+        !study && (timed || forceTimed),
         timestamp(),
         split,
       ),
-    });
+      revision,
+    };
+    if (paused.length) {
+      request(next);
+      show(undefined);
+      return;
+    }
+    launch(next);
   }
-  const r = review || active;
+  function dashboard() {
+    if (active?.since)
+      persist({
+        ...p,
+        active: { ...tick(active, timestamp()), since: 0, status: 'paused' },
+      });
+    show(undefined);
+    request(undefined);
+    configure(false);
+    navigate('dashboard');
+  }
+  if (pending && paused.length)
+    return (
+      <section className="card ex27 space-y-3">
+        <h2>Continue {paused[0].name}?</h2>
+        <p>
+          Your saved session has {paused[0].entries.length} questions. You can
+          also start {pending.name}.
+        </p>
+        <button onClick={() => launch(paused[0])}>
+          Resume existing session
+        </button>
+        <button onClick={() => launch(pending)}>
+          Save existing session and start a new one
+        </button>
+        <button
+          onClick={() => {
+            if (confirm('Abandon the saved session and start a new one?'))
+              launch(pending, true);
+          }}
+        >
+          Abandon existing session
+        </button>
+        <button onClick={dashboard}>Back to Exam Questions 2027</button>
+      </section>
+    );
+  const r = review || (active?.since ? active : undefined);
   const notice = message ? <p role="status">{message}</p> : null;
   if (r) {
     const index = review ? position : r.index;
@@ -322,7 +455,11 @@ export default function Centre() {
         !active ||
         !confirm(
           'Submit this ' +
-            (active.split && index < 90 ? 'session' : 'attempt') +
+            (active.split && index < 90
+              ? 'session'
+              : active.study
+                ? 'study session'
+                : 'exam') +
             ' including unanswered questions?',
         )
       )
@@ -330,40 +467,19 @@ export default function Centre() {
       const done = submit(active, bank, timestamp());
       if (!done.end) {
         persist({ ...p, active: done });
+        navigate('dashboard', true);
         return;
       }
       persist({ ...p, active: undefined, runs: [done, ...p.runs] });
       show(done);
+      navigate('results-' + done.id, true);
       go(0);
     }
-    if (!r.since && !review)
-      return (
-        <section className="ex27 card">
-          <h1>{r.name} · Paused</h1>
-          <label>
-            Merge additional questions
-            <input
-              type="file"
-              accept=".json"
-              onChange={(ev) => {
-                const f = ev.target.files?.[0];
-                if (f) void upload(f, false);
-                ev.target.value = '';
-              }}
-            />
-          </label>
-          {notice}
-          <button
-            onClick={() => {
-              update(timestamp());
-              change({});
-            }}
-          >
-            Resume {r.study ? 'study' : 'examination'}
-          </button>
-        </section>
-      );
-    const jump = (n: number) => (review ? go(n) : change({}, n));
+    const jump = (n: number) => {
+      if (review) go(n);
+      else change({}, n);
+      document.documentElement.scrollTop = 0;
+    };
     return (
       <div className="ex27 space-y-4">
         {notice}
@@ -373,9 +489,14 @@ export default function Centre() {
             {r.split && !review && ' · Session ' + (offset ? 2 : 1)}
           </p>
           <h2>{r.name}</h2>
+          <button onClick={dashboard}>← Back to Exam Questions 2027</button>
+          <p className="text-sm">
+            {r.entries.filter((x) => x.pick !== undefined).length} answered ·{' '}
+            {r.entries.filter((x) => x.pick === undefined).length} remaining ·{' '}
+            {r.entries.length} total · {r.status}
+          </p>
           {review ? (
             <>
-              <button onClick={() => show(undefined)}>Back to centre</button>
               {!!missed.length && (
                 <button
                   onClick={() => begin(missed, 'Retry missed questions', true)}
@@ -386,15 +507,55 @@ export default function Centre() {
             </>
           ) : (
             <>
-              <strong aria-live="off">
+              <strong>
                 {live.left === undefined
                   ? 'Untimed'
-                  : clock(live.left) + ' remaining'}{' '}
+                  : clock(live.left) + ' remaining'}
               </strong>
-              <button onClick={() => change({}, index, true)}>Pause</button>
-              <button onClick={finish}>
-                Submit {r.split && !offset ? 'session' : 'attempt'}
+              <button onClick={dashboard}>Pause and Exit</button>
+              <button
+                onClick={() => {
+                  if (
+                    !confirm(
+                      'Restart this session in the same order and clear its answers?',
+                    )
+                  )
+                    return;
+                  const now = timestamp();
+                  const reset = start(
+                    r.entries.map((x) => bank.get(x.id)!),
+                    r.name,
+                    r.study,
+                    r.left !== undefined,
+                    now,
+                    r.split,
+                  );
+                  persist({
+                    ...p,
+                    active: { ...reset, revision: r.revision },
+                    abandoned: [
+                      { ...tick(r, now), status: 'abandoned', since: 0 },
+                      ...(p.abandoned || []),
+                    ],
+                  });
+                  update(now);
+                  navigate('session-' + reset.id, true);
+                }}
+              >
+                Restart Session
               </button>
+              <button onClick={finish}>
+                {r.study
+                  ? 'Finish Study Session'
+                  : r.split && !offset
+                    ? 'Submit Session 1'
+                    : 'Submit Exam'}
+              </button>
+              {!r.study && (
+                <p className="text-sm">
+                  Selections save automatically. Change them until submission.
+                </p>
+              )}
             </>
           )}
         </div>
@@ -405,7 +566,7 @@ export default function Centre() {
             {rows.filter((x) => x.pick !== undefined).length} answered
           </p>
           <p>
-            {q.topic} · {q.module} · {q.document} p.{' '}
+            {q.provider} · {q.topic} · {q.module} · {q.document} p.{' '}
             {q.pages?.join(', ') || q.page} · #{q.number}
           </p>
           <p className="whitespace-pre-line text-lg font-semibold">
@@ -417,7 +578,10 @@ export default function Centre() {
           {q.options.map((x, i) => (
             <button
               key={i}
-              className="block w-full text-left"
+              className={
+                'block w-full text-left' +
+                (reveal && q.key === i ? ' ring-2 ring-emerald-500' : '')
+              }
               aria-pressed={e.pick === i}
               disabled={reveal}
               onClick={() => change({ pick: i })}
@@ -501,30 +665,38 @@ export default function Centre() {
                   change({ checked: true, correct: e.pick === q.key })
                 }
               >
-                Submit answer
+                Check Answer
               </button>
             )
           )}
           <div>
             <button disabled={index === offset} onClick={() => jump(index - 1)}>
-              Previous
+              Previous question
             </button>
             <button
               disabled={index === offset + rows.length - 1}
               onClick={() => jump(index + 1)}
             >
-              Next
+              Next question
             </button>
           </div>
-          <div className="max-h-48 overflow-auto">
-            {rows.length > 100 && (
+          <div>
+            <p className="text-sm">
+              ○ Unanswered · ● Answered · ⚑ Flagged{' '}
+              {review || r.study ? ' · ✓ Correct · × Incorrect' : ''}
+            </p>
+            <button onClick={() => jump(offset)}>First question</button>
+            <button onClick={() => jump(offset + rows.length - 1)}>
+              Last question
+            </button>
+            {
               <label>
-                Jump to question{' '}
+                Jump to question (Enter){' '}
                 <input
                   type="number"
                   min={1}
                   max={rows.length}
-                  defaultValue={index + 1}
+                  defaultValue={index - offset + 1}
                   key={index}
                   onKeyDown={(event) => {
                     const target = event.currentTarget.valueAsNumber;
@@ -534,45 +706,54 @@ export default function Centre() {
                       target >= 1 &&
                       target <= rows.length
                     )
-                      jump(target - 1);
+                      jump(offset + target - 1);
                   }}
                 />
               </label>
-            )}
-            {rows
-              .slice(
-                Math.floor((index - offset) / 100) * 100,
-                Math.floor((index - offset) / 100) * 100 + 100,
-              )
-              .map((x, local) => {
-                const i = local + Math.floor((index - offset) / 100) * 100;
-                return (
-                  <button
-                    key={i}
-                    aria-pressed={i + offset === index}
-                    onClick={() => jump(i + offset)}
-                  >
-                    {i + 1}
-                    {x.flag ? ' ⚑' : ''}
-                    {review
-                      ? x.correct
-                        ? ' ✓'
-                        : ' ×'
-                      : x.pick === undefined
-                        ? ' ○'
-                        : ' ●'}
-                  </button>
-                );
-              })}
+            }
+            <div className="max-h-56 overflow-auto grid grid-cols-4 sm:grid-cols-8 lg:grid-cols-10">
+              {rows
+                .slice(
+                  Math.floor((index - offset) / 100) * 100,
+                  Math.floor((index - offset) / 100) * 100 + 100,
+                )
+                .map((x, local) => {
+                  const i = local + Math.floor((index - offset) / 100) * 100;
+                  return (
+                    <button
+                      key={i}
+                      aria-pressed={i + offset === index}
+                      aria-current={i + offset === index ? 'step' : undefined}
+                      onClick={() => jump(i + offset)}
+                    >
+                      {i + 1}
+                      {x.flag ? ' ⚑' : ''}
+                      {(review || (r.study && x.checked)) &&
+                      x.pick !== undefined
+                        ? x.correct
+                          ? ' ✓'
+                          : ' ×'
+                        : x.pick === undefined
+                          ? ' ○'
+                          : ' ●'}
+                    </button>
+                  );
+                })}
+            </div>
           </div>
         </section>
       </div>
     );
   }
-  const attempts = p.runs.flatMap((x) => x.entries);
+  const usable = new Set(items.map((q) => q.id));
+  const attempts = p.runs
+    .flatMap((x) => x.entries)
+    .filter((e) => usable.has(e.id));
   const answered = attempts.filter((x) => x.pick !== undefined);
   const last = new Map([...answered].reverse().map((e) => [e.id, e]));
-  const exams = p.runs.filter((x) => !x.study);
+  const exams = p.runs.filter(
+    (x) => !x.study && x.entries.every((e) => usable.has(e.id)),
+  );
   const scores = exams.map((x) => stats(x.entries).score);
   const fields = {
     document: [],
@@ -657,7 +838,10 @@ export default function Centre() {
           <button
             className="self-start flex gap-2 items-center"
             aria-expanded={settings}
-            onClick={() => configure(!settings)}
+            onClick={() => {
+              configure(!settings);
+              navigate(settings ? 'dashboard' : 'settings');
+            }}
           >
             <Settings size={16} />
             Settings
@@ -665,28 +849,118 @@ export default function Centre() {
         </div>
       </header>
       {notice}
-      {(!state.items.length || phase.includes('Error')) && (
-        <div className="card" role="note">
-          {!state.items.length && (
-            <strong>
-              Original starter practice · {starter.length} questions across ten
-              topics.{' '}
-            </strong>
-          )}
-          {phase}{' '}
-          {!state.items.length && (
-            <>
-              {' '}
-              <button onClick={() => configure(true)}>
-                Set up private bank
-              </button>
-            </>
-          )}
-        </div>
-      )}
+      {paused.map((run, i) => (
+        <section className="card" key={run.id || i}>
+          <h2>{run.name} · Paused</h2>
+          <p>
+            {run.entries.filter((x) => x.pick !== undefined).length} of{' '}
+            {run.entries.length} answered · Question {run.index + 1} · Last
+            activity{' '}
+            {run.updated ? new Date(run.updated).toLocaleString() : 'Unknown'} ·{' '}
+            {run.left == null ? 'Untimed' : clock(run.left) + ' left'}
+          </p>
+          <button className="primary" onClick={() => launch(run)}>
+            Resume Session
+          </button>
+          <button
+            onClick={() => {
+              if (confirm('Abandon this session?'))
+                persist({
+                  ...p,
+                  active: active === run ? undefined : active,
+                  saved: p.saved?.filter((x) => x !== run),
+                  abandoned: [
+                    { ...run, status: 'abandoned', updated: timestamp() },
+                    ...(p.abandoned || []),
+                  ],
+                });
+            }}
+          >
+            Abandon session
+          </button>
+        </section>
+      ))}
+      <div className="card" role="note">
+        <strong>
+          {starterOnly
+            ? 'Starter only · ' + items.length + ' starter questions'
+            : items.filter(premium).length +
+              ' Premium Practice Pack · ' +
+              items.filter((x) => !premium(x)).length +
+              ' other authorized questions'}
+        </strong>
+        {!items.some(premium) && (
+          <>
+            {' '}
+            <p>
+              Private examination bank is not connected.{' '}
+              {source
+                ? 'Check your source or import your verified bank.'
+                : 'This browser needs a one-time import to access your private questions.'}
+            </p>
+            <button
+              onClick={() => {
+                configure(true);
+                navigate('settings');
+              }}
+            >
+              Set up private bank
+            </button>
+          </>
+        )}
+        {phase.includes('Error') && <p>{phase}</p>}
+      </div>
       {settings && (
         <section className="card space-y-3">
           <h2>Examination settings</h2>
+          <details>
+            <summary>Diagnostics</summary>
+            <p>
+              Source ·{' '}
+              {starterOnly
+                ? 'Starter drills'
+                : source
+                  ? local
+                    ? 'Local provider'
+                    : 'HTTPS provider'
+                  : 'IndexedDB'}{' '}
+              · {statusText}
+            </p>
+            <p>
+              Private bank · {items.some(premium) ? 'Available' : 'Unavailable'}{' '}
+              · Revision {revision}
+            </p>
+            <p>
+              Loaded {items.length} · Verified {items.length} · Premium{' '}
+              {items.filter(premium).length} · Starter{' '}
+              {starterOnly ? items.length : 0} · IndexedDB {state.items.length}{' '}
+              · Quarantined{' '}
+              {state.sync?.quarantined ?? 'unknown (no matching metadata)'}
+            </p>
+            <p>
+              Curriculum practice is separate. Starter drills are
+              application-authored.
+            </p>
+            {topics.map((t) => (
+              <p key={t}>
+                {t} · {items.filter((q) => q.topic === t).length}
+              </p>
+            ))}
+            {paused.length ? (
+              paused.map((run) => (
+                <p key={run.id}>
+                  Session {run.id} · {run.entries.length} questions ·{' '}
+                  {run.revision}
+                </p>
+              ))
+            ) : (
+              <p>No current session</p>
+            )}
+            <p>
+              Last initialization error ·{' '}
+              {phase.includes('Error') ? phase : 'None'}
+            </p>
+          </details>
           <p>
             {source
               ? local
@@ -853,6 +1127,9 @@ export default function Centre() {
         {topics.map((topic, i) => {
           const list = items.filter((q) => q.topic === topic);
           const done = list.flatMap((q) => last.get(q.id) || []);
+          const wrong = list.filter((q) => last.get(q.id)?.correct === false);
+          const marked = list.filter((q) => p.marks.includes(q.id));
+          const limit = custom[topic] ?? Math.min(10, list.length);
           const Icon = [
             Scale,
             Calculator,
@@ -887,6 +1164,20 @@ export default function Centre() {
                 {list.length - done.length} remaining ·{' '}
                 {done.length ? pct(stats(done).score) : '—'} accuracy
               </p>
+              <p className="text-sm">
+                {list.filter(premium).length} Premium ·{' '}
+                {
+                  list.filter(
+                    (x) => !premium(x) && !x.id.startsWith('open-drill-'),
+                  ).length
+                }{' '}
+                other ·{' '}
+                {list.filter((x) => x.id.startsWith('open-drill-')).length}{' '}
+                starter
+              </p>
+              <p className="text-sm">
+                {wrong.length} incorrect · {marked.length} bookmarked
+              </p>
               <progress
                 className="w-full"
                 aria-label={topic + ' completion'}
@@ -899,15 +1190,87 @@ export default function Centre() {
                   disabled={!list.length}
                   onClick={() => begin(list, topic, true)}
                 >
-                  Start Practice
+                  Practice All ({list.length})
                 </button>
                 <button
                   disabled={!list.length}
-                  onClick={() => begin(shuffle(unique(list)), topic + ' exam')}
+                  onClick={() =>
+                    begin(
+                      shuffle(unique(list)),
+                      topic + ' exam',
+                      false,
+                      false,
+                      true,
+                    )
+                  }
                 >
-                  Start Topic Exam
+                  Timed Topic Exam
                 </button>
+                {paused
+                  .filter(
+                    (x) => x.topics?.length === 1 && x.topics[0] === topic,
+                  )
+                  .map((x) => (
+                    <button key={x.id} onClick={() => launch(x)}>
+                      Resume {x.name} · {x.entries.length}
+                    </button>
+                  ))}
               </div>
+              <details>
+                <summary>Choose practice size or review</summary>
+                {[10, 20, 50].map((n) => (
+                  <button
+                    key={n}
+                    disabled={n > list.length}
+                    onClick={() =>
+                      begin(shuffle(list).slice(0, n), topic, true)
+                    }
+                  >
+                    Practice {n}
+                  </button>
+                ))}
+                <div>
+                  <label>
+                    Custom count (max {list.length}){' '}
+                    <input
+                      style={{ width: 80 }}
+                      type="number"
+                      min={1}
+                      max={list.length}
+                      value={limit}
+                      onChange={(e) =>
+                        amount({ ...custom, [topic]: Number(e.target.value) })
+                      }
+                    />
+                  </label>
+                  <button
+                    disabled={
+                      !Number.isInteger(limit) ||
+                      limit < 1 ||
+                      limit > list.length
+                    }
+                    onClick={() =>
+                      begin(shuffle(list).slice(0, limit), topic, true)
+                    }
+                  >
+                    Practice selected count
+                  </button>
+                </div>
+                {Object.entries({
+                  Unattempted: list.filter((q) => !last.has(q.id)),
+                  Incorrect: wrong,
+                  Bookmarked: marked,
+                  Premium: list.filter(premium),
+                }).map(([label, subset]) => (
+                  <button
+                    key={label}
+                    disabled={!subset.length}
+                    onClick={() => begin(subset, topic + ' · ' + label, true)}
+                  >
+                    {label} ({subset.length})
+                  </button>
+                ))}
+              </details>{' '}
             </article>
           );
         })}
@@ -1114,6 +1477,7 @@ export default function Centre() {
           key={i}
           onClick={() => {
             show(x);
+            navigate('results-' + x.id);
             go(0);
           }}
         >

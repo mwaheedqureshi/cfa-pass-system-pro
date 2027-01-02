@@ -13,6 +13,7 @@ assert(
   read('src/app/router.tsx').includes("lazy(()=>import('../ex27/Centre'))"),
 );
 assert.equal(read('dist/404.html'), read('dist/index.html'));
+assert.equal(read('dist/exam-questions-2027/index.html'), read('dist/index.html'));
 const privateFile = '.local-research/ex27/bank.json';
 const samples = existsSync(privateFile)
   ? JSON.parse(read(privateFile))

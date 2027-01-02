@@ -66,6 +66,19 @@ export async function synchronize(
     ids,
     current?.source === target && ids.every((id) => incoming.has(id)),
   );
-  await commit(accepted, { source: target, revision, time: Date.now() });
+  const headers = result.response.headers;
+  const count = Number(headers.get('X-Bank-Quarantined') ?? NaN);
+  const quarantined =
+    Number(headers.get('X-Bank-Verified')) === rows.length &&
+    Number.isSafeInteger(count) &&
+    count >= 0
+      ? count
+      : undefined;
+  await commit(accepted, {
+    source: target,
+    revision,
+    time: Date.now(),
+    quarantined,
+  });
   return 'Ready · Synchronized ' + accepted.length + ' questions.';
 }

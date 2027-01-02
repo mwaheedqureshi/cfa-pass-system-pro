@@ -20,7 +20,12 @@ export async function read<T>(store: string, key?: IDBValidKey): Promise<T> {
     req.onerror = () => reject(req.error);
   });
 }
-export type Sync = { source: string; revision: number; time: number };
+export type Sync = {
+  source: string;
+  revision: number;
+  time: number;
+  quarantined?: number;
+};
 export async function save(
   progress: RecordBook | undefined,
   items?: Item[],
@@ -69,6 +74,17 @@ export async function load() {
     read<RecordBook>('progress', 'local'),
     read<Sync | undefined>('progress', 'sync'),
   ]);
+  if (p) {
+    for (const run of [
+      ...p.runs,
+      ...(p.saved ?? []),
+      ...(p.active ? [p.active] : []),
+    ]) {
+      run.id ??= crypto.randomUUID();
+      run.status ??= run.end ? 'completed' : run.since ? 'active' : 'paused';
+      run.revision ??= 'Legacy v1';
+    }
+  }
   return {
     sync,
     items: items.sort((a, b) => a.order - b.order),

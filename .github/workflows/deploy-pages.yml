@@ -22,6 +22,8 @@ jobs:
       - run: npm ci
       # Full curriculum certification requires private, local evidence.
       - run: npm run check:public
+        env:
+          VITE_EXAM_PROVIDER: ${{ vars.VITE_EXAM_PROVIDER }}
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

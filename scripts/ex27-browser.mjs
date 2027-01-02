@@ -47,16 +47,14 @@ const { chromium } = createRequire(import.meta.url)(
         ).status(),
         403,
       );
-      const income = p
-        .locator('article')
-        .filter({
-          has: p.getByRole('heading', { name: 'Fixed Income', exact: true }),
-        });
-      await income.getByText('Start Practice', { exact: true }).click();
+      const income = p.locator('article').filter({
+        has: p.getByRole('heading', { name: 'Fixed Income', exact: true }),
+      });
+      await income.getByText(/^Practice All \(/).click();
       await p.locator('button.block').first().click();
-      await button('Submit answer').click();
-      await button('Submit attempt').click();
-      await button('Back to centre').click();
+      await button('Check Answer').click();
+      await button('Finish Study Session').click();
+      await button('← Back to Exam Questions 2027').click();
       await p.reload();
       await income.getByText(/1 attempted/).waitFor();
       assert.equal(downloads, 1);
@@ -95,24 +93,24 @@ const { chromium } = createRequire(import.meta.url)(
     await button('Settings').click();
     await file().setInputFiles(fixture);
     await p.getByText('Imported 2 questions on this device.').waitFor();
-    await p.locator('input[type=number]').fill('2');
+    await p.locator('#exam-builder input[type=number]').fill('2');
     await button('Start custom exam').click();
     await button('A. Alpha').click();
     assert(!(await p.getByText('Test solution').count()));
     await button('Bookmark').click();
-    await button('Next').click();
-    await button('Pause').click();
+    await button('Next question').click();
+    await button('Pause and Exit').click();
     await p.reload();
-    await button('Resume examination').click();
+    await button('Resume Session').click();
     await button('B. Beta').click();
-    await button('Submit attempt').click();
+    await button('Submit Exam').click();
     await p.getByText('1/2 · 50.0%', { exact: true }).waitFor();
     await button('Practice incorrect & unanswered').click();
     await button('B. Beta').click();
-    await button('Submit answer').click();
+    await button('Check Answer').click();
     await p.getByText('Test solution').waitFor();
-    await button('Submit attempt').click();
-    await button('Back to centre').click();
+    await button('Finish Study Session').click();
+    await button('← Back to Exam Questions 2027').click();
     await button('Settings').click();
     await file().setInputFiles(fixture);
     await p.getByText('Imported 2 questions on this device.').waitFor();
@@ -123,13 +121,14 @@ const { chromium } = createRequire(import.meta.url)(
     if (process.env.EXAM_BASELINE) {
       await file().setInputFiles(process.env.EXAM_BASELINE);
       await p.getByText(/Imported \d+ questions/).waitFor();
-      await p.locator('input[type=number]').fill('2');
+      await p.locator('#exam-builder input[type=number]').fill('2');
       await button('Start custom exam').click();
       await button('Bookmark').click();
       await button('Flag for review').click();
       await p.getByLabel('Confidence').selectOption('High');
       await p.locator('button.block').first().click();
-      await button('Pause').click();
+      await button('Pause and Exit').click();
+      await button('Settings').click();
     }
     const begin = Date.now();
     await file().setInputFiles(process.env.EXAM_BANK);
@@ -137,14 +136,14 @@ const { chromium } = createRequire(import.meta.url)(
     console.log('Import ms', Date.now() - begin);
     if (process.env.EXAM_BASELINE) {
       await p.reload();
-      await button('Resume examination').click();
+      await button('Resume Session').click();
       await p.locator('button.block[aria-pressed=true]').waitFor();
       await p
         .locator('img[alt^=Original]')
         .first()
         .evaluate((img) => img.decode());
-      await button('Submit attempt').click();
-      await button('Back to centre').click();
+      await button('Submit Exam').click();
+      await button('← Back to Exam Questions 2027').click();
       await button('Settings').click();
       await file().setInputFiles(process.env.EXAM_BANK);
       await p.getByText(/Imported \d+ questions/).waitFor();
@@ -177,7 +176,7 @@ const { chromium } = createRequire(import.meta.url)(
           ];
         }),
       );
-      await button('Settings').click();
+      assert.equal(await button('Settings').getAttribute('aria-expanded'), 'true');
       const saved = p.waitForEvent('download');
       await button('Export progress').click();
       await p
@@ -191,13 +190,13 @@ const { chromium } = createRequire(import.meta.url)(
     );
     const generate = Date.now();
     await p.getByRole('button', { name: /Simulation/ }).click();
-    await button('Submit session').waitFor();
+    await button('Submit Session 1').waitFor();
     console.log('Generation ms', Date.now() - generate);
-    await button('Submit session').click();
-    await button('Resume examination').click();
-    await button('Submit attempt').click();
+    await button('Submit Session 1').click();
+    await button('Resume Session').click();
+    await button('Submit Exam').click();
     await p.getByText('0/180 · 0.0%', { exact: true }).waitFor();
-    await button('Back to centre').click();
+    await button('← Back to Exam Questions 2027').click();
     if (process.env.EXAM_BASELINE)
       await p.getByLabel('Search questions').fill('image');
     await button('Study matches').click();
@@ -210,7 +209,7 @@ const { chromium } = createRequire(import.meta.url)(
       .first()
       .evaluate((img) => img.decode());
     await p.locator('button.block').first().click();
-    await button('Submit answer').click();
+    await button('Check Answer').click();
     await p.locator('img[alt^="Original answer"]').first().waitFor();
     console.log('passed');
   } finally {
